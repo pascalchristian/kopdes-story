@@ -15,7 +15,7 @@ Kamu manajer Koperasi Desa Merah Putih di Desa Sukamundur, desa terpencil. Setia
 | Meter | Fungsi | Catatan |
 | --- | --- | --- |
 | Kas Kopdes | Untuk setoran ke Pak Kades | Ditulis singkat di HUD (misalnya "Rp 1,24 jt") |
-| Kas Pribadi | Untuk kabur ke luar negeri | Tersembunyi di HUD; terbuka setelah Anton datang (hari 9) |
+| Kas Pribadi | Untuk kabur ke luar negeri | Tersembunyi di HUD. Prototipe: terbuka saat Anton datang (hari 9). Rencana: Anton datang hari 3 dan memberi target tiket, gaji pertama masuk hari 5 |
 | Integritas | HP bar: habis = ending *Viral* | Naik saat menegakkan aturan, turun saat melanggar |
 | Kepuasan | HP bar: habis = ending *Didemo Warga* | Naik saat warga senang, turun saat ditolak atau tagihan desa nunggak |
 
@@ -126,6 +126,36 @@ Sekitar tiap 2–3 hari ada satu aturan main yang berlaku seharian, misalnya "As
 
 Ormas bikin ribut, takaran ketahuan saat Asep live, sidak menemukan dua pelanggaran, atau Kepuasan di bawah 25 di tengah hari. Sisa antrean hilang beserta pendapatannya.
 
+## Gaji manajer (rencana)
+
+Tiap 5 hari (hari 5, 10, 15, 20, 25, 30) inspektur kabupaten datang sebagai tamu keputusan: me-review 5 hari terakhir lalu membayar gaji ke **Kas Pribadi**. Kedatangannya dikabarkan sehari sebelumnya ("Besok inspektur datang, Dik. Rapikan toko.").
+
+- **Gaji pokok:** sekitar Rp 600 ribu per 5 hari.
+- **Bonus atau penalti** dari pelanggaran 5 hari terakhir:
+
+| Pelanggaran | Hasil |
+| --- | --- |
+| 0 | Bonus +Rp 200 ribu ("Teladan!") |
+| 1–2 | Gaji penuh |
+| 3–5 | Potong Rp 150 ribu |
+| 6+ | Potong Rp 300 ribu + SP (Integritas −10) |
+| Listrik atau kebersihan nunggak saat inspektur datang | Potong tambahan Rp 100 ribu |
+
+- Popup inspektur menampilkan rekap singkat lalu gaji yang diterima. Pilihan tambahan **"Kasih amplop"**: penalti hapus, Kas Pribadi berkurang, ada risiko ketahuan.
+- Pelanggaran jadi punya harga nyata: memotong uang tiket ke Jepang.
+
+**Twist gaji:**
+
+| Hari | Yang terjadi |
+| --- | --- |
+| 5, 10 | Lancar, tepat waktu |
+| 15 | Lancar, tapi inspektur bilang "anggaran lagi seret" |
+| 20 | **Tidak cair.** "SP2D belum turun, minggu depan dirapel." Review dan penalti tetap jalan |
+| 25 | Cair setengah dari rapelan, "sisanya potongan administrasi" |
+| 30 | Cair penuh kalau perpanjang kontrak, tidak cair kalau kabur |
+
+Inspektur gajian menggantikan sidak acak (sidak acak bisa tetap ada sebagai kejutan). Inspektur hari 25 sekaligus jadi sidak besar: buku kas diperiksa, selisih dari "sisihkan dikit" bisa ketahuan.
+
 ## Pegawai
 
 | Pegawai | Gabung | Pegang |
@@ -142,7 +172,7 @@ Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin 
 - **Catatan harian:** flavour singkat tentang kejadian hari ini.
 - **Buku kas:** penjualan dan sisa stok yang dijual kulakan.
 - **Tagihan:** listrik, kebersihan, gaji per pegawai, iuran keamanan ormas (opsional). Listrik atau kebersihan nunggak menurunkan Kepuasan dan gagal saat sidak.
-- **Sisihkan dikit** (setelah Anton): sebagian keuntungan masuk Kas Pribadi, Integritas −1.
+- **Sisihkan dikit** (prototipe: setelah Anton hari 9; rencana: dikenalkan Anton lewat WA hari 8): sebagian keuntungan masuk Kas Pribadi, Integritas −1.
 - **Kegiatan malam:** di awal hanya **Tidur**. Opsi lain terbuka setelah dikenalkan tamu **(rencana)**:
 
 | Opsi | Dibuka oleh | Efek |
@@ -163,7 +193,7 @@ Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin 
 | Ending | Syarat |
 | --- | --- |
 | Kontrak selesai | Bertahan sampai hari terakhir |
-| #KaburAjaDulu | Rencana: bayar tiket Anton (Rp 3 jt sebelum hari 25), lalu kabur di akhir kontrak. Lihat [`story-events.md`](story-events.md) |
+| #KaburAjaDulu | Rencana: kumpulkan Rp 3 jt di Kas Pribadi dan bayar ke Anton di hari 25, lalu kabur di akhir kontrak. Lihat [`story-events.md`](story-events.md) |
 | Viral | Integritas habis |
 | Didemo Warga | Kepuasan habis |
 
