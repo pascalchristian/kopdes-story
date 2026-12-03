@@ -560,9 +560,9 @@ function diary(){const d=S.dayViol?pick(DIARY.viol):S.daySkim?pick(DIARY.skim):p
 function renderMalam(){const d=S.day,bills=[{id:'listrik',l:'Listrik',a:25000},{id:'bersih',l:'Kebersihan',a:10000}];
  for(const k in STAFF)if(joined(k))bills.push({id:k,l:'Gaji '+STAFF[k].nm+(k==='ujang'?' (tak pernah masuk)':''),a:30000});
  if(d>=3)bills.push({id:'ormas',l:'Iuran keamanan ormas',a:20000,off:true});
- S.bills=bills;const rep=`<div class="book"><h3>Laporan hari ini</h3>${S.report.length?S.report.map(x=>`<div class="rp">• ${esc(x)}</div>`).join(''):'<div>Tidak ada catatan pelanggaran.</div>'}<div class="rp ok">• ${S.okCount} pembeli dilayani pas sesuai aturan.</div></div>`;const lock=(S.noSleep||0)>=2;
+ S.bills=bills;const lock=(S.noSleep||0)>=2;
  $('#main').innerHTML=`<div class="screen"><h1>Malam, hari ${d}</h1>${lock?'<div class="card">Dua malam tidak tidur. Badanmu menolak. Malam ini harus tidur.</div>':''}
-${rep}<div class="book"><h3>Catatan harian</h3>${esc(diary())}</div>${S.closed?`<div class="card" style="background:#ffd9d4"><b>Toko tutup lebih awal.</b> ${esc(S.closed)}</div>`:''}${S.ovNote.map(x=>`<div class="card">${esc(x)}</div>`).join('')}
+<div class="book"><h3>Catatan harian</h3>${esc(diary())}</div>${S.closed?`<div class="card" style="background:#ffd9d4"><b>Toko tutup lebih awal.</b> ${esc(S.closed)}</div>`:''}${S.ovNote.map(x=>`<div class="card">${esc(x)}</div>`).join('')}
 <div class="book"><h3>Buku kas</h3><div class="bill"><span>Penjualan hari ini</span><em>${rp(S.income)}</em></div><div class="bill"><span>Sisa stok dijual kulakan</span><em>${rp(S.kulakan)}</em></div><div class="bill"><span>Kas Kopdes sekarang</span><em>${rp(S.kas)}</em></div></div>
 <div class="book"><h3>Tagihan malam ini</h3>${bills.map(b=>`<label class="bill"><input type="checkbox" ${b.off?'':'checked'} data-b="${b.id}"><span>${esc(b.l)}</span><em>${rp(b.a)}</em></label>`).join('')}
 <label class="bill" id="sisRow" style="display:none"><input type="checkbox" id="sis"><span>Sisihkan dikit ke kantong sendiri</span><em id="sisA"></em></label>
