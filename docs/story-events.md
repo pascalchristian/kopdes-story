@@ -112,6 +112,15 @@ Target Rp 3 juta sengaja tidak tercapai dari gaji saja (sekitar 4 × Rp 600 ribu
 - **Kunjungan berikutnya (hari 13, 17, 24):** permintaannya makin besar. Kalau pemain rutin tidak bayar, palakannya juga makin besar. Kalau Kas Pribadi kosong, HP diambil dan besok malam tidak bisa kerja online.
 - Terkait Anton: tiap palakan memotong uang tiket, jadi pemain yang mengejar tiket terdorong membayar dari kas kopdes.
 
+### Sudah dibayar kemarin (pakai tab Catatan)
+- **Hari X:** Pak Darto beli seperti biasa, lalu: "Pak, besok istri saya ambil beras 3 kilo ya. Saya bayar sekarang sekalian." Kas +, dan muncul entri di tab **Catatan** buku aturan.
+- **Hari X+1:** Bu Darto datang: "Beras 3 kilo, kemarin sudah dibayar suami saya." Staf menyiapkan, pemain cek Catatan dan bisa menunjuknya. Diserahkan = **tidak melanggar**.
+- **Varian penipu (beberapa hari kemudian):** pembeli lain mengaku hal yang sama, "kemarin sudah dibayar adik saya", padahal tidak ada di Catatan.
+  - Cek Catatan, tidak ada → tunjuk "Wajib bayar kontan" → "Eh... salah kopdes kali ya." lalu pergi
+  - Langsung dikasih → pelanggaran biasa (gratis)
+- **Varian jumlah:** Bu Darto minta 5 kilo padahal yang dibayar 3. Pemain harus mengurangi ke 3, atau minta sisanya dibayar.
+- Inti: pemain harus ingat obrolan kemarin, dan Catatan jadi "dokumen" ala *Papers, Please* tanpa cek KTP.
+
 ### Pegawai minta tambahan
 Pola: pegawai datang sebagai tamu ngobrol, minta tambahan sekali saja. Malam itu baris gajinya punya pilihan "+ tambahan". Tidak dibayar → **besok dia bolos**, stasiunnya dikerjakan sendiri (dan kamu capek), lalu lusa kembali normal dengan gaji biasa. Tidak dihitung sebagai gaji telat.
 
@@ -157,8 +166,8 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 1 | Bayar kontan | Pembuka. Pembeli sedikit, semua stasiun sendiri | — |
 | 2 | | → Pak Kades: Mbak Rini, batas beras | — |
 | 3 | Beras maks | Mbak Rini masuk. Bu Tejo kasbon → Pak RT ajari buku aturan. **Anton: target tiket.** → Teh Imas | — |
-| 4 | | Teh Imas masuk. Bu Sumi bayar belakang (mulai). → inspektur besok | — |
-| 5 | | 💰 Gaji pertama. → Mas Gilang: kerja online. → minyak langka | — |
+| 4 | | Teh Imas masuk. Bu Sumi bayar belakang (mulai). Pak Darto bayar duluan untuk istrinya (Catatan dibuka). → inspektur besok | — |
+| 5 | | 💰 Gaji pertama. Bu Darto ambil beras yang sudah dibayar. → Mas Gilang: kerja online. → minyak langka | — |
 | 6 | Minyak maks | → Pak Kades: silaturahmi, setoran besok. Bu Sumi kembali (kalau dikasih). Ormas minta beras, uang keamanan malam | — |
 | 7 | | Setoran perdana. → orang dinas: telur | — |
 | 8 | Telur retak | Stasiun telur. WA Anton: sisihkan dikit | — |
@@ -166,7 +175,7 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 10 | Batas berubah tiap hari | 💰 Gaji. Asep gabung. → Asep izin live. Kabar lomba kopdes | — |
 | 11 | | Tunjuk aturan mulai wajib di beberapa pembeli | Asep live |
 | 12 | | Anton kirim foto apartemen. → tengkulak, → ronda | — |
-| 13 | | Tengkulak. → dilarang jual lagi. Titipan Pak Kades. Ormas datang lagi | Hari pasar |
+| 13 | | Tengkulak. → dilarang jual lagi. Titipan Pak Kades. Ormas datang lagi. Penipu "sudah dibayar" | Hari pasar |
 | 14 | Dilarang jual lagi | Setoran minggu 2 | — |
 | 15 | | 💰 Gaji ("anggaran lagi seret"). Lomba kopdes (juri menyamar). Mbak Rini pinjam uang | — |
 | 16 | | Bu Tejo vs Bu Yati. Teh Imas minta tambahan | Mati listrik |

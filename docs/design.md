@@ -82,6 +82,14 @@ Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Wajib bayar kont
 - Paling banyak sekitar 5 aturan aktif sehari. Aturan yang dicabut diumumkan di grup WA.
 - Tunjuk aturan wajib baru berlaku setelah pemain lancar (sekitar hari 11) dan juga dikenalkan tamu.
 
+### Catatan di buku aturan (rencana)
+
+Buku aturan punya tab **Catatan** di sebelah Hari ini, Harga, dan Pegawai. Isinya otomatis dari obrolan penting, misalnya "Pak Darto sudah bayar beras 3 kg untuk istrinya, diambil besok". Catatan bisa **ditunjuk** ke pembeli seperti aturan: pembeli yang jujur dilayani gratis tanpa melanggar, pembeli yang mengaku-ngaku langsung ketahuan ("Eh... salah orang kali, Pak").
+
+- Melayani klaim yang ada di catatan = tidak melanggar.
+- Memberi gratis ke klaim yang tidak ada di catatan = pelanggaran biasa.
+- Catatan hilang setelah dipakai atau setelah 3 hari.
+
 ### Penilaian
 
 | Hasil | Integritas | Kepuasan |
