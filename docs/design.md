@@ -253,8 +253,11 @@ Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris
 
 ### #KaburAjaDulu
 
-- Anton menagih tiket dua kali: **Rp 1 juta di hari 14** dan **Rp 2 juta di hari 21**. Kalau salah satu tidak dibayar, slotnya hilang dan jalur kabur tertutup.
-- Setelah lunas di hari 21, Anton bilang: "Bisa berangkat mulai tanggal 27, bro."
+- Target dibuka bertahap lewat Anton:
+  - Hari 3: "DP dulu aja Rp 1 juta tanggal 14."
+  - Hari 14, setelah DP dibayar: "Lunasin Rp 2 juta tanggal 21."
+  - Hari 21, setelah lunas: "Siap-siap, berangkat mulai tanggal 27."
+- Kalau DP atau pelunasan tidak dibayar, slotnya hilang dan jalur kabur tertutup.
 - Mulai malam hari 27 muncul opsi kegiatan malam **"Kabur ke Jepang"**. Memilihnya langsung memicu ending kabur.
 - Kalau sampai malam hari 29 opsi itu tidak dipilih, game lanjut ke evaluasi hari 30.
 

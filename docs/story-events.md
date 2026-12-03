@@ -21,7 +21,7 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | 2 | Pak Kades: "Beras subsidi dibatasi ya, biar kebagian semua." | Aturan batas beras |
 | 3 | Bu Tejo minta kasbon, lalu Pak RT: "Itu ada aturannya lho, Dik. Coba buka bukunya." | Tunjuk aturan di buku |
 | 3 | Pak Kades: "Teh Imas mau bantu pegang minyak." | Pegawai kedua |
-| 3 | Anton mampir: target Rp 3 jt sebelum hari 25 | Kas Pribadi dan target tiket |
+| 3 | Anton mampir: DP Rp 1 jt tanggal 14 | Kas Pribadi dan target DP |
 | 4 | Pak Kades: "Besok inspektur datang sekalian gajian." | Inspektur dan gaji manajer |
 | 5 | Mas Gilang: "Gaji belum cair? Ikut saya jadi admin olshop, malam doang." | Opsi malam: kerja online |
 | 5 | Orang kabupaten: "Minyak goreng lagi langka, Pak." | Aturan batas minyak |
@@ -74,13 +74,13 @@ Anton datang **sebelum gaji pertama**, supaya Kas Pribadi langsung punya tujuan.
 
 | Hari | Yang terjadi |
 | --- | --- |
-| 3 | Anton mampir (tamu ngobrol): "Tiket sama visa ke Jepang Rp 3 juta, bro. Bayar dua kali: sejuta tanggal 14, dua juta tanggal 21." Kas Pribadi muncul dengan target |
+| 3 | Anton mampir (tamu ngobrol): "Ikut gw ke Jepang, bro. DP dulu aja **Rp 1 juta tanggal 14**, gw amankan slotnya." Kas Pribadi muncul dengan target DP. Pelunasan belum disebut |
 | 5 | Gaji pertama masuk ke Kas Pribadi. Progres tampil di "Sebelum buka" |
 | 5 | Mas Gilang mengenalkan kerja online |
 | 8 | WA pribadi Anton membuka "sisihkan dikit" |
 | 12 | Anton kirim foto apartemen di Jepang |
-| 14 | Pinjol ditawarkan dulu, lalu **Anton menagih Rp 1 juta** (tamu keputusan). Tidak bayar → slot hilang, jalur kabur tertutup |
-| 21 | Pinjol ditawarkan lagi, lalu **Anton menagih Rp 2 juta**. Lunas → "Bisa berangkat mulai tanggal 27, bro." |
+| 14 | Pinjol ditawarkan dulu, lalu **Anton menagih DP Rp 1 juta** (tamu keputusan). Bayar → "Sip. Lunasin **Rp 2 juta tanggal 21** ya, buat tiket sama visa." Target di "Sebelum buka" berganti ke pelunasan. Tidak bayar → slot hilang, jalur kabur tertutup |
+| 21 | Pinjol ditawarkan lagi, lalu **Anton menagih pelunasan Rp 2 juta**. Lunas → "Siap-siap, bro. Berangkat mulai **tanggal 27**." Tidak bayar → slot hilang |
 | 27–29 | Opsi malam **"Kabur ke Jepang"** tersedia. Memilihnya memicu ending kabur |
 | 30 | Kalau tidak kabur, evaluasi biasa dengan baris "tiket masih di laci" |
 
@@ -184,7 +184,7 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | --- | --- | --- | --- |
 | 1 | Bayar kontan | Tamu tutorial: orang kabupaten (kontrak), lalu Pak Kades (cara kerja toko). Pembeli sedikit, semua stasiun sendiri | — |
 | 2 | | → Pak Kades: Mbak Rini, batas beras | — |
-| 3 | Beras maks | Mbak Rini masuk. Bu Tejo kasbon → Pak RT ajari buku aturan. ✈️ Anton: tiket Rp 3 jt (cicil 14 dan 21) | — |
+| 3 | Beras maks | Mbak Rini masuk. Bu Tejo kasbon → Pak RT ajari buku aturan. ✈️ Anton: DP Rp 1 jt tanggal 14 | — |
 | 4 | | Teh Imas masuk. Bu Sumi kasbon. Pak Darto bayar duluan (Catatan). → inspektur besok | — |
 | 5 | | 💰 Gaji. Bu Darto ambil. → Mas Gilang: kerja online. → minyak langka | — |
 | 6 | Minyak maks | → silaturahmi, setoran besok. Bu Sumi bayar. Mbah Inah sakit. Ormas | — |
@@ -195,14 +195,14 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 11 | | Tunjuk aturan mulai wajib di beberapa pembeli | Asep live |
 | 12 | | Anton kirim foto apartemen. → ronda | — |
 | 13 | | → dilarang jual lagi. Ormas datang lagi | Hari pasar |
-| 14 | Dilarang jual lagi | 🏛️ Setoran 2. 💸 Pinjol ditawarkan. ✈️ Anton menagih Rp 1 jt | — |
+| 14 | Dilarang jual lagi | 🏛️ Setoran 2. 💸 Pinjol ditawarkan. ✈️ Anton menagih DP Rp 1 jt → "lunasin 2 jt tanggal 21" | — |
 | 15 | | 💰 Gaji ("anggaran lagi seret"). Lomba kopdes (juri menyamar) | — |
 | 16 | | Bu Tejo vs Bu Yati. Teh Imas minta tambahan | Mati listrik |
 | 17 | Lansia 2× beras | Sumbangan 17-an (ormas) | — |
 | 18 | | | Hujan deras |
 | 19 | | 💸 Jatuh tempo pinjol hari 14. Asep minta tambahan kuota | — |
 | 20 | Sekali belanja per hari | 💰 Gaji | — |
-| 21 | | 🏛️ Setoran 3. 💸 Pinjol ditawarkan. ✈️ Anton menagih Rp 2 jt → "berangkat mulai 27" | Pak Kades nongkrong |
+| 21 | | 🏛️ Setoran 3. 💸 Pinjol ditawarkan. ✈️ Anton menagih pelunasan Rp 2 jt → "siap-siap berangkat tanggal 27" | Pak Kades nongkrong |
 | 22 | | Pak Ujang minta "THR" | — |
 | 23 | | | Asep live |
 | 24 | Aturan ditukar | Ormas | — |
