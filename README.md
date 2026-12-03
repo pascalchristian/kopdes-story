@@ -13,6 +13,7 @@ Kamu melayani warga di meja kasir, menegakkan aturan kabupaten yang berganti tia
 | `docs/design.md` | Dokumen desain sesuai prototipe sekarang |
 | `docs/story-events.md` | Story event, tamu pengenalan, dan jadwal 30 hari |
 | `docs/characters.md` | Daftar karakter utama |
+| `docs/prototype-scope.md` | Scope prototipe dan event hari 1–10 |
 | `archive/` | Versi prototipe sebelumnya: versi percakapan dan versi busywork awal |
 
 ## Cara main

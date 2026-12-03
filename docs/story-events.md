@@ -33,7 +33,7 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | 9 | Petugas kabupaten: "Kiriman minyak minggu ini dipotong, cuma 8 liter." | Stok terbatas |
 | 10 | Pak Kades: "Batasnya mulai tiap hari beda, ikutin kiriman kabupaten aja." | Angka batas berubah tiap hari |
 | 10 | Asep: "Besok saya izin TikTok live ya, Pak." | Twist harian pertama |
-| 12 | Pak Darto: "Ada orang kota nanya-nanya borong beras, Dik." | Tengkulak |
+| 12 | Pak Darto: "Ada orang kota nanya-nanya borong beras, Dik." | Tengkulak (Haji Asim) |
 | 12 | Pak RT: "Kopdes kemarin hampir kemalingan. Ikut ronda, Dik?" | Opsi malam: ronda |
 | 13 | Pak RT: "Ada yang beli buat dijual lagi di warungnya!" | Aturan dilarang jual lagi |
 | 7 | Anton (WA pribadi, hari 8): "Kas kopdes kan banyak, ambil dikit nggak ada yang ngitung." | "Sisihkan dikit" |
@@ -57,7 +57,7 @@ Satu aturan main yang berlaku seharian, kira-kira tiap 2–3 hari. Selalu dikaba
 
 ### Bu Sumi bayar belakang
 - **Hari 2:** minta beras 3 kg, "bayarnya Jumat ya, Pak." Kasbon masih boleh, jadi tidak melanggar. Pertanyaannya: percaya atau tidak?
-  - Kasih → dicatat di Catatan sebagai utang
+  - Kasih → Bu Sumi bilang "Dicatat ya, Pak, biar nggak lupa." Utangnya masuk tab **Catatan** di buku aturan. Ini tutorial fitur Catatan
   - Tolak (kosongkan counter) → "Ah pelit!" lalu pergi, Kepuasan −
 - **Hari 4, kalau dikasih:** datang lagi dan bayar lebih. Kas +, Kepuasan +.
 - **Hari X+5:** minta kasbon lagi, lebih banyak. Kalau dikasih: 50% lunas lagi, 50% menghilang ("Bu Sumi pindah ke Batam" di WA).

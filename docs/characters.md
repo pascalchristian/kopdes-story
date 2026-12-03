@@ -86,7 +86,7 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
   - Penolakan menumpuk: diancam, dipalak Rp 150 ribu dari Kas Pribadi, HP diambil (kerja online terkunci), lalu digebukin (game over)
 - **Ciri bicara:** "Buat posko, Pak.", "Hati-hati di jalan pulang, Pak."
 
-### Koh Haji Somad (tengkulak)
+### Haji Asim (tengkulak)
 - **Peran:** pedagang dari kota yang memborong barang subsidi.
 - **Mekanik:** beli berapa saja dengan harga 2×. Pembeli sesudahnya bisa kehabisan, dan grup WA ramai kalau stok cepat habis.
 - **Ciri bicara:** "Saya borong, Pak. Bayar dua kali lipat."
@@ -107,10 +107,10 @@ Aturan gaji pegawai: 1× telat bayar → telat masuk, 2× → bolos, 3× → mun
 | Karakter | Muncul | Peran | Ciri |
 | --- | --- | --- | --- |
 | **Bu Tejo** | Sering | Ratu gosip grup WA. Contoh pertama pembeli yang melebihi batas (hari 3) | "Saya ceritain ke grup lho!" |
-| **Bu Sumi** | Hari 2, 4 | Kasbon di hari 2 (masih boleh). Kalau dipercaya, kembali bayar lebih di hari 4 | "Jumat saya bayar, sumpah." |
+| **Bu Sumi** | Hari 2, 4 | Kasbon di hari 2 (masih boleh), sekaligus tutorial tab Catatan. Kalau dipercaya, kembali bayar lebih di hari 4 | "Jumat saya bayar, sumpah." |
 | **Mbah Inah** | Hari 6 | Nenek sakit minta gratis. Ditolak → masuk puskesmas, Kepuasan turun besar | "Le, Mbah lagi sakit." |
 | **Cucu Mbah Inah** | Hari 9 | Kalau Mbah Inah ditolong, membawa amplop terima kasih (hadiah tulus) | Sopan, anak kota |
-| **Pak Darto** | Hari 4, 8 | Petani. Bayar duluan untuk istrinya (tab Catatan). Mengabarkan tengkulak | "Wereng lagi banyak, Mas." |
+| **Pak Darto** | Hari 4, 8 | Petani. Bayar duluan untuk istrinya (tab Catatan). Mengabarkan Haji Asim | "Wereng lagi banyak, Mas." |
 | **Bu Darto** | Hari 5 | Mengambil beras yang sudah dibayar suaminya | "Kemarin sudah dibayar suami saya." |
 | **Kang Dedi** | Hari 8, 9 | Ojek. Menyogok untuk minyak 4 L, besoknya menagih janji | "Cepet ya Kang, ada orderan." |
 | **Bu Yati** | Sering | Musuh bebuyutan Bu Tejo. Event "Bu Tejo vs Bu Yati" | "Jangan bilang Bu Tejo ya, Pak." |

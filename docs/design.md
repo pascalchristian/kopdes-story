@@ -1,6 +1,6 @@
 # Kopdes Story: dokumen desain
 
-Status: prototipe di `index.html` mencakup hari 1–10. Sudah diterapkan di prototipe: aturan bertahap (mulai dari bayar kontan), tamu pengenalan, Anton hari 3 dengan target tiket, petugas kabupaten (gajian) hari 5 dan 10, opsi malam yang dibuka tamu, aturan capek baru, ormas versi baru (uang keamanan dan palak), tab Catatan, Bu Sumi, Bu Darto, Mbah Inah, sogokan Kang Dedi, dan Mbak Rini minta tambahan. Bagian bertanda **(rencana)** yang lain (twist harian, pinjol, hari 11–30) belum ada. Story event dan jadwal 30 hari ada di [`story-events.md`](story-events.md). Daftar karakter ada di [`characters.md`](characters.md).
+Status: prototipe di `index.html` mencakup hari 1–10. Scope dan daftar event yang akan masuk prototipe ada di [`prototype-scope.md`](prototype-scope.md). Sudah diterapkan di prototipe: aturan bertahap (mulai dari bayar kontan), tamu pengenalan, Anton hari 3 dengan target tiket, petugas kabupaten (gajian) hari 5 dan 10, opsi malam yang dibuka tamu, aturan capek baru, ormas versi baru (uang keamanan dan palak), tab Catatan, Bu Sumi, Bu Darto, Mbah Inah, sogokan Kang Dedi, dan Mbak Rini minta tambahan. Bagian bertanda **(rencana)** yang lain (twist harian, pinjol, hari 11–30) belum ada. Story event dan jadwal 30 hari ada di [`story-events.md`](story-events.md). Daftar karakter ada di [`characters.md`](characters.md).
 
 ## Premis
 
@@ -38,7 +38,7 @@ Pemain di awal tidak tahu akan ada pegawai, telur, gaji, atau kabur. Jadi UI han
 - **Hari 1 tanpa layar pagi.** Game langsung mulai dari siang, karena dua tamu tutorial (petugas kabupaten, lalu Pak Kades) yang menjelaskan semuanya. Layar pagi muncul mulai hari 2.
 - **Layar pagi hari-hari awal sederhana.** Tidak ada bagian pegawai sebelum pegawai pertama dikenalkan (Pak Kades hari 2, Mbak Rini masuk hari 3). Tidak ada kotak telur sebelum telur dikenalkan (hari 7, dijual mulai hari 8). Tidak ada baris target Anton sebelum Anton datang.
 - **Siang:** baris Telur baru muncul hari 8. Tombol − + baru muncul di baris yang sudah ada pegawainya.
-- **Buku aturan:** tab Catatan muncul setelah catatan pertama (hari 4), tab Pegawai setelah pegawai pertama.
+- **Buku aturan:** tab Catatan muncul setelah catatan pertama (hari 2, utang Bu Sumi), tab Pegawai setelah pegawai pertama.
 - **Malam:** baris gaji pegawai, Kas Pribadi, "sisihkan dikit", dan opsi malam selain tidur muncul setelah dikenalkan.
 - **HUD:** cukup hari, Kas Kopdes, dan dua meter dari awal.
 
@@ -155,7 +155,7 @@ Prototipe sekarang (hari 1–10):
 | 5 | Petugas kabupaten (gajian), Bu Darto mengambil yang sudah dibayar, Mas Gilang (kerja online), petugas kabupaten (minyak dibatasi) |
 | 6 | Bu Sumi bayar (kalau dipercaya), Mbah Inah sakit, ormas minta beras, Pak Kades (silaturahmi, setoran besok) |
 | 7 | Pak Ujang gabung, petugas kabupaten (telur besok), setoran perdana |
-| 8 | Kang Dedi menyogok, Pak Darto: ada tengkulak |
+| 8 | Kang Dedi menyogok, Pak Darto: ada tengkulak (Haji Asim) |
 | 9 | Kang Dedi menagih janji, tengkulak, cucu Mbah Inah (hadiah), Mbak Rini minta tambahan |
 | 10 | Petugas kabupaten (gajian), penipu "sudah dibayar" |
 
