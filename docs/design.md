@@ -1,6 +1,6 @@
 # Kopdes Story: dokumen desain
 
-Status: mengikuti prototipe di `index.html` (hari 1–10). Bagian bertanda **(rencana)** belum ada di prototipe. Story event dan jadwal 30 hari ada di [`story-events.md`](story-events.md).
+Status: prototipe di `index.html` mencakup hari 1–10. Sudah diterapkan di prototipe: aturan bertahap (mulai dari bayar kontan), tamu pengenalan, Anton hari 3 dengan target tiket, inspektur gajian hari 5 dan 10, opsi malam yang dibuka tamu, aturan capek baru, ormas versi baru (uang keamanan dan palak), tab Catatan, Bu Sumi, Bu Darto, Mbah Inah, sogokan Kang Dedi, dan Mbak Rini minta tambahan. Bagian bertanda **(rencana)** yang lain (twist harian, pinjol, hari 11–30) belum ada. Story event dan jadwal 30 hari ada di [`story-events.md`](story-events.md).
 
 ## Premis
 
@@ -114,17 +114,19 @@ Tamu datang di antrean seperti pembeli. Papan namanya biru dengan label "tamu", 
 - **Tamu yang cuma ngobrol** (Pak Ujang, Pak RT, Anton): ucapannya dibagi beberapa halaman (1/3, 2/3, ...). Tombol → membuka halaman berikutnya, lalu tamu pergi.
 - **Tamu yang butuh keputusan** (setoran): di halaman terakhir tombol → berubah biru. Mengetuknya membuka popup dari bawah berisi flavour text dan tombol keputusan, misalnya Setor penuh, Setor setengah dulu (Integritas −8), atau Tolak bayar (Integritas −20).
 
-Prototipe sekarang:
+Prototipe sekarang (hari 1–10):
 
-| Hari | Tamu |
+| Hari | Tamu dan event |
 | --- | --- |
-| 3, 10 | Ormas minta barang gratis; menolak memicu iuran malam dan kunjungan berikutnya (akan diganti, lihat bagian Ormas) |
-| 4, 8 | Tengkulak dari kota: beli berapa pun dengan harga 2×, pembeli sesudahnya bisa kehabisan |
-| 5 | Pak Ujang, keponakan Kades |
-| 6 | Pak RT mengeluh soal warga luar desa |
-| 7 | Pak Kades menagih setoran |
-| 9 | Anton, teman SMA di Jepang: membuka Kas Pribadi |
-| Acak (hari 4+) | Petugas sidak: memeriksa listrik dan kebersihan |
+| 2 | Pak Kades: Mbak Rini besok, beras dibatasi |
+| 3 | Bu Tejo kasbon, Pak RT mengajari buku aturan, Anton (target tiket) |
+| 4 | Bu Sumi kasbon, Pak Darto bayar duluan untuk istrinya, Pak Kades: inspektur besok |
+| 5 | Inspektur gajian, Bu Darto mengambil yang sudah dibayar, Mas Gilang (kerja online), orang kabupaten (minyak dibatasi) |
+| 6 | Bu Sumi bayar (kalau dipercaya), Mbah Inah sakit, ormas minta beras, Pak Kades (silaturahmi, setoran besok) |
+| 7 | Pak Ujang gabung, orang dinas (telur besok), setoran perdana |
+| 8 | Kang Dedi menyogok, Pak Darto: ada tengkulak |
+| 9 | Kang Dedi menagih janji, tengkulak, cucu Mbah Inah (hadiah), Mbak Rini minta tambahan |
+| 10 | Inspektur gajian, penipu "sudah dibayar" |
 
 Jadwal tamu 30 hari (pengenalan mekanik, event bersambung) ada di [`story-events.md`](story-events.md).
 
