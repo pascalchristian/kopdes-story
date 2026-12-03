@@ -108,7 +108,7 @@ Prototipe sekarang:
 
 | Hari | Tamu |
 | --- | --- |
-| 3, 10 | Ormas minta barang gratis; menolak memicu iuran malam dan kunjungan berikutnya |
+| 3, 10 | Ormas minta barang gratis; menolak memicu iuran malam dan kunjungan berikutnya (akan diganti, lihat bagian Ormas) |
 | 4, 8 | Tengkulak dari kota: beli berapa pun dengan harga 2×, pembeli sesudahnya bisa kehabisan |
 | 5 | Pak Ujang, keponakan Kades |
 | 6 | Pak RT mengeluh soal warga luar desa |
@@ -122,9 +122,20 @@ Jadwal tamu 30 hari (pengenalan mekanik, event bersambung) ada di [`story-events
 
 Sekitar tiap 2–3 hari ada satu aturan main yang berlaku seharian, misalnya "Asep live: semua pelanggaran dihukum 2×". Twist selalu dikabarkan tamu sehari sebelumnya, punya jalan keluar yang diputuskan malam itu (misalnya tidak menggaji Asep supaya dia tidak masuk), dan jalan keluar itu ada harganya. Twist yang aktif tampil sebagai kartu kuning di "Sebelum buka" dan ikon kecil di HUD. Daftar twist ada di [`story-events.md`](story-events.md).
 
+### Ormas (rencana, menggantikan versi prototipe)
+
+Ormas tidak menagih tiap malam. Mereka datang sesekali (kira-kira seminggu sekali) dengan salah satu dari dua permintaan:
+
+- **Minta barang gratis** di counter, seperti pembeli. Kasih → pelanggaran (Integritas −). Tolak lewat aturan bayar kontan → mereka pergi sambil melirik dan ingat.
+- **Minta uang keamanan** (sering setelah barangnya ditolak): "Nanti malam aja, Pak." Malam itu muncul satu baris tagihan "Uang keamanan" yang boleh tidak dicentang.
+
+**Kalau tidak bayar, akibatnya ke kantong pribadi, bukan ke kopdes:** manajer dipalak di jalan pulang. Besok paginya kabar: "Dihadang tiga orang di jembatan. Dompet berkurang Rp 150 ribu." Kas Pribadi turun lebih besar dari uang keamanannya. Kalau Kas Pribadi kosong, HP yang diambil: besok malam tidak bisa kerja online.
+
+Uang keamanan dibayar dari Kas Kopdes, jadi pilihannya: rugikan kopdes sedikit sekarang, atau risiko kantong sendiri yang kena. Ormas tidak lagi merobek spanduk atau membuat toko tutup.
+
 ### Toko tutup lebih awal
 
-Ormas bikin ribut, takaran ketahuan saat Asep live, sidak menemukan dua pelanggaran, atau Kepuasan di bawah 25 di tengah hari. Sisa antrean hilang beserta pendapatannya.
+Takaran ketahuan saat Asep live, sidak menemukan dua pelanggaran, atau Kepuasan di bawah 25 di tengah hari. Sisa antrean hilang beserta pendapatannya.
 
 ## Gaji manajer (rencana)
 
@@ -171,7 +182,7 @@ Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin 
 
 - **Catatan harian:** flavour singkat tentang kejadian hari ini.
 - **Buku kas:** penjualan dan sisa stok yang dijual kulakan.
-- **Tagihan:** listrik, kebersihan, gaji per pegawai, iuran keamanan ormas (opsional). Listrik atau kebersihan nunggak menurunkan Kepuasan dan gagal saat sidak.
+- **Tagihan:** listrik, kebersihan, gaji per pegawai, uang keamanan ormas (hanya di malam setelah ormas memintanya, opsional). Listrik atau kebersihan nunggak menurunkan Kepuasan dan gagal saat sidak.
 - **Sisihkan dikit** (prototipe: setelah Anton hari 9; rencana: dikenalkan Anton lewat WA hari 8): sebagian keuntungan masuk Kas Pribadi, Integritas −1.
 - **Kegiatan malam:** di awal hanya **Tidur**. Opsi lain terbuka setelah dikenalkan tamu **(rencana)**:
 
