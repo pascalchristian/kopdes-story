@@ -18,13 +18,13 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | 2 | Pak Kades: "Besok Mbak Rini mulai bantu, Dik. Dia pegang beras." | Pegawai pertama, tombol − + |
 | 2 | Pak Kades: "Beras subsidi dibatasi ya, biar kebagian semua." | Aturan batas beras |
 | 3 | Bu Tejo minta kasbon, lalu Pak RT: "Itu ada aturannya lho, Dik. Coba buka bukunya." | Tunjuk aturan di buku |
-| 3 | Ormas: "Iuran keamanannya nanti malam aja, Pak." | Baris tagihan ormas |
 | 3 | Pak Kades: "Teh Imas mau bantu pegang minyak." | Pegawai kedua |
 | 3 | Anton mampir: target Rp 3 jt sebelum hari 25 | Kas Pribadi dan target tiket |
 | 4 | Pak Kades: "Besok inspektur datang sekalian gajian." | Inspektur dan gaji manajer |
 | 5 | Mas Gilang: "Gaji belum cair? Ikut saya jadi admin olshop, malam doang." | Opsi malam: kerja online |
 | 5 | Orang kabupaten: "Minyak goreng lagi langka, Pak." | Aturan batas minyak |
 | 6 | Pak Kades: "Malam ini main ke rumah dong, Dik." | Opsi malam: silaturahmi |
+| 6 | Ormas: "Iuran keamanannya nanti malam aja, Pak." | Baris tagihan ormas |
 | 6 | Pak Kades: "Besok setoran perdana ya. Siapin kasnya." | Popup setoran |
 | 7 | Orang dinas: "Besok ada kiriman telur. Tolong dijual, yang retak jangan." | Stasiun telur, aturan telur retak |
 | 9 | Supir kabupaten: "Kiriman minyak minggu ini dipotong, cuma 8 liter." | Stok terbatas |
