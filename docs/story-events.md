@@ -15,6 +15,8 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 
 | Hari | Tamu | Yang dibuka besok (atau malam itu) |
 | --- | --- | --- |
+| 1 | Orang kabupaten (tamu pertama): aturan dari kabupaten, gajian tiap 5 hari, setoran tiap 7 hari Rp 750 ribu, evaluasi hari 30 | Tutorial kontrak |
+| 1 | Pak Kades (tamu kedua): ikuti aturan, taruh barang di counter untuk dijual, sisa stok malam dijual kulakan, kiriman stok tiap pagi | Tutorial toko |
 | 2 | Pak Kades: "Besok Mbak Rini mulai bantu, Dik. Dia pegang beras." | Pegawai pertama, tombol − + |
 | 2 | Pak Kades: "Beras subsidi dibatasi ya, biar kebagian semua." | Aturan batas beras |
 | 3 | Bu Tejo minta kasbon, lalu Pak RT: "Itu ada aturannya lho, Dik. Coba buka bukunya." | Tunjuk aturan di buku |
@@ -180,7 +182,7 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 
 | Hari | Aturan aktif (baru) | Tamu dan event | Twist |
 | --- | --- | --- | --- |
-| 1 | Bayar kontan | Pembuka. Pembeli sedikit, semua stasiun sendiri | — |
+| 1 | Bayar kontan | Tamu tutorial: orang kabupaten (kontrak), lalu Pak Kades (cara kerja toko). Pembeli sedikit, semua stasiun sendiri | — |
 | 2 | | → Pak Kades: Mbak Rini, batas beras | — |
 | 3 | Beras maks | Mbak Rini masuk. Bu Tejo kasbon → Pak RT ajari buku aturan. ✈️ Anton: tiket Rp 3 jt (cicil 14 dan 21) | — |
 | 4 | | Teh Imas masuk. Bu Sumi kasbon. Pak Darto bayar duluan (Catatan). → inspektur besok | — |
@@ -209,4 +211,4 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 27 | | Penyogok menagih janji. Malam: opsi kabur muncul | Hari pasar |
 | 28 | Aturan dicabut | 🏛️ Setoran 4. 💸 Batas akhir pinjol | — |
 | 29 | | Perpisahan warga. Malam terakhir untuk kabur | — |
-| 30 | | Evaluasi akhir: Teladan, OK, atau dimutasi ke Papua. Gaji hari 25 dirapel | — |
+| 30 | | Tanpa tamu, langsung evaluasi: Teladan, OK, atau dimutasi ke Papua. Gaji hari 25 dirapel | — |

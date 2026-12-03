@@ -29,6 +29,15 @@ Tidak ada teks tutorial. Setiap mekanik, aturan, pegawai, stasiun, atau opsi mal
 
 Contoh: orang dinas kabupaten datang di hari 7, "Pak, besok ada kiriman telur. Tolong dijual, yang retak jangan." Besoknya stasiun telur terbuka. **(rencana)**
 
+### Hari 1: dua tamu tutorial (rencana)
+
+1. **Orang kabupaten** (tamu pertama): menjelaskan kontrak. Ada aturan dari kabupaten (hari ini cuma bayar kontan), gajian tiap 5 hari, setoran tiap 7 hari sebesar Rp 750 ribu (angka masih bisa diatur), dan evaluasi di hari 30.
+2. **Pak Kades** (tamu kedua): mengajari cara kerja toko. Ikuti aturan, taruh barang di counter lalu serahkan untuk dijual, sisa stok malam dijual kulakan, dan tiap pagi ada kiriman stok dari kabupaten.
+
+### Hari 30: langsung evaluasi (rencana)
+
+Hari 30 tidak ada pagi, siang, atau tamu. Setelah malam hari 29, game langsung masuk layar evaluasi dan ending.
+
 ## Struktur hari
 
 1. **Pagi (2 halaman):**
