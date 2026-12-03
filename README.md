@@ -10,6 +10,7 @@ Kamu melayani warga di meja kasir, menegakkan aturan kabupaten yang berganti tia
 | --- | --- |
 | `index.html` | Prototipe yang bisa dimainkan (satu file, HP portrait, layar sentuh), hari 1–10 |
 | `mockup/` | Mockup UI layar siang (file `.dc.html` + `canvas.json` dari kanvas desain) |
+| `docs/design.md` | Dokumen desain sesuai prototipe sekarang |
 | `archive/` | Versi prototipe sebelumnya: versi percakapan dan versi busywork awal |
 
 ## Cara main
@@ -24,4 +25,8 @@ Tombol `debug` di area toko untuk skip hari dan mengubah kas atau meter.
 
 ## Dokumen desain
 
-Dokumen desain lengkap ada di Claude Docs ("Kopdes Story v2 — 30 Hari").
+Lihat [`docs/design.md`](docs/design.md).
+
+## Main online
+
+Setelah GitHub Pages aktif: https://pascalchristian.github.io/kopdes-story/
