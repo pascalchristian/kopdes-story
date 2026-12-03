@@ -31,7 +31,7 @@ Contoh: orang dinas kabupaten datang di hari 7, "Pak, besok ada kiriman telur. T
 
 ### Hari 1: dua tamu tutorial (rencana)
 
-1. **Orang kabupaten** (tamu pertama): menjelaskan kontrak. Ada aturan dari kabupaten (hari ini cuma bayar kontan), gajian tiap 5 hari, setoran tiap 7 hari sebesar Rp 750 ribu (angka masih bisa diatur), dan evaluasi di hari 30.
+1. **Orang kabupaten** (tamu pertama): menjelaskan kontrak. Ada aturan dari kabupaten (hari ini cuma layani sesuai permintaan pembeli), gajian tiap 5 hari, setoran tiap 7 hari sebesar Rp 750 ribu (angka masih bisa diatur), dan evaluasi di hari 30.
 2. **Pak Kades** (tamu kedua): mengajari cara kerja toko. Ikuti aturan, taruh barang di counter lalu serahkan untuk dijual, sisa stok malam dijual kulakan, dan tiap pagi ada kiriman stok dari kabupaten.
 
 ### Hari 30: langsung evaluasi (rencana)
@@ -76,12 +76,13 @@ Sebagian pembeli (dan ormas) minta gratis atau "bayar nanti". Staf tetap menyiap
 
 ### Aturan kabupaten bertahap (rencana)
 
-Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Wajib bayar kontan"** (mencakup kasbon dan gratis). Aturan baru ditambahkan paling banyak satu tiap 2–3 hari, selalu dikenalkan tamu sehari sebelumnya, dan tampil dengan tanda BARU di papan kapur dan buku aturan selama 2 hari.
+Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Layani sesuai permintaan pembeli"**. Kasbon masih boleh di hari-hari awal, cocok dengan cerita Bu Sumi. Aturan **"Wajib bayar kontan"** (mencakup kasbon dan gratis) baru datang di hari 5. Aturan baru ditambahkan paling banyak satu tiap 2–3 hari, selalu dikenalkan tamu sehari sebelumnya, dan tampil dengan tanda BARU di papan kapur dan buku aturan selama 2 hari.
 
 | Hari | Dikenalkan oleh | Aturan baru | Yang dipelajari |
 | --- | --- | --- | --- |
-| 1 | — | Wajib bayar kontan | Menolak kasbon dan gratis |
-| 3 | Pak Kades | Beras maks 5 kg/orang | Batas jumlah |
+| 1 | — | Layani sesuai permintaan pembeli | Menyiapkan pesanan, kasbon masih boleh |
+| 3 | Pak Kades | Beras maks 5 kg/orang | Batas jumlah, tunjuk aturan |
+| 5 | Orang kabupaten | Wajib bayar kontan | Menolak kasbon dan gratis |
 | 6 | Orang kabupaten | Minyak maks 2 L/orang | Dua batas sekaligus |
 | 8 | Orang dinas | Telur retak dilarang dijual | Cek barang, bukan cuma jumlah |
 | 11 | Pak Kades | Angka batas berubah tiap hari | Wajib baca papan aturan pagi |

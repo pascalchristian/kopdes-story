@@ -17,14 +17,15 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | --- | --- | --- |
 | 1 | Orang kabupaten (tamu pertama): aturan dari kabupaten, gajian tiap 5 hari, setoran tiap 7 hari Rp 750 ribu, evaluasi hari 30 | Tutorial kontrak |
 | 1 | Pak Kades (tamu kedua): ikuti aturan, taruh barang di counter untuk dijual, sisa stok malam dijual kulakan, kiriman stok tiap pagi | Tutorial toko |
+| 2 | Bu Sumi minta kasbon (masih boleh) | Event bersambung pertama |
 | 2 | Pak Kades: "Besok Mbak Rini mulai bantu, Dik. Dia pegang beras." | Pegawai pertama, tombol − + |
 | 2 | Pak Kades: "Beras subsidi dibatasi ya, biar kebagian semua." | Aturan batas beras |
-| 3 | Bu Tejo minta kasbon, lalu Pak RT: "Itu ada aturannya lho, Dik. Coba buka bukunya." | Tunjuk aturan di buku |
+| 3 | Bu Tejo minta beras 8 kg, lalu Pak RT: "Itu kan ada batasnya, Dik. Coba buka bukunya, tunjukin." | Tunjuk aturan di buku |
 | 3 | Pak Kades: "Teh Imas mau bantu pegang minyak." | Pegawai kedua |
 | 3 | Anton mampir: DP Rp 1 jt tanggal 14 | Kas Pribadi dan target DP |
-| 4 | Pak Kades: "Besok inspektur datang sekalian gajian." | Inspektur dan gaji manajer |
+| 4 | Orang kabupaten: "Kemarin banyak yang ngutang ya, Pak? Mulai besok wajib kontan. Besok juga inspektur datang sekalian gajian." | Aturan bayar kontan, inspektur dan gaji |
 | 5 | Mas Gilang: "Gaji belum cair? Ikut saya jadi admin olshop, malam doang." | Opsi malam: kerja online |
-| 5 | Orang kabupaten: "Minyak goreng lagi langka, Pak." | Aturan batas minyak |
+| 5 | Inspektur (setelah gaji): "Oh iya, minyak lagi langka. Mulai besok dibatasi." | Aturan batas minyak |
 | 6 | Pak Kades: "Malam ini main ke rumah dong, Dik." | Opsi malam: silaturahmi |
 | 6 | Ormas minta beras gratis "buat posko" | Ormas: penolakan dihitung, akibatnya makin berat |
 | 6 | Pak Kades: "Besok setoran perdana ya. Siapin kasnya." | Popup setoran |
@@ -55,10 +56,10 @@ Satu aturan main yang berlaku seharian, kira-kira tiap 2–3 hari. Selalu dikaba
 ## 3. Event bersambung
 
 ### Bu Sumi bayar belakang
-- **Hari X:** minta beras 3 kg, "bayarnya Jumat ya, Pak."
-  - Kasih → melanggar, Integritas −
-  - Tolak (tunjuk aturan) → "Ah pelit!" lalu pergi
-- **Hari X+2, kalau dikasih:** datang lagi dan bayar lebih. Kas +, Kepuasan +.
+- **Hari 2:** minta beras 3 kg, "bayarnya Jumat ya, Pak." Kasbon masih boleh, jadi tidak melanggar. Pertanyaannya: percaya atau tidak?
+  - Kasih → dicatat di Catatan sebagai utang
+  - Tolak (kosongkan counter) → "Ah pelit!" lalu pergi, Kepuasan −
+- **Hari 4, kalau dikasih:** datang lagi dan bayar lebih. Kas +, Kepuasan +.
 - **Hari X+5:** minta kasbon lagi, lebih banyak. Kalau dikasih: 50% lunas lagi, 50% menghilang ("Bu Sumi pindah ke Batam" di WA).
 - Intinya: kebaikan kadang dibalas, kadang dimanfaatkan.
 
@@ -192,12 +193,12 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 
 | Hari | Aturan aktif (baru) | Tamu dan event | Twist |
 | --- | --- | --- | --- |
-| 1 | Bayar kontan | Tamu tutorial: orang kabupaten (kontrak), lalu Pak Kades (cara kerja toko). Pembeli sedikit, semua stasiun sendiri | — |
-| 2 | | → Pak Kades: Mbak Rini, batas beras | — |
-| 3 | Beras maks | Mbak Rini masuk. Bu Tejo kasbon → Pak RT ajari buku aturan. ✈️ Anton: DP Rp 1 jt tanggal 14 | — |
-| 4 | | Teh Imas masuk. Bu Sumi kasbon. Pak Darto bayar duluan (Catatan). → inspektur besok | — |
-| 5 | | 💰 Gaji. Bu Darto ambil. → Mas Gilang: kerja online. → minyak langka | — |
-| 6 | Minyak maks | → silaturahmi, setoran besok. Bu Sumi bayar. Mbah Inah sakit. Ormas | — |
+| 1 | Layani sesuai permintaan | Tamu tutorial: orang kabupaten (kontrak), lalu Pak Kades (cara kerja toko). Pembeli sedikit, semua stasiun sendiri | — |
+| 2 | | Bu Sumi kasbon (masih boleh). → Pak Kades: Mbak Rini, batas beras | — |
+| 3 | Beras maks | Mbak Rini masuk. Bu Tejo beli melebihi batas → Pak RT ajari tunjuk aturan. ✈️ Anton: DP Rp 1 jt tanggal 14 | — |
+| 4 | | Teh Imas masuk. Bu Sumi bayar lebih (kalau dipercaya). Pak Darto bayar duluan (Catatan). → orang kabupaten: wajib kontan dan inspektur besok | — |
+| 5 | Bayar kontan | 💰 Gaji (inspektur sekalian kabari minyak dibatasi besok). Bu Darto ambil. Pembeli minta kasbon pertama yang harus ditolak. → Mas Gilang: kerja online | — |
+| 6 | Minyak maks | Mbah Inah sakit. Ormas minta beras. → Pak Kades: silaturahmi, setoran besok | — |
 | 7 | | 🏛️ Setoran 1. Pak Ujang gabung. → telur | — |
 | 8 | Telur retak | Stasiun telur. WA Anton: sisihkan dikit. Kang Dedi menyogok | — |
 | 9 | | Kang Dedi menagih janji. Tengkulak. Cucu Mbah Inah. Mbak Rini minta tambahan | — |
