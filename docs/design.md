@@ -1,6 +1,6 @@
 # Kopdes Story: dokumen desain
 
-Status: mengikuti prototipe di `index.html` (hari 1–10). Versi lengkap 30 hari masih rencana.
+Status: mengikuti prototipe di `index.html` (hari 1–10). Bagian bertanda **(rencana)** belum ada di prototipe. Story event dan jadwal 30 hari ada di [`story-events.md`](story-events.md).
 
 ## Premis
 
@@ -20,6 +20,12 @@ Kamu manajer Koperasi Desa Merah Putih di Desa Sukamundur, desa terpencil. Setia
 | Kepuasan | HP bar: habis = ending *Didemo Warga* | Naik saat warga senang, turun saat ditolak atau tagihan desa nunggak |
 
 Hal lain (budi ke Kades, penolakan pungli, siapa yang pernah diberi gratis) dicatat sebagai story flag, bukan meter.
+
+## Prinsip: semua yang baru dikenalkan tamu
+
+Tidak ada teks tutorial. Setiap mekanik, aturan, pegawai, stasiun, atau opsi malam yang baru dikenalkan oleh **tamu sehari sebelumnya**. Tamu ngobrol 2–3 halaman (termasuk alasan lucunya), lalu yang baru itu berlaku mulai besok atau malam itu. Pemain selalu punya jeda satu malam untuk bersiap: bayar gaji, sisihkan kas, atau tidak.
+
+Contoh: orang dinas kabupaten datang di hari 7, "Pak, besok ada kiriman telur. Tolong dijual, yang retak jangan." Besoknya stasiun telur terbuka. **(rencana)**
 
 ## Struktur hari
 
@@ -55,7 +61,26 @@ Menunjuk aturan yang tidak relevan hanya membuat pembeli bingung. Nanti ada hari
 
 ### Minta gratis atau kasbon
 
-Sebagian pembeli (dan ormas) minta gratis atau "bayar nanti". Staf tetap menyiapkan barangnya. Pemain menunjuk "Wajib bayar di muka" atau "Dilarang memberi gratis", pembeli berkomentar ("Ah, pelit!") lalu pergi. Menyerahkan barangnya = pelanggaran.
+Sebagian pembeli (dan ormas) minta gratis atau "bayar nanti". Staf tetap menyiapkan barangnya. Pemain menunjuk aturan bayar kontan, pembeli berkomentar ("Ah, pelit!") lalu pergi. Menyerahkan barangnya = pelanggaran.
+
+### Aturan kabupaten bertahap (rencana)
+
+Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Wajib bayar kontan"** (mencakup kasbon dan gratis). Aturan baru ditambahkan paling banyak satu tiap 2–3 hari, selalu dikenalkan tamu sehari sebelumnya, dan tampil dengan tanda BARU di papan kapur dan buku aturan selama 2 hari.
+
+| Hari | Dikenalkan oleh | Aturan baru | Yang dipelajari |
+| --- | --- | --- | --- |
+| 1 | — | Wajib bayar kontan | Menolak kasbon dan gratis |
+| 3 | Pak Kades | Beras maks 5 kg/orang | Batas jumlah |
+| 6 | Orang kabupaten | Minyak maks 2 L/orang | Dua batas sekaligus |
+| 8 | Orang dinas | Telur retak dilarang dijual | Cek barang, bukan cuma jumlah |
+| 11 | Pak Kades | Angka batas berubah tiap hari | Wajib baca papan aturan pagi |
+| 14 | Pak RT | Dilarang beli untuk dijual lagi | Membaca ucapan pembeli |
+| 17 | Orang kabupaten | Lansia boleh beras 2× batas | Pengecualian aturan |
+| 20 | Camat (WA) | Satu orang sekali belanja per hari | Mengingat siapa yang sudah datang |
+| 24+ | Campuran | Aturan dicabut dan ditukar | Tetap waspada |
+
+- Paling banyak sekitar 5 aturan aktif sehari. Aturan yang dicabut diumumkan di grup WA.
+- Tunjuk aturan wajib baru berlaku setelah pemain lancar (sekitar hari 11) dan juga dikenalkan tamu.
 
 ### Penilaian
 
@@ -70,7 +95,7 @@ Sebagian pembeli (dan ormas) minta gratis atau "bayar nanti". Staf tetap menyiap
 
 ### Stasiun manual
 
-Muncul sebagai lembar di area baris staf kalau staf tidak ada: tahan untuk menuang minyak, ketuk sendok beras, ketuk butir telur. Hanya di sini takaran bisa "dikurangi dikit". Sisanya ikut dijual kulakan malam hari. Kalau ketahuan, Integritas −8; kalau ketahuan saat Asep live TikTok, toko tutup lebih awal.
+Muncul sebagai popup dari bawah kalau staf tidak ada (layout di belakang tidak bergerak): tahan untuk menuang minyak, ketuk sendok beras, ketuk butir telur. Hanya di sini takaran bisa "dikurangi dikit". Sisanya ikut dijual kulakan malam hari. Kalau ketahuan, Integritas −8; kalau ketahuan saat Asep live TikTok, toko tutup lebih awal.
 
 ### Tamu
 
@@ -78,6 +103,8 @@ Tamu datang di antrean seperti pembeli. Papan namanya biru dengan label "tamu", 
 
 - **Tamu yang cuma ngobrol** (Pak Ujang, Pak RT, Anton): ucapannya dibagi beberapa halaman (1/3, 2/3, ...). Tombol → membuka halaman berikutnya, lalu tamu pergi.
 - **Tamu yang butuh keputusan** (setoran): di halaman terakhir tombol → berubah biru. Mengetuknya membuka popup dari bawah berisi flavour text dan tombol keputusan, misalnya Setor penuh, Setor setengah dulu (Integritas −8), atau Tolak bayar (Integritas −20).
+
+Prototipe sekarang:
 
 | Hari | Tamu |
 | --- | --- |
@@ -88,6 +115,12 @@ Tamu datang di antrean seperti pembeli. Papan namanya biru dengan label "tamu", 
 | 7 | Pak Kades menagih setoran |
 | 9 | Anton, teman SMA di Jepang: membuka Kas Pribadi |
 | Acak (hari 4+) | Petugas sidak: memeriksa listrik dan kebersihan |
+
+Jadwal tamu 30 hari (pengenalan mekanik, event bersambung) ada di [`story-events.md`](story-events.md).
+
+### Twist harian (rencana)
+
+Sekitar tiap 2–3 hari ada satu aturan main yang berlaku seharian, misalnya "Asep live: semua pelanggaran dihukum 2×". Twist selalu dikabarkan tamu sehari sebelumnya, punya jalan keluar yang diputuskan malam itu (misalnya tidak menggaji Asep supaya dia tidak masuk), dan jalan keluar itu ada harganya. Twist yang aktif tampil sebagai kartu kuning di "Sebelum buka" dan ikon kecil di HUD. Daftar twist ada di [`story-events.md`](story-events.md).
 
 ### Toko tutup lebih awal
 
@@ -109,21 +142,35 @@ Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin 
 - **Catatan harian:** flavour singkat tentang kejadian hari ini.
 - **Buku kas:** penjualan dan sisa stok yang dijual kulakan.
 - **Tagihan:** listrik, kebersihan, gaji per pegawai, iuran keamanan ormas (opsional). Listrik atau kebersihan nunggak menurunkan Kepuasan dan gagal saat sidak.
-- **Sisihkan dikit** (setelah hari 9): sebagian keuntungan masuk Kas Pribadi, Integritas −1.
-- **Kegiatan malam:** tidur, kerja online (Kas Pribadi naik), atau silaturahmi ke Pak Kades. Dua malam tanpa tidur mengunci pilihan selain tidur.
+- **Sisihkan dikit** (setelah Anton): sebagian keuntungan masuk Kas Pribadi, Integritas −1.
+- **Kegiatan malam:** di awal hanya **Tidur**. Opsi lain terbuka setelah dikenalkan tamu **(rencana)**:
+
+| Opsi | Dibuka oleh | Efek |
+| --- | --- | --- |
+| Tidur | Selalu ada | Tidak ada efek |
+| Kerja online | Mas Gilang (hari ~5): "Ikut jadi admin olshop, malam doang." | Kas Pribadi + |
+| Silaturahmi ke Pak Kades | Pak Kades (hari ~6): "Malam ini main ke rumah dong." | Kepuasan +, Integritas +, kadang bocoran aturan besok |
+| Ronda bareng warga | Pak RT (hari ~12) | Kepuasan +, mencegah event maling |
+
+### Capek (rencana, menggantikan aturan lama)
+
+- Semua kegiatan malam selain tidur membuat **capek**: malam berikutnya hanya bisa tidur. Jadi kegiatan malam paling sering selang-seling.
+- Mengerjakan stasiun sendiri seharian (pegawai bolos atau tidak digaji) juga membuat capek malam itu.
+- Capek tidak lagi menurunkan Integritas. Opsi yang terkunci tampil redup dengan alasan singkat ("Badanmu remuk. Malam ini tidur dulu.").
 
 ## Ending
 
 | Ending | Syarat |
 | --- | --- |
 | Kontrak selesai | Bertahan sampai hari terakhir |
-| #KaburAjaDulu | Rencana: Anton, paspor, Kas Pribadi cukup |
+| #KaburAjaDulu | Rencana: bayar tiket Anton (Rp 3 jt sebelum hari 25), lalu kabur di akhir kontrak. Lihat [`story-events.md`](story-events.md) |
 | Viral | Integritas habis |
 | Didemo Warga | Kepuasan habis |
 
 ## Rencana berikutnya
 
 - Hari yang mewajibkan tunjuk aturan.
-- Aturan yang butuh tanya jawab (voucher, umur, warga desa) dari versi percakapan di `archive/`.
+- Terapkan aturan bertahap, tamu pengenalan, opsi malam terkunci, dan capek baru ke prototipe.
+- Twist harian dan event bersambung dari [`story-events.md`](story-events.md).
 - Tengkulak ikut dibatasi otomatis saat aturan batas per orang ditunjuk.
 - Perluasan ke 30 hari dengan setoran mingguan dan inspektur hari 25.
