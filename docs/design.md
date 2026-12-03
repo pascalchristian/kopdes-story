@@ -19,6 +19,8 @@ Kamu manajer Koperasi Desa Merah Putih di Desa Sukamundur, desa terpencil. Setia
 | Integritas | HP bar: habis = ending *Viral* | Naik saat menegakkan aturan, turun saat melanggar |
 | Kepuasan | HP bar: habis = ending *Didemo Warga* | Naik saat warga senang, turun saat ditolak atau tagihan desa nunggak |
 
+Sumber Kas Pribadi (rencana): gaji, kerja online, sisihkan dikit, hadiah dan sogokan. Lihat [`story-events.md`](story-events.md).
+
 Hal lain (budi ke Kades, penolakan pungli, siapa yang pernah diberi gratis) dicatat sebagai story flag, bukan meter.
 
 ## Prinsip: semua yang baru dikenalkan tamu

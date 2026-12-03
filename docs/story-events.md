@@ -82,13 +82,14 @@ Anton datang **sebelum gaji pertama**, supaya Kas Pribadi langsung punya tujuan.
 | 20 | Gaji tidak cair |
 | 25 | Anton menagih (tamu keputusan). Bayar → ending #KaburAjaDulu terbuka (hari 30 kabur, bukan perpanjang). Tidak bisa → "Sori bro, slotnya diambil orang", ending kabur tertutup |
 
-**Tiga sumber uang pribadi, masing-masing ada harganya:**
+**Sumber uang pribadi, masing-masing ada harganya:**
 
 | Sumber | Terbuka | Harga |
 | --- | --- | --- |
 | Gaji | Hari 5 | Pelanggaran memotong gaji; hari 20 tidak cair |
 | Kerja online | Hari 5 | Capek: malam berikutnya hanya bisa tidur |
 | Sisihkan dikit | Hari 8 | Integritas −, bisa ketahuan inspektur hari 25 |
+| Hadiah dan sogokan | Acak | Hadiah tulus aman; sogokan menjebak keputusan besok dan bisa ketahuan |
 
 Target Rp 3 juta sengaja tidak tercapai dari gaji saja (sekitar 4 × Rp 600 ribu, dikurangi hari 20). Pemain harus rajin kerja online, sedikit menyisihkan, atau meminjam pinjol.
 
@@ -120,6 +121,24 @@ Target Rp 3 juta sengaja tidak tercapai dari gaji saja (sekitar 4 × Rp 600 ribu
   - Langsung dikasih → pelanggaran biasa (gratis)
 - **Varian jumlah:** Bu Darto minta 5 kilo padahal yang dibayar 3. Pemain harus mengurangi ke 3, atau minta sisanya dibayar.
 - Inti: pemain harus ingat obrolan kemarin, dan Catatan jadi "dokumen" ala *Papers, Please* tanpa cek KTP.
+
+### Hadiah untuk manajer
+Hadiah uang masuk ke **Kas Pribadi**. Muncul sebagai tamu keputusan dengan pilihan **Terima** atau **Tolak**.
+
+**Hadiah tulus** (balasan kebaikan, tidak ada jebakan):
+- Keluarga Mbah Inah, kalau dulu dikasih gratis: "Ini dari anak Mbah di Jakarta, Pak. Terima kasih sudah nolong." +Rp 100 ribu
+- Bu Sumi, kalau kasbonnya dulu dipercaya dan lunas: titip amplop kecil
+- Warga setelah kopdes menang lomba: "Uang lelah, Pak."
+- Terima → Kas Pribadi +. Tolak → Kepuasan + kecil ("Manajernya baik banget").
+- Kadang hadiahnya barang saja (pisang goreng, rambutan), cuma flavour.
+
+**Sogokan** (ada maunya):
+- Pembeli menyelipkan uang: "Buat rokok, Pak. Besok saya beli minyak 10 liter ya." Tengkulak: "Amplop kecil buat Bapak, asal stok disisain buat saya." Pak Kades: "Ini uang lelah, Dik. Laporan kopdes yang bagus-bagus aja ya."
+- Terima → Kas Pribadi +, dan muncul entri di tab **Catatan** ("Pak Joko titip uang, besok mau minyak 10 L").
+  - Besoknya dia datang. Dilayani melebihi aturan → pelanggaran. Ditolak → "Lho, kemarin udah terima!" dan dia mengadu di grup WA (Kepuasan −).
+  - Sogokan yang diterima ikut tercatat dan bisa ketahuan inspektur hari 25, atau langsung viral kalau diterima saat Asep live.
+- Tolak → Integritas +, pembeli kesal.
+- Bikin ketagihan: tiap sogokan menambah uang tiket Anton, tapi menjebak pemain di keputusan berikutnya.
 
 ### Pegawai minta tambahan
 Pola: pegawai datang sebagai tamu ngobrol, minta tambahan sekali saja. Malam itu baris gajinya punya pilihan "+ tambahan". Tidak dibayar → **besok dia bolos**, stasiunnya dikerjakan sendiri (dan kamu capek), lalu lusa kembali normal dengan gaji biasa. Tidak dihitung sebagai gaji telat.
@@ -174,8 +193,8 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 9 | | → minyak dipotong. Mbah Inah sakit. Pak Hendra (mantan manajer). Mbak Rini minta tambahan | Stok terbatas |
 | 10 | Batas berubah tiap hari | 💰 Gaji. Asep gabung. → Asep izin live. Kabar lomba kopdes | — |
 | 11 | | Tunjuk aturan mulai wajib di beberapa pembeli | Asep live |
-| 12 | | Anton kirim foto apartemen. → tengkulak, → ronda | — |
-| 13 | | Tengkulak. → dilarang jual lagi. Titipan Pak Kades. Ormas datang lagi. Penipu "sudah dibayar" | Hari pasar |
+| 12 | | Anton kirim foto apartemen. Hadiah tulus (kalau Mbah Inah dulu ditolong). → tengkulak, → ronda | — |
+| 13 | | Tengkulak (amplop sogokan). → dilarang jual lagi. Titipan Pak Kades. Ormas datang lagi. Penipu "sudah dibayar" | Hari pasar |
 | 14 | Dilarang jual lagi | Setoran minggu 2 | — |
 | 15 | | 💰 Gaji ("anggaran lagi seret"). Lomba kopdes (juri menyamar). Mbak Rini pinjam uang | — |
 | 16 | | Bu Tejo vs Bu Yati. Teh Imas minta tambahan | Mati listrik |
@@ -188,8 +207,8 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 23 | | Teror WA pinjol (kalau tidak bayar) | Asep live |
 | 24 | Aturan ditukar | Debt collector (kalau masih nunggak). Ormas. Pengajian akbar dikabarkan | — |
 | 25 | | 💰 Gaji setengah rapelan + buku kas diperiksa. **Anton menagih tiket** | Pengajian akbar |
-| 26 | | | — |
-| 27 | | | Hari pasar |
+| 26 | | Pembeli menyogok untuk minyak 10 L besok | — |
+| 27 | | Penyogok datang menagih janji | Hari pasar |
 | 28 | Aturan dicabut | Setoran minggu 4 | — |
 | 29 | | Perpisahan warga (flavour) | — |
 | 30 | | 💰 Gaji terakhir. Akhir kontrak: perpanjang, kabur, atau ending lain | — |
