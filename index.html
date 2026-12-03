@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Kopdes Story Prototipe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Baloo+2:wght@500;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+/* VOICE: satir jenaka, hangat, warung desa ala Kairosoft
+   IDEA: diorama pixel kopdes: dinding papan, spanduk merah putih, meja kasir kayu
+   PICTURE: pembeli pixel di depan counter; stasiun jeriken, timbangan, rak telur di bawah
+   COLOUR: merah putih, kayu madu, papan kapur hijau, hijau WA untuk pagi; satu palet terang/gelap
+   TYPE: Pixelify Sans judul/HUD, Baloo 2 teks, Patrick Hand buku catatan; LAYOUT: portrait HP */
+:root{color-scheme:light;--red:#d6262f;--red2:#8f1420;--wall:#f3dfb5;--plank:#e6cc98;--wood:#b8773a;--wood2:#7a4a1f;--wood3:#5a3414;--chalk:#2d4a3e;--ink:#2a1a0e;--paper:#fffaf0;--ok:#2f9a4f;--blue:#2f6db3;--gold:#f2b933;--px:"Pixelify Sans",monospace}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+html,body{margin:0;height:100%;background:#1d120a}
+body{font:16px/1.35 "Baloo 2",system-ui,sans-serif;color:var(--ink);overflow:hidden}
+#app{max-width:440px;margin:0 auto;height:100dvh;display:flex;flex-direction:column;background:var(--wall);position:relative;overflow:hidden}
+svg{display:block;shape-rendering:crispEdges}
+button{font:700 16px/1.1 var(--px);border:0;border-radius:4px;min-height:46px;padding:6px 10px;cursor:pointer;touch-action:manipulation;color:#fff;background:var(--blue);box-shadow:inset 0 -4px 0 rgba(0,0,0,.28),0 0 0 3px var(--ink)}
+button:active{transform:translateY(2px);box-shadow:inset 0 -1px 0 rgba(0,0,0,.28),0 0 0 3px var(--ink)}
+button:disabled{opacity:.45}
+.sec{background:#8d7a63}.ok{background:var(--ok)}.red{background:var(--red)}.gold{background:var(--gold);color:var(--ink)}
+#hud{background:var(--red);color:#fff;padding:6px 10px 8px;border-bottom:4px solid var(--ink);font-family:var(--px)}
+.hr{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:14px;white-space:nowrap}
+.hr b{font-size:17px}
+.money{background:rgba(0,0,0,.25);padding:0 6px;border-radius:3px;font:700 14px "Baloo 2",sans-serif}
+.bars{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:5px}
+.bar{display:flex;align-items:center;gap:5px;font-size:12px}
+.track{flex:1;height:12px;background:var(--ink);padding:2px;border-radius:2px}
+.fill{height:100%;transition:width .3s}.fi{background:#7fd1ff}.fk{background:#ffd34d}
+#main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+.screen{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px}
+h1{font:700 30px/1.05 var(--px);margin:2px 0}
+.card{background:var(--paper);border-radius:4px;padding:10px 12px;box-shadow:0 0 0 3px var(--ink),4px 4px 0 3px rgba(0,0,0,.18)}
+.card h3{margin:0 0 4px;font:700 16px var(--px)}
+.chalk{background:var(--chalk);color:#f0efe2;box-shadow:0 0 0 5px var(--wood2),0 0 0 8px var(--ink)}
+.chalk ul{margin:0;padding-left:18px}.chalk li{font-family:"Patrick Hand";font-size:19px;line-height:1.25}
+.big{min-height:56px;font-size:21px;background:var(--red)}
+/* WA */
+.wa{background:#e9e0d3;border-radius:4px;box-shadow:0 0 0 3px var(--ink);overflow:hidden}
+.wah{background:#075e54;color:#fff;padding:8px 10px;font-weight:700;display:flex;justify-content:space-between}
+.wah small{font-weight:500;opacity:.8}
+.wab{padding:8px;display:flex;flex-direction:column;gap:6px}
+.msg{background:#fff;border-radius:8px;padding:4px 9px;max-width:88%;font-size:15px;box-shadow:0 1px 0 rgba(0,0,0,.12)}
+.msg i{display:block;font-style:normal;font-weight:800;font-size:13px}
+.msg.sys{align-self:center;background:#fdf3c4;font-size:13px;text-align:center;max-width:100%}
+.msg.dm{background:#dcf8c6;align-self:flex-end}
+/* scene */
+#rules{display:flex;gap:10px;overflow-x:auto;padding:4px 10px;background:var(--chalk);color:#f0efe2;font:18px/1.2 "Patrick Hand";white-space:nowrap;border-bottom:3px solid var(--ink)}
+#rules span{flex:none}
+#scene{position:relative;height:178px;flex:none;overflow:hidden;background:repeating-linear-gradient(0deg,var(--wall) 0 22px,var(--plank) 22px 24px)}
+#scene .bg{position:absolute;inset:0}
+#cust{position:absolute;left:8px;bottom:0;width:100px;height:125px;transition:transform .25s}
+#cust.in{animation:walk .35s steps(4)}
+@keyframes walk{from{transform:translateX(-130px)}to{transform:none}}
+#bub{position:absolute;left:116px;right:8px;top:46px;background:#fff;border-radius:4px;padding:6px 9px;box-shadow:0 0 0 3px var(--ink);font-size:14px;line-height:1.25;max-height:126px;overflow:hidden}
+#bub:before{content:"";position:absolute;left:-12px;top:30px;border:7px solid transparent;border-right-color:var(--ink)}
+#bub b{font:800 13px "Baloo 2",sans-serif;color:var(--red2);display:flex;justify-content:space-between}
+#bub q{display:block;quotes:"“" "”";margin:2px 0 4px;font-style:italic}
+.ord{display:flex;flex-wrap:wrap;gap:4px}
+.oi{display:inline-flex;align-items:center;gap:3px;background:#f6ecd6;border-radius:3px;padding:1px 6px 1px 3px;font-weight:800;font-size:14px;white-space:nowrap}
+.oi svg{width:18px;height:18px}
+.pat{height:7px;background:var(--ink);padding:1px;margin-top:5px}.pat i{display:block;height:100%;background:var(--ok)}
+/* counter */
+#counter{background:var(--wood);padding:7px 8px;display:flex;gap:8px;align-items:center;border-top:4px solid var(--ink);box-shadow:inset 0 5px 0 #d79a58,inset 0 -5px 0 var(--wood2)}
+#ctr{flex:1;display:flex;gap:6px;overflow-x:auto;min-height:46px;align-items:center}
+.chip{flex:none;display:flex;align-items:center;gap:3px;background:var(--paper);border-radius:3px;padding:2px 7px 2px 3px;font-weight:800;font-size:14px;white-space:nowrap;box-shadow:0 0 0 2px var(--ink)}
+.chip svg{width:22px;height:22px}.chip small{color:var(--ok);font-weight:800}
+.empty{color:#fbe2bf;font-size:13px;line-height:1.15}
+#next{background:var(--red);min-width:84px;font-size:19px}
+#log{background:var(--wood3);color:#fbe9cc;font-size:13.5px;line-height:1.25;padding:4px 10px;min-height:44px;border-bottom:3px solid var(--ink)}
+#log .q{color:#fff;font-weight:700}
+/* station */
+#tabs{display:flex;gap:6px;padding:6px 8px 0;background:var(--wood2)}
+#tabs button{flex:1;min-height:38px;border-radius:4px 4px 0 0;background:#9a6631;color:#f6dcb6;box-shadow:0 0 0 3px var(--ink);font-size:15px}
+#tabs button.on{background:var(--paper);color:var(--ink)}
+#station{flex:1;background:var(--paper);padding:8px 12px 12px;display:flex;flex-direction:column;gap:8px;overflow-y:auto;border-top:3px solid var(--ink)}
+.stk{font-size:13px;color:#6a5845;display:flex;justify-content:space-between}
+.rig{flex:1;display:flex;gap:10px;align-items:center;justify-content:center;min-height:0}
+.rig>svg{height:100%;max-height:170px;width:auto}
+.val{font:800 34px/1 "Baloo 2",sans-serif;text-align:center;min-width:86px}
+.val small{display:block;font:500 12px "Baloo 2";color:#6a5845}
+.ctl{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:3px}
+.ctl .wide{grid-column:span 2}
+.hold{background:var(--gold);color:var(--ink);touch-action:none}
+.tray{display:grid;grid-template-columns:repeat(5,50px);gap:7px;background:#c9a56b;padding:9px;border-radius:4px;box-shadow:0 0 0 3px var(--ink),inset 0 0 0 4px #b48d50}
+.egg{width:50px;height:56px;padding:0;min-height:0;background:#e6d2ac;box-shadow:inset 0 0 0 2px #b48d50;border-radius:50%;display:grid;place-items:center}
+.egg svg{width:36px;height:44px}
+.egg.sel{background:#bfe7c8;box-shadow:inset 0 0 0 4px var(--ok)}
+.egg.no svg{display:none}
+.auto{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;font-weight:700}
+.auto svg{width:56px;height:64px;flex:none}
+.auto.row{flex:none;flex-direction:row;text-align:left;justify-content:flex-start;gap:10px}
+/* modal */
+#modal{position:absolute;inset:0;background:rgba(20,12,6,.65);z-index:30;display:none;align-items:center;justify-content:center;padding:18px}
+#modal.on{display:flex}
+.mbox{background:var(--paper);border-radius:4px;padding:14px;width:100%;max-width:380px;display:flex;flex-direction:column;gap:10px;box-shadow:0 0 0 4px var(--ink),6px 6px 0 4px rgba(0,0,0,.3)}
+.mhead{display:flex;gap:10px;align-items:center}
+.mhead svg{width:72px;height:82px;flex:none;background:var(--wall);box-shadow:0 0 0 3px var(--ink)}
+.mhead h2{margin:0;font:700 21px/1.1 var(--px)}
+.mtext{font-size:16px}
+.row2{display:flex;gap:10px;padding:3px}.row2 button{flex:1}
+/* night notebook */
+.book{background:repeating-linear-gradient(#fffaf0 0 27px,#c7d7ea 27px 28px);font-family:"Patrick Hand";font-size:19px;line-height:28px;padding:6px 12px 6px 40px;position:relative;box-shadow:0 0 0 3px var(--ink),4px 4px 0 3px rgba(0,0,0,.18);border-radius:3px}
+.book:before{content:"";position:absolute;left:30px;top:0;bottom:0;border-left:2px solid #e48a8a}
+.book h3{font:700 16px/28px var(--px);margin:0}
+.bill{display:flex;align-items:center;gap:8px;min-height:28px}
+.bill input{width:22px;height:22px;flex:none;accent-color:var(--red);margin:0}
+.bill span{flex:1}.bill em{font-style:normal;white-space:nowrap}
+.tot{display:flex;justify-content:space-between;font-weight:700;border-top:2px solid var(--ink)}
+.neg{color:var(--red)}
+.act{display:grid;gap:8px}
+.act label{display:flex;gap:10px;align-items:center;background:var(--paper);border-radius:4px;padding:8px;box-shadow:0 0 0 3px var(--ink)}
+.act input{width:22px;height:22px;accent-color:var(--red);flex:none}
+.act label:has(input:checked){background:#ffe7a6}
+.act label.off{opacity:.45}
+.act small{display:block;color:#6a5845;line-height:1.2}
+/* koran */
+.koran{background:#f4efe1;box-shadow:0 0 0 3px var(--ink);padding:12px;font-family:Georgia,serif}
+.koran .mast{font:700 26px/1 var(--px);text-align:center;border-bottom:3px double var(--ink);padding-bottom:6px}
+.koran h2{font:700 24px/1.1 Georgia,serif;margin:8px 0 4px}
+.note{font-size:12px;color:#6a5845}
+@media (prefers-reduced-motion:reduce){#cust.in{animation:none}.fill{transition:none}}
+
+#rules{overflow:hidden!important;display:block!important;padding:4px 0!important}
+#rules .mq{display:inline-flex;gap:22px;white-space:nowrap;animation:mq 20s linear infinite;padding-left:10px}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+#bub{height:136px;max-height:none!important}
+#bub .qa{height:2.6em;overflow:hidden;margin:2px 0 4px}
+#bub .qa q{margin:0;display:block}
+#bub .qa q.vs{animation:vs 6s ease-in-out infinite alternate}
+@keyframes vs{0%,20%{transform:translateY(0)}80%,100%{transform:translateY(var(--d))}}
+.ord{flex-wrap:nowrap!important;overflow:hidden}
+#counter{height:64px;flex:none}
+#ctr{flex-wrap:nowrap}.empty{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#fx{position:absolute;inset:0;pointer-events:none;z-index:15}
+.pop{position:absolute;left:50%;top:132px;transform:translateX(-50%);max-width:88%;text-align:center;font:800 15px/1.2 "Baloo 2",sans-serif;padding:3px 10px;border-radius:4px;box-shadow:0 0 0 2px var(--ink);animation:popup 1.8s ease-out forwards;white-space:normal}
+.pop.money{background:var(--gold);color:var(--ink)}.pop.up{background:#c9f0d2;color:#14532d}.pop.down{background:#ffd2cc;color:#7f1d1d}
+.pop.info{background:rgba(42,26,14,.92);color:#fff;font-weight:600;font-size:14px}.pop.say{background:#fff;color:var(--ink);font-style:italic;font-weight:600;left:8px;transform:none;top:8px;max-width:70%;animation-duration:2.6s;text-align:left}
+@keyframes popup{0%{opacity:0;margin-top:14px}15%{opacity:1;margin-top:0}70%{opacity:1;margin-top:-10px}100%{opacity:0;margin-top:-40px}}
+@media (prefers-reduced-motion:reduce){#rules .mq,#bub .qa q.vs{animation:none}.pop{animation-duration:2.6s;animation-name:fade}@keyframes fade{0%,80%{opacity:1}100%{opacity:0}}}
+
+.rb{min-height:34px;padding:3px 9px;font-size:13px;display:flex;align-items:center;gap:5px}
+.money{position:relative}
+.dl{position:absolute;right:-4px;top:-13px;font:800 12px "Baloo 2",sans-serif;padding:0 5px;border-radius:3px;box-shadow:0 0 0 2px var(--ink);animation:dlp .25s}
+.money .dl{right:calc(100% + 6px);left:auto;top:3px;white-space:nowrap}
+.dl.up{background:#c9f0d2;color:#14532d}.dl.dn{background:#ffd2cc;color:#7f1d1d}.dl.mn{background:var(--gold);color:var(--ink)}
+@keyframes dlp{from{transform:scale(.6)}to{transform:none}}
+.track{position:relative}
+#scene{height:190px!important}
+#cust{left:50%!important;margin-left:-55px;width:110px!important;height:138px!important}
+#dlg{flex:none;height:178px;background:#3a2414;padding:14px 10px 10px;border-top:4px solid var(--ink);position:relative}
+#plate{position:absolute;left:18px;top:-14px;background:var(--red);color:#fff;padding:2px 10px;border-radius:3px;box-shadow:0 0 0 3px var(--ink);font:700 15px var(--px);z-index:2;display:flex;gap:8px;align-items:center}
+#plate span{opacity:.8;font-size:12px}
+.dbox{height:100%;background:var(--paper);border-radius:4px;box-shadow:0 0 0 3px var(--ink);padding:14px 14px 10px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+#dtext{font-size:17px;line-height:1.35;overflow:hidden;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical}
+#dtext .react{color:var(--blue);font-weight:700;font-style:italic}
+#dord{margin-top:auto;display:flex;gap:6px;align-items:center;overflow:hidden;flex-wrap:nowrap}
+#dord .ord{display:flex;gap:6px;flex-wrap:nowrap}#dord .pat{flex:1;min-width:30px;margin:0}
+.tag{background:#ffe1a8;border-radius:3px;padding:0 6px;font-weight:800;font-size:13px;white-space:nowrap}
+#counter{position:relative}
+#stamp{display:none;position:absolute;left:16px;top:10px;transform:rotate(-6deg);border:4px solid;font:700 21px var(--px);padding:1px 10px;background:rgba(255,250,240,.93);letter-spacing:1px;pointer-events:none}
+#stamp.on{display:block;animation:stp .25s}#stamp.bad{color:var(--red)}#stamp.ok{color:var(--ok)}
+@keyframes stp{from{transform:rotate(-6deg) scale(1.6);opacity:0}to{transform:rotate(-6deg)}}
+#next:disabled{opacity:.45}
+#crew{flex:1;background:var(--wood2);border-top:4px solid var(--ink);padding:12px 10px;display:flex;flex-direction:column;gap:10px;overflow-y:auto}
+.row{display:flex;align-items:center;gap:10px;background:#fff;border-radius:4px;box-shadow:0 0 0 3px var(--ink);padding:6px 8px;min-height:58px;flex:none}
+.row.dim{opacity:.5}
+.rf{width:30px;height:36px;flex:none;display:grid;place-items:center}.rf svg{width:30px;height:36px}
+.rt{flex:1;min-width:0;line-height:1.15}.rt b{font-size:16px}.rt span{display:block;font-size:13px;color:#6a5845;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sq{min-width:44px;min-height:44px;padding:0;font-size:22px}
+.rv{min-width:52px;text-align:center;font:800 24px/1 "Baloo 2",sans-serif}.rv small{font-size:13px;font-weight:600;color:#6a5845;margin-left:2px}
+.self{min-height:44px;font-size:13px;padding:4px 10px}
+#sheet{display:none;position:absolute;left:0;right:0;bottom:0;z-index:25;background:var(--paper);border-top:4px solid var(--ink);box-shadow:0 -8px 0 rgba(0,0,0,.18);flex-direction:column}
+#sheet.on{display:flex}
+#sheet .shh{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 0}
+#sheet .shh button{min-height:38px;font-size:14px}
+#sheet #station{border-top:0;flex:1}
+#sheet .rig{flex:1;min-height:90px;height:auto}#sheet .rig>svg{max-height:120px}#sheet .stk{display:none}#sheet #station{padding:6px 12px 10px;gap:6px;overflow:hidden}
+#sheet .ctl{grid-template-columns:repeat(3,minmax(0,1fr))}#sheet .ctl .wide{grid-column:auto}#sheet .ctl button{min-height:46px;font-size:14px;padding:4px}
+#sheet .tray{grid-template-columns:repeat(5,40px);gap:6px;padding:6px}#sheet .egg{width:40px;height:44px}#sheet .egg svg{width:28px;height:34px}#sheet .val{font-size:30px}
+.bookbox{background:#fbf3e2!important;box-shadow:0 0 0 6px var(--wood2),0 0 0 9px var(--ink),8px 8px 0 9px rgba(0,0,0,.3)!important}
+.bkh{display:flex;justify-content:space-between;align-items:center}.bkh h2{margin:0;font-size:22px}.bkh button{min-height:38px;min-width:44px}
+.bkt{display:flex;gap:6px}.bkt button{min-height:34px;font-size:13px;background:#e6cc98;color:var(--ink);box-shadow:0 0 0 2px var(--ink)}.bkt button.on{background:var(--ink);color:#fbf3e2}
+.bk{list-style:none;margin:0;padding:0;font:20px/1.25 "Patrick Hand",cursive}
+.bk li{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding:7px 0;border-bottom:1px dashed #c7b48c}
+.bk em{font:700 12px var(--px);font-style:normal;border:2px solid var(--red);color:var(--red);padding:0 5px;transform:rotate(-4deg);white-space:nowrap}
+.rp{line-height:28px}.rp.ok{color:var(--ok)}
+
+.cbtn{min-width:56px;min-height:48px;padding:0;display:flex;align-items:center;justify-content:center;flex:none}
+#next.cbtn{min-width:64px}
+.bk li.tap{cursor:pointer;padding:9px 6px;min-height:44px}.bk li.pt{background:#ffe1a8}
+.bk .hand{color:#b9a888;flex:none;display:flex}.bk li.pt .hand{color:var(--red)}
+.oi.strike{text-decoration:line-through;opacity:.55;padding:1px 6px}
+#dord.gch{flex-direction:column;align-items:stretch;gap:6px;overflow:visible}
+#dord .opt{background:#fff;color:var(--ink);font:700 15px/1.2 "Baloo 2",sans-serif;text-align:left;min-height:40px;padding:6px 10px}
+
+#scene{height:160px!important}
+#cust{margin-left:-50px!important;width:100px!important;height:126px!important}
+#dlg{height:150px}#dlg.g{height:auto;min-height:150px}
+#dtext{display:block!important;-webkit-line-clamp:unset!important;overflow-y:auto!important;flex:1;min-height:0}
+.row{min-height:72px;padding:8px 10px}.rf{width:36px;height:44px}.rf svg{width:36px;height:44px}
+.sq{min-width:48px;min-height:48px;font-size:24px}.rv{font-size:26px;min-width:56px}.self{min-height:48px;font-size:14px}
+#crew{min-height:262px}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="hud"></div>
+  <div id="main"></div>
+  <button id="dbgBtn" aria-label="Debug" style="position:absolute;left:6px;top:150px;z-index:40;min-height:28px;padding:2px 8px;font-size:12px;background:#444;opacity:.7">debug</button><div id="dbg" style="display:none;position:absolute;left:6px;top:186px;z-index:40;background:var(--paper);padding:8px;border-radius:4px;box-shadow:0 0 0 3px var(--ink);display:none;grid-template-columns:1fr 1fr;gap:8px;width:250px"></div>
+  <div id="modal"><div class="mbox" id="mbox"></div></div>
+</div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const PRICE={minyak:16000,beras:13000,telur:2000},UNIT={minyak:'L',beras:'kg',telur:'butir'},LBL={minyak:'Minyak',beras:'Beras',telur:'Telur'};
+const HARI=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'];
+const RULES={1:{minyakMax:2},2:{minyakMax:2},3:{berasMax:5},4:{minyakMax:1},5:{minyakMax:2,berasMax:3},6:{berasMax:4,minyakStock:8},7:{minyakMax:1,berasMax:5},8:{telurMax:10,minyakMax:2},9:{noCracked:true,berasMax:3},10:{minyakMax:1,telurMax:6,berasMax:4}};
+const CUSTN=[0,4,4,5,6,6,7,7,7,8,8],SETORAN=750000,LAST=10;
+
+/* ---------- pixel art ---------- */
+function px(cells){return cells.map(([x,y,w,h,c])=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`).join('')}
+function person(L,mood){const s=L.skin,k='#2a1a0e',c=[];
+ c.push([2,13,12,7,L.shirt],[2,13,12,1,'rgba(0,0,0,.15)'],[7,12,2,2,s]);
+ if(L.collar)c.push([6,13,4,2,L.collar]);
+ if(L.hair==='hijab'){c.push([2,2,12,12,L.hc],[3,1,10,1,L.hc])}
+ c.push([4,4,8,8,s],[3,6,1,3,s],[12,6,1,3,s]);
+ if(L.hair==='short')c.push([4,2,8,3,L.hc],[3,3,1,4,L.hc],[12,3,1,3,L.hc]);
+ if(L.hair==='long')c.push([4,2,8,3,L.hc],[3,3,1,9,L.hc],[12,3,1,9,L.hc]);
+ if(L.hair==='bun')c.push([4,2,8,3,L.hc],[6,0,4,2,L.hc],[3,3,1,4,L.hc],[12,3,1,4,L.hc]);
+ if(L.hair==='peci')c.push([4,1,8,3,'#1c1c1c'],[4,3,8,1,'#3a3a3a']);
+ if(L.hair==='bald')c.push([4,3,8,1,L.hc],[3,4,1,3,L.hc],[12,4,1,3,L.hc]);
+ if(L.hair==='cap')c.push([4,1,8,3,L.hc],[2,3,6,1,L.hc]);
+ if(L.hair==='hijab')c.push([4,4,8,1,L.hc],[4,4,1,2,L.hc],[11,4,1,2,L.hc]);
+ const ey=mood==='angry'?7:7;c.push([6,ey,1,2,k],[9,ey,1,2,k]);
+ if(mood==='angry')c.push([5,5,2,1,k],[9,5,2,1,k]);
+ if(L.glasses){const g='#7a5a3a';c.push([5,6,2,1,g],[9,6,2,1,g],[5,9,2,1,g],[9,9,2,1,g],[4,7,1,2,g],[11,7,1,2,g],[7,7,2,1,g])}
+ if(L.old)c.push([5,10,1,1,'rgba(0,0,0,.25)'],[10,10,1,1,'rgba(0,0,0,.25)']);
+ if(L.mus)c.push([6,10,4,1,L.hc==='#d9d9d9'?'#bdbdbd':'#2a1a0e']);
+ c.push([5,9,1,1,'#f39a9a'],[10,9,1,1,'#f39a9a']);
+ if(mood==='happy')c.push([6,10,1,1,k],[9,10,1,1,k],[7,11,2,1,k]);
+ else if(mood==='angry')c.push([7,10,2,1,k],[6,11,1,1,k],[9,11,1,1,k]);
+ else c.push([7,11,2,1,k]);
+ if(L.item==='hp')c.push([12,15,2,3,'#222'],[12,16,2,1,'#5ad']);
+ if(L.item==='tas')c.push([0,15,3,4,'#7a3b8f']);
+ if(L.item==='map')c.push([12,14,3,4,'#e6c06a']);
+ return `<svg viewBox="0 0 16 20" aria-hidden="true">${px(c)}</svg>`}
+const ICON={
+ minyak:`<svg viewBox="0 0 12 12">${px([[3,0,6,2,'#cfd8dc'],[2,2,8,10,'#e9eef0'],[2,5,8,7,'#f2c13a'],[2,5,8,1,'#f7d873'],[4,7,4,2,'#d6262f']])}</svg>`,
+ beras:`<svg viewBox="0 0 12 12">${px([[3,0,6,2,'#d8cfb8'],[1,2,10,10,'#f4efe2'],[1,2,10,1,'#d8cfb8'],[3,6,6,3,'#d6262f'],[4,7,4,1,'#fff']])}</svg>`,
+ telur:`<svg viewBox="0 0 12 12">${px([[4,1,4,1,'#f7ead3'],[3,2,6,1,'#f7ead3'],[2,3,8,6,'#f7ead3'],[3,9,6,2,'#f7ead3'],[3,4,2,2,'#fffaf0'],[7,8,2,2,'#e2cfae']])}</svg>`};
+function egg(cr){return `<svg viewBox="0 0 10 12">${px([[3,0,4,1,'#f7ead3'],[2,1,6,1,'#f7ead3'],[1,2,8,7,'#f7ead3'],[2,9,6,2,'#f7ead3'],[2,3,2,2,'#fffaf0'],[6,8,2,2,'#e2cfae']].concat(cr?[[3,4,1,1,'#6b3f1a'],[4,5,1,1,'#6b3f1a'],[5,4,1,1,'#6b3f1a'],[6,5,1,1,'#6b3f1a'],[7,4,1,1,'#6b3f1a']]:[]))}</svg>`}
+const SCENE=`<svg class="bg" viewBox="0 0 110 50" preserveAspectRatio="xMidYMin slice" aria-hidden="true">${px([
+ [8,2,94,7,'#d6262f'],[8,9,94,4,'#fff'],[8,2,94,1,'#8f1420'],[8,12,94,1,'#cfc6b8'],
+ [70,16,30,20,'#2a1a0e'],[71,17,28,18,'#9fd3f0'],[71,28,28,7,'#6fbf5a'],[71,31,28,4,'#4f9a40'],[78,24,8,5,'#6fbf5a'],[90,22,2,7,'#7a4a1f'],[87,19,8,4,'#3f8a3a'],[84,17,1,18,'#2a1a0e'],
+ [44,18,22,2,'#7a4a1f'],[44,29,22,2,'#7a4a1f'],
+ [45,13,4,5,'#f2c13a'],[50,13,4,5,'#f2c13a'],[55,14,5,4,'#f4efe2'],[61,14,4,4,'#d6262f'],
+ [45,24,5,5,'#f4efe2'],[51,25,4,4,'#e9b26b'],[56,24,4,5,'#3d7bd6'],[61,25,4,4,'#f7ead3'],
+ [4,16,16,12,'#2d4a3e'],[3,15,18,1,'#7a4a1f'],[3,28,18,1,'#7a4a1f'],[6,18,10,1,'#e8e6da'],[6,21,12,1,'#e8e6da'],[6,24,8,1,'#e8e6da'],
+ [24,16,8,8,'#fff'],[27,17,2,3,'#2a1a0e'],[28,19,2,1,'#2a1a0e'],[23,15,10,1,'#2a1a0e']])}
+ <text x="55" y="8.2" text-anchor="middle" font-family="Pixelify Sans" font-weight="700" font-size="5" fill="#fff">KOPDES MERAH PUTIH</text>
+ <text x="55" y="12" text-anchor="middle" font-family="Pixelify Sans" font-size="2.6" fill="#8f1420">Desa Sukamundur · sejak hari ini</text></svg>`;
+
+/* ---------- cast ---------- */
+const CAST={
+tejo:{nm:'Bu Tejo',call:'Pak',L:{skin:'#e0a878',hair:'bun',hc:'#2a1a0e',shirt:'#c2447a',item:'tas'},
+ greet:['Pak, buruan ya, saya mau ke arisan.','Eh Pak, tau gak, anaknya Bu Yati pacaran sama tukang bakso.','Pak manajer, kok belum nikah? Saya punya keponakan lho.'],
+ happy:['Nah gitu dong. Nanti saya promosiin di grup.','Pas! Saya ceritain ke ibu-ibu.'],short:['Kok dikit? Saya bilangin ke grup lho!','Ih, pelit. Viralin nih.'],limited:['Aturan apa sih? Ya udah deh.','Dibatasi? Di warung sebelah bebas.'],
+ free:['Pak, saya ambil dulu ya, bayarnya kalau suami gajian.','Bayar nanti ya, Pak. Kita kan tetangga.'],thanks:['Bapak memang baik. Nanti saya doain jodohnya.'],refused:['Pelit! Saya ceritain ke grup!']},
+sumi:{nm:'Mbah Sumi',call:'Nak',L:{skin:'#c99068',hair:'hijab',hc:'#9a8fbf',shirt:'#6b5aa0',old:true},
+ greet:['Nak, mbah beli sedikit saja.','Nak, kacamata mbah ketinggalan, tolong ya.','Cucu mbah mau pulang dari kota, Nak.'],
+ happy:['Matur nuwun, Nak. Semoga berkah.','Pinter kamu, Nak.'],short:['Lho, kok enteng, Nak?'],limited:['Ndak apa-apa, Nak. Aturan ya aturan.'],
+ free:['Nak, kiriman dari anak belum datang. Boleh dulu?'],thanks:['Gusti Allah yang bales, Nak.'],refused:['Yo wis, Nak. Ndak apa-apa.']},
+rt:{nm:'Pak RT',call:'Dik',L:{skin:'#d69a6c',hair:'peci',hc:'#1c1c1c',shirt:'#3d6b4f',collar:'#e8e2cc',mus:true},
+ greet:['Saya RT di sini, tolong didahulukan ya.','Kopdes ini dulu saya yang usulkan, lho.','Iuran kebersihan sudah dibayar, Dik?'],
+ happy:['Bagus. Nanti saya laporkan ke Pak Kades.'],short:['Saya RT, lho. Masa dikurangi?'],limited:['Masa RT juga dibatasi?'],
+ free:['Buat RT gratis lah, kan saya yang bantu dirikan.'],thanks:['Ini baru manajer yang tahu diri.'],refused:['Kita lihat nanti di musyawarah desa.']},
+gilang:{nm:'Mas Gilang',call:'Bang',L:{skin:'#e3b08a',hair:'short',hc:'#6b3a1a',shirt:'#222',item:'hp'},
+ greet:['Bang, sambil saya live boleh ya?','Minyaknya buat konten masak, Bang.','Guys, kita di kopdes nih. Bang, sapa dong.'],
+ happy:['Mantap, nanti saya tag akun kopdes.'],short:['Wah kurang nih. Lumayan buat konten.'],limited:['Aturan dari mana tuh, Bang? Kasih paham guys.'],
+ free:['Bang, endorse aja gimana? Gratis, nanti saya promosi.'],thanks:['Thanks Bang! Followers saya 312 lho.'],refused:['Oke, nanti saya review bintang satu.']},
+romlah:{nm:'Bu Haji Romlah',call:'Nak',L:{skin:'#e7b98f',hair:'hijab',hc:'#ffffff',shirt:'#2f8f8a',glasses:true},
+ greet:['Assalamualaikum. Buat masak di pengajian.','Yang bagus ya, buat tamu.','Alhamdulillah kopdes sudah buka.'],
+ happy:['Alhamdulillah, berkah kopdesnya.'],short:['Astaghfirullah, timbangannya kurang.'],limited:['Ya sudah, sabar itu sebagian dari iman.'],
+ free:['Buat pengajian, masa bayar, Nak?'],thanks:['Semoga jadi amal jariyah.'],refused:['Ya sudah. Nanti saya doakan saja.']},
+dedi:{nm:'Kang Dedi',call:'Kang',L:{skin:'#b97a50',hair:'cap',hc:'#2f9a4f',shirt:'#2f9a4f',collar:'#1e6b37'},
+ greet:['Cepet ya Kang, ada orderan.','Titipan ibu-ibu komplek nih.','Hujan di jalan, Kang. Basah semua.'],
+ happy:['Siap, makasih Kang!'],short:['Waduh, nanti saya diomelin.'],limited:['Yah, ya udah lah.'],
+ free:['Kang, penumpang belum bayar. Ngebon dulu ya.'],thanks:['Wah, nanti saya antar gratis deh.'],refused:['Ya udah, Kang. Ngerti.']},
+euis:{nm:'Teh Euis',call:'A',L:{skin:'#efc29a',hair:'long',hc:'#3b2412',shirt:'#f08a24'},
+ greet:['Minyak buat gorengan, A.','Hari ini rame, A. Mau goreng banyak.','A, gorengan bala-bala, mau?'],
+ happy:['Nuhun, A!'],short:['Aduh, gorengan saya kurang minyak.'],limited:['Dibatasi? Gorengan saya gimana, A?'],
+ free:['A, bayarnya pakai gorengan aja ya?'],thanks:['Nanti saya kirim bala-bala!'],refused:['Ih, si Aa mah.']},
+darto:{nm:'Pak Darto',call:'Mas',L:{skin:'#a8693f',hair:'bald',hc:'#3b2412',shirt:'#8a9a4a',item:'map'},
+ greet:['Habis dari sawah, Mas.','Harga gabah turun, Mas. Belanja secukupnya.','Wereng lagi banyak, Mas.'],
+ happy:['Makasih, Mas.'],short:['Lho, kurang ini, Mas.'],limited:['Ya sudah, Mas.'],
+ free:['Panen gagal, Mas. Boleh nanti bayarnya?'],thanks:['Nanti saya bawakan pisang.'],refused:['Ya sudah, Mas. Saya cari pinjaman.']},
+karto:{nm:'Mbah Karto',call:'Le',L:{skin:'#c58e63',hair:'bald',hc:'#d9d9d9',shirt:'#5a6b80',old:true,mus:true},
+ greet:['Le, mbah titip belanja cucu.','Jaman mbah dulu minyak itu murah, Le.','Le, kamu anaknya siapa?'],
+ happy:['Wis, apik.'],short:['Lha kok kurang, Le?'],limited:['Aturan opo meneh iki.'],
+ free:['Le, mbah veteran lho. Gratis ya?'],thanks:['Kamu kayak mbah waktu muda.'],refused:['Jaman mbah dulu ndak gini.']},
+yati:{nm:'Bu Yati',call:'Pak',L:{skin:'#e4ad80',hair:'hijab',hc:'#e07a8a',shirt:'#f2d0d8'},
+ greet:['Pak, yang cepet ya, anak saya nangis.','Pak, katanya Bu Tejo ngomongin saya ya?','Pak, ada sinyal gak di sini?'],
+ happy:['Makasih Pak.'],short:['Ih kurang, Pak.'],limited:['Ya udah deh.'],
+ free:['Pak, dompet ketinggalan. Bayar nanti ya?'],thanks:['Jangan bilang Bu Tejo ya, Pak.'],refused:['Iya deh, Pak. Maaf.']}};
+const NPC={rt:{skin:'#d69a6c',hair:'peci',hc:'#1c1c1c',shirt:'#3d6b4f',collar:'#e8e2cc',mus:true},tengkulak:{skin:'#d9a070',hair:'short',hc:'#1c1c1c',shirt:'#f2c13a',collar:'#b8860b',glasses:true,mus:true,item:'tas'},kades:{skin:'#d9a070',hair:'peci',hc:'#1c1c1c',shirt:'#c9b27a',collar:'#8a6d2a',mus:true},
+ ormas:{skin:'#b47b52',hair:'short',hc:'#1c1c1c',shirt:'#3b3b3b',collar:'#d6262f'},
+ sidak:{skin:'#e0a878',hair:'cap',hc:'#5b6b2a',shirt:'#c9b27a',collar:'#5b6b2a',glasses:true},
+ anton:{skin:'#e7b98f',hair:'short',hc:'#a8562a',shirt:'#2f6db3',item:'hp'},
+ rini:{skin:'#e3ad85',hair:'hijab',hc:'#2f9a4f',shirt:'#f2c13a'},
+ ujang:{skin:'#d69a6c',hair:'short',hc:'#1c1c1c',shirt:'#d6262f',item:'hp'},
+ asep:{skin:'#e7b98f',hair:'cap',hc:'#222',shirt:'#7a3b8f',item:'hp'},imas:{skin:'#efc29a',hair:'hijab',hc:'#d6262f',shirt:'#f6e7cf'}};
+const STAFF={rini:{nm:'Mbak Rini',join:3,st:'beras'},ujang:{nm:'Pak Ujang',join:5,st:null},asep:{nm:'Asep',join:10,st:'telur'},imas:{nm:'Teh Imas',join:4,st:'minyak'}};
+
+/* ---------- story ---------- */
+const WA={
+1:[['Pak Kades','Assalamualaikum warga. Hari ini Kopdes Merah Putih resmi dibuka 🇮🇩 Mohon dukungannya.'],['Bu Tejo','Wah akhirnya. Minyak murah ya Pak?'],['Pak Kades','Manajernya masih baru, mohon dibimbing 🙏'],['sys','Cara main: tahan tombol untuk menuang minyak, ketuk sendok untuk beras. Taruh di counter, lalu tekan Next. Pembeli membawa apa pun yang ada di counter.']],
+2:[['Bu Tejo','Kemarin beli minyak di kopdes, takarannya pas 👍'],['Mas Gilang','Kopdes ada wifi gak?'],['Pak RT','Mohon warga jangan minta gratis ke kopdes. Itu milik bersama.'],['Pak RT','Kecuali RT.']],
+3:[['Pak Kades','Kopdes butuh pegawai. Mbak Rini sudah daftar, langsung kerja hari ini.'],['Mbak Rini','Siap Pak, saya bisa nimbang beras 🙏'],['Nomor tak dikenal','Hati2 ada yg minta uang keamanan ke warung2.']],
+4:[['Teh Imas','Mulai hari ini saya bantu tuang minyak di kopdes ya ibu-ibu 🙏'],['Kang Dedi','Ada mobil plat merah keliling desa. Katanya sidak.'],['Bu Tejo','Sidak apa sih? Sidak hati?'],['Pak RT','Bu...']],
+5:[['Pak Kades','Keponakan saya Ujang mulai bantu di kopdes ya.'],['Pak Ujang','Siap om 👍👍👍'],['sys','Gaji manajer bulan ini: "masih diproses, Pak."']],
+6:[['Pak Ujang','[stiker jempol]'],['Mbak Rini','Pak Ujang hari ini masuk?'],['Pak Ujang','lagi koordinasi']],
+7:[['Pak Kades','Sore ini setoran perdana ya, Dik. Bismillah.'],['Bu Tejo','Setoran itu apa sih Pak?'],['Pak Kades','Urusan dinas, Bu.']],
+8:[['Bu Haji Romlah','Telur sudah ada? Mau bikin kue buat pengajian.'],['Pak Darto','Ayam saya juga bertelur, boleh titip jual?'],['sys','Stasiun telur dibuka. Hati-hati, ada telur retak.']],
+9:[['Anton (pesan pribadi)','Bro, gw lagi pulang kampung. Ngopi?'],['Anton (pesan pribadi)','Gw udah 3 tahun di Jepang. Lu masih di desa aja?']],
+10:[['Asep','Halo guys, kembali lagi di channel Asep Vlog 🔥'],['Bu Tejo','Asep jangan rekam saya, belum mandi.'],['Pak Kades','Asep mulai hari ini bantu di kopdes ya.']]};
+const STORYCARD={9:{who:'anton',t:'Anton mampir',x:'Anton, teman SMA yang kerja di pabrik di Jepang, duduk di bangku depan kopdes. "Gaji lu berapa? Cair? Bro... kabur aja dulu." Dia menyodorkan kartu nama agen penyalur kerja.',after:'Kas Pribadi terbuka. Malam ini kamu bisa kerja online atau "menyisihkan dikit".'}};
+const AMBIENT=['Seekor kucing masuk dan tidur di atas karung beras.','Lampu berkedip. Semua orang menoleh ke kamu.','Pak Ujang mengirim stiker jempol di grup.','Terdengar suara toa masjid: pengumuman kerja bakti.','Sinyal HP hilang. Hanya ada di atas tangki air.','Angkot lewat, debunya masuk ke toko.','Anak-anak SD lewat sambil teriak "Kopdes! Kopdes!"'];
+const DIARY={clean:['Takaran pas semua hari ini. Rasanya kayak pegawai teladan, padahal gaji belum cair.','Hari yang jujur. Capek, tapi tidur nyenyak.'],viol:['Aku melanggar aturan hari ini. Semoga tidak ada yang lihat.','Aturan berubah tiap hari. Aku juga berubah tiap hari.'],skim:['Takaran kukurangi sedikit. Sisa minyaknya lumayan. Jantungku berdebar.'],
+ any:['Pak Ujang aktif di grup jam 23.00, mengirim stiker jempol.','Kudengar warung sebelah mulai sepi. Bu Tejo bilang gara-gara aku.','Sinyal cuma ada di atas tangki air. Aku ke sana untuk cek grup.','Ibu menelepon, tanya kapan pulang dan kapan nikah.']};
+
+/* ---------- state ---------- */
+let S,timer;
+function rp(n){return 'Rp '+Math.round(n).toLocaleString('id-ID')}
+function rnd(n){return Math.floor(Math.random()*n)}
+function pick(a){return a[rnd(a.length)]}
+function shuf(a){return a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1])}
+function fq(k,q){return k==='telur'?String(Math.round(q)):(Math.round(q*100)/100).toString().replace('.',',')}
+function esc(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function newGame(){S={day:1,kas:300000,pribadi:0,pOn:false,integ:70,kep:70,staff:{rini:{unpaid:0,gone:false},ujang:{unpaid:0,gone:false},asep:{unpaid:0,gone:false},imas:{unpaid:0,gone:false}},
+listrikDebt:0,bersihDebt:0,capek:false,capekToday:false,silat:false,flags:{},viol:0,skim:0,gratis:0,carry:[],over:false,dayViol:0,daySkim:0};startDay()}
+function chg(di,dk){S.integ=Math.max(0,Math.min(100,S.integ+di));S.kep=Math.max(0,Math.min(100,S.kep+dk));
+ if(S.phase==='siang'&&(di||dk))bump(di,dk,0);else hud();
+ if(!S.over&&(S.integ<=0||S.kep<=0)){S.over=true;setTimeout(()=>gameOver(S.integ<=0?'viral':'demo'),900)}}
+function bump(di,dk,m){const now=Date.now(),b=(S.bd&&now<S.bd.t)?S.bd:{i:0,k:0,m:0};S.bd={i:b.i+di,k:b.k+dk,m:b.m+m,t:now+2200};hud();clearTimeout(S.bdT);S.bdT=setTimeout(hud,2300)}
+function hud(){const b=S.bd&&Date.now()<S.bd.t?S.bd:{},dl=v=>v?`<span class="dl ${v>0?'up':'dn'}">${v>0?'+':'−'}${Math.abs(v)}</span>`:'';
+ $('#hud').innerHTML=`<div class="hr"><b>Hari ${S.day} · ${HARI[(S.day-1)%7]}</b><span class="money">${kasTxt(S.kas)}${b.m?`<span class="dl mn">+${rp(b.m)}</span>`:''}</span><span hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h8M8 11h6"/></svg></span></div>
+<div class="bars"><div class="bar">Integritas<div class="track"><div class="fill fi" style="width:${S.integ}%"></div>${dl(b.i)}</div></div><div class="bar">Kepuasan<div class="track"><div class="fill fk" style="width:${S.kep}%"></div>${dl(b.k)}</div></div></div>`;
+ }
+function kasTxt(n){return Math.abs(n)>=1e6?'Rp '+(n/1e6).toFixed(2).replace('.',',')+' jt':rp(n)}
+function pop(){}
+function runPop(){}
+function log(lines,quote){if(S.phase!=='siang')return;if(quote){const d=$('#dtext');if(d)d.innerHTML=`<span class="react">“${esc(quote)}”</span>`}
+ const txt=lines.join(' ').replace(/[Bb]ayar Rp [\d.]*\d\.?/g,'').trim();if(!txt||/^(Pas dan sesuai|Menegakkan aturan)/.test(txt))return;S.report.push((S.curName?S.curName+': ':'')+txt)}
+function modal(o){$('#mbox').classList.remove('bookbox');$('#mbox').innerHTML=`<div class="mhead">${o.who?person(o.who,o.mood||'neutral'):''}<h2>${esc(o.t)}</h2></div><div class="mtext">${esc(o.x)}</div><div class="row2"></div>`;
+ const r=$('#mbox .row2');o.c.forEach(c=>{const b=document.createElement('button');b.textContent=c.l;if(c.cls)b.className=c.cls;b.onclick=()=>{$('#modal').classList.remove('on');S.paused=false;c.f()};r.appendChild(b)});
+ S.paused=true;$('#modal').classList.add('on')}
+function ruleObjs(d){const r=RULES[d||S.day],t=[];if(!r)return t;if(r.minyakMax)t.push({id:'minyakMax',t:`Minyak maks ${r.minyakMax} L/orang`});if(r.berasMax)t.push({id:'berasMax',t:`Beras maks ${r.berasMax} kg/orang`});if(r.telurMax)t.push({id:'telurMax',t:`Telur maks ${r.telurMax} butir/orang`});if(r.noCracked)t.push({id:'noCracked',t:'Telur retak dilarang dijual'});if(r.minyakStock)t.push({id:'info',t:`Kiriman minyak cuma ${r.minyakStock} L`});t.push({id:'kasbon',t:'Wajib bayar di muka, tidak ada kasbon'});t.push({id:'gratis',t:'Dilarang memberi gratis'});return t}
+function rules(d){return ruleObjs(d).map(x=>x.t)}
+function openBook(tab){tab=tab||'hari';const d=S.day,today=rules(d),prev=rules(d-1);let body='';
+ const c0=cur&&S.phase==='siang'?cur():null,can=!!(c0&&!S.lock&&['buy','free','pungli','tengkulak'].includes(c0.type));c0&&(c0.pts=c0.pts||[]);
+ if(tab==='hari')body=`<div class="note">${can?'Ketuk aturan untuk menunjukkannya ke pembeli. Bisa lebih dari satu.':'Kiriman kabupaten, hari '+d}</div><ul class="bk">${ruleObjs(d).map(x=>`<li class="${can?'tap':''} ${can&&c0.pts.includes(x.id)?'pt':''}" data-r="${x.id}"><span>${esc(x.t)}</span>${d>1&&!prev.includes(x.t)?'<em>BARU</em>':''}${can?'<i class="hand"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5a1.5 1.5 0 0 1 3 0v6"/><path d="M12 10.5V9a1.5 1.5 0 0 1 3 0v2"/><path d="M15 10.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L4 15.5a1.5 1.5 0 0 1 2.4-1.8L9 16"/></svg></i>':''}</li>`).join('')}</ul>`;
+ else if(tab==='harga')body=`<ul class="bk">${Object.keys(PRICE).map(k=>`<li><span>${LBL[k]}</span><span>${rp(PRICE[k])}/${UNIT[k]==='butir'?'butir':UNIT[k]}</span></li>`).join('')}</ul><div class="note">Sisa stok malam dijual kulakan setengah harga.</div>`;
+ else body=`<ul class="bk">${Object.keys(STAFF).filter(joined).map(k=>`<li><span>${STAFF[k].nm}</span><span>${STAFF[k].st?LBL[STAFF[k].st]:'Grup WA'}${S.staff[k].unpaid?` · gaji telat ${S.staff[k].unpaid}×`:''}</span></li>`).join('')||'<li>Belum ada pegawai.</li>'}</ul>`;
+ $('#mbox').innerHTML=`<div class="bkh"><h2 class="px">Buku aturan</h2><button class="sec" id="bx" aria-label="Tutup">✕</button></div><div class="bkt">${[['hari','Hari ini'],['harga','Harga'],['peg','Pegawai']].map(([k,l])=>`<button class="${k===tab?'on':''}" data-t="${k}">${l}</button>`).join('')}</div>${body}`;
+ $('#mbox').classList.add('bookbox');S.paused=true;$('#modal').classList.add('on');
+ $('#bx').onclick=()=>{$('#modal').classList.remove('on');$('#mbox').classList.remove('bookbox');S.paused=false};$('#mbox').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>openBook(b.dataset.t));if(can)$('#mbox').querySelectorAll('li.tap').forEach(li=>li.onclick=()=>{$('#modal').classList.remove('on');$('#mbox').classList.remove('bookbox');S.paused=false;pointRule(li.dataset.r)})}
+function pointRule(id){const c=cur();if(!c||S.lock)return;c.pts=c.pts||[];if(!c.pts.includes(id))c.pts.push(id);const r=RULES[S.day],ch=c.id?CAST[c.id]:null;
+ const say=t=>{const d=$('#dtext');if(d)d.innerHTML=`<span class="react">“${esc(t)}”</span>`};
+ if((c.type==='free'||c.type==='pungli')&&(id==='kasbon'||id==='gratis')){S.counter.forEach(it=>S.stock[it.k]+=it.q);S.counter=[];renderCounter();serve(c,id);return}
+ if(c.type==='buy'&&/Max$/.test(id)){const k=id.replace('Max',''),o=c.order.find(x=>x.k===k),mx=r[id];
+  if(o&&mx&&o.q>mx){o.orig=o.orig||o.q;o.q=mx;c.pointedOk=true;const it=S.counter.find(x=>x.k===k&&x.staff);if(it&&it.q>mx){S.stock[k]+=it.q-mx;it.q=mx}
+   setMood('angry');say((ch?pick(ch.limited)+' ':'')+`Ya udah, ${LBL[k].toLowerCase()} ${fq(k,mx)} ${UNIT[k]} aja.`);drawOrder(c);renderCounter();renderCrew();return}}
+ if(c.type==='tengkulak'&&/Max$/.test(id)){say('Oke, oke. Sesuai aturan aja, Pak.');c.capped=true;return}
+ say(pick(['Hah? Saya nggak melanggar itu kok, Pak.','Maksudnya apa, Pak? Saya cuma mau belanja.','Lho, itu kan nggak ada hubungannya.']))}
+function drawOrder(c){const d=$('#dord');if(!d||!c.order)return;const pat=d.querySelector('.pat');d.innerHTML=(c.type==='free'?'<span class="tag">Minta gratis</span>':c.type==='pungli'?'<span class="tag">Minta gratis</span>':'')+'<div class="ord">'+c.order.map(o=>(o.orig?`<span class="oi strike">${fq(o.k,o.orig)}</span>`:'')+`<span class="oi">${ICON[o.k]}${fq(o.k,o.q)} ${UNIT[o.k]}</span>`).join('')+'</div>';if(pat)d.appendChild(pat)}
+function joined(k){return S.day>=STAFF[k].join&&!S.staff[k].gone}
+
+/* ---------- pagi ---------- */
+function startDay(){const d=S.day,m=[...S.carry];S.carry=[];S.report=[];S.okCount=0;S.dayViol=0;S.daySkim=0;
+ if(S.listrikDebt>0){m.push('Listrik nunggak: toko gelap, kulkas mati. Kepuasan −5.');chg(0,-5)}
+ if(S.bersihDebt>0){m.push('Uang kebersihan belum dibayar: sampah menumpuk di depan toko. Kepuasan −3.');chg(0,-3)}
+ if(S.ormasDebt>=2){m.push('Spanduk kopdes dirobek semalam. Ada tulisan di pintu: "Makanya bayar iuran." Kepuasan −5.');chg(0,-5);S.ormasDebt=0;S.flags.tolakPungli=true}
+ if(S.tengPen){chg(0,-4);S.tengPen=false}
+ if(S.capek){m.push(S.noSleep>=2?'Kamu kecapekan berat. Mata panda, tangan gemetar. Integritas −4. Malam ini wajib tidur.':'Kamu capek. Kerja asal-asalan, Integritas −2.');chg(S.noSleep>=2?-4:-2,0)}S.capek=false;
+ if(S.silat){m.push(pick(['Semalam Pak Kades cerita panjang soal masa mudanya. "Kopdes aman ya, Dik. Saya pantau."','Pak Kades membocorkan rahasia: "Setoran itu yang penting lancar, Dik. Caranya terserah."','Pak Kades titip salam untuk Pak Camat. Kamu tidak kenal Pak Camat.']));S.silat=false;S.flags.budi=(S.flags.budi||0)+1}
+ S.asepLive=d>=10;
+ S.att={};const al=[];
+ for(const k in STAFF){if(!joined(k))continue;const s=S.staff[k],nm=STAFF[k].nm;
+  if(k==='ujang'){S.att[k]=d===5?'hadir':'absen';al.push([k,d===5?'Hadir. Duduk di pojok, main HP, lalu pulang jam 10.':'Tidak datang. Online di grup WA.']);continue}
+  if(s.unpaid>=3){s.gone=true;if(k==='asep'){m.push('Asep bikin video "Kerja di Kopdes Gak Digaji". 40 ribu views. Integritas −10.');chg(-10,0)}else m.push(nm+' mengundurkan diri. "Maaf Pak, saya juga butuh makan."');continue}
+  S.att[k]=s.unpaid===0?'hadir':s.unpaid===1?'telat':'absen';
+  al.push([k,s.unpaid===0?'Hadir, pegang stasiun '+STAFF[k].st+'.':s.unpaid===1?'Telat. "Lagi di jalan, Pak." Baru datang setelah dua pembeli.':'Bolos seharian. Gaji belum dibayar dua kali.'])}
+ S.morning=m;S.attList=al;
+ const r=RULES[d];S.queue=genQueue();const need={minyak:0,beras:0,telur:0};
+ S.queue.forEach(c=>{if(c.order)c.order.forEach(o=>{need[o.k]+=Math.min(o.q,r[o.k+'Max']||99)})});
+ S.stock={minyak:r.minyakStock||Math.ceil(need.minyak*1.15+1),beras:Math.ceil(need.beras*1.15+1),telur:d>=8?Math.ceil(need.telur*1.15)+4:0};
+ S.ovr={};S.taken={};S.closed=null;S.closeReason=null;S.demoToday=false;S.pour=0;S.scale=0;S.tray=[];fillTray();S.tab='minyak';S.counter=[];S.income=0;S.served=0;S.qi=0;S.phase='pagi';hud();if(!S.over)renderPagi()}
+function fillTray(){for(let i=0;i<10;i++){if(!S.tray[i]||S.tray[i].gone){if(S.stock.telur>=1){S.tray[i]={cr:Math.random()<.18,sel:false};S.stock.telur--}else S.tray[i]={gone:true}}}}
+function genQueue(){const gq={5:[[1,'ujang5']],6:[[3,'rt6']],9:[[2,'anton9']]};const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['telur']:[]),ids=shuf(Object.keys(CAST));
+ const qty=k=>k==='minyak'?1+rnd(3):k==='beras'?1+rnd(6):4+rnd(9);
+ for(let i=0;i<CUSTN[d];i++){const id=ids[i%ids.length];
+  if(d>=2&&Math.random()<.22){const k=pick(items);q.push({type:'free',id,order:[{k,q:k==='telur'?5:1}],pat:30});continue}
+  const n=d<=2?1:d<=7?1+rnd(2):2+rnd(2);q.push({type:'buy',id,order:shuf(items).slice(0,n).map(k=>({k,q:qty(k)})),pat:Math.max(24,40-d)})}
+ if(d===3)q.splice(2,0,{type:'pungli',order:[{k:'beras',q:2}],line:'Permisi, Pak. Kami dari ormas keamanan. Minta beras 2 kilo buat posko, ya. Iuran keamanannya nanti malam saja.',pat:30});
+ if(d===10&&S.flags.tolakPungli)q.splice(2,0,{type:'pungli',big:true,order:[{k:'minyak',q:3},{k:'beras',q:5}],line:'Kami datang lagi, Pak. Kali ini bawa teman-teman. Siapkan minyak sama beras buat posko.',pat:30});
+ if(d>=4&&Math.random()<.35)q.splice(1+rnd(q.length-1),0,{type:'sidak'});
+ if(d===4||d===8)q.splice(1,0,{type:'tengkulak',pat:45});
+ (gq[d]||[]).forEach(([at,g])=>q.splice(Math.min(at,q.length),0,{type:'guest',g}));if(d===7)q.push({type:'guest',g:'setoran7'});
+ return q}
+function renderPagi(){S.mp=0;pagePagi()}
+function pagePagi(){const d=S.day,wa=WA[d]||[],sc=STORYCARD[d];let body,btn='Lanjut';
+ if(S.mp===0)body=`<h1>Pagi, hari ${d}</h1><div class="wa"><div class="wah"><span>Warga Sukamundur</span><small>87 anggota</small></div><div class="wab">
+${wa.map(([w,t])=>w==='sys'?`<div class="msg sys">${esc(t)}</div>`:`<div class="msg ${w.includes('pribadi')?'dm':''}"><i style="color:${w.includes('Kades')?'#c0392b':w.includes('Ujang')?'#7a3b8f':'#2f6db3'}">${esc(w)}</i>${esc(t)}</div>`).join('')}</div></div>`;
+ else if(S.mp===1)body=`<h1>Papan aturan</h1><div class="card chalk"><h3>Kiriman dari kabupaten, hari ${d}</h3><ul>${rules().map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="note">Selama siang, buka buku aturan dari tombol buku di sebelah tombol serahkan.</div>`;
+ else{btn='Buka toko';body=`<h1>Sebelum buka</h1><div class="card"><h3>Perkiraan hari ini</h3>Sekitar <b>${S.queue.filter(c=>c.type==='buy'||c.type==='free').length} pembeli</b> akan datang.${S.queue.some(c=>c.type==='tengkulak')?' Ada kabar tengkulak dari kota mau mampir.':''}${S.queue.some(c=>c.type==='pungli')?' Ada orang ormas berkeliaran di desa.':''}</div>${S.queue.some(c=>c.g==='anton9')?'<div class="card">Anton, teman SMA, bilang mau mampir hari ini.</div>':''}${S.queue.some(c=>c.g==='setoran7')?'<div class="card">Sore ini Pak Kades datang menagih setoran.</div>':''}
+${S.morning.map(x=>`<div class="card">${esc(x)}</div>`).join('')}
+<div class="card"><h3>Pegawai</h3>${S.attList.length?S.attList.map(([k,t])=>`<div style="display:flex;gap:8px;align-items:center;margin:4px 0"><div style="width:34px;flex:none">${person(NPC[k],'neutral')}</div><div><b>${STAFF[k].nm}</b><br>${esc(t)}</div></div>`).join(''):'Belum ada pegawai. Semua stasiun kamu kerjakan sendiri.'}</div>`}
+ $('#main').innerHTML=`<div class="screen">${body}<div style="flex:1"></div><div class="note" style="text-align:center">Halaman ${S.mp+1} dari 3</div><button class="big" id="go">${btn}</button></div>`;
+ $('#go').onclick=()=>{if(S.mp<2){S.mp++;pagePagi()}else startSiang()}}
+
+/* ---------- siang ---------- */
+function startSiang(){S.phase='siang';
+ $('#main').innerHTML=`<div id="scene">${SCENE}<div id="cust"></div></div>
+<div id="dlg"><div id="plate"></div><div class="dbox"><div id="dtext"></div><div id="dord"></div></div></div>
+<div id="counter"><div id="ctr"></div><div id="stamp"></div><button id="rb" class="gold cbtn" aria-label="Buku aturan"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h8M8 11h6"/></svg></button><button id="next" class="cbtn" aria-label="Serahkan, pembeli berikutnya"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M12 5l7 7-7 7"/></svg></button></div>
+<div id="crew"></div><div id="sheet"></div>`;
+ $('#next').onclick=()=>{const c=cur();if(!c||S.lock)return;if(c.type==='guest')return;if(c.type==='sidak'){next();return}serve(c)};$('#rb').onclick=()=>openBook('hari');
+ clearInterval(timer);timer=setInterval(tick,50);arrive()}
+function cur(){return S.queue[S.qi]}
+function staffAt(st){for(const k in STAFF){if(STAFF[k].st!==st||!S.att[k])continue;if(S.att[k]==='hadir'||(S.att[k]==='telat'&&S.served>=2))return k}return null}
+function autofill(c){(c.order||[]).forEach(o=>{const k=staffAt(o.k);if(!k)return;const a=Math.min(o.q,S.stock[o.k]);if(a<=0)return;S.stock[o.k]-=a;S.counter.push({k:o.k,q:a,staff:STAFF[k].nm})})}
+function arrive(){S.counter=[];S.lock=false;closeSheet();const st=$('#stamp');if(st)st.className='';const nb=$('#next');if(nb)nb.disabled=false;const c=cur();if(!c){endSiang();return}S.curName=c.id&&CAST[c.id]?CAST[c.id].nm:'';
+ if(c.type==='sidak'){sidak(c);return}
+ if(c.type==='tengkulak'){S.pat=c.pat;showVisitor(NPC.tengkulak,'happy','Koh Haji Somad, tengkulak dari kota',pick(['Saya borong, Pak. Berapa aja yang ada, saya bayar dua kali lipat.','Minyak, beras, telur, apa aja. Harga dobel, tunai. Gimana?']),'<span class="tag">Bayar 2× harga</span><div class="pat"><i id="pb" style="width:100%"></i></div>',false);renderCounter();renderTabs();renderStation();return}
+ if(c.type==='guest'){guest(c);return}
+ if(c.type==='pungli'){S.pat=c.pat;autofill(c);showVisitor(NPC.ormas,'angry',c.big?'Ormas, bawa massa':'Dua pria berjaket ormas',c.line,`<div class="note">Minta gratis:</div><div class="ord">${c.order.map(o=>`<span class="oi">${ICON[o.k]}${fq(o.k,o.q)} ${UNIT[o.k]}</span>`).join('')}</div><div class="pat"><i id="pb" style="width:100%"></i></div>`);renderCounter();renderTabs();renderStation();return}
+ const ch=CAST[c.id];c.line=c.type==='free'?pick(ch.free):pick(ch.greet);S.pat=c.pat;
+ autofill(c);
+ const ord=c.order.map(o=>`<span class="oi">${ICON[o.k]}${fq(o.k,o.q)} ${UNIT[o.k]}</span>`).join('');
+ showVisitor(ch.L,c.type==='free'?'neutral':'happy',`${ch.nm}<span>${S.qi+1}/${S.queue.length}</span>`,c.line,`${c.type==='free'?'<div class="note">Minta gratis:</div>':''}<div class="ord">${ord}</div><div class="pat"><i id="pb" style="width:100%"></i></div>`,true);
+ renderCounter();renderTabs();renderStation()}
+function showVisitor(L,mood,name,line,extra,isHtml){const dd=$('#dord');if(dd)dd.className='';const dl=$('#dlg');if(dl&&!(cur()&&cur().type==='guest'))dl.classList.remove('g');const cu=$('#cust');cu.innerHTML=person(L,mood);cu.classList.remove('in');void cu.offsetWidth;cu.classList.add('in');
+ $('#plate').innerHTML=isHtml?name:esc(name);$('#dtext').innerHTML=`“${esc(line)}”`;$('#dord').innerHTML=(extra||'').replace(/<div class="note">Minta gratis:<\/div>/,'<span class="tag">Minta gratis</span>').replace(/<div class="note">[^<]*<\/div>/g,'')}
+function fitScroll(){}
+function setMood(m){const c=cur();if(!c||!c.id||!CAST[c.id])return;$('#cust').innerHTML=person(CAST[c.id].L,m)}
+function renderCounter(){const el=$('#ctr');if(!el)return;
+ el.innerHTML=S.counter.length?S.counter.map((it,i)=>`<span class="chip" data-i="${i}">${ICON[it.k]}${fq(it.k,it.q)} ${UNIT[it.k]}${it.cr?` <span class="neg">(${it.cr} retak)</span>`:''}${it.staff?' <small>✓</small>':''}</span>`).join(''):'<span class="empty">Counter kosong</span>';
+ el.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{const it=S.counter.splice(+ch.dataset.i,1)[0];S.stock[it.k]+=it.q;renderCounter();renderCrew();if(S.tab)renderStation()})}
+function renderTabs(){renderCrew()}
+function staffNote(k){for(const s in STAFF){if(STAFF[s].st!==k)continue;const nm=STAFF[s].nm;if(S.day<STAFF[s].join)return 'belum ada staf';if(S.staff[s].gone)return nm+' sudah keluar';if(S.att[s]==='absen')return nm+' bolos';if(S.att[s]==='telat')return nm+' masih di jalan'}return 'belum ada staf'}
+function renderCrew(){const el=$('#crew');if(!el)return;const c=cur(),its=['minyak','beras'].concat(S.day>=8?['telur']:[]);
+ el.innerHTML=its.map(k=>{const sk=staffAt(k),it=S.counter.find(x=>x.k===k&&x.staff),v=it?it.q:0,chd=false;
+  const stock=fq(k,S.stock[k]+(k==='telur'?S.tray.filter(e=>!e.gone).length:0));
+  return `<div class="row ${S.lock?'dim':''}"><div class="rf">${sk?person(NPC[sk],chd?'angry':'neutral'):ICON[k]}</div><div class="rt"><b>${LBL[k]}</b><span>${sk?STAFF[sk].nm:staffNote(k)} · stok ${stock} ${UNIT[k]}</span></div>${sk?`<button class="sec sq" data-a="-1" data-k="${k}" aria-label="Kurangi ${LBL[k]}">−</button><div class="rv ${chd?'neg':''}">${fq(k,v)}<small>${UNIT[k]}</small></div><button class="sec sq" data-a="1" data-k="${k}" aria-label="Tambah ${LBL[k]}">+</button>`:`<button class="gold self" data-self="${k}">Kerjakan sendiri</button>`}</div>`}).join('');
+ el.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(S.lock||!cur()||cur().type==='sidak')return;adj(b.dataset.k,+b.dataset.a)});
+ el.querySelectorAll('[data-self]').forEach(b=>b.onclick=()=>{if(S.lock||!cur()||cur().type==='sidak')return;openSheet(b.dataset.self)})}
+function adj(k,d){const sk=staffAt(k);if(!sk)return;let it=S.counter.find(x=>x.k===k&&x.staff);
+ if(d>0){if(S.stock[k]<1)return;if(!it){it={k,q:0,staff:STAFF[sk].nm};S.counter.push(it)}it.q+=1;S.stock[k]-=1}
+ else{if(!it||it.q<1)return;it.q-=1;S.stock[k]+=1;if(it.q<=0)S.counter=S.counter.filter(x=>x!==it)}renderCounter();renderCrew()}
+function openSheet(k){S.tab=k;const sh=$('#sheet'),cr=$('#crew');sh.style.top=(cr?cr.offsetTop:400)+'px';sh.className='on';sh.innerHTML=`<div class="shh"><b class="px">${k==='minyak'?'Tuang minyak sendiri':k==='beras'?'Timbang beras sendiri':'Ambil telur sendiri'}</b><button class="sec" id="shx">Selesai</button></div><div id="station"></div>`;$('#shx').onclick=()=>{closeSheet();renderCrew()};renderStation()}
+function closeSheet(){const sh=$('#sheet');if(sh){sh.className='';sh.innerHTML=''}S.tab=null;S.pouring=S.draining=false}
+function pouchSVG(){const h=Math.min(S.pour,3)/3*60;return `<svg viewBox="0 0 70 80" aria-hidden="true">${px([
+ [2,8,22,46,'#e2b421'],[4,6,18,2,'#e2b421'],[18,2,6,6,'#c9302c'],[24,10,6,4,'#c9a313'],[26,14,4,2,'#c9a313'],[4,12,4,38,'#f2cf4c'],[2,54,22,2,'#9a7a10'],
+ [38,10,28,64,'#2a1a0e'],[40,10,24,62,'#eef5f8'],[40,72-h,24,h,'#f2c13a'],[40,72-h,24,h>0?2:0,'#f9de7a'],
+ [36,51,6,1,'#d6262f'],[36,31,6,1,'#d6262f'],[36,11,6,1,'#d6262f']].concat(S.pouring&&S.pour<3?[[28,15,2,57-h,'#f2c13a']]:[]))}
+ <text x="31" y="53" font-size="5" text-anchor="end" fill="#d6262f" font-family="Pixelify Sans">1L</text><text x="31" y="33" font-size="5" text-anchor="end" fill="#d6262f" font-family="Pixelify Sans">2L</text><text x="31" y="13" font-size="5" text-anchor="end" fill="#d6262f" font-family="Pixelify Sans">3L</text></svg>`}
+function scaleSVG(){const v=Math.min(S.scale,6),hh=Math.round(v/6*16),ang=v/6*270-135,r=12,cx=35,cy=58,nx=cx+Math.sin(ang*Math.PI/180)*r,ny=cy-Math.cos(ang*Math.PI/180)*r;
+ return `<svg viewBox="0 0 70 80" aria-hidden="true">${px([[10,30,50,4,'#9aa3ab'],[14,26-hh,42,hh,'#f4efe2'],[20,24-hh,30,2,'#f4efe2'],[33,34,4,8,'#6b7178'],[14,42,42,34,'#d6262f'],[14,74,42,2,'#8f1420'],[22,46,26,24,'#fffaf0']])}
+ <line x1="${cx}" y1="${cy}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="#2a1a0e" stroke-width="2"/><rect x="33" y="56" width="4" height="4" fill="#2a1a0e"/><text x="35" y="68" font-size="5" text-anchor="middle" font-family="Pixelify Sans" fill="#2a1a0e">kg</text></svg>`}
+function renderStation(){const el=$('#station');if(!el||!S.tab)return;const k=S.tab,sk=null;
+ if(sk){const c=cur(),it=S.counter.find(x=>x.k===k&&x.staff),v=it?it.q:0,o=c&&c.order?c.order.find(x=>x.k===k):null,step=1;
+  el.innerHTML=`<div class="stk"><span>Stok: ${fq(k,S.stock[k]+(k==='telur'?S.tray.filter(e=>!e.gone).length:0))} ${UNIT[k]}</span><span>${o?'Pesanan: '+fq(k,o.q)+' '+UNIT[k]:'Tidak dipesan'}</span></div>
+<div class="auto row">${person(NPC[sk],'happy')}<div>${STAFF[sk].nm} menyiapkan <b>${fq(k,v)} ${UNIT[k]}</b> sesuai aturan.</div></div><div class="note">Mau beda dari aturan? Suruh tambah atau kurangi. ${STAFF[sk].nm} tidak suka kalau takarannya diubah.</div>
+<div class="ctl"><button class="sec" id="smin">Suruh kurangi −</button><button class="sec" id="splus">Suruh tambah +</button></div>`;
+  const adj=d=>{let it2=S.counter.find(x=>x.k===k&&x.staff);
+   if(d>0){if(S.stock[k]<step)return;if(!it2){it2={k,q:0,staff:STAFF[sk].nm};S.counter.push(it2)}it2.q+=step;S.stock[k]-=step}
+   else{if(!it2||it2.q<step)return;it2.q-=step;S.stock[k]+=step;if(it2.q<=0)S.counter=S.counter.filter(x=>x!==it2)}renderCounter();renderStation()};
+  $('#smin').onclick=()=>adj(-step);$('#splus').onclick=()=>adj(step);return}
+ if(k==='minyak'){el.innerHTML=`<div class="stk"><span id="sm">Stok: ${fq(k,S.stock.minyak)} L</span><span>Jeriken → plastik</span></div>
+<div class="rig" id="rigM">${pouchSVG()}<div class="val" id="pv">${fq(k,S.pour)}<small>liter</small></div></div>
+<div class="ctl"><button class="hold" id="tuang">Tahan: tuang</button><button class="sec" id="kurang">Tahan: kurangi</button><button class="ok wide" id="taruh">Taruh di counter</button></div>`;
+  const bind=(id,f)=>{const h=$(id);h.addEventListener('pointerdown',e=>{e.preventDefault();S[f]=true});['pointerup','pointerleave','pointercancel'].forEach(ev=>h.addEventListener(ev,()=>{S[f]=false;drawPour()}));h.oncontextmenu=e=>e.preventDefault()};
+  bind('#tuang','pouring');bind('#kurang','draining');
+  $('#taruh').onclick=()=>{if(S.pour<0.04)return;S.counter.push({k:'minyak',q:Math.round(S.pour*100)/100});S.pour=0;renderCounter();renderStation()}}
+ else if(k==='beras'){el.innerHTML=`<div class="stk"><span>Stok: ${fq(k,S.stock.beras)} kg</span><span>1 sendok = 0,25 kg</span></div>
+<div class="rig">${scaleSVG()}<div class="val">${fq(k,S.scale)}<small>kilogram</small></div></div>
+<div class="ctl"><button class="hold" id="sendok">Sendok +</button><button class="sec" id="balik">Kembalikan −</button><button class="ok wide" id="taruh">Taruh di counter</button></div>`;
+  $('#sendok').onclick=()=>{if(S.stock.beras<.25)return;S.scale+=.25;S.stock.beras-=.25;renderStation()};
+  $('#balik').onclick=()=>{if(S.scale<.25)return;S.scale-=.25;S.stock.beras+=.25;renderStation()};
+  $('#taruh').onclick=()=>{if(S.scale<=0)return;S.counter.push({k:'beras',q:S.scale});S.scale=0;renderCounter();renderStation()}}
+ else{const n=S.tray.filter(e=>e.sel).length;
+  el.innerHTML=`<div class="stk"><span>Gudang: ${S.stock.telur} butir</span><span>Dipilih: ${n}</span></div>
+<div class="rig"><div class="tray">${S.tray.map((e,i)=>`<button class="egg ${e.gone?'no':''} ${e.sel?'sel':''}" data-i="${i}" aria-label="${e.cr?'telur retak':'telur'}">${e.gone?'':egg(e.cr)}</button>`).join('')}</div></div>
+<div class="ctl"><button class="sec" id="batal">Batal pilih</button><button class="ok" id="taruh">Taruh ${n} butir</button></div>`;
+  el.querySelectorAll('.egg').forEach(b=>b.onclick=()=>{const e=S.tray[+b.dataset.i];if(e.gone)return;e.sel=!e.sel;renderStation()});
+  $('#batal').onclick=()=>{S.tray.forEach(e=>e.sel=false);renderStation()};
+  $('#taruh').onclick=()=>{const s=S.tray.filter(e=>e.sel&&!e.gone);if(!s.length)return;S.counter.push({k:'telur',q:s.length,cr:s.filter(e=>e.cr).length});s.forEach(e=>e.gone=true);fillTray();renderCounter();renderStation()}}}
+function drawPour(){const r=$('#rigM');if(!r)return;r.firstElementChild.outerHTML=pouchSVG();$('#pv').innerHTML=fq('minyak',S.pour)+'<small>liter</small>';$('#sm').textContent='Stok: '+fq('minyak',S.stock.minyak)+' L'}
+function tick(){if(S.phase!=='siang'||S.paused)return;let ch=false;
+ if(S.pouring&&S.tab==='minyak'&&!S.lock&&S.pour<3&&S.stock.minyak>0.001){const a=Math.min(.05,S.stock.minyak);S.pour+=a;S.stock.minyak-=a;ch=true}
+ if(S.draining&&S.tab==='minyak'&&S.pour>0.001){const a=Math.min(.05,S.pour);S.pour-=a;S.stock.minyak+=a;ch=true}
+ if(ch)drawPour();
+ const c=cur();if(!c||c.type==='sidak'||S.lock)return;
+ S.pat-=.05;const pb=$('#pb');if(pb){const f=S.pat/c.pat;pb.style.width=Math.max(0,f*100)+'%';pb.style.background=f<.3?'#d6262f':f<.6?'#f2b933':''}
+ if(S.pat<.3*c.pat&&!c.mad){c.mad=true;setMood('angry')}
+ if(S.pat<=0&&(c.type==='pungli'||c.type==='tengkulak')){serve(c);return}
+ if(S.pat<=0&&!S.lock){setMood('angry');log([CAST[c.id].nm+' kelamaan menunggu dan pergi. Kepuasan −6.'],'Lama banget! Saya ke warung sebelah aja.');S.counter.forEach(it=>S.stock[it.k]+=it.q);S.counter=[];chg(0,-6);finish(null)}}
+function finish(stamp){S.lock=true;renderCounter();const st=$('#stamp');if(st&&stamp){st.textContent=stamp[1];st.className='on '+stamp[0]}const nb=$('#next');if(nb)nb.disabled=true;closeSheet();renderCrew();setTimeout(()=>{if(!S.over)next()},1500)}
+function next(){S.qi++;S.served++;S.pouring=S.draining=false;if(S.over)return;
+ if(S.closeReason){const r=S.closeReason;S.closeReason=null;S.closed=r;S.paused=true;const dt=$('#dtext');if(dt)dt.innerHTML='<b class="neg">Toko tutup lebih awal.</b> '+esc(r);setTimeout(()=>{S.paused=false;if(!S.over)endSiang()},2200);return}
+ if(S.kep<25&&!S.demoToday&&S.qi<S.queue.length){S.demoToday=true;S.closed='Warga demo kecil di depan toko. Pak Kades menyuruh tutup dulu.';S.paused=true;const dt2=$('#dtext');if(dt2)dt2.innerHTML='<b class="neg">Toko tutup lebih awal.</b> '+esc(S.closed);setTimeout(()=>{S.paused=false;if(!S.over)endSiang()},2200);return}
+ setTimeout(()=>{if(!S.over&&S.phase==='siang')arrive()},250)}
+function serve(c,why){const r=RULES[S.day],ch=CAST[c.id],msg=[];let inc=0,di=0,dk=0,q;
+ if(c.type==='tengkulak'){const r=RULES[S.day],g={};S.counter.forEach(it=>{g[it.k]=(g[it.k]||0)+it.q});let inc=0,vio=0,units=0;
+  for(const k in g){inc+=g[k]*PRICE[k]*2;units+=k==='telur'?g[k]/10:g[k];const max=r[k+'Max'];if(max&&g[k]>max+.05){vio++;di-=6}}
+  S.kas+=inc;S.income+=inc;if(inc)bump(0,0,inc);S.viol+=vio;S.dayViol+=vio;S.counter=[];S.flags.tengkulak=(S.flags.tengkulak||0)+units;if(units>=3)S.carry.push('Grup WA ramai: "Kok stok kopdes cepat habis? Katanya diborong tengkulak." Kepuasan −4.');if(units>=3)S.tengPen=true;
+  log([inc?`Koh Somad bayar ${rp(inc)} (2× harga).${vio?` Melebihi aturan per orang, Integritas −${6*vio}.`:''}`:'Kamu tidak jual apa-apa ke tengkulak.'],inc?'Senang berbisnis dengan Bapak.':'Sayang sekali. Saya coba desa sebelah.');
+  chg(di,0);finish(vio?['bad','MELANGGAR']:null);return}
+ if(c.type==='pungli'){const gave=S.counter.length>0;S.counter=[];
+  if(gave){di-=4;S.flags.kasihOrmas=1;log(['Kamu kasih barang ke ormas. Integritas −4.'],'Nah, gitu dong. Aman, Pak.')}
+  else if(c.big){dk-=8;S.closeReason='Ormas bikin ribut, pembeli kabur.';log(['Mereka bikin ribut di depan toko. Kepuasan −8.'],'Oke. Kita ingat, Pak.')}
+  else{S.flags.tolakPungli=true;log(['Ormas pergi sambil melirik. Iuran keamanan bisa dibayar di buku kas malam ini.'],'Oke. Kita lihat nanti, Pak.')}
+  chg(di,dk);finish(gave?['bad','MELANGGAR']:null);return}
+ if(c.type==='free'){if(S.counter.length){di-=6;dk+=8;S.gratis++;S.viol++;S.dayViol++;q=pick(ch.thanks);msg.push('Kamu kasih gratis. Kepuasan +8, Integritas −6.');S.flags['gratis_'+c.id]=1}
+  else{dk-=4;di+=3;q=pick(ch.refused);msg.push('Kamu menolak. Kepuasan −4, Integritas +3.');S.flags['tolak_'+c.id]=1}
+  const gv=S.counter.length>0;setMood(gv?'happy':'angry');S.counter=[];chg(di,dk);log(msg,q);finish(gv?['bad','MELANGGAR']:['ok',why==='kasbon'?'DITOLAK · Wajib bayar di muka':'DITOLAK']);return}
+ const g={};let cr=0,clean=true,enforced=false,short=false,over=false;S.counter.forEach(it=>{g[it.k]=(g[it.k]||0)+it.q;if(it.cr)cr+=it.cr});
+ c.order.forEach(o=>{const v=Math.round((g[o.k]||0)*100)/100,max=r[o.k+'Max'],al=max?Math.min(o.q,max):o.q;
+  if(max&&v>max+.05){di-=6;dk+=5;S.viol++;S.dayViol++;clean=false;over=true;msg.push(`${LBL[o.k]} melebihi aturan. Pembeli senang (Kepuasan +5), Integritas −6.`)}
+  if(v>=al-.05){inc+=Math.min(v,o.q)*PRICE[o.k];if(al<o.q&&v<=al+.05){enforced=true}}
+  else if(v>=al*.8&&o.k!=='telur'){inc+=al*PRICE[o.k];clean=false;if(Math.random()<(S.asepLive?.4:.2)){di-=8;dk-=3;short=true;if(S.asepLive)S.closeReason='Asep sedang live waktu takaranmu ketahuan. Videonya viral, warga berkerumun.';msg.push(`Takaran ${LBL[o.k].toLowerCase()} kurang dan ketahuan! Integritas −8.`)}else{S.skim++;S.daySkim++;msg.push(`${LBL[o.k]} dikurangi dikit. Tidak ketahuan.`)}}
+  else{inc+=v*PRICE[o.k];const p=v<=0?5:Math.max(1,Math.round((al-v)/al*6));dk-=p;clean=false;short=true;msg.push(`${LBL[o.k]} kurang. Kepuasan −${p}.`)}});
+ if(cr){dk-=2;short=true;msg.push('Dapat telur retak. Kepuasan −2.');if(r.noCracked){di-=4;S.viol++;S.dayViol++;clean=false;msg.push('Jual telur retak melanggar aturan! Integritas −4.')}}
+ if(clean&&!cr){if(enforced){di+=2;msg.push('Menegakkan aturan. Integritas +2.')}else{di+=2;dk+=2;msg.push('Pas dan sesuai aturan. Integritas +2, Kepuasan +2.')}}
+ q=short?pick(ch.short):over?pick(ch.thanks):enforced?pick(ch.limited):c.pointedOk?pick(['Iya, iya. Makasih.','Ya sudah.']):pick(ch.happy);
+ S.kas+=inc;S.income+=inc;if(clean&&!cr)S.okCount++;S.counter=[];setMood(short?'angry':'happy');chg(di,dk);if(inc)bump(0,0,inc);log([msg.join(' ')],q);finish(over?['bad','MELANGGAR']:clean&&!cr?['ok',enforced||c.pointedOk?'SESUAI ATURAN':'PAS']:null)}
+const G={
+ujang5:{who:'ujang',nm:'Pak Ujang, keponakan Kades',line:'Om Kades nyuruh saya bantu di sini, Pak. Saya pegang grup WA aja ya.',ch:[['Silakan, Pak',()=>'Siap, Pak. Saya duduk di pojok ya.'],['Bantu angkat karung dong',()=>'Wah, pinggang saya lagi kambuh, Pak. Saya pulang dulu.']]},
+rt6:{who:'rt',nm:'Pak RT',line:'Dik, saya dengar ada orang desa sebelah beli barang subsidi di sini. Hati-hati lho, saya RT, saya tahu semua.',ch:[['Terima kasih, Pak. Saya lebih teliti',()=>{chg(2,0);return 'Nah, gitu. Saya pantau terus.'}],['Bukan urusan RT, Pak',()=>{chg(0,-4);return 'Oh begitu. Nanti saya bahas di grup.'}]]},
+setoran7:{who:'kades',nm:'Pak Kades',dyn:()=>{const ok=S.kas>=SETORAN;return{line:`Dik, setoran perdana ya: ${rp(SETORAN)}. ${ok?'Kas cukup kan?':'Lho, kas cuma '+rp(S.kas)+'?'}`,ch:[ok?[`Setor ${rp(SETORAN)}`,()=>{S.kas-=SETORAN;hud();return 'Mantap, Dik. Minggu depan naik sedikit ya.'}]:['Setor semua yang ada',()=>{S.kas=0;S.flags.kurangSetor=1;chg(-20,0);return 'Minggu depan jangan begini lagi, Dik.'}]]}}},
+anton9:{who:'anton',nm:'Anton, teman SMA',line:'Bro! Lu jadi manajer kopdes? Gaji lu udah cair belum? Gw tiga tahun di pabrik di Jepang. Kabur aja dulu, bro.',ch:[['Ngobrol dulu',()=>{S.pOn=true;return 'Gw kenalin agen. Mulai nabung ya, bro. (Kas Pribadi terbuka)'}],['Lagi sibuk, nanti ya',()=>{S.pOn=true;return 'Oke, gw DM. Pikirin ya. (Kas Pribadi terbuka)'}]]}};
+function guest(c){const dl=$('#dlg');if(dl)dl.classList.add('g');let g=G[c.g];if(g.dyn)g={...g,...g.dyn()};S.curName=g.nm.split(',')[0];showVisitor(NPC[g.who],'happy',g.nm,g.line,'');const nb=$('#next');if(nb)nb.disabled=true;
+ const d=$('#dord');d.innerHTML='';d.className='gch';g.ch.forEach(([l,f])=>{const b=document.createElement('button');b.className='opt';b.textContent='▸ '+l;b.onclick=()=>{if(S.lock)return;const rep=f();$('#dtext').innerHTML=`<span class="react">“${esc(rep)}”</span>`;d.innerHTML='';finish(null)};d.appendChild(b)});renderCounter();renderCrew()}
+function sidak(c){const f=[];if(S.listrikDebt>0)f.push('listrik nunggak');if(S.bersihDebt>0)f.push('toko kotor');
+ const d=f.length?-12*f.length:3;chg(d,0);if(f.length>=2)S.closeReason='Toko disegel petugas sampai besok.';
+ showVisitor(NPC.sidak,f.length?'angry':'happy','Petugas sidak kabupaten',f.length?`Saya catat: ${f.join(', ')}. Ini saya laporkan.`:'Rapi. Aman, Pak. Saya foto dulu buat laporan.','');
+ S.curName='Sidak';log([f.length?`Petugas menemukan ${f.join(' dan ')}. Integritas ${d}.`:'Lolos pemeriksaan. Integritas +3.']);renderCounter();renderCrew()}
+function endSiang(){clearInterval(timer);S.phase='malam';
+ const k=S.stock.minyak*PRICE.minyak*.5+S.stock.beras*PRICE.beras*.5+(S.day>=8?(S.stock.telur+S.tray.filter(e=>!e.gone).length)*PRICE.telur*.5:0);
+ S.kulakan=Math.round(k/100)*100;S.kas+=S.kulakan;S.ovNote=[];S.closeReason=null;
+ hud();
+ renderMalam()}
+
+/* ---------- malam ---------- */
+function diary(){const d=S.dayViol?pick(DIARY.viol):S.daySkim?pick(DIARY.skim):pick(DIARY.clean);return d+' '+pick(DIARY.any)}
+function renderMalam(){const d=S.day,bills=[{id:'listrik',l:'Listrik',a:25000},{id:'bersih',l:'Kebersihan',a:10000}];
+ for(const k in STAFF)if(joined(k))bills.push({id:k,l:'Gaji '+STAFF[k].nm+(k==='ujang'?' (tak pernah masuk)':''),a:30000});
+ if(d>=3)bills.push({id:'ormas',l:'Iuran keamanan ormas',a:20000,off:true});
+ S.bills=bills;const rep=`<div class="book"><h3>Laporan hari ini</h3>${S.report.length?S.report.map(x=>`<div class="rp">• ${esc(x)}</div>`).join(''):'<div>Tidak ada catatan pelanggaran.</div>'}<div class="rp ok">• ${S.okCount} pembeli dilayani pas sesuai aturan.</div></div>`;const lock=(S.noSleep||0)>=2;
+ $('#main').innerHTML=`<div class="screen"><h1>Malam, hari ${d}</h1>${lock?'<div class="card">Dua malam tidak tidur. Badanmu menolak. Malam ini harus tidur.</div>':''}
+${rep}<div class="book"><h3>Catatan harian</h3>${esc(diary())}</div>${S.closed?`<div class="card" style="background:#ffd9d4"><b>Toko tutup lebih awal.</b> ${esc(S.closed)}</div>`:''}${S.ovNote.map(x=>`<div class="card">${esc(x)}</div>`).join('')}
+<div class="book"><h3>Buku kas</h3><div class="bill"><span>Penjualan hari ini</span><em>${rp(S.income)}</em></div><div class="bill"><span>Sisa stok dijual kulakan</span><em>${rp(S.kulakan)}</em></div><div class="bill"><span>Kas Kopdes sekarang</span><em>${rp(S.kas)}</em></div></div>
+<div class="book"><h3>Tagihan malam ini</h3>${bills.map(b=>`<label class="bill"><input type="checkbox" ${b.off?'':'checked'} data-b="${b.id}"><span>${esc(b.l)}</span><em>${rp(b.a)}</em></label>`).join('')}
+<label class="bill" id="sisRow" style="display:none"><input type="checkbox" id="sis"><span>Sisihkan dikit ke kantong sendiri</span><em id="sisA"></em></label>
+<div class="tot"><span>Kas setelah bayar</span><span id="after"></span></div></div>
+<div class="card"><h3>Malam ini mau ngapain?</h3><div class="act">
+<label><input type="radio" name="a" value="tidur" checked><span>Tidur cepat<small>Besok segar.</small></span></label>
+<label class="${S.pOn&&!lock?'':'off'}"><input type="radio" name="a" value="kerja" ${S.pOn&&!lock?'':'disabled'}><span>Kerja online di atas tangki air<small>${lock?'Terlalu capek.':S.pOn?'Kas Pribadi +Rp 60.000, besok capek.':'Terbuka setelah ada alasan untuk menabung.'}</small></span></label>
+<label class="${lock?'off':''}"><input type="radio" name="a" value="silat" ${lock?'disabled':''}><span>Silaturahmi ke rumah Pak Kades<small>${lock?'Terlalu capek.':'Kepuasan +5, Integritas +3, besok capek. Pak Kades suka cerita panjang.'}</small></span></label></div></div>
+<button class="big" id="sleep">Matikan lampu</button></div>`;
+ document.querySelectorAll('#main input[type=checkbox]').forEach(i=>i.onchange=calc);calc();$('#sleep').onclick=endDay}
+function calc(){let t=0;S.bills.forEach(b=>{if(document.querySelector(`[data-b="${b.id}"]`).checked)t+=b.a});
+ const profit=S.income+S.kulakan-t,sa=Math.max(0,Math.round(profit*.05/1000)*1000);S.sisA=sa;
+ const row=$('#sisRow'),show=S.pOn&&sa>0;row.style.display=show?'flex':'none';$('#sisA').textContent=rp(sa);if(!show)$('#sis').checked=false;
+ const after=S.kas-t-($('#sis').checked?sa:0);S.after=after;const a=$('#after');a.textContent=rp(after);a.className=after<0?'neg':'';$('#sleep').disabled=after<0}
+function endDay(){if(S.after<0)return;const paid=id=>document.querySelector(`[data-b="${id}"]`).checked;
+ S.bills.forEach(b=>{if(paid(b.id))S.kas-=b.a});
+ S.listrikDebt=paid('listrik')?0:S.listrikDebt+1;S.bersihDebt=paid('bersih')?0:S.bersihDebt+1;
+ if(S.day>=3){if(paid('ormas')){S.ormasDebt=0;chg(-2,0);S.flags.bayarOrmas=1}else S.ormasDebt=(S.ormasDebt||0)+1}
+ for(const k in STAFF){if(!joined(k))continue;if(paid(k))S.staff[k].unpaid=0;else{S.staff[k].unpaid++;if(k==='ujang'){S.carry.push('Pak Ujang mengirim pesan suara 4 menit ke Om Kades soal gajinya. Kepuasan −4.');chg(0,-4)}}}
+ if($('#sis').checked){S.kas-=S.sisA;S.pribadi+=S.sisA;S.flags.sisih=(S.flags.sisih||0)+1;chg(-1,0)}
+ const a=document.querySelector('input[name=a]:checked').value;
+ if(a==='kerja'){S.pribadi+=60000;S.capek=true}if(a==='silat'){chg(3,5);S.capek=true;S.silat=true}
+ S.noSleep=a==='tidur'?0:(S.noSleep||0)+1;
+ if(S.over)return;S.day++;if(S.day>LAST){ending();return}startDay()}
+
+/* ---------- ending ---------- */
+function stats(){return `<div class="card"><div>Kas Kopdes: <b>${rp(S.kas)}</b></div><div>Kas Pribadi: <b>${rp(S.pribadi)}</b></div><div>Integritas ${S.integ} · Kepuasan ${S.kep}</div><div class="note">Pelanggaran ${S.viol} · Barang gratis ${S.gratis} · Takaran dikurangi lolos ${S.skim}</div></div>`}
+function paper(head,body){return `<div class="koran"><div class="mast">Warta Sukamundur</div><h2>${esc(head)}</h2><div>${esc(body)}</div></div>`}
+function gameOver(t){clearInterval(timer);$('#modal').classList.remove('on');S.phase='end';
+ $('#main').innerHTML=`<div class="screen"><h1>Tamat</h1>${t==='viral'?paper('Manajer Kopdes Sukamundur Viral','Video takaran minyak yang "dikurangi dikit" ditonton 2 juta kali. Pak Kades menyatakan tidak kenal manajer tersebut. Pak Ujang mengirim stiker jempol.'):paper('Warga Geruduk Kopdes','Puluhan warga membawa spanduk "Kopdes Pelit". Bu Tejo memimpin orasi. Pak Kades "menonaktifkan sementara" manajer kopdes untuk waktu yang tidak ditentukan.')}${stats()}<button class="big" id="again">Main lagi</button></div>`;$('#again').onclick=newGame}
+function ending(){S.phase='end';const good=S.integ>=60&&S.kep>=60&&!S.flags.kurangSetor;
+ $('#main').innerHTML=`<div class="screen"><h1>Prototipe selesai</h1>${good?paper('Kopdes Sukamundur Jadi Percontohan','Sepuluh hari berjalan lancar. Pak Kades mulai menyebut manajer kopdes "anak saya sendiri" di grup WA. Gaji manajer masih diproses.'):paper('Kopdes Sukamundur Masih Berdiri','Sepuluh hari berlalu. Kopdes buka, manajernya juga masih ada, meski kantung matanya makin tebal.')}
+${S.pribadi>0?`<div class="card">Anton mengirim pesan: "Paspor bisa diurus minggu depan, bro. Tabungan lu udah ${rp(S.pribadi)}."</div>`:''}${stats()}<div class="card note">Di game lengkap: lanjut sampai hari 30, setoran tiap minggu, Teh Imas, inspektur hari 25, dan jalur #KaburAjaDulu.</div><button class="big" id="again">Main lagi</button></div>`;$('#again').onclick=newGame}
+function dbg(){const p=$('#dbg');const B=[['Skip hari',()=>{clearInterval(timer);$('#modal').classList.remove('on');S.paused=false;S.pouring=S.draining=false;if(S.phase==='end')return;S.day++;if(S.day>LAST){ending();return}startDay()}],
+ ['Kopdes +100rb',()=>{S.kas+=100000;hud()}],['Kopdes −100rb',()=>{S.kas-=100000;hud()}],['Pribadi +100rb',()=>{S.pOn=true;S.pribadi+=100000;hud()}],
+ ['Integritas +10',()=>chg(10,0)],['Integritas −10',()=>chg(-10,0)],['Kepuasan +10',()=>chg(0,10)],['Kepuasan −10',()=>chg(0,-10)]];
+ p.innerHTML='';B.forEach(([l,f])=>{const b=document.createElement('button');b.textContent=l;b.style.cssText='min-height:36px;font-size:13px;padding:2px 4px';b.onclick=f;p.appendChild(b)})}
+$('#dbgBtn').onclick=()=>{const p=$('#dbg');if(p.style.display==='grid')p.style.display='none';else{dbg();p.style.display='grid'}};
+newGame();
+}
+</script>
+</body>
+</html>
