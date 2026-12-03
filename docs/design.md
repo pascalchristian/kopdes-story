@@ -39,7 +39,7 @@ Dari atas ke bawah, setiap informasi punya satu tempat tetap:
 2. **Toko:** pembeli pixel di tengah.
 3. **Kotak dialog:** papan nama, ucapan pembeli (bisa di-scroll), dan pesanan.
 4. **Counter:** barang yang sudah disiapkan, tombol buku aturan, dan tombol serahkan (→).
-5. **Baris staf:** Minyak, Beras, Telur. Wajah staf (atau ikon barang), stok, dan tombol − angka +. Kalau staf tidak ada: tombol "Kerjakan sendiri". Nama staf tidak ditulis.
+5. **Baris staf:** Minyak, Beras, Telur. Wajah staf (atau ikon barang), stok, dan tombol − angka +. Kalau staf tidak ada: tombol "Kerjakan sendiri" yang membuka popup stasiun (tuang, timbang, atau ambil telur) dengan strip pesanan dan stok; setelah Taruh, popup tertutup sendiri. Nama staf tidak ditulis.
 
 Layoutnya responsif: area toko menyusut lebih dulu (minimal 96 px), dialog, counter, dan baris staf tingginya tetap. Target terkecil 360×560.
 
