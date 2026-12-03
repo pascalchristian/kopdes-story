@@ -25,11 +25,30 @@ Hal lain (budi ke Kades, penolakan pungli, siapa yang pernah diberi gratis) dica
 
 ## Prinsip: semua yang baru dikenalkan tamu
 
-Tidak ada teks tutorial. Setiap mekanik, aturan, pegawai, stasiun, atau opsi malam yang baru dikenalkan oleh **tamu sehari sebelumnya**. Tamu ngobrol 2–3 halaman (termasuk alasan lucunya), lalu yang baru itu berlaku mulai besok atau malam itu. Pemain selalu punya jeda satu malam untuk bersiap: bayar gaji, sisihkan kas, atau tidak.
+Tidak ada teks tutorial. Setiap mekanik, aturan, pegawai, barang baru, atau opsi malam yang baru dikenalkan oleh **tamu sehari sebelumnya**. Tamu ngobrol 2–3 halaman (termasuk alasan lucunya), lalu yang baru itu berlaku mulai besok atau malam itu. Pemain selalu punya jeda satu malam untuk bersiap: bayar gaji, sisihkan kas, atau tidak.
 
 **Petugas kabupaten** adalah satu karakter dengan banyak peran: tutorial hari 1, mengumumkan aturan baru dan kiriman barang, serta datang tiap 5 hari untuk review dan gajian. Tidak ada karakter "inspektur" terpisah.
 
-Contoh: petugas kabupaten datang di hari 7, "Pak, besok ada kiriman telur. Tolong dijual, yang retak jangan." Besoknya stasiun telur terbuka. **(rencana)**
+Contoh: petugas kabupaten datang di hari 7, "Pak, besok ada kiriman telur. Tolong dijual, yang retak jangan." Besoknya telur mulai dijual. **(rencana)**
+
+### Yang belum dikenalkan tidak boleh kelihatan
+
+Pemain di awal tidak tahu akan ada pegawai, telur, gaji, atau kabur. Jadi UI hanya menampilkan apa yang sudah dikenalkan:
+
+- **Hari 1 tanpa layar pagi.** Game langsung mulai dari siang, karena dua tamu tutorial (petugas kabupaten, lalu Pak Kades) yang menjelaskan semuanya. Layar pagi muncul mulai hari 2.
+- **Layar pagi hari-hari awal sederhana.** Tidak ada bagian pegawai sebelum pegawai pertama dikenalkan (Pak Kades hari 2, Mbak Rini masuk hari 3). Tidak ada kotak telur sebelum telur dikenalkan (hari 7, dijual mulai hari 8). Tidak ada baris target Anton sebelum Anton datang.
+- **Siang:** baris Telur baru muncul hari 8. Tombol − + baru muncul di baris yang sudah ada pegawainya.
+- **Buku aturan:** tab Catatan muncul setelah catatan pertama (hari 4), tab Pegawai setelah pegawai pertama.
+- **Malam:** baris gaji pegawai, Kas Pribadi, "sisihkan dikit", dan opsi malam selain tidur muncul setelah dikenalkan.
+- **HUD:** cukup hari, Kas Kopdes, dan dua meter dari awal.
+
+### Istilah
+
+Hindari istilah teknis dan istilah yang membocorkan mekanik masa depan:
+
+- **Jangan pakai "stasiun".** Sebut barangnya saja: minyak, beras, telur.
+- **Jangan pakai "kerja sendiri" atau "kerjakan sendiri".** Di awal memang belum ada pegawai, jadi menyiapkan barang sendiri adalah kerja biasa. Tombol di baris barang cukup **"Siapkan"** (membuka popup tuang, timbang, atau ambil telur). Setelah ada pegawai, baris itu berganti jadi wajah pegawai dan tombol − +. Kalau pegawai bolos, tombolnya kembali jadi "Siapkan".
+- Popup menyiapkan barang cukup diberi judul sesuai kegiatan: "Tuang minyak", "Timbang beras", "Ambil telur".
 
 ### Hari 1: dua tamu tutorial (rencana)
 
@@ -44,7 +63,7 @@ Hari 30 tidak ada pagi, siang, atau tamu. Setelah malam hari 29, game langsung m
 
 1. **Pagi (2 halaman):**
    - Halaman 1: grup WA warga dan papan aturan. Aturan yang berubah dari kemarin diberi tanda BARU. Kalau aturan lebih dari 4, aturan lama diringkas jadi satu baris yang bisa dibuka. Kotak WA yang menyusut di layar pendek, papan aturan selalu utuh.
-   - Halaman 2, "Sebelum buka": stok kiriman hari ini (jumlah dan harga), kartu cerita kuning untuk momen baru (pegawai baru, stasiun baru), perkiraan pembeli plus kabar tamu, kabar pagi, dan status pegawai (Hadir, Telat, Bolos, Grup WA).
+   - Halaman 2, "Sebelum buka": stok kiriman hari ini (jumlah dan harga), kartu cerita kuning untuk momen baru (pegawai baru, barang baru), perkiraan pembeli plus kabar tamu, kabar pagi, dan status pegawai (Hadir, Telat, Bolos, Grup WA).
 2. **Siang:** antrean pembeli dan tamu di meja kasir.
 3. **Malam:** catatan harian, buku kas, tagihan, dan satu kegiatan malam.
 
@@ -58,7 +77,7 @@ Dari atas ke bawah, setiap informasi punya satu tempat tetap:
 2. **Toko:** pembeli pixel di tengah.
 3. **Kotak dialog:** papan nama, ucapan pembeli (bisa di-scroll), dan pesanan.
 4. **Counter:** barang yang sudah disiapkan, tombol buku aturan, dan tombol serahkan (→).
-5. **Baris staf:** Minyak, Beras, Telur. Wajah staf (atau ikon barang), stok, dan tombol − angka +. Kalau staf tidak ada: tombol "Kerjakan sendiri" yang membuka popup stasiun (tuang, timbang, atau ambil telur) dengan strip pesanan dan stok; setelah Taruh, popup tertutup sendiri. Nama staf tidak ditulis.
+5. **Baris barang:** Minyak, Beras, Telur. Wajah staf (atau ikon barang), stok, dan tombol − angka +. Kalau pegawai tidak ada: tombol "Siapkan" yang membuka popup menyiapkan barang (tuang, timbang, atau ambil telur) dengan strip pesanan dan stok; setelah Taruh, popup tertutup sendiri. Nama staf tidak ditulis.
 
 Layoutnya responsif: area toko menyusut lebih dulu (minimal 96 px), dialog, counter, dan baris staf tingginya tetap. Target terkecil 360×560.
 
@@ -115,7 +134,7 @@ Buku aturan punya tab **Catatan** di sebelah Hari ini, Harga, dan Pegawai. Isiny
 | Menolak gratis atau kasbon | +3 | −4 |
 | Memberi kurang dari hak | 0 | −1 s.d. −5 |
 
-### Stasiun manual
+### Menyiapkan barang tanpa pegawai
 
 Muncul sebagai popup dari bawah kalau staf tidak ada (layout di belakang tidak bergerak): tahan untuk menuang minyak, ketuk sendok beras, ketuk butir telur. Hanya di sini takaran bisa "dikurangi dikit". Sisanya ikut dijual kulakan malam hari. Kalau ketahuan, Integritas −8; kalau ketahuan saat Asep live TikTok, toko tutup lebih awal.
 
@@ -235,7 +254,7 @@ Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin 
 ### Capek (rencana, menggantikan aturan lama)
 
 - Semua kegiatan malam selain tidur membuat **capek**: malam berikutnya hanya bisa tidur. Jadi kegiatan malam paling sering selang-seling.
-- Mengerjakan stasiun sendiri seharian (pegawai bolos atau tidak digaji) juga membuat capek malam itu.
+- Menyiapkan barang tanpa pegawai seharian karena pegawai bolos atau tidak digaji (bukan di hari-hari awal sebelum ada pegawai) juga membuat capek malam itu.
 - Capek tidak lagi menurunkan Integritas. Opsi yang terkunci tampil redup dengan alasan singkat ("Badanmu remuk. Malam ini tidur dulu.").
 
 ## Ending

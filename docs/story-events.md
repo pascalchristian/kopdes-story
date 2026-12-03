@@ -29,7 +29,7 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | 6 | Pak Kades: "Malam ini main ke rumah dong, Dik." | Opsi malam: silaturahmi |
 | 6 | Ormas minta beras gratis "buat posko" | Ormas: penolakan dihitung, akibatnya makin berat |
 | 6 | Pak Kades: "Besok setoran perdana ya. Siapin kasnya." | Popup setoran |
-| 7 | Petugas kabupaten: "Besok ada kiriman telur. Tolong dijual, yang retak jangan." | Stasiun telur, aturan telur retak |
+| 7 | Petugas kabupaten: "Besok ada kiriman telur. Tolong dijual, yang retak jangan." | Telur mulai dijual, aturan telur retak |
 | 9 | Petugas kabupaten: "Kiriman minyak minggu ini dipotong, cuma 8 liter." | Stok terbatas |
 | 10 | Pak Kades: "Batasnya mulai tiap hari beda, ikutin kiriman kabupaten aja." | Angka batas berubah tiap hari |
 | 10 | Asep: "Besok saya izin TikTok live ya, Pak." | Twist harian pertama |
@@ -45,7 +45,7 @@ Satu aturan main yang berlaku seharian, kira-kira tiap 2–3 hari. Selalu dikaba
 
 | Twist | Dikabarkan oleh | Efek seharian | Jalan keluar (diputuskan malam sebelumnya) |
 | --- | --- | --- | --- |
-| **Asep live** | Asep: "Besok saya izin live ya, Pak." | Semua pelanggaran dihukum 2× | Tidak menggaji Asep: dia tidak masuk, telur dikerjakan sendiri, kamu capek |
+| **Asep live** | Asep: "Besok saya izin live ya, Pak." | Semua pelanggaran dihukum 2× | Tidak menggaji Asep: dia tidak masuk, telur disiapkan sendiri, kamu capek |
 | **Mati listrik** | PLN lewat WA | Timbangan mati: beras ditimbang manual walau ada Mbak Rini | Sewa genset Rp 50 ribu |
 | **Pak Kades nongkrong** | Pak Kades: "Besok saya ngantor di kopdes ya." | Pelanggaran tidak dihukum, tapi tiap pembeli yang dilayani pas bikin dia ngomel (Kepuasan −) | Silaturahmi malam sebelumnya: dia jadi lebih santai |
 | **Hari pasar** | Pak Darto | Pembeli 2×, stok sedikit lebih banyak | Gaji semua pegawai penuh supaya tidak ada yang bolos |
@@ -153,7 +153,7 @@ Hadiah uang masuk ke **Kas Pribadi**. Muncul sebagai tamu keputusan dengan pilih
 - Bikin ketagihan: tiap sogokan menambah uang tiket Anton, tapi menjebak pemain di keputusan berikutnya.
 
 ### Pegawai minta tambahan
-Pola: pegawai datang sebagai tamu ngobrol, minta tambahan sekali saja. Malam itu baris gajinya punya pilihan "+ tambahan". Tidak dibayar → **besok dia bolos**, stasiunnya dikerjakan sendiri (dan kamu capek), lalu lusa kembali normal dengan gaji biasa. Tidak dihitung sebagai gaji telat.
+Pola: pegawai datang sebagai tamu ngobrol, minta tambahan sekali saja. Malam itu baris gajinya punya pilihan "+ tambahan". Tidak dibayar → **besok dia bolos**, barangnya disiapkan sendiri (dan kamu capek), lalu lusa kembali normal dengan gaji biasa. Tidak dihitung sebagai gaji telat.
 
 | Pegawai | Kapan | Alasan | Tambahan |
 | --- | --- | --- | --- |
@@ -168,7 +168,7 @@ Variasi yang lucu: Pak Ujang minta tambahan padahal tidak pernah kerja, dan Asep
 - **Hari X, siang:** Asep (tamu ngobrol): "Besok saya izin TikTok live dari kopdes ya, Pak. Followers lagi naik."
 - **Hari X, malam:** baris gaji Asep diberi tanda 📹.
   - Gaji → besok dia live, pelanggaran dihukum 2×
-  - Tidak gaji → besok dia tidak masuk, telur dikerjakan sendiri, kamu capek (malam itu hanya bisa tidur)
+  - Tidak gaji → besok dia tidak masuk, telur disiapkan sendiri, kamu capek (malam itu hanya bisa tidur)
 - **Hari X+1, pagi:** kartu kuning sesuai pilihan.
 - Hitungan gaji telat tetap jalan: 3× tidak digaji → video "Kerja di Kopdes Gak Digaji" viral.
 
@@ -193,14 +193,14 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 
 | Hari | Aturan aktif (baru) | Tamu dan event | Twist |
 | --- | --- | --- | --- |
-| 1 | Layani sesuai permintaan | Tamu tutorial: petugas kabupaten (kontrak), lalu Pak Kades (cara kerja toko). Pembeli sedikit, semua stasiun sendiri | — |
+| 1 | Layani sesuai permintaan | Tamu tutorial: petugas kabupaten (kontrak), lalu Pak Kades (cara kerja toko). Pembeli sedikit, belum ada pegawai, semua disiapkan sendiri | — |
 | 2 | | Bu Sumi kasbon (masih boleh). → Pak Kades: Mbak Rini, batas beras | — |
 | 3 | Beras maks | Mbak Rini masuk. Bu Tejo beli melebihi batas → Pak RT ajari tunjuk aturan. ✈️ Anton: DP Rp 1 jt tanggal 14 | — |
 | 4 | | Teh Imas masuk. Bu Sumi bayar lebih (kalau dipercaya). Pak Darto bayar duluan (Catatan). → petugas kabupaten: wajib kontan dan petugas kabupaten besok | — |
 | 5 | Bayar kontan | 💰 Gaji (petugas kabupaten sekalian kabari minyak dibatasi besok). Bu Darto ambil. Pembeli minta kasbon pertama yang harus ditolak. → Mas Gilang: kerja online | — |
 | 6 | Minyak maks | Mbah Inah sakit. Ormas minta beras. → Pak Kades: silaturahmi, setoran besok | — |
 | 7 | | 🏛️ Setoran 1. Pak Ujang gabung. → telur | — |
-| 8 | Telur retak | Stasiun telur. WA Anton: sisihkan dikit. Kang Dedi menyogok | — |
+| 8 | Telur retak | Telur mulai dijual. WA Anton: sisihkan dikit. Kang Dedi menyogok | — |
 | 9 | | Kang Dedi menagih janji. Tengkulak. Cucu Mbah Inah. Mbak Rini minta tambahan | — |
 | 10 | Batas berubah tiap hari | 💰 Gaji. Asep gabung. Penipu "sudah dibayar". → Asep izin live | — |
 | 11 | | Tunjuk aturan mulai wajib di beberapa pembeli. Ormas minta uang Rp 50 rb | Asep live |
