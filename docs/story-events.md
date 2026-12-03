@@ -86,7 +86,7 @@ Anton datang **sebelum gaji pertama**, supaya Kas Pribadi langsung punya tujuan.
 
 | Sumber | Terbuka | Harga |
 | --- | --- | --- |
-| Gaji | Hari 5 | Pelanggaran memotong gaji; gaji hari 25 telat |
+| Gaji | Hari 5 | Pelanggaran memotong gaji; gaji hari 25 dirapel ke hari 30 |
 | Kerja online | Hari 5 | Capek: malam berikutnya hanya bisa tidur |
 | Sisihkan dikit | Hari 8 | Dihitung korupsi; Integritas − |
 | Hadiah dan sogokan | Acak | Hadiah tulus aman; sogokan dihitung korupsi dan menjebak keputusan besok |
@@ -208,5 +208,5 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 26 | | 💸 Jatuh tempo pinjol hari 21 (bisa minta tambahan 2 hari). Pembeli menyogok | — |
 | 27 | | Penyogok menagih janji. Malam: opsi kabur muncul | Hari pasar |
 | 28 | Aturan dicabut | 🏛️ Setoran 4. 💸 Batas akhir pinjol | — |
-| 29 | | Gaji hari 25 akhirnya cair. Perpisahan warga. Malam terakhir untuk kabur | — |
-| 30 | | Evaluasi akhir: Teladan, OK, atau dimutasi ke Papua | — |
+| 29 | | Perpisahan warga. Malam terakhir untuk kabur | — |
+| 30 | | Evaluasi akhir: Teladan, OK, atau dimutasi ke Papua. Gaji hari 25 dirapel | — |

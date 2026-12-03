@@ -176,10 +176,10 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) inspektur kabupaten datang sebagai tamu kep
 | 14 | Pinjol ditawarkan (sebelum Anton datang), lalu Anton menagih cicilan tiket 1: **Rp 1 juta** |
 | 19 | Jatuh tempo pinjol dari hari 14 |
 | 21 | Pinjol ditawarkan lagi, lalu Anton menagih cicilan tiket 2: **Rp 2 juta** |
-| 25 | **Gajian telat.** "SP2D belum turun." Baru cair di hari 29 |
+| 25 | **Gajian telat.** "SP2D belum turun, nanti dirapel." Dirapel ke hari 30 bersama evaluasi |
 | 26 | Jatuh tempo pinjol dari hari 21. Kalau tidak bisa bayar, diberi tambahan 2 hari |
 | 28 | Batas akhir pinjol. Tidak lunas → digebukin debt collector (game over), kecuali sudah kabur |
-| 30 | Evaluasi akhir |
+| 30 | Evaluasi akhir, gaji hari 25 dirapel (cuma flavour, karena uang pribadi sudah tidak berguna) |
 
 Twist-nya: pemain yang meminjam di hari 21 mengandalkan gaji hari 25 untuk melunasi di hari 26, padahal gaji itu telat.
 
