@@ -59,6 +59,15 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
   - Hari 27–29: opsi malam **Kabur ke Jepang**
 - **Ciri bicara:** "Kabur aja dulu, bro."
 
+### Mas Gilang
+- **Peran:** konten kreator kecil (followers 312), sehari-hari jadi admin olshop. Pembuka opsi malam **kerja online**.
+- **Sifat:** selalu pegang HP, apa-apa dijadikan konten, minta endorse gratis. Gaya bicara anak muda ("Bang", "guys").
+- **Mekanik:**
+  - Hari 5: datang sebagai tamu, menawarkan kerja jadi admin olshop malam hari. Opsi malam **kerja online** terbuka (Kas Pribadi +Rp 60 ribu per malam, malam berikutnya harus tidur)
+  - Pembeli biasa di hari lain. Kadang minta gratis dengan alasan "endorse"
+  - Kalau HP manajer diambil ormas, kerja online terkunci sampai game selesai
+- **Ciri bicara:** "Guys, kita di kopdes nih. Bang, sapa dong.", "Nanti saya review bintang satu."
+
 ### Mas Rendy
 - **Peran:** agen pinjol, "konsultan keuangan digital".
 - **Sifat:** licin, ramah berlebihan, selalu bilang "cuma pakai KTP".
@@ -104,7 +113,6 @@ Aturan gaji pegawai: 1× telat bayar → telat masuk, 2× → bolos, 3× → mun
 | **Pak Darto** | Hari 4, 8 | Petani. Bayar duluan untuk istrinya (tab Catatan). Mengabarkan tengkulak | "Wereng lagi banyak, Mas." |
 | **Bu Darto** | Hari 5 | Mengambil beras yang sudah dibayar suaminya | "Kemarin sudah dibayar suami saya." |
 | **Kang Dedi** | Hari 8, 9 | Ojek. Menyogok untuk minyak 4 L, besoknya menagih janji | "Cepet ya Kang, ada orderan." |
-| **Mas Gilang** | Hari 5 | Konten kreator kecil. Membuka opsi malam **kerja online** | "Guys, kita di kopdes nih." |
 | **Bu Yati** | Sering | Musuh bebuyutan Bu Tejo. Event "Bu Tejo vs Bu Yati" | "Jangan bilang Bu Tejo ya, Pak." |
 | **Bu Haji Romlah** | Sering | Pengurus pengajian. Twist "pengajian akbar" | "Semoga jadi amal jariyah." |
 | **Mbah Karto** | Sering | Veteran, nostalgia harga zaman dulu | "Jaman mbah dulu ndak gini." |
