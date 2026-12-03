@@ -176,7 +176,9 @@ Inspektur gajian menggantikan sidak acak (sidak acak bisa tetap ada sebagai keju
 | Pak Ujang | Hari 5 | Tidak ada. Skill: Hadir di Grup WA |
 | Asep | Hari 10 | Telur |
 
-Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin video viral). Pak Ujang tidak pernah masuk, tapi kalau tidak digaji dia mengadu ke Om Kades dan Kepuasan turun.
+Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin video viral).
+
+**Minta tambahan (rencana):** sesekali pegawai datang sebagai tamu dan minta gaji lebih untuk satu kali saja. Malam itu baris gajinya punya pilihan "+ tambahan". Tidak dibayar tambahan → besok dia bolos, lalu kembali normal dengan gaji biasa (tidak dihitung sebagai gaji telat). Contoh di [`story-events.md`](story-events.md). Pak Ujang tidak pernah masuk, tapi kalau tidak digaji dia mengadu ke Om Kades dan Kepuasan turun.
 
 ## Malam
 

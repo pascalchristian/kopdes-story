@@ -112,6 +112,18 @@ Target Rp 3 juta sengaja tidak tercapai dari gaji saja (sekitar 4 × Rp 600 ribu
 - **Kunjungan berikutnya (hari 13, 17, 24):** permintaannya makin besar. Kalau pemain rutin tidak bayar, palakannya juga makin besar. Kalau Kas Pribadi kosong, HP diambil dan besok malam tidak bisa kerja online.
 - Terkait Anton: tiap palakan memotong uang tiket, jadi pemain yang mengejar tiket terdorong membayar dari kas kopdes.
 
+### Pegawai minta tambahan
+Pola: pegawai datang sebagai tamu ngobrol, minta tambahan sekali saja. Malam itu baris gajinya punya pilihan "+ tambahan". Tidak dibayar → **besok dia bolos**, stasiunnya dikerjakan sendiri (dan kamu capek), lalu lusa kembali normal dengan gaji biasa. Tidak dihitung sebagai gaji telat.
+
+| Pegawai | Kapan | Alasan | Tambahan |
+| --- | --- | --- | --- |
+| Mbak Rini | Hari ~9 | "Anak saya masuk SD, Pak. Seragamnya mahal." | +Rp 30 ribu |
+| Teh Imas | Hari ~16 | "Besok saya kondangan, Pak. Masa amplopnya tipis." | +Rp 20 ribu |
+| Asep | Hari ~19 | "Kuota saya habis, Pak. Live butuh kuota." Kalau tidak dibayar, besok dia bolos, tapi **live dari rumah sambil ngejelekin kopdes** (Kepuasan −) | +Rp 25 ribu |
+| Pak Ujang | Hari ~22 | "Om Kades bilang saya pantas dapat THR." Dia tidak pernah masuk, jadi bolosnya tidak terasa, tapi kalau tidak dibayar dia mengadu ke Om Kades (Kepuasan −) | +Rp 50 ribu |
+
+Variasi yang lucu: Pak Ujang minta tambahan padahal tidak pernah kerja, dan Asep "bolos" tapi justru lebih merepotkan.
+
 ### Asep live (contoh lengkap twist harian)
 - **Hari X, siang:** Asep (tamu ngobrol): "Besok saya izin TikTok live dari kopdes ya, Pak. Followers lagi naik."
 - **Hari X, malam:** baris gaji Asep diberi tanda 📹.
@@ -150,20 +162,20 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 6 | Minyak maks | → Pak Kades: silaturahmi, setoran besok. Bu Sumi kembali (kalau dikasih). Ormas minta beras, uang keamanan malam | — |
 | 7 | | Setoran perdana. → orang dinas: telur | — |
 | 8 | Telur retak | Stasiun telur. WA Anton: sisihkan dikit | — |
-| 9 | | → minyak dipotong. Mbah Inah sakit. Pak Hendra (mantan manajer) | Stok terbatas |
+| 9 | | → minyak dipotong. Mbah Inah sakit. Pak Hendra (mantan manajer). Mbak Rini minta tambahan | Stok terbatas |
 | 10 | Batas berubah tiap hari | 💰 Gaji. Asep gabung. → Asep izin live. Kabar lomba kopdes | — |
 | 11 | | Tunjuk aturan mulai wajib di beberapa pembeli | Asep live |
 | 12 | | Anton kirim foto apartemen. → tengkulak, → ronda | — |
 | 13 | | Tengkulak. → dilarang jual lagi. Titipan Pak Kades. Ormas datang lagi | Hari pasar |
 | 14 | Dilarang jual lagi | Setoran minggu 2 | — |
 | 15 | | 💰 Gaji ("anggaran lagi seret"). Lomba kopdes (juri menyamar). Mbak Rini pinjam uang | — |
-| 16 | | Bu Tejo vs Bu Yati | Mati listrik |
+| 16 | | Bu Tejo vs Bu Yati. Teh Imas minta tambahan | Mati listrik |
 | 17 | Lansia 2× beras | Sumbangan 17-an. Brosur pinjol | — |
 | 18 | | Mas Rendy: pinjol (jatuh tempo hari 22). Teh Imas ngambek (kalau gaji telat) | Hujan deras |
-| 19 | | Sidak acak | — |
+| 19 | | Sidak acak. Asep minta tambahan kuota | — |
 | 20 | Sekali belanja per hari | 💰 **Gaji tidak cair.** Protes gaji | — |
 | 21 | | Setoran minggu 3 | Pak Kades nongkrong |
-| 22 | | Jatuh tempo pinjol (kalau pinjam). Pak Ujang muncul sekali | — |
+| 22 | | Jatuh tempo pinjol (kalau pinjam). Pak Ujang muncul sekali, minta "THR" | — |
 | 23 | | Teror WA pinjol (kalau tidak bayar) | Asep live |
 | 24 | Aturan ditukar | Debt collector (kalau masih nunggak). Ormas. Pengajian akbar dikabarkan | — |
 | 25 | | 💰 Gaji setengah rapelan + buku kas diperiksa. **Anton menagih tiket** | Pengajian akbar |
