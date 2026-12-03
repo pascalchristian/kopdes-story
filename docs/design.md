@@ -145,14 +145,21 @@ Sekitar tiap 2–3 hari ada satu aturan main yang berlaku seharian, misalnya "As
 
 ### Ormas (rencana, menggantikan versi prototipe)
 
-Ormas tidak menagih tiap malam. Mereka datang sesekali (kira-kira seminggu sekali) dengan salah satu dari dua permintaan:
+Ormas datang 5 kali sepanjang 30 hari. Tiap kunjungan mereka minta **salah satu**: barang gratis **atau** uang, tidak pernah keduanya.
 
-- **Minta barang gratis** di counter, seperti pembeli. Kasih → pelanggaran (Integritas −). Tolak lewat aturan bayar kontan → mereka pergi sambil melirik dan ingat.
-- **Minta uang keamanan** (sering setelah barangnya ditolak): "Nanti malam aja, Pak." Malam itu muncul satu baris tagihan "Uang keamanan" yang boleh tidak dicentang.
+- **Minta barang:** datang di antrean seperti pembeli. Kasih → pelanggaran (Integritas −). Tolak lewat aturan bayar kontan → dihitung satu penolakan.
+- **Minta uang:** tamu keputusan dengan popup. Bayar dari Kas Kopdes → aman. Tolak → dihitung satu penolakan.
 
-**Kalau tidak bayar, akibatnya ke kantong pribadi, bukan ke kopdes:** manajer dipalak di jalan pulang. Besok paginya kabar: "Dihadang tiga orang di jembatan. Dompet berkurang Rp 150 ribu." Kas Pribadi turun lebih besar dari uang keamanannya. Kalau Kas Pribadi kosong, HP yang diambil: besok malam tidak bisa kerja online.
+Penolakan menumpuk, dan akibatnya ke diri manajer, bukan ke kopdes:
 
-Uang keamanan dibayar dari Kas Kopdes, jadi pilihannya: rugikan kopdes sedikit sekarang, atau risiko kantong sendiri yang kena. Ormas tidak lagi merobek spanduk atau membuat toko tutup.
+| Penolakan ke- | Akibat |
+| --- | --- |
+| 1 | Diancam: "Hati-hati di jalan pulang, Pak." |
+| 2 | Besok pagi: dipalak di jembatan, Kas Pribadi −Rp 150 ribu |
+| 3 | Besok pagi: HP diambil. Kerja online terkunci sampai game selesai |
+| 4 | Besok pagi: digebukin, masuk RS, dipecat (game over) |
+
+Karena ada 5 kunjungan, pemain boleh menolak paling banyak 3 kali. Jadwal dan isi kunjungan ada di [`story-events.md`](story-events.md).
 
 ### Toko tutup lebih awal
 
@@ -236,7 +243,7 @@ Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin 
 | --- | --- |
 | Viral, dipecat | Integritas 0 |
 | Didemo warga, dipecat | Kepuasan 0 |
-| Digebukin ormas, masuk RS, dipecat | Dipalak ormas 3 kali (uang keamanan tidak dibayar) |
+| Digebukin ormas, masuk RS, dipecat | Menolak ormas 4 kali |
 | Digebukin debt collector, masuk RS, dipecat | Pinjol belum lunas di hari 28 dan belum kabur |
 
 ### Evaluasi hari 30
