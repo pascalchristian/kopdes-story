@@ -72,38 +72,35 @@ Anton datang **sebelum gaji pertama**, supaya Kas Pribadi langsung punya tujuan.
 
 | Hari | Yang terjadi |
 | --- | --- |
-| 3 | Anton mampir (tamu ngobrol): "Gw 3 tahun di Jepang. Kumpulin **Rp 3 juta** sebelum **hari 25**, gw urusin visa sama tiket." Kas Pribadi muncul dengan target dan hitung mundur |
-| 5 | Gaji pertama masuk ke Kas Pribadi. Progres tampil di "Sebelum buka": "Tiket Anton: Rp 600 rb / 3 jt · 20 hari lagi" |
-| 5 | Mas Gilang mengenalkan kerja online (sumber uang kedua) |
-| 8 | WA pribadi Anton: "Gimana bro, udah berapa? Kas kopdes kan banyak, ambil dikit nggak ada yang ngitung." Membuka "sisihkan dikit" |
-| 10, 15 | Gajian lancar. Pemain mulai yakin target tercapai |
+| 3 | Anton mampir (tamu ngobrol): "Tiket sama visa ke Jepang Rp 3 juta, bro. Bayar dua kali: sejuta tanggal 14, dua juta tanggal 21." Kas Pribadi muncul dengan target |
+| 5 | Gaji pertama masuk ke Kas Pribadi. Progres tampil di "Sebelum buka" |
+| 5 | Mas Gilang mengenalkan kerja online |
+| 8 | WA pribadi Anton membuka "sisihkan dikit" |
 | 12 | Anton kirim foto apartemen di Jepang |
-| 18–19 | Pinjol ditawarkan, jatuh tempo hari 22 |
-| 20 | Gaji tidak cair |
-| 25 | Anton menagih (tamu keputusan). Bayar → ending #KaburAjaDulu terbuka (hari 30 kabur, bukan perpanjang). Tidak bisa → "Sori bro, slotnya diambil orang", ending kabur tertutup |
+| 14 | Pinjol ditawarkan dulu, lalu **Anton menagih Rp 1 juta** (tamu keputusan). Tidak bayar → slot hilang, jalur kabur tertutup |
+| 21 | Pinjol ditawarkan lagi, lalu **Anton menagih Rp 2 juta**. Lunas → "Bisa berangkat mulai tanggal 27, bro." |
+| 27–29 | Opsi malam **"Kabur ke Jepang"** tersedia. Memilihnya memicu ending kabur |
+| 30 | Kalau tidak kabur, evaluasi biasa dengan baris "tiket masih di laci" |
 
 **Sumber uang pribadi, masing-masing ada harganya:**
 
 | Sumber | Terbuka | Harga |
 | --- | --- | --- |
-| Gaji | Hari 5 | Pelanggaran memotong gaji; hari 20 tidak cair |
+| Gaji | Hari 5 | Pelanggaran memotong gaji; gaji hari 25 telat |
 | Kerja online | Hari 5 | Capek: malam berikutnya hanya bisa tidur |
-| Sisihkan dikit | Hari 8 | Integritas −, bisa ketahuan inspektur hari 25 |
-| Hadiah dan sogokan | Acak | Hadiah tulus aman; sogokan menjebak keputusan besok dan bisa ketahuan |
-
-Target Rp 3 juta sengaja tidak tercapai dari gaji saja (sekitar 4 × Rp 600 ribu, dikurangi hari 20). Pemain harus rajin kerja online, sedikit menyisihkan, atau meminjam pinjol.
+| Sisihkan dikit | Hari 8 | Dihitung korupsi; Integritas − |
+| Hadiah dan sogokan | Acak | Hadiah tulus aman; sogokan dihitung korupsi dan menjebak keputusan besok |
+| Pinjol | Hari 14 dan 21 | Bunga 50%, jatuh tempo 5 hari, bisa berujung digebukin |
 
 ### Pinjol
-- **Hari 17:** brosur diselipkan di counter.
-- **Hari 18–19:** Mas Rendy, "konsultan keuangan digital" (tamu keputusan): "Cair 5 menit, Pak. Jatuh temponya pas habis gajian kok."
-  - Pinjam Rp 1 juta → masuk Kas Pribadi, jatuh tempo **hari 22** sebesar **Rp 1,5 juta**
-  - Terasa aman karena gaji hari 20, padahal gaji hari 20 tidak cair
+- **Hari 14 dan 21:** Mas Rendy, "konsultan keuangan digital", datang sebelum Anton (tamu keputusan): "Cair 5 menit, Pak. Buat bayar temen atau... amplop buat inspektur juga bisa."
+  - Pinjam (misalnya Rp 1 juta) → masuk Kas Pribadi, dibayar Rp 1,5 juta **5 hari kemudian** (hari 19 untuk pinjaman hari 14, hari 26 untuk pinjaman hari 21), tepat setelah gajian
   - Tolak → pergi
-- **Jatuh tempo, kalau tidak dibayar** (bertingkat):
-  1. Besoknya teror WA ke semua kontak: "Manajer kopdes ngutang." Kepuasan −
-  2. Dua hari kemudian debt collector nongkrong di kopdes, pembeli sepi, toko tutup lebih awal
-  3. Bunga terus naik dan jadi tagihan malam yang tidak bisa dilewati
-- Satire: pemain yang serakah ingin kabur bisa terjebak utang.
+- **Jatuh tempo:** Mas Rendy datang menagih (tamu keputusan).
+  - Bayar → lunas
+  - Uang tidak cukup → diberi tambahan **2 hari** (pinjaman hari 21 jadi hari 28), sambil teror WA (Kepuasan −)
+- **Hari 28 belum lunas** → digebukin debt collector, masuk RS, dipecat (game over), **kecuali pemain sudah kabur**. Kabur dengan pinjol belum lunas memberi baris ending "keluarga dikejar debt collector".
+- Twist: gaji hari 25 telat, jadi pemain yang meminjam di hari 21 hampir pasti kesulitan melunasi di hari 26.
 
 ### Ormas dan uang keamanan
 - **Kunjungan pertama (hari 6):** minta beras 2 kg gratis "buat posko". Kasih → Integritas −. Tolak → "Oke. Uang keamanannya nanti malam aja, Pak."
@@ -111,6 +108,7 @@ Target Rp 3 juta sengaja tidak tercapai dari gaji saja (sekitar 4 × Rp 600 ribu
   - Bayar → aman sampai kunjungan berikutnya
   - Tidak bayar → besok pagi: "Dihadang tiga orang di jembatan. Dompet berkurang Rp 150 ribu." Kas Pribadi −
 - **Kunjungan berikutnya (hari 13, 17, 24):** permintaannya makin besar. Kalau pemain rutin tidak bayar, palakannya juga makin besar. Kalau Kas Pribadi kosong, HP diambil dan besok malam tidak bisa kerja online.
+- **Dipalak 3 kali** → digebukin ormas, masuk RS, dipecat (game over).
 - Terkait Anton: tiap palakan memotong uang tiket, jadi pemain yang mengejar tiket terdorong membayar dari kas kopdes.
 
 ### Sudah dibayar kemarin (pakai tab Catatan)
@@ -178,37 +176,37 @@ Variasi yang lucu: Pak Ujang minta tambahan padahal tidak pernah kerja, dan Asep
 
 ## 5. Draft jadwal 30 hari
 
-Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk besok. 💰 = inspektur gajian.
+Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk besok. 💰 = inspektur gajian, 🏛️ = setoran, ✈️ = Anton, 💸 = pinjol.
 
 | Hari | Aturan aktif (baru) | Tamu dan event | Twist |
 | --- | --- | --- | --- |
 | 1 | Bayar kontan | Pembuka. Pembeli sedikit, semua stasiun sendiri | — |
 | 2 | | → Pak Kades: Mbak Rini, batas beras | — |
-| 3 | Beras maks | Mbak Rini masuk. Bu Tejo kasbon → Pak RT ajari buku aturan. **Anton: target tiket.** → Teh Imas | — |
-| 4 | | Teh Imas masuk. Bu Sumi bayar belakang (mulai). Pak Darto bayar duluan untuk istrinya (Catatan dibuka). → inspektur besok | — |
-| 5 | | 💰 Gaji pertama. Bu Darto ambil beras yang sudah dibayar. → Mas Gilang: kerja online. → minyak langka | — |
-| 6 | Minyak maks | → Pak Kades: silaturahmi, setoran besok. Bu Sumi kembali (kalau dikasih). Ormas minta beras, uang keamanan malam | — |
-| 7 | | Setoran perdana. → orang dinas: telur | — |
-| 8 | Telur retak | Stasiun telur. WA Anton: sisihkan dikit | — |
-| 9 | | → minyak dipotong. Mbah Inah sakit. Pak Hendra (mantan manajer). Mbak Rini minta tambahan | Stok terbatas |
-| 10 | Batas berubah tiap hari | 💰 Gaji. Asep gabung. → Asep izin live. Kabar lomba kopdes | — |
+| 3 | Beras maks | Mbak Rini masuk. Bu Tejo kasbon → Pak RT ajari buku aturan. ✈️ Anton: tiket Rp 3 jt (cicil 14 dan 21) | — |
+| 4 | | Teh Imas masuk. Bu Sumi kasbon. Pak Darto bayar duluan (Catatan). → inspektur besok | — |
+| 5 | | 💰 Gaji. Bu Darto ambil. → Mas Gilang: kerja online. → minyak langka | — |
+| 6 | Minyak maks | → silaturahmi, setoran besok. Bu Sumi bayar. Mbah Inah sakit. Ormas | — |
+| 7 | | 🏛️ Setoran 1. Pak Ujang gabung. → telur | — |
+| 8 | Telur retak | Stasiun telur. WA Anton: sisihkan dikit. Kang Dedi menyogok | — |
+| 9 | | Kang Dedi menagih janji. Tengkulak. Cucu Mbah Inah. Mbak Rini minta tambahan | — |
+| 10 | Batas berubah tiap hari | 💰 Gaji. Asep gabung. Penipu "sudah dibayar". → Asep izin live | — |
 | 11 | | Tunjuk aturan mulai wajib di beberapa pembeli | Asep live |
-| 12 | | Anton kirim foto apartemen. Hadiah tulus (kalau Mbah Inah dulu ditolong). → tengkulak, → ronda | — |
-| 13 | | Tengkulak (amplop sogokan). → dilarang jual lagi. Titipan Pak Kades. Ormas datang lagi. Penipu "sudah dibayar" | Hari pasar |
-| 14 | Dilarang jual lagi | Setoran minggu 2 | — |
-| 15 | | 💰 Gaji ("anggaran lagi seret"). Lomba kopdes (juri menyamar). Mbak Rini pinjam uang | — |
+| 12 | | Anton kirim foto apartemen. → ronda | — |
+| 13 | | → dilarang jual lagi. Ormas datang lagi | Hari pasar |
+| 14 | Dilarang jual lagi | 🏛️ Setoran 2. 💸 Pinjol ditawarkan. ✈️ Anton menagih Rp 1 jt | — |
+| 15 | | 💰 Gaji ("anggaran lagi seret"). Lomba kopdes (juri menyamar) | — |
 | 16 | | Bu Tejo vs Bu Yati. Teh Imas minta tambahan | Mati listrik |
-| 17 | Lansia 2× beras | Sumbangan 17-an. Brosur pinjol | — |
-| 18 | | Mas Rendy: pinjol (jatuh tempo hari 22). Teh Imas ngambek (kalau gaji telat) | Hujan deras |
-| 19 | | Sidak acak. Asep minta tambahan kuota | — |
-| 20 | Sekali belanja per hari | 💰 **Gaji tidak cair.** Protes gaji | — |
-| 21 | | Setoran minggu 3 | Pak Kades nongkrong |
-| 22 | | Jatuh tempo pinjol (kalau pinjam). Pak Ujang muncul sekali, minta "THR" | — |
-| 23 | | Teror WA pinjol (kalau tidak bayar) | Asep live |
-| 24 | Aturan ditukar | Debt collector (kalau masih nunggak). Ormas. Pengajian akbar dikabarkan | — |
-| 25 | | 💰 Gaji setengah rapelan + buku kas diperiksa. **Anton menagih tiket** | Pengajian akbar |
-| 26 | | Pembeli menyogok untuk minyak 10 L besok | — |
-| 27 | | Penyogok datang menagih janji | Hari pasar |
-| 28 | Aturan dicabut | Setoran minggu 4 | — |
-| 29 | | Perpisahan warga (flavour) | — |
-| 30 | | 💰 Gaji terakhir. Akhir kontrak: perpanjang, kabur, atau ending lain | — |
+| 17 | Lansia 2× beras | Sumbangan 17-an (ormas) | — |
+| 18 | | | Hujan deras |
+| 19 | | 💸 Jatuh tempo pinjol hari 14. Asep minta tambahan kuota | — |
+| 20 | Sekali belanja per hari | 💰 Gaji | — |
+| 21 | | 🏛️ Setoran 3. 💸 Pinjol ditawarkan. ✈️ Anton menagih Rp 2 jt → "berangkat mulai 27" | Pak Kades nongkrong |
+| 22 | | Pak Ujang minta "THR" | — |
+| 23 | | | Asep live |
+| 24 | Aturan ditukar | Ormas | — |
+| 25 | | 💰 **Gaji telat** ("SP2D belum turun"). Buku kas diperiksa | Pengajian akbar |
+| 26 | | 💸 Jatuh tempo pinjol hari 21 (bisa minta tambahan 2 hari). Pembeli menyogok | — |
+| 27 | | Penyogok menagih janji. Malam: opsi kabur muncul | Hari pasar |
+| 28 | Aturan dicabut | 🏛️ Setoran 4. 💸 Batas akhir pinjol | — |
+| 29 | | Gaji hari 25 akhirnya cair. Perpisahan warga. Malam terakhir untuk kabur | — |
+| 30 | | Evaluasi akhir: Teladan, OK, atau dimutasi ke Papua | — |

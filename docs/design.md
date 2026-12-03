@@ -151,7 +151,7 @@ Takaran ketahuan saat Asep live, sidak menemukan dua pelanggaran, atau Kepuasan 
 
 ## Gaji manajer (rencana)
 
-Tiap 5 hari (hari 5, 10, 15, 20, 25, 30) inspektur kabupaten datang sebagai tamu keputusan: me-review 5 hari terakhir lalu membayar gaji ke **Kas Pribadi**. Kedatangannya dikabarkan sehari sebelumnya ("Besok inspektur datang, Dik. Rapikan toko.").
+Tiap 5 hari (hari 5, 10, 15, 20, 25) inspektur kabupaten datang sebagai tamu keputusan: me-review 5 hari terakhir lalu membayar gaji ke **Kas Pribadi**. Kedatangannya dikabarkan sehari sebelumnya ("Besok inspektur datang, Dik. Rapikan toko.").
 
 - **Gaji pokok:** sekitar Rp 600 ribu per 5 hari.
 - **Bonus atau penalti** dari pelanggaran 5 hari terakhir:
@@ -167,15 +167,21 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25, 30) inspektur kabupaten datang sebagai tamu
 - Popup inspektur menampilkan rekap singkat lalu gaji yang diterima. Pilihan tambahan **"Kasih amplop"**: penalti hapus, Kas Pribadi berkurang, ada risiko ketahuan.
 - Pelanggaran jadi punya harga nyata: memotong uang tiket ke Jepang.
 
-**Twist gaji:**
+**Jadwal uang (rencana):**
 
-| Hari | Yang terjadi |
+| Hari | Kejadian |
 | --- | --- |
-| 5, 10 | Lancar, tepat waktu |
-| 15 | Lancar, tapi inspektur bilang "anggaran lagi seret" |
-| 20 | **Tidak cair.** "SP2D belum turun, minggu depan dirapel." Review dan penalti tetap jalan |
-| 25 | Cair setengah dari rapelan, "sisanya potongan administrasi" |
-| 30 | Cair penuh kalau perpanjang kontrak, tidak cair kalau kabur |
+| 5, 10, 15, 20 | Gajian lancar |
+| 7, 14, 21, 28 | Setoran mingguan ke Pak Kades |
+| 14 | Pinjol ditawarkan (sebelum Anton datang), lalu Anton menagih cicilan tiket 1: **Rp 1 juta** |
+| 19 | Jatuh tempo pinjol dari hari 14 |
+| 21 | Pinjol ditawarkan lagi, lalu Anton menagih cicilan tiket 2: **Rp 2 juta** |
+| 25 | **Gajian telat.** "SP2D belum turun." Baru cair di hari 29 |
+| 26 | Jatuh tempo pinjol dari hari 21. Kalau tidak bisa bayar, diberi tambahan 2 hari |
+| 28 | Batas akhir pinjol. Tidak lunas → digebukin debt collector (game over), kecuali sudah kabur |
+| 30 | Evaluasi akhir |
+
+Twist-nya: pemain yang meminjam di hari 21 mengandalkan gaji hari 25 untuk melunasi di hari 26, padahal gaji itu telat.
 
 Inspektur gajian menggantikan sidak acak (sidak acak bisa tetap ada sebagai kejutan). Inspektur hari 25 sekaligus jadi sidak besar: buku kas diperiksa, selisih dari "sisihkan dikit" bisa ketahuan.
 
@@ -215,12 +221,44 @@ Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin 
 
 ## Ending
 
+### Game over di tengah jalan
+
 | Ending | Syarat |
 | --- | --- |
-| Kontrak selesai | Bertahan sampai hari terakhir |
-| #KaburAjaDulu | Rencana: kumpulkan Rp 3 jt di Kas Pribadi dan bayar ke Anton di hari 25, lalu kabur di akhir kontrak. Lihat [`story-events.md`](story-events.md) |
-| Viral | Integritas habis |
-| Didemo Warga | Kepuasan habis |
+| Viral, dipecat | Integritas 0 |
+| Didemo warga, dipecat | Kepuasan 0 |
+| Digebukin ormas, masuk RS, dipecat | Dipalak ormas 3 kali (uang keamanan tidak dibayar) |
+| Digebukin debt collector, masuk RS, dipecat | Pinjol belum lunas di hari 28 dan belum kabur |
+
+### Evaluasi hari 30
+
+Kalau pemain bertahan sampai hari 30 dan tidak kabur:
+
+| Ending | Syarat |
+| --- | --- |
+| 🏅 Manajer Teladan: dapat piagam, kontrak diperpanjang | Setoran selalu lancar, Integritas dan Kepuasan **tinggi** (keduanya ≥ 75) |
+| ✅ Manajer OK: kontrak diperpanjang | Setoran selalu lancar, Integritas dan Kepuasan **OK** (keduanya ≥ 45) |
+| ✈️ Dimutasi ke Papua | Setoran pernah macet (setor setengah, kurang, atau tolak), atau salah satu angka < 45 |
+
+Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris tambahan: "Tiket ke Jepang masih di laci. Kamu memilih tetap berbakti untuk negara."
+
+### #KaburAjaDulu
+
+- Anton menagih tiket dua kali: **Rp 1 juta di hari 14** dan **Rp 2 juta di hari 21**. Kalau salah satu tidak dibayar, slotnya hilang dan jalur kabur tertutup.
+- Setelah lunas di hari 21, Anton bilang: "Bisa berangkat mulai tanggal 27, bro."
+- Mulai malam hari 27 muncul opsi kegiatan malam **"Kabur ke Jepang"**. Memilihnya langsung memicu ending kabur.
+- Kalau sampai malam hari 29 opsi itu tidak dipilih, game lanjut ke evaluasi hari 30.
+
+**Hasil kabur:** dasarnya *happily ever after*. Kalau ada noda, variasinya bertumpuk: headline koran diambil dari yang paling parah, sisanya jadi baris "Tapi...".
+
+| Kondisi | Headline / baris |
+| --- | --- |
+| Bersih: tidak pernah korupsi, pinjol lunas, Integritas dan Kepuasan ≥ 45 | Happily ever after di Jepang |
+| Pernah korupsi | "Manajer Kopdes Korupsi Lalu Kabur", hidup tidak tenang |
+| Integritas atau Kepuasan < 45 | "Manajer Jelek Kabur ke Jepang", diviralkan warga |
+| Pinjol belum lunas | Keluarga di desa dikejar debt collector |
+
+**Korupsi** = pernah "sisihkan dikit", menerima sogokan, atau kasih amplop ke inspektur.
 
 ## Rencana berikutnya
 
