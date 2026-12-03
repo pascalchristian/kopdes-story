@@ -1,6 +1,6 @@
 # Kopdes Story: dokumen desain
 
-Status: prototipe di `index.html` mencakup hari 1–10. Sudah diterapkan di prototipe: aturan bertahap (mulai dari bayar kontan), tamu pengenalan, Anton hari 3 dengan target tiket, inspektur gajian hari 5 dan 10, opsi malam yang dibuka tamu, aturan capek baru, ormas versi baru (uang keamanan dan palak), tab Catatan, Bu Sumi, Bu Darto, Mbah Inah, sogokan Kang Dedi, dan Mbak Rini minta tambahan. Bagian bertanda **(rencana)** yang lain (twist harian, pinjol, hari 11–30) belum ada. Story event dan jadwal 30 hari ada di [`story-events.md`](story-events.md).
+Status: prototipe di `index.html` mencakup hari 1–10. Sudah diterapkan di prototipe: aturan bertahap (mulai dari bayar kontan), tamu pengenalan, Anton hari 3 dengan target tiket, petugas kabupaten (gajian) hari 5 dan 10, opsi malam yang dibuka tamu, aturan capek baru, ormas versi baru (uang keamanan dan palak), tab Catatan, Bu Sumi, Bu Darto, Mbah Inah, sogokan Kang Dedi, dan Mbak Rini minta tambahan. Bagian bertanda **(rencana)** yang lain (twist harian, pinjol, hari 11–30) belum ada. Story event dan jadwal 30 hari ada di [`story-events.md`](story-events.md).
 
 ## Premis
 
@@ -27,11 +27,13 @@ Hal lain (budi ke Kades, penolakan pungli, siapa yang pernah diberi gratis) dica
 
 Tidak ada teks tutorial. Setiap mekanik, aturan, pegawai, stasiun, atau opsi malam yang baru dikenalkan oleh **tamu sehari sebelumnya**. Tamu ngobrol 2–3 halaman (termasuk alasan lucunya), lalu yang baru itu berlaku mulai besok atau malam itu. Pemain selalu punya jeda satu malam untuk bersiap: bayar gaji, sisihkan kas, atau tidak.
 
-Contoh: orang dinas kabupaten datang di hari 7, "Pak, besok ada kiriman telur. Tolong dijual, yang retak jangan." Besoknya stasiun telur terbuka. **(rencana)**
+**Petugas kabupaten** adalah satu karakter dengan banyak peran: tutorial hari 1, mengumumkan aturan baru dan kiriman barang, serta datang tiap 5 hari untuk review dan gajian. Tidak ada karakter "inspektur" terpisah.
+
+Contoh: petugas kabupaten datang di hari 7, "Pak, besok ada kiriman telur. Tolong dijual, yang retak jangan." Besoknya stasiun telur terbuka. **(rencana)**
 
 ### Hari 1: dua tamu tutorial (rencana)
 
-1. **Orang kabupaten** (tamu pertama): menjelaskan kontrak. Ada aturan dari kabupaten (hari ini cuma layani sesuai permintaan pembeli), gajian tiap 5 hari, setoran tiap 7 hari sebesar Rp 750 ribu (angka masih bisa diatur), dan evaluasi di hari 30.
+1. **Petugas kabupaten** (tamu pertama): menjelaskan kontrak. Ada aturan dari kabupaten (hari ini cuma layani sesuai permintaan pembeli), gajian tiap 5 hari, setoran tiap 7 hari sebesar Rp 750 ribu (angka masih bisa diatur), dan evaluasi di hari 30.
 2. **Pak Kades** (tamu kedua): mengajari cara kerja toko. Ikuti aturan, taruh barang di counter lalu serahkan untuk dijual, sisa stok malam dijual kulakan, dan tiap pagi ada kiriman stok dari kabupaten.
 
 ### Hari 30: langsung evaluasi (rencana)
@@ -82,12 +84,12 @@ Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Layani sesuai pe
 | --- | --- | --- | --- |
 | 1 | — | Layani sesuai permintaan pembeli | Menyiapkan pesanan, kasbon masih boleh |
 | 3 | Pak Kades | Beras maks 5 kg/orang | Batas jumlah, tunjuk aturan |
-| 5 | Orang kabupaten | Wajib bayar kontan | Menolak kasbon dan gratis |
-| 6 | Orang kabupaten | Minyak maks 2 L/orang | Dua batas sekaligus |
-| 8 | Orang dinas | Telur retak dilarang dijual | Cek barang, bukan cuma jumlah |
+| 5 | Petugas kabupaten | Wajib bayar kontan | Menolak kasbon dan gratis |
+| 6 | Petugas kabupaten | Minyak maks 2 L/orang | Dua batas sekaligus |
+| 8 | Petugas kabupaten | Telur retak dilarang dijual | Cek barang, bukan cuma jumlah |
 | 11 | Pak Kades | Angka batas berubah tiap hari | Wajib baca papan aturan pagi |
 | 14 | Pak RT | Dilarang beli untuk dijual lagi | Membaca ucapan pembeli |
-| 17 | Orang kabupaten | Lansia boleh beras 2× batas | Pengecualian aturan |
+| 17 | Petugas kabupaten | Lansia boleh beras 2× batas | Pengecualian aturan |
 | 20 | Camat (WA) | Satu orang sekali belanja per hari | Mengingat siapa yang sudah datang |
 | 24+ | Campuran | Aturan dicabut dan ditukar | Tetap waspada |
 
@@ -130,13 +132,13 @@ Prototipe sekarang (hari 1–10):
 | --- | --- |
 | 2 | Pak Kades: Mbak Rini besok, beras dibatasi |
 | 3 | Bu Tejo kasbon, Pak RT mengajari buku aturan, Anton (target tiket) |
-| 4 | Bu Sumi kasbon, Pak Darto bayar duluan untuk istrinya, Pak Kades: inspektur besok |
-| 5 | Inspektur gajian, Bu Darto mengambil yang sudah dibayar, Mas Gilang (kerja online), orang kabupaten (minyak dibatasi) |
+| 4 | Bu Sumi kasbon, Pak Darto bayar duluan untuk istrinya, Pak Kades: petugas kabupaten besok |
+| 5 | Petugas kabupaten (gajian), Bu Darto mengambil yang sudah dibayar, Mas Gilang (kerja online), petugas kabupaten (minyak dibatasi) |
 | 6 | Bu Sumi bayar (kalau dipercaya), Mbah Inah sakit, ormas minta beras, Pak Kades (silaturahmi, setoran besok) |
-| 7 | Pak Ujang gabung, orang dinas (telur besok), setoran perdana |
+| 7 | Pak Ujang gabung, petugas kabupaten (telur besok), setoran perdana |
 | 8 | Kang Dedi menyogok, Pak Darto: ada tengkulak |
 | 9 | Kang Dedi menagih janji, tengkulak, cucu Mbah Inah (hadiah), Mbak Rini minta tambahan |
-| 10 | Inspektur gajian, penipu "sudah dibayar" |
+| 10 | Petugas kabupaten (gajian), penipu "sudah dibayar" |
 
 Jadwal tamu 30 hari (pengenalan mekanik, event bersambung) ada di [`story-events.md`](story-events.md).
 
@@ -168,7 +170,7 @@ Takaran ketahuan saat Asep live, sidak menemukan dua pelanggaran, atau Kepuasan 
 
 ## Gaji manajer (rencana)
 
-Tiap 5 hari (hari 5, 10, 15, 20, 25) inspektur kabupaten datang sebagai tamu keputusan: me-review 5 hari terakhir lalu membayar gaji ke **Kas Pribadi**. Kedatangannya dikabarkan sehari sebelumnya ("Besok inspektur datang, Dik. Rapikan toko.").
+Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas kabupaten datang sebagai tamu keputusan: me-review 5 hari terakhir lalu membayar gaji ke **Kas Pribadi**. Kedatangannya dikabarkan sehari sebelumnya ("Besok petugas kabupaten datang, Dik. Rapikan toko.").
 
 - **Gaji pokok:** sekitar Rp 600 ribu per 5 hari.
 - **Bonus atau penalti** dari pelanggaran 5 hari terakhir:
@@ -179,9 +181,9 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) inspektur kabupaten datang sebagai tamu kep
 | 1–2 | Gaji penuh |
 | 3–5 | Potong Rp 150 ribu |
 | 6+ | Potong Rp 300 ribu + SP (Integritas −10) |
-| Listrik atau kebersihan nunggak saat inspektur datang | Potong tambahan Rp 100 ribu |
+| Listrik atau kebersihan nunggak saat petugas kabupaten datang | Potong tambahan Rp 100 ribu |
 
-- Popup inspektur menampilkan rekap singkat lalu gaji yang diterima. Pilihan tambahan **"Kasih amplop"**: penalti hapus, Kas Pribadi berkurang, ada risiko ketahuan.
+- Popup gajian menampilkan rekap singkat lalu gaji yang diterima. Pilihan tambahan **"Kasih amplop"**: penalti hapus, Kas Pribadi berkurang, ada risiko ketahuan.
 - Pelanggaran jadi punya harga nyata: memotong uang tiket ke Jepang.
 
 **Jadwal uang (rencana):**
@@ -200,7 +202,7 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) inspektur kabupaten datang sebagai tamu kep
 
 Twist-nya: pemain yang meminjam di hari 21 mengandalkan gaji hari 25 untuk melunasi di hari 26, padahal gaji itu telat.
 
-Inspektur gajian menggantikan sidak acak (sidak acak bisa tetap ada sebagai kejutan). Inspektur hari 25 sekaligus jadi sidak besar: buku kas diperiksa, selisih dari "sisihkan dikit" bisa ketahuan.
+Petugas kabupaten (gajian) menggantikan sidak acak (sidak acak bisa tetap ada sebagai kejutan). Petugas kabupaten hari 25 sekaligus jadi sidak besar: buku kas diperiksa, selisih dari "sisihkan dikit" bisa ketahuan.
 
 ## Pegawai
 
@@ -278,7 +280,7 @@ Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris
 | Integritas atau Kepuasan < 45 | "Manajer Jelek Kabur ke Jepang", diviralkan warga |
 | Pinjol belum lunas | Keluarga di desa dikejar debt collector |
 
-**Korupsi** = pernah "sisihkan dikit", menerima sogokan, atau kasih amplop ke inspektur.
+**Korupsi** = pernah "sisihkan dikit", menerima sogokan, atau kasih amplop ke petugas kabupaten.
 
 ## Rencana berikutnya
 
@@ -286,4 +288,4 @@ Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris
 - Terapkan aturan bertahap, tamu pengenalan, opsi malam terkunci, dan capek baru ke prototipe.
 - Twist harian dan event bersambung dari [`story-events.md`](story-events.md).
 - Tengkulak ikut dibatasi otomatis saat aturan batas per orang ditunjuk.
-- Perluasan ke 30 hari dengan setoran mingguan dan inspektur hari 25.
+- Perluasan ke 30 hari dengan setoran mingguan dan petugas kabupaten hari 25.
