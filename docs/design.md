@@ -1,6 +1,6 @@
 # Kopdes Story: dokumen desain
 
-Status: prototipe di `index.html` mencakup hari 1–10. Sudah diterapkan di prototipe: aturan bertahap (mulai dari bayar kontan), tamu pengenalan, Anton hari 3 dengan target tiket, petugas kabupaten (gajian) hari 5 dan 10, opsi malam yang dibuka tamu, aturan capek baru, ormas versi baru (uang keamanan dan palak), tab Catatan, Bu Sumi, Bu Darto, Mbah Inah, sogokan Kang Dedi, dan Mbak Rini minta tambahan. Bagian bertanda **(rencana)** yang lain (twist harian, pinjol, hari 11–30) belum ada. Story event dan jadwal 30 hari ada di [`story-events.md`](story-events.md).
+Status: prototipe di `index.html` mencakup hari 1–10. Sudah diterapkan di prototipe: aturan bertahap (mulai dari bayar kontan), tamu pengenalan, Anton hari 3 dengan target tiket, petugas kabupaten (gajian) hari 5 dan 10, opsi malam yang dibuka tamu, aturan capek baru, ormas versi baru (uang keamanan dan palak), tab Catatan, Bu Sumi, Bu Darto, Mbah Inah, sogokan Kang Dedi, dan Mbak Rini minta tambahan. Bagian bertanda **(rencana)** yang lain (twist harian, pinjol, hari 11–30) belum ada. Story event dan jadwal 30 hari ada di [`story-events.md`](story-events.md). Daftar karakter ada di [`characters.md`](characters.md).
 
 ## Premis
 

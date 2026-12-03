@@ -11,6 +11,8 @@ Kamu melayani warga di meja kasir, menegakkan aturan kabupaten yang berganti tia
 | `index.html` | Prototipe yang bisa dimainkan (satu file, HP portrait, layar sentuh), hari 1–10 |
 | `mockup/` | Mockup UI layar siang (file `.dc.html` + `canvas.json` dari kanvas desain) |
 | `docs/design.md` | Dokumen desain sesuai prototipe sekarang |
+| `docs/story-events.md` | Story event, tamu pengenalan, dan jadwal 30 hari |
+| `docs/characters.md` | Daftar karakter utama |
 | `archive/` | Versi prototipe sebelumnya: versi percakapan dan versi busywork awal |
 
 ## Cara main
