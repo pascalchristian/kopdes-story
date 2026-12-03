@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Usulan pagi 1: WA + aturan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Baloo+2:wght@500;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+svg{shape-rendering:crispEdges}
+.px{font-family:"Pixelify Sans",monospace}
+.btn{font:700 16px "Pixelify Sans",monospace;border:0;border-radius:4px;min-height:48px;padding:6px 12px;color:#fff;box-shadow:inset 0 -4px 0 rgba(0,0,0,.28),0 0 0 3px #2a1a0e}
+.chip{display:inline-flex;align-items:center;gap:4px;background:#fffaf0;border-radius:3px;padding:2px 8px 2px 4px;font:800 15px "Baloo 2",sans-serif;box-shadow:0 0 0 2px #2a1a0e;white-space:nowrap}
+.chip svg{width:22px;height:22px}
+a{color:#8f1420}a:hover{color:#5a0c14}
+</style>
+</helmet>
+<div style="width:360px;height:640px;position:relative;overflow:hidden;background:#f3dfb5;font:16px/1.35 'Baloo 2',sans-serif;color:#2a1a0e;display:flex;flex-direction:column">
+<div style="background:#d6262f;color:#fff;padding:6px 10px 7px;border-bottom:3px solid #2a1a0e;display:flex;flex-direction:column;gap:5px;flex:none;height:60px;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:8px"><b class="px" style="font-size:15px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Hari 7 · Minggu</b><span style="background:rgba(0,0,0,.25);padding:0 7px;border-radius:3px;font:700 14px 'Baloo 2',sans-serif;white-space:nowrap">Rp 845.500</span></div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;font:500 11px 'Pixelify Sans',monospace"><div style="display:flex;align-items:center;gap:5px;min-width:0">Integritas<div style="flex:1;height:10px;background:#2a1a0e;padding:2px;border-radius:2px"><div style="width:42%;height:100%;background:#7fd1ff"></div></div></div><div style="display:flex;align-items:center;gap:5px;min-width:0">Kepuasan<div style="flex:1;height:10px;background:#2a1a0e;padding:2px;border-radius:2px"><div style="width:92%;height:100%;background:#ffd34d"></div></div></div></div></div><style>
+.ps{flex:1;min-height:0;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px}
+.ps h1{font:700 26px/1.05 'Pixelify Sans',monospace;margin:2px 0}
+.pc{background:#fffaf0;border-radius:4px;padding:10px 12px;box-shadow:0 0 0 3px #2a1a0e,4px 4px 0 3px rgba(0,0,0,.18);font-size:15px;line-height:1.35}
+.pc h3{margin:0 0 4px;font:700 15px 'Pixelify Sans',monospace}
+.wa{background:#e9e0d3;border-radius:4px;box-shadow:0 0 0 3px #2a1a0e;overflow:hidden}
+.wah{background:#075e54;color:#fff;padding:8px 10px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline}
+.wah small{font-weight:500;opacity:.8}
+.wab{padding:8px;display:flex;flex-direction:column;gap:6px}
+.msg{background:#fff;border-radius:8px;padding:4px 9px;max-width:88%;font-size:15px;line-height:1.3;box-shadow:0 1px 0 rgba(0,0,0,.12)}
+.msg i{display:block;font-style:normal;font-weight:800;font-size:13px}
+.msg.sys{align-self:center;background:#fdf3c4;font-size:13px;text-align:center;max-width:100%}
+.chalk{background:#2d4a3e;color:#f0efe2;border-radius:4px;padding:10px 12px;box-shadow:0 0 0 5px #7a4a1f,0 0 0 8px #2a1a0e;margin:4px}
+.chalk h3{margin:0 0 6px;font:700 15px 'Pixelify Sans',monospace}
+.chalk ul{margin:0;padding-left:18px}.chalk li{font-family:'Patrick Hand',cursive;font-size:19px;line-height:1.3}
+.pn{font-size:12px;color:#6a5845}
+.foot{flex:none;padding:0 12px 12px;display:flex;flex-direction:column;gap:6px}
+
+.st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sti{position:relative;background:#fffaf0;border-radius:4px;box-shadow:0 0 0 3px #2a1a0e;padding:6px 4px 5px;text-align:center;line-height:1.1}
+.sti b{display:block;font:800 20px/1.05 'Baloo 2',sans-serif}.sti small{font-size:11px;color:#6a5845}
+.new{position:absolute;top:-8px;right:-4px;background:#d6262f;color:#fff;font:700 10px 'Pixelify Sans',monospace;padding:1px 5px;border-radius:2px;box-shadow:0 0 0 2px #2a1a0e}
+.lbl{font:700 13px 'Pixelify Sans',monospace;color:#6a5845;margin:2px 0 -4px}
+.story{background:#fff3c9;border-radius:4px;box-shadow:0 0 0 3px #2a1a0e,4px 4px 0 3px rgba(0,0,0,.18);padding:10px 12px;display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.35}
+.peg{display:flex;gap:8px}
+.pg{flex:1;min-width:0;background:#fffaf0;border-radius:4px;box-shadow:0 0 0 3px #2a1a0e;padding:5px 4px;text-align:center;font-size:12px;line-height:1.15}
+.tag{display:inline-block;margin-top:2px;padding:0 5px;border-radius:2px;color:#fff;font:700 11px 'Pixelify Sans',monospace}
+.wa{flex:1 1 0;min-height:120px;display:flex;flex-direction:column}
+.wa .wab{flex:1;min-height:0;overflow-y:auto;justify-content:flex-end;-webkit-mask-image:linear-gradient(transparent 0,#000 18px)}
+.chalk{flex:none}
+.old{margin-top:6px;padding-top:6px;border-top:1px dashed rgba(240,239,226,.4);display:flex;justify-content:space-between;align-items:center;font:15px 'Patrick Hand',cursive;opacity:.85}
+.chalk li em{font-style:normal;font:700 10px 'Pixelify Sans',monospace;background:#f2b933;color:#2a1a0e;padding:0 4px;border-radius:2px;margin-left:6px;vertical-align:2px}
+</style><div class="ps"><h1>Pagi, hari 7</h1><div class="wa"><div class="wah"><span>Warga Sukamundur</span><small>87 anggota</small></div><div class="wab"><div class="msg"><i style="color:#c0392b">Pak Kades</i>Sore ini setoran perdana ya, Dik. Bismillah.</div><div class="msg"><i style="color:#2f6db3">Bu Tejo</i>Setoran itu apa sih Pak?</div><div class="msg"><i style="color:#c0392b">Pak Kades</i>Urusan dinas, Bu.</div><div class="msg"><i style="color:#7a3b8f">Pak Ujang</i>[stiker jempol]</div></div></div><div class="chalk"><h3>Aturan dari kabupaten · hari 7</h3><ul><li>Minyak maks 1 L/orang<em>BARU</em></li><li>Beras maks 5 kg/orang<em>BARU</em></li><li>Wajib bayar di muka, tidak ada kasbon</li><li>Dilarang memberi gratis</li></ul></div></div><div class="foot"><div style="display:flex;gap:6px;justify-content:center"><i style="width:8px;height:8px;border-radius:50%;background:#2a1a0e;display:inline-block"></i><i style="width:8px;height:8px;border-radius:50%;background:#c7b48c;display:inline-block"></i></div><button class="btn" style="background:#d6262f;min-height:54px;font-size:19px">Lanjut</button></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":640}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

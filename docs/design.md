@@ -23,9 +23,11 @@ Hal lain (budi ke Kades, penolakan pungli, siapa yang pernah diberi gratis) dica
 
 ## Struktur hari
 
-1. **Pagi (3 halaman):** grup WA warga, papan aturan hari ini, lalu "Sebelum buka" (perkiraan jumlah pembeli, kabar tamu, kondisi pegawai).
+1. **Pagi (2 halaman):**
+   - Halaman 1: grup WA warga dan papan aturan. Aturan yang berubah dari kemarin diberi tanda BARU. Kalau aturan lebih dari 4, aturan lama diringkas jadi satu baris yang bisa dibuka. Kotak WA yang menyusut di layar pendek, papan aturan selalu utuh.
+   - Halaman 2, "Sebelum buka": stok kiriman hari ini (jumlah dan harga), kartu cerita kuning untuk momen baru (pegawai baru, stasiun baru), perkiraan pembeli plus kabar tamu, kabar pagi, dan status pegawai (Hadir, Telat, Bolos, Grup WA).
 2. **Siang:** antrean pembeli dan tamu di meja kasir.
-3. **Malam:** laporan hari ini, catatan harian, buku kas, tagihan, dan satu kegiatan malam.
+3. **Malam:** catatan harian, buku kas, tagihan, dan satu kegiatan malam.
 
 ## Siang
 
@@ -37,7 +39,9 @@ Dari atas ke bawah, setiap informasi punya satu tempat tetap:
 2. **Toko:** pembeli pixel di tengah.
 3. **Kotak dialog:** papan nama, ucapan pembeli (bisa di-scroll), dan pesanan.
 4. **Counter:** barang yang sudah disiapkan, tombol buku aturan, dan tombol serahkan (→).
-5. **Baris staf:** Minyak, Beras, Telur. Wajah staf, stok, dan tombol − angka +. Kalau staf tidak ada: tombol "Kerjakan sendiri".
+5. **Baris staf:** Minyak, Beras, Telur. Wajah staf (atau ikon barang), stok, dan tombol − angka +. Kalau staf tidak ada: tombol "Kerjakan sendiri". Nama staf tidak ditulis.
+
+Layoutnya responsif: area toko menyusut lebih dulu (minimal 96 px), dialog, counter, dan baris staf tingginya tetap. Target terkecil 360×560.
 
 ### Alur per pembeli
 
@@ -70,7 +74,10 @@ Muncul sebagai lembar di area baris staf kalau staf tidak ada: tahan untuk menua
 
 ### Tamu
 
-Tamu datang di antrean seperti pembeli, tanpa popup. Ucapannya di kotak dialog, pilihan jawabannya di bawahnya.
+Tamu datang di antrean seperti pembeli. Papan namanya biru dengan label "tamu", baris staf diredupkan.
+
+- **Tamu yang cuma ngobrol** (Pak Ujang, Pak RT, Anton): ucapannya dibagi beberapa halaman (1/3, 2/3, ...). Tombol → membuka halaman berikutnya, lalu tamu pergi.
+- **Tamu yang butuh keputusan** (setoran): di halaman terakhir tombol → berubah biru. Mengetuknya membuka popup dari bawah berisi flavour text dan tombol keputusan, misalnya Setor penuh, Setor setengah dulu (Integritas −8), atau Tolak bayar (Integritas −20).
 
 | Hari | Tamu |
 | --- | --- |
@@ -99,7 +106,7 @@ Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin 
 
 ## Malam
 
-- **Laporan hari ini:** setiap pelanggaran dan alasannya, plus jumlah pembeli yang dilayani pas.
+- **Catatan harian:** flavour singkat tentang kejadian hari ini.
 - **Buku kas:** penjualan dan sisa stok yang dijual kulakan.
 - **Tagihan:** listrik, kebersihan, gaji per pegawai, iuran keamanan ormas (opsional). Listrik atau kebersihan nunggak menurunkan Kepuasan dan gagal saat sidak.
 - **Sisihkan dikit** (setelah hari 9): sebagian keuntungan masuk Kas Pribadi, Integritas −1.
