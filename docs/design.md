@@ -364,9 +364,9 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 | Tegakkan batas | +1 | 0 |
 | Layani pas | +1 | +1 |
 | Kasih lebih (di bawah batas) | −2 | +2 |
-| Kasih melebihi batas | −4 | +2 |
+| Kasih melebihi batas | −2 | +2 |
 | Tolak kasbon/gratis | +1 | −2 |
-| Kasih kasbon atau gratis | −4 | +3 |
+| Kasih kasbon atau gratis | −3 | +3 |
 | Jual telur retak (setelah aturan) | −4 | −2 |
 | Jual ke tengkulak melebihi batas | −4 per barang | — |
 | Sisihkan dikit (per malam; pagi berikutnya muncul kartu "hati nurani" di layar Sebelum buka) | −3 | — |
