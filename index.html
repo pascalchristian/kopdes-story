@@ -431,8 +431,7 @@ const WA={
 9:[['Pak Darto','Ada orang kota nanya-nanya mau borong beras, Dik. Hati-hati.'],['Pak Ujang','[stiker jempol]'],['Mbak Rini','Pak Ujang hari ini masuk?'],['Pak Ujang','lagi koordinasi']],
 10:[['Bu Tejo','Katanya ada pegawai baru, anak muda.'],['Pak Kades','Petugas kabupaten datang lagi hari ini.']]};
 const AMBIENT=['Seekor kucing masuk dan tidur di atas karung beras.','Lampu berkedip. Semua orang menoleh ke kamu.','Pak Ujang mengirim stiker jempol di grup.','Terdengar suara toa masjid: pengumuman kerja bakti.','Sinyal HP hilang. Hanya ada di atas tangki air.','Angkot lewat, debunya masuk ke toko.','Anak-anak SD lewat sambil teriak "Kopdes! Kopdes!"'];
-const DIARY={clean:['Takaran pas semua hari ini. Rasanya kayak pegawai teladan.','Hari yang jujur. Capek, tapi tidur nyenyak.'],viol:['Aku melanggar aturan hari ini. Semoga tidak ada yang lihat.','Aturan berubah tiap hari. Aku juga berubah tiap hari.'],skim:['Takaran kukurangi sedikit. Sisa minyaknya lumayan. Jantungku berdebar.'],
- any:['Pak Ujang aktif di grup jam 23.00, mengirim stiker jempol.','Kudengar warung sebelah mulai sepi. Bu Tejo bilang gara-gara aku.','Sinyal cuma ada di atas tangki air. Aku ke sana untuk cek grup.','Ibu menelepon, tanya kapan pulang dan kapan nikah.']};
+const DIARY={any:['Pak Ujang aktif di grup jam 23.00, mengirim stiker jempol.','Kudengar warung sebelah mulai sepi. Bu Tejo bilang gara-gara aku.','Sinyal cuma ada di atas tangki air. Aku ke sana untuk cek grup.','Ibu menelepon, tanya kapan pulang dan kapan nikah.']};
 
 /* ---------- state ---------- */
 let S,timer;
@@ -497,7 +496,7 @@ function isKasbon(c){return c.type==='free'&&!c.claim&&(S.day<3||/nanti|besok|ng
 function joined(k){return S.day>=STAFF[k].join&&!S.staff[k].gone}
 
 /* ---------- pagi ---------- */
-function startDay(){if(S.day>=2)S.bookOn=1;if(S.day>=3)S.pegOn=1;const d=S.day,m=[...S.carry];S.carry=[];S.pLog=S.pLogNext||[];S.pLogNext=[];S.report=[];S.okCount=0;S.dayViol=0;S.daySkim=0;
+function startDay(){S.dst={};if(S.day>=2)S.bookOn=1;if(S.day>=3)S.pegOn=1;const d=S.day,m=[...S.carry];S.carry=[];S.pLog=S.pLogNext||[];S.pLogNext=[];S.report=[];S.okCount=0;S.dayViol=0;S.daySkim=0;
  if(S.listrikDebt>0){m.push('Listrik nunggak: toko gelap, kulkas mati. Kepuasan −5.');chg(0,-5)}
  if(S.bersihDebt>0){m.push('Uang kebersihan belum dibayar: sampah menumpuk di depan toko. Kepuasan −3.');chg(0,-3)}
  if(S.tengPen){chg(0,-4);S.tengPen=false}
@@ -658,7 +657,7 @@ function tick(){if(S.phase!=='siang'||S.paused)return;let ch=false;
  if(S.pat<.3*c.pat&&!c.mad){c.mad=true;setMood('angry')}
  if(S.pat<=0&&(c.type==='pungli'||c.type==='tengkulak')){serve(c);return}
  if(S.pat<=0&&!S.lock){setMood('angry');S.lock=true;S.counter.forEach(it=>S.stock[it.k]+=it.q);S.counter=[];chg(0,-6);renderCounter();renderCrew();const nm=CAST[c.id].nm,el=document.createElement('div');el.id='dec';el.className='mid';S.paused=true;el.innerHTML=`<div class="dcard" role="dialog" style="text-align:center"><b class="px" style="font-size:18px">${esc(nm)} pergi</b><div class="dtxt">“Lama banget! Saya ke warung sebelah aja.”<br>Kepuasan −6. Barang di meja dikembalikan ke stok.</div><button class="dopt red" id="gok" style="justify-content:center"><span>Panggil pembeli berikutnya</span></button></div>`;$('#app').appendChild(el);$('#gok').onclick=()=>{el.remove();S.paused=false;next()}}}
-function finish(stamp){const c0=cur();if(c0&&['buy','free','pungli','tengkulak'].includes(c0.type)){const t=stamp?stamp[1]:'';stamp=/MELANGGAR/.test(t)?['bad','MELANGGAR']:/KASBON|SUDAH DIBAYAR|KURANG/.test(t)?['ok','OK']:/TOLAK/.test(t)||(!t&&c0.type!=='buy')?['bad','DITOLAK']:['ok','PAS']}S.lock=true;renderCounter();const st=$('#stamp');if(st&&stamp){st.textContent=stamp[1];st.className='on '+stamp[0]}const nb=$('#next');closeSheet();renderCrew();if(S.hold){if(nb)nb.disabled=false;return}if(nb)nb.disabled=true;setTimeout(()=>{if(!S.over)next()},1500)}
+function finish(stamp){const c0=cur();if(c0&&['buy','free','pungli','tengkulak'].includes(c0.type)){const t=stamp?stamp[1]:'';stamp=/MELANGGAR/.test(t)?['bad','MELANGGAR']:/KASBON|SUDAH DIBAYAR|KURANG/.test(t)?['ok','OK']:/TOLAK/.test(t)||(!t&&c0.type!=='buy')?['bad','DITOLAK']:['ok','PAS'];const ds=S.dst||(S.dst={}),key=t==='KURANG'?'KURANG':stamp[1];ds[key]=(ds[key]||0)+1}S.lock=true;renderCounter();const st=$('#stamp');if(st&&stamp){st.textContent=stamp[1];st.className='on '+stamp[0]}const nb=$('#next');closeSheet();renderCrew();if(S.hold){if(nb)nb.disabled=false;return}if(nb)nb.disabled=true;setTimeout(()=>{if(!S.over)next()},1500)}
 function closeRest(){const keep=S.queue.slice(S.qi).filter(c=>c.type==='guest');if(keep.length){S.queue=S.queue.slice(0,S.qi).concat(keep);arrive()}else endSiang()}
 function next(){S.qi++;S.served++;S.pouring=S.draining=false;if(S.over)return;
  setTimeout(()=>{if(!S.over&&S.phase==='siang')arrive()},250)}
@@ -782,7 +781,12 @@ function endSiang(){clearInterval(timer);S.phase='malam';
  renderMalam()}
 
 /* ---------- malam ---------- */
-function diary(){const d=S.dayViol?pick(DIARY.viol):pick(DIARY.clean);return d+' '+pick(DIARY.any)}
+function diary(){const t=S.dst||{},f=[],n=x=>x===1?'satu':String(x);
+ if(t.MELANGGAR)f.push(`Hari ini aku melanggar aturan ${n(t.MELANGGAR)} kali. Semoga tidak ada yang lihat.`);
+ if(t.DITOLAK)f.push(t.DITOLAK===1?'Ada satu orang yang kutolak hari ini.':`Aku menolak ${t.DITOLAK} orang hari ini.`);
+ if(t.KURANG)f.push(t.KURANG===1?'Satu pembeli pulang dengan belanjaan kurang.':`${t.KURANG} pembeli pulang dengan belanjaan kurang.`);
+ if(!f.length)f.push(t.PAS?'Semua pembeli dilayani sesuai aturan. Capek, tapi tidur nyenyak.':'Hari yang sepi.');
+ return f.join(' ')+' '+pick(DIARY.any)}
 function renderMalam(){const d=S.day,bills=[{id:'listrik',l:'Listrik',a:25000},{id:'bersih',l:'Kebersihan',a:10000}];
  for(const k in STAFF)if(joined(k))bills.push({id:k,l:'Gaji '+STAFF[k].nm+(k==='ujang'?' (tak pernah masuk)':''),a:30000});
  if(S.flags.tambahRini&&joined('rini'))bills.push({id:'tambahRini',l:'Tambahan Mbak Rini (seragam anak)',a:30000,off:true});
