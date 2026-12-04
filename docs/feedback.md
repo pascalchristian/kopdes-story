@@ -110,7 +110,7 @@ Kerja online maksimal 4 malam sebelum hari 14 (mulai hari 6, wajib tidur sesudah
 | # | Catatan terkait | Status |
 | --- | --- | --- |
 | F2 | Pegawai yang sudah mundur tidak mengunci opsi malam, padahal pemain menyiapkan barangnya sendiri. Samakan dengan pegawai bolos? | ⬜ |
-| F3 | Kerja online tidak ada risiko selain malam berikutnya wajib tidur. Pertimbangkan risiko kecil (telat bangun, Kepuasan turun) supaya bukan jalan pintas aman | ⬜ |
+| F3 | ~~Beri risiko pada kerja online~~ Dibatalkan: kerja online adalah opsi jujur. Harganya sudah berupa waktu (malam berikutnya wajib tidur, maksimal 4× sebelum hari 14, bersaing dengan silaturahmi, terkunci kalau pegawai bolos). Hitungan F1 sudah menganggap kerja online bagian dari jalan jujur | ❌ dibatalkan |
 | F4 | **Setoran 750rb → 650rb** dan **kas awal 300rb → 100rb** | ⬜ |
 
 Alasan F4 (3.000 simulasi 30 hari per skenario, hari 4 termasuk bayaran Bu Sumi dan Pak Darto):
