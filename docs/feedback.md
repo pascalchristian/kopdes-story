@@ -118,7 +118,7 @@ Alasan F4 (3.000 simulasi 30 hari per skenario, hari 4 termasuk bayaran Bu Sumi 
 - Kas awal hampir tidak memengaruhi setoran pertama (penjualan 6 hari pertama sudah ±850rb). Fungsinya hanya membayar tagihan hari 1 dan jadi bantalan jangka panjang.
 - Dengan setoran 650rb dan kas awal 100rb: jujur 100% aman (0%), jujur 90% gagal setor ±11%, sisihkan tiap malam tanpa tengkulak ±30%, sisihkan plus tengkulak aman. Kas setelah setoran hari 7 sekitar 412rb, kas akhir hari 30 (jujur) sekitar 1,28jt.
 
-| F5 | **Integritas**: mulai 30 (sebelumnya 70); layani pas 0; menegakkan aturan (tunjuk batas, tolak kasbon/gratis) +1; setiap pelanggaran (kasbon, gratis, lewat batas, jual tengkulak lewat batas) −8; sisihkan dikit −3 per malam (hati nurani, tetap tidak ketahuan); setoran: setor setengah −15, setor semua sisa kas −25, tolak bayar −40. Tanpa batas kenaikan harian | ⬜ |
+| F5 | **Integritas**: mulai 30 (sebelumnya 70); layani pas 0; menegakkan aturan (tunjuk batas, tolak kasbon/gratis) +1; setiap pelanggaran (kasbon, gratis, lewat batas, jual tengkulak lewat batas) −8; sisihkan dikit −3 per malam (hati nurani, tetap tidak ketahuan); setoran: **setor penuh +5**, setor setengah −15, setor semua sisa kas −25, tolak bayar −40. Tanpa batas kenaikan harian. Integritas dan Kepuasan sama-sama mulai 30 | ⬜ |
 
 Simulasi F5 (Integritas mulai 30, nilai tengah hari 7/10/15/20/30; pemain tidak kasih kasbon/gratis kecuali cerita):
 
@@ -131,6 +131,7 @@ Simulasi F5 (Integritas mulai 30, nilai tengah hari 7/10/15/20/30; pemain tidak 
 | Sisihkan + sekali gagal setor | 33 / 32 / 32 / 34 / 30 | 86% Papua |
 
 Catatan: dengan mulai 30, sisihkan −3 membuat pemain yang hanya menyisihkan (tanpa dosa lain) kebanyakan dimutasi ke Papua. Kalau mau sisihkan saja masih Mengabdi, pakai −2 (nilai hari 30 ±64, 5% di bawah 45).
+Bonus setor penuh +5 (simulasi gabungan F5+F6, mulai 30/30): Integritas pemain jujur 38 / 48 / 70 / 88 di hari 7/10/15/20 (tanpa bonus 33 / 42 / 60 / 77), jadi Integritas tidak tertinggal terlalu jauh dari Kepuasan. Sisihkan tiap malam: 82% Mengabdi, 17% Papua. Suka kasih lebih (30% pembeli): 69% Pahlawan, 29% Mengabdi. Bonus +8 atau lebih membuat dosa kecil tertutup lagi.
 Belum diputuskan: kasih barang ke ormas tetap −4 (karena dipaksa) atau ikut −8.
 
 | F6 | **Kepuasan** mulai 30 (sebelumnya 70), dan tabel efek per pilihan di bawah | ⬜ |
