@@ -456,7 +456,7 @@ const NPC={dinas:{skin:'#e0a878',hair:'short',hc:'#1c1c1c',shirt:'#e8e2cc',colla
  rini:{skin:'#e3ad85',hair:'hijab',hc:'#2f9a4f',shirt:'#f2c13a'},
  ujang:{skin:'#d69a6c',hair:'short',hc:'#1c1c1c',shirt:'#d6262f',item:'hp'},
  asep:{skin:'#e7b98f',hair:'cap',hc:'#222',shirt:'#7a3b8f',item:'hp'},imas:{skin:'#efc29a',hair:'hijab',hc:'#d6262f',shirt:'#f6e7cf'}};
-const STAFF={rini:{nm:'Mbak Rini',join:2,st:'beras'},ujang:{nm:'Pak Ujang',join:7,st:null},asep:{nm:'Asep',join:10,st:'telur'},imas:{nm:'Teh Imas',join:4,st:'minyak'}};
+const STAFF={rini:{nm:'Mbak Rini',join:2,st:'beras'},imas:{nm:'Teh Imas',join:4,st:'minyak'},ujang:{nm:'Pak Ujang',join:7,st:null},asep:{nm:'Asep',join:10,st:'telur'}};
 
 /* ---------- story ---------- */
 const WA={
@@ -481,7 +481,7 @@ function shuf(a){return a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x
 function fq(k,q){return k==='telur'?String(Math.round(q)):(Math.round(q*100)/100).toString().replace('.',',')}
 function kw(h){return String(h).replace(/Integritas/g,'<span class="kwi">Integritas</span>').replace(/Kepuasan/g,'<span class="kwk">Kepuasan</span>')}
 function esc(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function defaultState(){return{day:1,kas:300000,pribadi:0,pOn:false,integ:70,kep:70,staff:{rini:{unpaid:0,gone:false},ujang:{unpaid:0,gone:false},asep:{unpaid:0,gone:false},imas:{unpaid:0,gone:false}},
+function defaultState(){return{day:1,kas:300000,pribadi:0,pOn:false,integ:70,kep:70,staff:{rini:{unpaid:0,gone:false},imas:{unpaid:0,gone:false},ujang:{unpaid:0,gone:false},asep:{unpaid:0,gone:false}},
 listrikDebt:0,bersihDebt:0,silat:false,flags:{},notes:[],later:[],pLog:[],violPay:0,tiredNext:false,lockNight:'',kerjaOn:false,silatOn:false,sisOn:false,hpGone:0,viol:0,skim:0,gratis:0,carry:[],over:false,dayViol:0,daySkim:0}}
 function newGame(){S=defaultState();startDay()}
 function chg(di,dk){S.integ=Math.max(0,Math.min(100,S.integ+di));S.kep=Math.max(0,Math.min(100,S.kep+dk));
