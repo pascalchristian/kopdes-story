@@ -796,9 +796,8 @@ function renderMalam(){const d=S.day,bills=[{id:'listrik',l:'Listrik',a:25000},{
 <div class="book"><h3>Catatan harian</h3>${esc(diary())}</div>${S.closed?`<div class="card" style="background:#ffd9d4"><b>Toko tutup lebih awal.</b> ${esc(S.closed)}</div>`:''}${S.ovNote.map(x=>`<div class="card">${esc(x)}</div>`).join('')}
 <div class="book kk"><h3>${IC_K} Buku Kas Kopdes</h3><div class="bill"><span>Penjualan hari ini</span><em class="pos">+${rp(S.income)}</em></div>
 ${bills.map(b=>`<label class="bill"><input type="checkbox" ${b.off?'':'checked'} data-b="${b.id}"><span>${esc(b.l)}</span><em>−${rp(b.a)}</em></label>`).join('')}
-<div class="bill" id="sisK" style="display:none"><span>Sisihkan dikit</span><em id="sisKA"></em></div>
+<label class="bill" id="sisRow" style="display:none"><input type="checkbox" id="sis"><span>Sisihkan dikit</span><em>−<span id="sisA"></span></em></label>
 <div class="tot"><span>Sisa Kas Kopdes</span><span id="after"></span></div></div>
-<label class="bill sisx" id="sisRow" style="display:none"><input type="checkbox" id="sis"><span>Sisihkan dikit</span><em>${IC_K}→${IC_P} <span id="sisA"></span></em></label>
 ${S.pOn?`<div class="book kp"><h3>${IC_P} Kantong Pribadi</h3>${S.pLog.map(([l,v])=>`<div class="bill"><span>${esc(l)}</span><em class="${v>0?'pos':'neg'}">${v>0?'+':'−'}${rp(Math.abs(v))}</em></div>`).join('')}<div class="bill" id="sisP" style="display:none"><span>Sisihkan dikit</span><em class="pos" id="sisPA"></em></div><div class="tot"><span>Isi kantong</span><span id="pAfter"></span></div>${S.flags.anton?`<div class="note">DP Anton: ${rp(DP)} paling lambat hari 14</div>`:''}</div>`:''}
 <div class="card"><h3>Malam ini mau ngapain?</h3><div class="act">
 <label><input type="radio" name="a" value="tidur" checked><span>Tidur cepat<small>${lk?why:'Besok segar.'}</small></span></label>
@@ -808,7 +807,7 @@ ${opt('silat','Silaturahmi ke rumah Pak Kades','Kepuasan +5, Integritas +3. Beso
  document.querySelectorAll('#main input[type=checkbox]').forEach(i=>i.onchange=calc);calc();$('#sleep').onclick=endDay}
 function calc(){let t=0;S.bills.forEach(b=>{if(document.querySelector(`[data-b="${b.id}"]`).checked)t+=b.a});
  const sa=SISIH;S.sisA=sa;
- const row=$('#sisRow'),show=S.sisOn&&S.kas-t>=sa;row.style.display=show?'flex':'none';$('#sisA').textContent=rp(sa);if(!show)$('#sis').checked=false;const on=$('#sis').checked,sp=$('#sisP'),sk=$('#sisK');if(sk){sk.style.display=on?'flex':'none';$('#sisKA').textContent='−'+rp(sa)}if(sp){sp.style.display=on?'flex':'none';$('#sisPA').textContent='+'+rp(sa)}const pa=$('#pAfter');if(pa)pa.textContent=rp(S.pribadi+(on?sa:0));
+ const row=$('#sisRow'),show=S.sisOn&&S.kas-t>=sa;row.style.display=show?'flex':'none';$('#sisA').textContent=rp(sa);if(!show)$('#sis').checked=false;const on=$('#sis').checked,sp=$('#sisP');if(sp){sp.style.display=on?'flex':'none';$('#sisPA').textContent='+'+rp(sa)}const pa=$('#pAfter');if(pa)pa.textContent=rp(S.pribadi+(on?sa:0));
  const after=S.kas-t-($('#sis').checked?sa:0);S.after=after;const a=$('#after');a.textContent=rp(after);a.className=after<0?'neg':'';$('#sleep').disabled=after<0;$('#sleep').textContent=after<0?'Kas kurang. Lepas centang tagihan.':'Matikan lampu'}
 function endDay(){if(S.after<0)return;const paid=id=>document.querySelector(`[data-b="${id}"]`).checked;
  S.bills.forEach(b=>{if(paid(b.id))S.kas-=b.a});
