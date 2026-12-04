@@ -362,13 +362,13 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 | --- | --- | --- |
 | Kasih kurang | 0 | −2 |
 | Tegakkan batas | +1 | 0 |
-| Layani pas | 0 | +2 |
+| Layani pas | +1 | +1 |
 | Kasih lebih (di bawah batas) | −2 | +3 |
-| Kasih melebihi batas | −8 | +3 |
+| Kasih melebihi batas | −4 | +3 |
 | Tolak kasbon/gratis | +1 | −2 |
-| Kasih kasbon atau gratis | −8 | +4 |
-| Jual telur retak (setelah aturan) | −8 | −2 |
-| Jual ke tengkulak melebihi batas | −8 per barang | — |
+| Kasih kasbon atau gratis | −4 | +4 |
+| Jual telur retak (setelah aturan) | −4 | −2 |
+| Jual ke tengkulak melebihi batas | −4 per barang | — |
 | Sisihkan dikit (per malam) | −3 | — |
 | Silaturahmi (malam) | +1 | +3 |
 | Setor penuh / setengah / semua sisa kas / tolak | +5 / −15 / −25 / −40 | — |
