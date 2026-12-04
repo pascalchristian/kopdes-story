@@ -333,6 +333,7 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 @keyframes cvpop{0%{opacity:0;transform:translateY(6px) scale(.8)}10%{opacity:1;transform:none}85%{opacity:1}100%{opacity:0}}
 .cvtitle{animation:cvdrop .9s cubic-bezier(.3,1.6,.5,1) both}@keyframes cvdrop{0%{transform:translateY(-140px)}60%{transform:translateY(6px)}80%{transform:translateY(-3px)}100%{transform:none}}
 @media (prefers-reduced-motion: reduce){.cover *{animation:none!important}.cv-lamp{opacity:.9}}
+#wsky,#wsun{transition:fill 2.5s ease,x 2.5s ease,y 2.5s ease}
 </style>
 </head>
 <body>
@@ -390,7 +391,7 @@ const SCENE=`<svg class="bg" viewBox="0 0 110 50" preserveAspectRatio="xMidYMin 
  [45,13,4,5,'#f2c13a'],[50,13,4,5,'#f2c13a'],[55,14,5,4,'#f4efe2'],[61,14,4,4,'#d6262f'],
  [45,24,5,5,'#f4efe2'],[51,25,4,4,'#e9b26b'],[56,24,4,5,'#3d7bd6'],[61,25,4,4,'#f7ead3'],
  [4,16,16,12,'#2d4a3e'],[3,15,18,1,'#7a4a1f'],[3,28,18,1,'#7a4a1f'],[6,18,10,1,'#e8e6da'],[6,21,12,1,'#e8e6da'],[6,24,8,1,'#e8e6da'],
- [24,16,8,8,'#fff'],[27,17,2,3,'#2a1a0e'],[28,19,2,1,'#2a1a0e'],[23,15,10,1,'#2a1a0e']])}
+ [24,16,8,8,'#fff'],[27,17,2,3,'#2a1a0e'],[28,19,2,1,'#2a1a0e'],[23,15,10,1,'#2a1a0e']]).replace('<rect x="71" y="17" width="28" height="18" fill="#9fd3f0"/>','<rect id="wsky" x="71" y="17" width="28" height="18" fill="#bfe6ff"/><rect id="wsun" x="72" y="23" width="3" height="3" fill="#fff3a8"/>')}
  <text x="55" y="8.2" text-anchor="middle" font-family="Pixelify Sans" font-weight="700" font-size="5" fill="#fff">KOPDES MERAH PUTIH</text>
  <text x="55" y="12" text-anchor="middle" font-family="Pixelify Sans" font-size="2.6" fill="#8f1420">Desa Sukamundur</text></svg>`;
 
@@ -640,7 +641,11 @@ function startSiang(){S.phase='siang';
 function cur(){return S.queue[S.qi]}
 function staffAt(st){for(const k in STAFF){if(STAFF[k].st!==st||!S.att[k])continue;if(S.att[k]==='hadir'||(S.att[k]==='telat'&&S.served>=2))return k}return null}
 function autofill(c){(c.order||[]).forEach(o=>{const k=staffAt(o.k);if(!k)return;if(o.k==='telur'&&S.tray){const ok=S.tray.filter(e=>!e.gone&&!e.cr).slice(0,o.q);ok.forEach(e=>e.gone=true);let a=ok.length;const more=Math.min(o.q-a,S.stock.telur);if(more>0){S.stock.telur-=more;a+=more}if(a>0)S.counter.push({k:'telur',q:a,cr:0,staff:STAFF[k].nm});return}const a=Math.min(o.q,S.stock[o.k]);if(a<=0)return;S.stock[o.k]-=a;S.counter.push({k:o.k,q:a,staff:STAFF[k].nm})})}
-function arrive(){if(S.day>=8)fillTray();S.counter=[];S.lock=false;closeSheet();const st=$('#stamp');if(st)st.className='';const nb=$('#next');if(nb)nb.disabled=false;const c=cur();if(!c){endSiang();return}S.curName=c.id&&CAST[c.id]?CAST[c.id].nm:'';
+function skyTick(){const sky=document.getElementById('wsky'),sun=document.getElementById('wsun');if(!sky)return;const n=Math.max(1,S.queue.length),f=Math.min(1,S.qi/n);
+ const C=[[0,'#bfe6ff','#fff3a8'],[.45,'#8fd0ff','#fff7c2'],[.75,'#f7c27a','#ffd36b'],[1,'#f08a5d','#ff9a4d']];let a=C[0],b=C[C.length-1];for(let i=0;i<C.length-1;i++)if(f>=C[i][0]&&f<=C[i+1][0]){a=C[i];b=C[i+1];break}
+ const t=b[0]>a[0]?(f-a[0])/(b[0]-a[0]):0,mix=(x,y)=>'#'+[1,3,5].map(i=>Math.round(parseInt(x.substr(i,2),16)*(1-t)+parseInt(y.substr(i,2),16)*t).toString(16).padStart(2,'0')).join('');
+ sky.setAttribute('fill',mix(a[1],b[1]));sun.setAttribute('fill',mix(a[2],b[2]));sun.setAttribute('x',(72+f*23).toFixed(1));sun.setAttribute('y',(18+Math.abs(f-.5)*2*7).toFixed(1))}
+function arrive(){if(S.day>=8)fillTray();skyTick();S.counter=[];S.lock=false;closeSheet();const st=$('#stamp');if(st)st.className='';const nb=$('#next');if(nb)nb.disabled=false;const c=cur();if(!c){endSiang();return}S.curName=c.id&&CAST[c.id]?CAST[c.id].nm:'';
  if(c.type==='sidak'){sidak(c);return}
  if(c.type==='tengkulak'){S.pat=c.pat;showVisitor(NPC.tengkulak,'happy','Haji Asim, tengkulak dari kota',pick(['Saya borong, Pak. Berapa aja yang ada, saya bayar dua kali lipat.','Minyak, beras, telur, apa aja. Harga dobel, tunai. Gimana?']),'<span class="tag">Bayar 2× harga</span><div class="pat"><i id="pb" style="width:100%"></i></div>',false);renderCounter();renderTabs();renderStation();return}
  if(c.type==='guest'){guest(c);return}

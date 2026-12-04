@@ -178,3 +178,7 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Animasi layar depan: awan bergerak, matahari naik-turun pelan, lampu jendela kopdes menyala berkedip, warga bergerak idle, balon ucapan warga bergantian ("Beras ada, Pak?", "Bayar besok ya…"), judul jatuh dan memantul saat dibuka. Semua mati kalau HP disetel kurangi gerakan.
 - Setelah game over atau ending, simpanan dihapus dan "Main lagi" kembali ke layar depan.
 - Tombol ✕ di kanan atas HUD membuka konfirmasi "Keluar ke layar depan?" (kemajuan sejak pagi hilang, simpanan pagi tetap ada).
+
+## Jendela toko
+
+- Langit di jendela toko berubah sesuai jalannya hari (dihitung dari pengunjung ke berapa dari total pengunjung hari itu): biru muda saat buka, biru terang di tengah hari, oranye sore, lalu jingga saat pengunjung terakhir. Matahari kecil bergerak melengkung dari kiri ke kanan. Perubahannya halus (transisi 2,5 detik) setiap pengunjung baru datang.
