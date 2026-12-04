@@ -596,7 +596,7 @@ function showVisitor(L,mood,name,line,extra,isHtml){const dd=$('#dord');if(dd)dd
 function fitScroll(){}
 function setMood(m){const c=cur();if(!c||!c.id||!CAST[c.id])return;$('#cust').innerHTML=person(CAST[c.id].L,m)}
 function renderCounter(){bookBadge();const el=$('#ctr');if(!el)return;
- el.innerHTML=S.counter.length?S.counter.map((it,i)=>`<span class="chip" data-i="${i}">${ICON[it.k]}${fq(it.k,it.q)} ${UNIT[it.k]}${it.cr?` <span class="neg">(${it.cr} retak)</span>`:''}${it.staff?' <small>✓</small>':''}</span>`).join(''):'<span class="empty">Counter kosong</span>';
+ el.innerHTML=S.counter.length?S.counter.map((it,i)=>`<span class="chip" data-i="${i}">${ICON[it.k]}${fq(it.k,it.q)} ${UNIT[it.k]}${it.cr?` <span class="neg">(${it.cr} retak)</span>`:''}${it.staff?' <small>✓</small>':''}</span>`).join(''):'<span class="empty">Belanjaan kosong</span>';
  el.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{const it=S.counter.splice(+ch.dataset.i,1)[0];S.stock[it.k]+=it.q;renderCounter();renderCrew();if(S.tab)renderStation()})}
 function renderTabs(){renderCrew()}
 function staffNote(k){for(const s in STAFF){if(STAFF[s].st!==k)continue;const nm=STAFF[s].nm;if(S.day<STAFF[s].join)return 'belum ada staf';if(S.staff[s].gone)return nm+' sudah keluar';if(S.att[s]==='absen')return nm+' bolos';if(S.att[s]==='telat')return nm+' masih di jalan'}return 'belum ada staf'}
