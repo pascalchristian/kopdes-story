@@ -165,7 +165,7 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Catatan berisi kejadian penting, bukan cuma utang: janji DP ke Anton (sampai hari 14), ancaman ormas, janji Kang Dedi, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
 - Mulai hari 3, pegawai tetap menyiapkan barang untuk pembeli kasbon. Panah merah = kasbon dikasih: barang keluar, utang dicatat, pelanggaran (Integritas −6, Kepuasan +4). Menolak = tunjuk aturan "Wajib bayar kontan". Pembeli acak tidak pernah membayar kasbonnya.
 - Barang kurang: pembeli tetap bayar sesuai yang didapat, Kepuasan tetap turun.
-- Barang lebih dari pesanan (lewat toleransi ±0,05, masih di bawah batas aturan): pembeli hanya bayar sesuai pesanan, berkomentar senang ("Wah, dilebihin. Makasih, Pak!"), Kepuasan +1, stempel OK, dan tercatat di catatan harian malam.
+- Barang lebih dari pesanan, berlaku untuk minyak, beras, dan telur (lewat toleransi ±0,05; telur lebih 1 butir sudah dihitung; masih di bawah batas aturan): pembeli hanya bayar sesuai pesanan, berkomentar senang ("Wah, dilebihin. Makasih, Pak!"), Kepuasan +1, stempel OK, dan tercatat di catatan harian malam.
 - Stempel hasil pelayanan, tanpa alasan: **PAS** (barang diserahkan), **OK** (barang dikasih sebagian atau lebih dari pesanan, kasbon hari 1–2, barang yang sudah dibayar sesuai catatan), **DITOLAK** (termasuk pembeli yang tidak dikasih apa-apa), dan **MELANGGAR**. Detailnya terlihat dari bubble angka di dekat tamu.
 
 ## Layar depan dan simpanan

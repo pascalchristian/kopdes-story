@@ -732,7 +732,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id],msg=[];let inc=0,di=0,d
  const g={};let cr=0,clean=true,enforced=false,short=false,over=false,extra=false;S.counter.forEach(it=>{g[it.k]=(g[it.k]||0)+it.q;if(it.cr)cr+=it.cr});
  c.order.forEach(o=>{const v=Math.round((g[o.k]||0)*100)/100,max=r[o.k+'Max'],al=max?Math.min(o.q,max):o.q;
   if(max&&v>max+.05){di-=6;dk+=5;S.viol++;S.dayViol++;clean=false;over=true;msg.push(`${LBL[o.k]} melebihi aturan. Pembeli senang (Kepuasan +5), Integritas −6.`)}
-  if(!(max&&v>max+.05)&&v>o.q+.05&&o.k!=='telur'){clean=false;extra=true;msg.push(`${LBL[o.k]} kelebihan dari pesanan. Kelebihannya tidak dibayar.`)}
+  if(!(max&&v>max+.05)&&v>o.q+.05){clean=false;extra=true;msg.push(`${LBL[o.k]} kelebihan dari pesanan. Kelebihannya tidak dibayar.`)}
   if(v>=al-.05){inc+=Math.min(v,o.q)*PRICE[o.k];if(al<o.q&&v<=al+.05){enforced=true}}
   else{inc+=v*PRICE[o.k];const p=v<=0?5:Math.max(1,Math.round((al-v)/al*6));dk-=p;clean=false;short=true;msg.push(`${LBL[o.k]} kurang. Kepuasan −${p}.`)}});
  if(extra&&!short&&!over){dk+=1;msg.push('Pembeli senang dapat lebih. Kepuasan +1.')}
