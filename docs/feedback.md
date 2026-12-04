@@ -118,6 +118,21 @@ Alasan F4 (3.000 simulasi 30 hari per skenario, hari 4 termasuk bayaran Bu Sumi 
 - Kas awal hampir tidak memengaruhi setoran pertama (penjualan 6 hari pertama sudah ±850rb). Fungsinya hanya membayar tagihan hari 1 dan jadi bantalan jangka panjang.
 - Dengan setoran 650rb dan kas awal 100rb: jujur 100% aman (0%), jujur 90% gagal setor ±11%, sisihkan tiap malam tanpa tengkulak ±30%, sisihkan plus tengkulak aman. Kas setelah setoran hari 7 sekitar 412rb, kas akhir hari 30 (jujur) sekitar 1,28jt.
 
+| F5 | **Integritas**: mulai 30 (sebelumnya 70); layani pas 0; menegakkan aturan (tunjuk batas, tolak kasbon/gratis) +1; setiap pelanggaran (kasbon, gratis, lewat batas, jual tengkulak lewat batas) −8; sisihkan dikit −3 per malam (hati nurani, tetap tidak ketahuan); setoran: setor setengah −15, setor semua sisa kas −25, tolak bayar −40. Tanpa batas kenaikan harian | ⬜ |
+
+Simulasi F5 (Integritas mulai 30, nilai tengah hari 7/10/15/20/30; pemain tidak kasih kasbon/gratis kecuali cerita):
+
+| Tipe pemain | Integritas | Ending dari Integritas |
+| --- | --- | --- |
+| Jujur | 41 / 50 / 68 / 85 / 100 | Pahlawan terbuka |
+| Jujur + Mbah Inah dikasih | 33 / 43 / 60 / 78 / 100 | Pahlawan terbuka |
+| Sisihkan tiap malam | 33 / 33 / 35 / 38 / 41 | 67% di bawah 45 (Papua) |
+| Sisihkan + tengkulak seminggu sekali | 33 / 26 / 28 / 22 / 11 | Papua, 14% habis |
+| Sisihkan + sekali gagal setor | 33 / 32 / 32 / 34 / 30 | 86% Papua |
+
+Catatan: dengan mulai 30, sisihkan −3 membuat pemain yang hanya menyisihkan (tanpa dosa lain) kebanyakan dimutasi ke Papua. Kalau mau sisihkan saja masih Mengabdi, pakai −2 (nilai hari 30 ±64, 5% di bawah 45).
+Belum diputuskan: kasih barang ke ormas tetap −4 (karena dipaksa) atau ikut −8.
+
 ## Yang dinilai bagus (pertahankan)
 - Humor lokal: "Kecuali RT", "Petugas hati?", Pak Ujang.
 - Akibat yang terasa: Mbah Inah masuk puskesmas, Bu Sumi melunasi plus tip, grup WA mengeluh setelah tengkulak.
