@@ -895,7 +895,7 @@ function endDay(){if(S.after<0)return;const paid=id=>document.querySelector(`[da
 
  if(S.flags.tambahRini){if(!paid('tambahRini'))S.flags.riniBolos=S.day+1;S.flags.tambahRini=0}
  for(const k in STAFF){if(!joined(k)||S.staff[k].gone)continue;if(paid(k))S.staff[k].unpaid=0;else{S.staff[k].unpaid++;S.staff[k].missP=(S.staff[k].missP||0)+1;if(k==='ujang'){S.carry.push('Pak Ujang mengirim pesan suara 4 menit ke Om Kades soal gajinya. Kepuasan −4.');chg(0,-4)}}}
- if($('#sis').checked){S.kas-=S.sisA;S.pribadi+=S.sisA;S.flags.korup=1;S.flags.sisih=(S.flags.sisih||0)+1;chg(-3,0)}
+ if($('#sis').checked){S.kas-=S.sisA;S.pribadi+=S.sisA;S.flags.korup=1;S.flags.sisih=(S.flags.sisih||0)+1;chg(-3,0);S.carry.push(pick([`Semalam ${rp(S.sisA)} dari kas kopdes pindah ke dompetmu. Tidak ada yang tahu, kecuali kamu. Integritas −3.`,'Kamu mimpi Pak Kades membuka buku kas. Bangun dengan keringat dingin. Integritas −3.',`Uang ${rp(S.sisA)} semalam terasa berat di dompet. Tidur jadi tidak nyenyak. Integritas −3.`]))}
  const a=document.querySelector('input[name=a]:checked').value;
  if(a==='kerja'){S.pribadi+=60000;S.pLogNext=[['Kerja online semalam',60000]]}if(a==='silat'){chg(1,3);S.silat=true}
  S.tiredNext=a!=='tidur';

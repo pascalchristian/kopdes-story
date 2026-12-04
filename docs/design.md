@@ -369,7 +369,7 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 | Kasih kasbon atau gratis | −4 | +4 |
 | Jual telur retak (setelah aturan) | −4 | −2 |
 | Jual ke tengkulak melebihi batas | −4 per barang | — |
-| Sisihkan dikit (per malam) | −3 | — |
+| Sisihkan dikit (per malam; pagi berikutnya muncul kartu "hati nurani" di layar Sebelum buka) | −3 | — |
 | Silaturahmi (malam) | +1 | +3 |
 | Setor penuh / setengah / semua sisa kas / tolak | +5 / −15 / −25 / −40 | — |
 | Listrik / kebersihan nunggak (per pagi) | — | −5 / −3 |
