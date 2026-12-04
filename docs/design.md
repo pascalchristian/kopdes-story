@@ -118,17 +118,18 @@ Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Layani sesuai pe
 - Paling banyak sekitar 5 aturan aktif sehari. Aturan yang dicabut diumumkan di grup WA.
 - Tunjuk aturan wajib baru berlaku setelah pemain lancar (sekitar hari 11) dan juga dikenalkan tamu.
 
-### Buku harian (rencana, menggantikan "buku aturan")
+### Buku harian
 
 Tombol kuning di counter membuka **Buku harian** dengan tiga tab. Tab Harga dihapus karena tidak relevan.
 
 | Tab | Isi | Muncul |
 | --- | --- | --- |
-| **Aturan** | Aturan hari ini. Ketuk aturan untuk menunjukkannya ke pembeli | Hari 1 |
+| **Aturan** | Aturan hari ini. **Tunjuk** aturan ke pembeli. Teks aturan ringkas, misalnya "Wajib bayar kontan" | Hari 1 |
 | **Catatan** | Otomatis dari obrolan penting: utang, barang yang sudah dibayar, janji sogokan. Bisa ditunjuk ke pembeli | Setelah catatan pertama |
 | **Pegawai** | Status pegawai: siapa masuk, telat, bolos, atau mundur, dan gaji yang tertunggak | Setelah pegawai pertama |
 
 - **Dijelaskan sejak awal.** Pak Kades di hari 1 menyebut fungsi buku harian dan cara menunjuk aturan ("Kalau pembeli minta melebihi aturan, buka buku harian, ketuk aturannya"). Pak RT di hari 3 mempraktikkannya sebelum kasus pertama.
+- **Tata letak:** buku menempel di bagian atas layar dengan tinggi tetap. Tab tidak pernah pindah posisi, dan tab yang sudah muncul tidak hilang lagi.
 - **Notifikasi.** Kalau ada catatan atau perubahan baru (pembeli ngutang, pegawai bolos), tombol kuning diberi titik merah atau angka kecil sampai bukunya dibuka.
 - **Tamu awal menyuruh mengecek.** Misalnya Bu Darto: "Coba dicek catatannya, Pak. Suami saya sudah bayar kemarin."
 - Melayani klaim yang ada di catatan = tidak melanggar. Memberi gratis ke klaim yang tidak ada di catatan = pelanggaran biasa. Catatan hilang setelah dipakai atau setelah 3 hari.
@@ -150,7 +151,7 @@ Semua penyebutan waktu memakai **nomor hari** (hari 1, hari 2, ...), tidak memak
 
 ### Menyiapkan barang tanpa pegawai
 
-Muncul sebagai popup dari bawah kalau staf tidak ada (layout di belakang tidak bergerak): tahan untuk menuang minyak, ketuk sendok beras, ketuk butir telur. Tidak ada mekanik mengurangi takaran diam-diam (dihapus): memberi kurang dari pesanan selalu ketahuan pembeli dan tidak memberi untung tersembunyi.
+Muncul sebagai popup dari bawah kalau staf tidak ada (layout di belakang tidak bergerak, **waktu sabar pembeli berhenti** selama popup terbuka): tahan untuk menuang minyak, ketuk sendok beras, ketuk butir telur. Tidak ada mekanik mengurangi takaran diam-diam (dihapus): memberi kurang dari pesanan selalu ketahuan pembeli dan tidak memberi untung tersembunyi.
 
 ### Tamu
 
@@ -197,6 +198,14 @@ Penolakan menumpuk, dan akibatnya ke diri manajer, bukan ke kopdes:
 
 Karena ada 5 kunjungan, pemain boleh menolak paling banyak 3 kali. Jadwal dan isi kunjungan ada di [`story-events.md`](story-events.md).
 
+### Pembeli pergi
+
+Waktu sabar berhenti saat popup Siapkan atau buku harian terbuka. Kalau waktunya habis, muncul kartu "X pergi" (Kepuasan −6, barang di counter kembali ke stok) yang harus diketuk sebelum pembeli berikutnya datang.
+
+### Rak telur
+
+Rak baru untuk tiap pembeli: 10 telur, 1–2 di antaranya retak dengan label RETAK. Pembeli tidak pernah minta lebih dari jumlah telur utuh (maksimal 8). Strip popup menampilkan "Pesanan · dipilih · kurang".
+
 ### Toko tutup lebih awal (dihapus)
 
 Mekanik toko tutup di tengah hari dihapus dulu. Semua pengunjung di antrean selalu datang. Game over tetap terjadi kalau Integritas atau Kepuasan habis.
@@ -216,7 +225,7 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas kabupaten datang sebagai tamu keput
 | 6+ | Potong Rp 300 ribu + SP (Integritas −10) |
 | Listrik atau kebersihan nunggak saat petugas kabupaten datang | Potong tambahan Rp 100 ribu |
 
-- Popup gajian menampilkan rekap singkat lalu gaji yang diterima. Pilihan tambahan **"Kasih amplop"**: penalti hapus, Kas Pribadi berkurang, ada risiko ketahuan.
+- Popup gajian menampilkan rekap singkat lalu gaji yang diterima. Opsi kasih amplop ke petugas dihapus untuk sekarang.
 - Pelanggaran jadi punya harga nyata: memotong uang tiket ke Jepang.
 
 **Jadwal uang (rencana):**
@@ -236,6 +245,13 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas kabupaten datang sebagai tamu keput
 Twist-nya: pemain yang meminjam di hari 21 mengandalkan gaji hari 25 untuk melunasi di hari 26, padahal gaji itu telat.
 
 Petugas kabupaten (gajian) menggantikan sidak acak (sidak acak bisa tetap ada sebagai kejutan). Petugas kabupaten hari 25 sekaligus jadi sidak besar: buku kas diperiksa, selisih dari "sisihkan dikit" bisa ketahuan.
+
+## Dua kas (diputuskan)
+
+- **HUD:** dua chip, ikon toko 🏪 untuk **Kas Kopdes** (kuning) dan ikon dompet 👛 untuk **Kas Pribadi** (biru). Angka disingkat ("2,26 jt", "450 rb"). Perubahan uang muncul di chip yang benar. Chip Kas Pribadi muncul setelah Anton.
+- **Saat Kas Pribadi pertama muncul** (setelah Anton hari 3): popup "Sekarang ada dua kas" yang menjelaskan ikon pertama = Kas Kopdes, ikon kedua = Kas Pribadi.
+- **Malam:** dipisah jadi **Buku Kas Kopdes** (penjualan, kulakan, tagihan, sisa kas) dan **Kantong Pribadi** (gaji, kerja online, hadiah, palakan, isi kantong, target DP). "Sisihkan dikit" jadi baris pindah 🏪 → 👛 di antara keduanya.
+- **Popup keputusan:** setiap efek uang diberi ikon dompetnya.
 
 ## Pegawai
 
@@ -313,7 +329,7 @@ Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris
 | Integritas atau Kepuasan < 45 | "Manajer Jelek Kabur ke Jepang", diviralkan warga |
 | Pinjol belum lunas | Keluarga di desa dikejar debt collector |
 
-**Korupsi** = pernah "sisihkan dikit", menerima sogokan, atau kasih amplop ke petugas kabupaten.
+**Korupsi** = pernah "sisihkan dikit" atau menerima sogokan.
 
 ## Rencana berikutnya
 

@@ -9,7 +9,7 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai di prototipe
 | # | Masalah | Contoh dari playtest | Usulan awal | Status |
 | --- | --- | --- | --- | --- |
 | A1 | **Integritas tidak berarti.** Tiap transaksi pas +2, jadi Integritas mentok di 100 walau banyak pelanggaran | Akhir run 1: Integritas 100 dengan 8 pelanggaran, amplop, suap, dan sisihkan dikit | Transaksi biasa 0. Integritas hanya naik dari tindakan jujur aktif (menolak suap, menolak tengkulak). Hukuman pelanggaran lebih berat | ⬜ |
-| A2 | **Suap selalu menguntungkan** | Hari 10: amplop Rp 100 rb menghapus potongan gaji Rp 300 rb tanpa penalti. Amplop Kang Dedi juga tanpa penalti | Amplop dan sogokan mengurangi Integritas dan menyimpan risiko ketahuan (petugas hari 25, Asep live) | ⬜ |
+| A2 | **Suap selalu menguntungkan** (amplop ke petugas sudah dihapus, sisa: sogokan Kang Dedi) | Hari 10: amplop Rp 100 rb menghapus potongan gaji Rp 300 rb tanpa penalti. Amplop Kang Dedi juga tanpa penalti | Amplop dan sogokan mengurangi Integritas dan menyimpan risiko ketahuan (petugas hari 25, Asep live) | ⬜ |
 | A3 | **Autopilot setelah ada pegawai.** Pegawai menyiapkan otomatis, pemain cuma mengetuk panah. Pesanan di atas batas tidak diberi tanda | Hari 5–6: tanpa sadar memberi beras 5 kg (batas 4) dan minyak 3 L (batas 2) | Pegawai sesekali salah takar. Tanda kecil di ikon pesanan yang melewati batas, setidaknya di hari-hari awal | ⬜ |
 | A4 | **Bobot moral rata** | Menolak Mbah Inah yang sakit dan menolak Mas Gilang endorse hasilnya sama (+3 Integritas, −4 Kepuasan) | Efek berbeda per karakter dan per alasan | ⬜ |
 | A5 | **Setoran membingungkan.** Kesannya pungli, tapi menolak bayar memotong Integritas | WA: "Setoran itu apa sih?" dijawab "Urusan dinas" | Pertegas: setoran itu kewajiban resmi (Integritas) atau pungli (Kepuasan Pak Kades)? | ⬜ |
@@ -21,7 +21,7 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai di prototipe
 | # | Masalah | Usulan awal | Status |
 | --- | --- | --- | --- |
 | B1 | **Integritas dan Kepuasan tidak pernah dijelaskan** (catatan Pascal) | Petugas kabupaten menjelaskan Integritas ("habis = dipecat"), Pak Kades menjelaskan Kepuasan ("habis = didemo"). Bar di HUD berkedip saat disebut | ✅ |
-| B2 | **Kas Kopdes dan Kas Pribadi tidak jelas** (catatan Pascal). Kas Pribadi tidak terlihat di HUD, di layar malam keduanya bercampur, jadi keputusan soal uang pribadi tidak jelas | HUD dua chip 🏪 Kas Kopdes dan 👛 Kas Pribadi (muncul setelah Anton, angka disingkat). Layar malam dipisah jadi Buku Kas Kopdes dan Kantong Pribadi, "sisihkan dikit" jadi baris pindah 🏪 → 👛. Efek di popup selalu memakai ikon dompet. Dijelaskan petugas (hari 1) dan Anton (hari 3). Perlu mockup | ⬜ |
+| B2 | **Kas Kopdes dan Kas Pribadi tidak jelas** (catatan Pascal). Kas Pribadi tidak terlihat di HUD, di layar malam keduanya bercampur, jadi keputusan soal uang pribadi tidak jelas | HUD dua chip 🏪 Kas Kopdes dan 👛 Kas Pribadi (muncul setelah Anton, angka disingkat). Layar malam dipisah jadi Buku Kas Kopdes dan Kantong Pribadi, "sisihkan dikit" jadi baris pindah 🏪 → 👛. Efek di popup selalu memakai ikon dompet. Dijelaskan petugas (hari 1) dan Anton (hari 3). Perlu mockup | ✅ |
 | B3 | "Ketuk → untuk lanjut" tidak jelas maksudnya tombol merah, bukan kotak dialog | Kotak dialog tamu juga bisa diketuk untuk lanjut, atau teksnya menyebut tombol panah merah | ✅ |
 | B4 | Cara menunjuk aturan diajarkan setelah kasus pertama (Bu Tejo 8 kg) | Pak RT datang sebelum Bu Tejo, atau Bu Tejo menunggu sampai diajari | ✅ |
 | B5 | Asep memperkenalkan diri di tengah hari 10, padahal sudah bekerja sejak pagi | Asep jadi tamu pertama di hari 10 | ⬜ |
@@ -37,11 +37,11 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai di prototipe
 
 | # | Masalah | Usulan awal | Status |
 | --- | --- | --- | --- |
-| C1 | Waktu sabar pembeli jalan terus saat popup Siapkan terbuka. Pembeli pergi tanpa terasa, lalu barang di counter bisa terserahkan ke pembeli berikutnya yang minta gratis | Bekukan waktu saat popup terbuka. Saat pembeli pergi, tampilkan kartu "X pergi" yang harus diketuk dulu | ⬜ |
-| C2 | Modal buku aturan di tengah layar dan bergeser saat ganti tab. Tab Catatan muncul dan hilang, posisi tab lain ikut pindah. Salah ketuk mengenai ✕ | Modal menempel di atas dengan tinggi tetap, tab tidak berpindah posisi | ⬜ |
+| C1 | Waktu sabar pembeli jalan terus saat popup Siapkan terbuka. Pembeli pergi tanpa terasa, lalu barang di counter bisa terserahkan ke pembeli berikutnya yang minta gratis | Bekukan waktu saat popup terbuka. Saat pembeli pergi, tampilkan kartu "X pergi" yang harus diketuk dulu | ✅ |
+| C2 | Modal buku aturan di tengah layar dan bergeser saat ganti tab. Tab Catatan muncul dan hilang, posisi tab lain ikut pindah. Salah ketuk mengenai ✕ | Modal menempel di atas dengan tinggi tetap, tab tidak berpindah posisi | ✅ |
 | C3 | Di popup gaji, "Kasih amplop" muncul di posisi tombol "Terima" (hari 10), jadi tidak sengaja menyuap | Tombol utama selalu di posisi yang sama, opsi berisiko dipisah dan diberi warna lain | ✅ |
 | C4 | Saat telur ditambah (hari 8), tombol panah naik dan kepala karakter terpotong | Posisi counter dan tombol tetap berapa pun jumlah barisnya | ⬜ |
-| C5 | Rak telur makin penuh telur retak (8 dari 10 di hari 9). Tanda retak terlalu kecil | Tombol "Buang retak" atau rak diganti tiap pesanan. Tanda retak lebih besar dan kontras. Header popup menampilkan sisa pesanan | ⬜ |
+| C5 | Rak telur makin penuh telur retak (8 dari 10 di hari 9). Tanda retak terlalu kecil | Tombol "Buang retak" atau rak diganti tiap pesanan. Tanda retak lebih besar dan kontras. Header popup menampilkan sisa pesanan | ✅ |
 | C6 | Baris tagihan malam bisa tercentang atau terlepas karena ketukan nyasar saat layar berganti | Jeda singkat sebelum layar malam bisa diketuk, atau toggle hanya lewat kotak centang | ⬜ |
 | C7 | Tombol debug menutupi konten di banyak layar | Pindahkan ke pojok yang kosong atau sembunyikan di balik ketukan panjang | ✅ |
 | C8 | Stempel hasil menutupi teks dan tombol, kadang terpotong di tepi | Posisikan stempel di area toko | ⬜ |

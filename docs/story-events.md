@@ -95,7 +95,7 @@ Anton datang **sebelum gaji pertama**, supaya Kas Pribadi langsung punya tujuan.
 | Pinjol | Hari 14 dan 21 | Bunga 50%, jatuh tempo 5 hari, bisa berujung digebukin |
 
 ### Pinjol
-- **Hari 14 dan 21:** Mas Rendy, "konsultan keuangan digital", datang sebelum Anton (tamu keputusan): "Cair 5 menit, Pak. Buat bayar temen atau... amplop buat petugas kabupaten juga bisa."
+- **Hari 14 dan 21:** Mas Rendy, "konsultan keuangan digital", datang sebelum Anton (tamu keputusan): "Cair 5 menit, Pak. Buat bayar temen juga bisa."
   - Pinjam (misalnya Rp 1 juta) → masuk Kas Pribadi, dibayar Rp 1,5 juta **5 hari kemudian** (hari 19 untuk pinjaman hari 14, hari 26 untuk pinjaman hari 21), tepat setelah gajian
   - Tolak → pergi
 - **Jatuh tempo:** Mas Rendy datang menagih (tamu keputusan).
