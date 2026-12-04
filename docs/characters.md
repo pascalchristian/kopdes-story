@@ -89,6 +89,7 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
 
 ### Haji Asim (tengkulak)
 - **Peran:** pedagang dari kota yang memborong barang subsidi.
+- **Penampilan:** kopiah haji putih, kacamata hitam tebal, kumis, kemeja kuning emas, tas ungu.
 - **Mekanik:** beli berapa saja dengan harga 2×. Pembeli sesudahnya bisa kehabisan, dan grup WA ramai kalau stok cepat habis.
 - **Ciri bicara:** "Saya borong, Pak. Bayar dua kali lipat."
 
