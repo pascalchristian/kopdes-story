@@ -345,3 +345,8 @@ Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris
 ## Telur retak
 
 Telur retak hanya visual untuk minigame memilih telur. Stok hanya menghitung telur utuh; telur retak tidak mengurangi stok dan dibuang saat pembeli berikutnya datang. Telur retak hanya muncul kalau rak penuh (10 butir), jadi pembeli selalu bisa dapat sampai batas 8 butir.
+
+
+## Font angka
+
+Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang terbaca (2 mirip 8). Semua angka 0–9 di teks berfont pixel otomatis memakai Baloo 2 lewat font gabungan `PxDigits` (unicode-range khusus angka), jadi huruf tetap pixel dan angka tetap jelas.
