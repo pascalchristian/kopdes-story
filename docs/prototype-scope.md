@@ -190,3 +190,16 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 
 - Kalau yang datang pegawai (Teh Imas hari 4, Mbak Rini minta tambahan seragam hari 9, Asep hari 10), papan nama dan meja menulis **pegawai**, bukan tamu ("Pegawai, tidak belanja").
 - Mbak Rini minta tambahan biaya seragam hari 9 sebagai pengunjung pertama, sebelum pembeli.
+
+## Tab Pegawai
+
+Tiap pegawai menampilkan bagian yang dipegang dan status hari ini:
+
+| Status | Kapan | Keterangan |
+| --- | --- | --- |
+| Hadir | Gaji dibayar | — |
+| Telat → Hadir | Gaji belum dibayar 1× | "Datang setelah 2 pembeli", lalu "Tadi telat" |
+| Tidak masuk | Gaji belum dibayar 2× | "Gaji belum dibayar dua kali" |
+| Tidak masuk | Mbak Rini, tambahan seragam tidak dibayar | "Urus seragam anak (tambahan tidak dibayar)" |
+| Tidak masuk | Pak Ujang, selalu | "Tidak pernah datang, cuma aktif di grup WA" |
+| Mundur | Gaji belum dibayar 3× | "Sudah mengundurkan diri" (tetap tampil di daftar) |
