@@ -632,7 +632,7 @@ ${st?`<div class="story"><div class="si">${st.k?person(NPC[st.k],'happy'):ICON[s
 <div class="card"><b>Sekitar ${n} pembeli</b> hari ini. ${hint.join(' ')}</div>${S.flags.anton?`<div class="card"><b>DP Anton:</b> ${rp(S.pribadi)} / ${rp(DP)} · ${Math.max(0,14-d)} hari lagi</div>`:''}
 ${S.morning.map(x=>`<div class="card">${kw(esc(x))}</div>`).join('')}
 ${S.attList.length?'<div class="lbl">Pegawai</div>':''}${S.attList.length?`<div class="peg">${S.attList.map(([k,t])=>{const a=k==='ujang'?(S.att.ujang==='hadir'?'hadir':'wa'):S.att[k],[l,c]=stag[a]||stag.hadir;return `<div class="pgt" title="${esc(t)}"><div class="pf">${person(NPC[k],'neutral')}</div><b>${STAFF[k].nm}</b><span class="stg" style="background:${c}">${l}</span></div>`}).join('')}</div>`:''}`}
- $('#main').innerHTML=`<div class="screen pg">${body}</div><div class="foot"><div class="dots">${[0,1].map(i=>`<i class="${i===S.mp?'on':''}"></i>`).join('')}</div><button class="big" id="go">${btn}</button></div>`;
+ $('#main').innerHTML=`<div class="screen pg">${body}</div><div class="foot"><button class="big" id="go">${btn}</button></div>`;
  const w=$('#wab');if(w)w.scrollTop=w.scrollHeight;
  const ob=$('#oldb');if(ob)ob.onclick=()=>{const l=$('#oldl');l.hidden=!l.hidden;ob.textContent=l.hidden?'Lihat ▾':'Tutup ▴'};
  $('#go').onclick=()=>{if(S.mp<1){S.mp++;pagePagi()}else startSiang()}}
