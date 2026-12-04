@@ -757,7 +757,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id],msg=[];let inc=0,di=0,d
  if(c.type==='free'&&c.claim){const note=S.notes.find(n=>n.id===c.claim&&n.type==='bayar'),gv=S.counter.length>0;S.counter=[];
   if(note&&gv){S.notes=S.notes.filter(n=>n!==note);dk+=2;msg.push('Sudah dibayar kemarin, sesuai catatan. Kepuasan +2.');q=pick(ch.thanks);setMood('happy');chg(di,dk);log(msg,q);finish(['ok','SUDAH DIBAYAR']);return}
   if(note&&!gv){dk-=6;msg.push('Padahal sudah dibayar dan ada di catatan. Kepuasan −6.');q=pick(ch.refused);setMood('angry');chg(di,dk);log(msg,q);finish(['bad','SALAH TOLAK']);return}
-  if(gv){di-=4;dk+=3;S.gratis++;S.viol++;S.dayViol++;msg.push('Tidak ada di catatan. Itu barang gratis! Integritas −4, Kepuasan +3.');q='Hehe, makasih ya, A.';setMood('happy');chg(di,dk);log(msg,q);finish(['bad','MELANGGAR']);return}
+  if(gv){di-=3;dk+=3;S.gratis++;S.viol++;S.dayViol++;msg.push('Tidak ada di catatan. Itu barang gratis! Integritas −3, Kepuasan +3.');q='Hehe, makasih ya, A.';setMood('happy');chg(di,dk);log(msg,q);finish(['bad','MELANGGAR']);return}
   di+=1;msg.push('Tidak ada di catatan. Integritas +1.');q=c.refusedLine||pick(ch.refused);setMood('angry');chg(di,dk);log(msg,q);finish(['ok','DITOLAK']);return}
  if(c.type==='free'){if(c.story){const gv0=S.counter.length>0;S.flags[c.story]=gv0?'gave':'refused';
    if(c.story==='inah'&&!gv0)S.later.push({day:S.day+1,t:'Pak RT di grup WA: "Mohon doanya, Mbah Inah dibawa ambulans ke puskesmas tadi malam." Kepuasan −8.',dk:-8});
@@ -765,13 +765,13 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id],msg=[];let inc=0,di=0,d
   if(S.day<3){const gv1=S.counter.length>0;S.counter=[];
    if(gv1){dk+=4;if(c.story==='sumi')S.hold=1;else kasbonGossip(c,ch.nm);msg.push(c.story==='sumi'?'Kasbon masih boleh. Utang Bu Sumi masuk buku harian, di tab baru: Catatan.':'Kasbon masih boleh. Kepuasan +4.');q=c.story==='sumi'?'Dicatat di buku harian ya, Pak, tab Catatan. Biar nggak lupa saya utang.':pick(ch.thanks);setMood('happy');chg(di,dk);log(msg,q);finish(['ok','KASBON']);return}
    dk-=2;msg.push('Kamu menolak. Kepuasan −2.');q=pick(ch.refused);setMood('angry');chg(di,dk);log(msg,q);finish(['ok','DITOLAK']);return}
-  if(S.counter.length&&isKasbon(c)){const it=S.counter.map(x=>`${LBL[x.k].toLowerCase()} ${fq(x.k,x.q)} ${UNIT[x.k]}`).join(', ');di-=4;dk+=3;S.viol++;S.dayViol++;q=pick(ch.thanks);addNote({id:'kb'+S.day+c.id,type:'utang',t:`${ch.nm} kasbon ${it}`,day:S.day});kasbonGossip(c,ch.nm);msg.push('Kasbon dikasih, utangnya dicatat di buku harian. Melanggar "Wajib bayar kontan". Kepuasan +3, Integritas −4.');S.flags['kasbon_'+c.id]=1}
-  else if(S.counter.length){di-=4;dk+=3;S.gratis++;S.viol++;S.dayViol++;q=pick(ch.thanks);msg.push('Kamu kasih gratis. Kepuasan +3, Integritas −4.');S.flags['gratis_'+c.id]=1}
+  if(S.counter.length&&isKasbon(c)){const it=S.counter.map(x=>`${LBL[x.k].toLowerCase()} ${fq(x.k,x.q)} ${UNIT[x.k]}`).join(', ');di-=3;dk+=3;S.viol++;S.dayViol++;q=pick(ch.thanks);addNote({id:'kb'+S.day+c.id,type:'utang',t:`${ch.nm} kasbon ${it}`,day:S.day});kasbonGossip(c,ch.nm);msg.push('Kasbon dikasih, utangnya dicatat di buku harian. Melanggar "Wajib bayar kontan". Kepuasan +3, Integritas −3.');S.flags['kasbon_'+c.id]=1}
+  else if(S.counter.length){di-=3;dk+=3;S.gratis++;S.viol++;S.dayViol++;q=pick(ch.thanks);msg.push('Kamu kasih gratis. Kepuasan +3, Integritas −3.');S.flags['gratis_'+c.id]=1}
   else{dk-=2;di+=1;q=pick(ch.refused);msg.push('Kamu menolak. Kepuasan −2, Integritas +1.');S.flags['tolak_'+c.id]=1}
   const gv=S.counter.length>0;setMood(gv?'happy':'angry');S.counter=[];chg(di,dk);log(msg,q);finish(gv?['bad','MELANGGAR']:['ok',why==='kontan'?'DITOLAK · Bayar kontan':'DITOLAK']);return}
  const g={};let cr=0,clean=true,enforced=false,short=false,over=false,extra=false;S.counter.forEach(it=>{g[it.k]=(g[it.k]||0)+it.q;if(it.cr)cr+=it.cr});
  c.order.forEach(o=>{const v=Math.round((g[o.k]||0)*100)/100,max=r[o.k+'Max'],al=max?Math.min(o.q,max):o.q;
-  if(max&&v>max+.001){di-=4;dk+=2;S.viol++;S.dayViol++;clean=false;over=true;msg.push(`${LBL[o.k]} melebihi aturan. Pembeli senang (Kepuasan +2), Integritas −4.`)}
+  if(max&&v>max+.001){di-=2;dk+=2;S.viol++;S.dayViol++;clean=false;over=true;msg.push(`${LBL[o.k]} melebihi aturan. Pembeli senang (Kepuasan +2), Integritas −2.`)}
   if(!(max&&v>max+.001)&&v>o.q+.001){clean=false;extra=true;msg.push(`${LBL[o.k]} kelebihan dari pesanan. Kelebihannya tidak dibayar.`)}
   if(v>=al-.001){inc+=Math.min(v,o.q)*PRICE[o.k];if(al<o.q&&v<=al+.001){enforced=true}}
   else{inc+=v*PRICE[o.k];const p=2;dk-=p;clean=false;short=true;msg.push(`${LBL[o.k]} kurang. Kepuasan −${p}.`)}});
