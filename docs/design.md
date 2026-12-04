@@ -272,7 +272,7 @@ Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin 
 
 - **Catatan harian:** hanya menyebut kejadian yang pasti terjadi hari itu: berapa kali melanggar aturan, berapa orang ditolak, berapa pembeli pulang dengan belanjaan kurang. Kalau tidak ada semuanya, "Semua pembeli dilayani sesuai aturan." Ditambah satu kalimat flavour acak.
 - **Buku kas:** bisa dijumlah dari atas ke bawah: kas pagi, penjualan hari ini, setoran atau pengeluaran siang lain (kalau ada), tagihan, sisihkan dikit (kalau dicentang), lalu sisa kas. Sisa stok tidak dijual: dikembalikan ke kabupaten (dijelaskan petugas hari 1), jadi tawaran tengkulak lebih menggoda.
-- **Tagihan:** listrik, kebersihan, gaji per pegawai, uang keamanan ormas (hanya di malam setelah ormas memintanya, opsional). Listrik atau kebersihan nunggak menurunkan Kepuasan dan gagal saat sidak.
+- **Tagihan:** listrik, kebersihan, gaji per pegawai, uang keamanan ormas (hanya di malam setelah ormas memintanya, opsional). Listrik atau kebersihan nunggak menurunkan Kepuasan, dan dihitung sebagai poin gagal saat gajian (bonus hilang atau gaji dipotong).
 - **Sisihkan dikit** (dikenalkan Anton sebagai tamu kedua hari 8): tetap Rp 50 ribu per malam pindah dari Kas Kopdes ke Kas Pribadi. Tidak mengurangi Integritas dan tidak pernah ketahuan; hanya jadi flavour di epilog ending kabur.
 - **Kegiatan malam:** di awal hanya **Tidur**. Opsi lain terbuka setelah dikenalkan tamu **(rencana)**:
 
