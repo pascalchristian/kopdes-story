@@ -157,7 +157,10 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 
 ## Buku harian dan kasbon
 
-- Tombol kuning (buku harian) muncul hari 2 saat Bu Sumi kasbon: dia menunjuk tombol kuning, isinya baru tab Catatan.
-- Hari 3 petugas menambahkan tab Aturan di tombol yang sama.
+- Hari 1, **Pak RT** (tamu ketiga) mengenalkan tombol kuning: buku harian, isinya daftar harga dulu.
+- Hari 2, Bu Sumi kasbon dan membuka tab **Catatan**. Setelah kasbon dikasih, layar menunggu pemain menekan panah dulu supaya penjelasannya terbaca.
+- Hari 3, petugas menambahkan tab **Aturan** di tombol yang sama.
+- Catatan berisi kejadian penting, bukan cuma utang: janji DP ke Anton (sampai hari 14), ancaman ormas, janji Kang Dedi, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
 - Mulai hari 3, pegawai tetap menyiapkan barang untuk pembeli kasbon. Panah merah = kasbon dikasih: barang keluar, utang dicatat, pelanggaran (Integritas −6, Kepuasan +4). Menolak = tunjuk aturan "Wajib bayar kontan". Pembeli acak tidak pernah membayar kasbonnya.
 - Barang kurang: pembeli tetap bayar sesuai yang didapat, Kepuasan tetap turun.
+- Stempel hasil pelayanan hanya dua: **PAS** (barang diserahkan) atau **DITOLAK**. Tidak ada alasan; akibatnya terlihat dari bubble angka di dekat tamu.
