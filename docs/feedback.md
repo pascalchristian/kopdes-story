@@ -140,8 +140,8 @@ Belum diputuskan: kasih barang ke ormas tetap −4 (karena dipaksa) atau ikut �
 | Kasih kurang | 0 | −2 |
 | Tegakkan batas | +1 | 0 |
 | Layani pas | 0 | +2 |
-| Kasih lebih (masih di bawah batas) | −2 | +2 |
-| Kasih melebihi batas | −8 | +2 |
+| Kasih lebih (masih di bawah batas) | −2 | +3 |
+| Kasih melebihi batas | −8 | +4 |
 | Tolak kasbon/gratis | +1 | −2 |
 | Kasih kasbon atau gratis (disamakan; kasbon non-cerita tidak pernah dibayar) | −8 | +4 |
 | Silaturahmi (malam) | +3 | +3 (sebelumnya +5) |
@@ -160,6 +160,8 @@ Simulasi F6 (Kepuasan mulai 30, hari 3/7/10/15/20/30):
 | Jujur, 10% salah takar, silaturahmi | 48 / 60 / 70 / 74 / 81 / 92 | 79% |
 
 Pilihan malam jadi bermakna: kerja online untuk uang, silaturahmi untuk Kepuasan.
+
+Secara flavour, pembeli yang dapat lebih selalu lebih senang daripada yang dilayani pas: pas +2, lebih di bawah batas +3, lebih di atas batas +4 (setara kasbon/gratis). Harganya ada di Integritas.
 
 ## Yang dinilai bagus (pertahankan)
 - Humor lokal: "Kecuali RT", "Petugas hati?", Pak Ujang.
