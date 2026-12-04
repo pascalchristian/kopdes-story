@@ -179,6 +179,9 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Setelah game over atau ending, simpanan dihapus dan "Main lagi" kembali ke layar depan.
 - Tombol ✕ di kanan atas HUD membuka konfirmasi "Keluar ke layar depan?" (kemajuan sejak pagi hilang, simpanan pagi tetap ada).
 
-## Jendela toko
+## Jendela toko dan jam dinding
 
-- Langit di jendela toko berubah sesuai jalannya hari (dihitung dari pengunjung ke berapa dari total pengunjung hari itu): biru muda saat buka, biru terang di tengah hari, oranye sore, lalu jingga saat pengunjung terakhir. Matahari kecil bergerak melengkung dari kiri ke kanan. Perubahannya halus (transisi 2,5 detik) setiap pengunjung baru datang.
+- Langit di jendela toko dan jam dinding mengikuti jalannya hari. Pengunjung pertama = 0% (jam 08.00, biru muda), pengunjung terakhir = 100% (jam 17.00, jingga), apa pun jumlah pengunjungnya (paling banyak 8 langkah).
+- Urutan warna: biru muda, biru terang, biru pucat, kuning hangat, oranye sore, jingga. Matahari kecil bergerak melengkung dari kiri ke kanan.
+- Jam dinding: jarum pendek bergeser setiap pengunjung baru datang; jarum panjang berputar pelan terus selama siang.
+- Setiap perubahan berjalan halus sekitar 2,5 detik.
