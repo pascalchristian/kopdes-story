@@ -22,7 +22,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Siang:**
   1. **Petugas kabupaten** (tamu pertama): kontrak 30 hari, gajian tiap 5 hari, setoran tiap 7 hari, evaluasi hari 30, dan arti **Integritas**.
   Petugas juga menjelaskan: barang yang tidak laku sore hari **dikembalikan ke kabupaten**, tidak jadi uang. (Ini yang bikin tawaran tengkulak menggoda.)
-  2. **Pak Kades** (tamu kedua): cara kerja toko (tombol Siapkan, counter, tombol panah merah), kiriman stok tiap pagi, dan arti **Kepuasan**.
+  2. **Pak Kades** (tamu kedua): cara kerja toko (tombol Siapkan, meja, tombol panah merah), kiriman stok tiap pagi, dan arti **Kepuasan**.
   3. Sekitar 4 pembeli, cuma minyak dan beras.
 - **Malam:** catatan harian, buku kas, listrik, kebersihan. Kegiatan malam hanya tidur.
 

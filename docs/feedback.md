@@ -37,7 +37,7 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai di prototipe
 
 | # | Masalah | Usulan awal | Status |
 | --- | --- | --- | --- |
-| C1 | Waktu sabar pembeli jalan terus saat popup Siapkan terbuka. Pembeli pergi tanpa terasa, lalu barang di counter bisa terserahkan ke pembeli berikutnya yang minta gratis | Bekukan waktu saat popup terbuka. Saat pembeli pergi, tampilkan kartu "X pergi" yang harus diketuk dulu | ✅ |
+| C1 | Waktu sabar pembeli jalan terus saat popup Siapkan terbuka. Pembeli pergi tanpa terasa, lalu barang di meja bisa terserahkan ke pembeli berikutnya yang minta gratis | Bekukan waktu saat popup terbuka. Saat pembeli pergi, tampilkan kartu "X pergi" yang harus diketuk dulu | ✅ |
 | C2 | Modal buku aturan di tengah layar dan bergeser saat ganti tab. Tab Catatan muncul dan hilang, posisi tab lain ikut pindah. Salah ketuk mengenai ✕ | Modal menempel di atas dengan tinggi tetap, tab tidak berpindah posisi | ✅ |
 | C3 | Di popup gaji, "Kasih amplop" muncul di posisi tombol "Terima" (hari 10), jadi tidak sengaja menyuap | Tombol utama selalu di posisi yang sama, opsi berisiko dipisah dan diberi warna lain | ✅ |
 | C4 | Saat telur ditambah (hari 8), tombol panah naik dan kepala karakter terpotong | Posisi counter dan tombol tetap berapa pun jumlah barisnya | ⬜ |

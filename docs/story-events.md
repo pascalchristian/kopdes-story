@@ -16,7 +16,7 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | Hari | Tamu | Yang dibuka besok (atau malam itu) |
 | --- | --- | --- |
 | 1 | Petugas kabupaten (tamu pertama): aturan dari kabupaten, gajian tiap 5 hari, setoran tiap 7 hari Rp 750 ribu, evaluasi hari 30 | Tutorial kontrak |
-| 1 | Pak Kades (tamu kedua): ikuti aturan, taruh barang di counter untuk dijual, kiriman stok tiap pagi | Tutorial toko |
+| 1 | Pak Kades (tamu kedua): ikuti aturan, taruh barang di meja untuk dijual, kiriman stok tiap pagi | Tutorial toko |
 | 2 | Bu Sumi minta kasbon (masih boleh) | Event bersambung pertama |
 | 2 | Pak Kades: "Besok Mbak Rini mulai bantu, Dik. Dia pegang beras." | Pegawai pertama, tombol − + |
 | 2 | Pak Kades: "Beras subsidi dibatasi ya, biar kebagian semua." | Aturan batas beras |
@@ -177,7 +177,7 @@ Variasi yang lucu: Pak Ujang minta tambahan padahal tidak pernah kerja, dan Asep
 | --- | --- | --- | --- |
 | **Titipan Pak Kades** | Hari 6+ | Pembeli: "Ini titipan Pak Kades, minyaknya 5 liter." | Tunjuk aturan → pergi; 50% besoknya Pak Kades sindir di WA. Kasih → melanggar |
 | **Bu Tejo vs Bu Yati** | Hari 7+ | Bu Tejo minta Bu Yati jangan dikasih banyak, lalu Bu Yati datang | Sesuai aturan → Bu Tejo ngomel di WA. Dikurangi → melanggar. Murni drama |
-| **Pak Ujang muncul** | Acak setelah ia gabung | Datang, foto di counter, pulang. Caption di WA: "Kerja keras hari ini 💪" | Tanpa pilihan, pengingat gajinya tetap ditagih |
+| **Pak Ujang muncul** | Acak setelah ia gabung | Datang, foto di meja, pulang. Caption di WA: "Kerja keras hari ini 💪" | Tanpa pilihan, pengingat gajinya tetap ditagih |
 | **Timbangan rusak** | Pagi acak | Timbangan miring 0,5 kg | Beli baru → Kas −. Biarkan → semua beras kurang, berisiko ketahuan |
 | **Mantan manajer** | Hari 9–12 | Pak Hendra, kabur ke Malaysia lalu pulang karena rindu sambal | Ngobrol: bocoran "sisihkan dikit" dan lolos sidak, foreshadow ending kabur |
 | **Mbak Rini pinjam uang** | Hari 15+ | Butuh Rp 200 ribu untuk anaknya | Kasih → dia tidak akan mundur walau gaji telat. Tolak → diam-diam cari kerja lain |

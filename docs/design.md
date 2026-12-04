@@ -53,7 +53,7 @@ Hindari istilah teknis dan istilah yang membocorkan mekanik masa depan:
 ### Hari 1: dua tamu tutorial (rencana)
 
 1. **Petugas kabupaten** (tamu pertama): menjelaskan kontrak. Ada aturan dari kabupaten (hari ini cuma layani sesuai permintaan pembeli), gajian tiap 5 hari, setoran tiap 7 hari sebesar Rp 750 ribu (angka masih bisa diatur), dan evaluasi di hari 30.
-2. **Pak Kades** (tamu kedua): mengajari cara kerja toko. Ikuti aturan, taruh barang di counter lalu serahkan untuk dijual, dan tiap pagi ada kiriman stok dari kabupaten.
+2. **Pak Kades** (tamu kedua): mengajari cara kerja toko. Ikuti aturan, taruh barang di meja lalu serahkan untuk dijual, dan tiap pagi ada kiriman stok dari kabupaten.
 
 ### Hari 30: langsung evaluasi (rencana)
 
@@ -120,7 +120,7 @@ Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Layani sesuai pe
 
 ### Buku harian
 
-Tombol kuning di counter membuka **Buku harian** dengan tiga tab. Tab Harga dihapus karena tidak relevan.
+Tombol kuning di meja membuka **Buku harian** dengan tiga tab. Tab Harga dihapus karena tidak relevan.
 
 | Tab | Isi | Muncul |
 | --- | --- | --- |
@@ -204,7 +204,7 @@ Karena ada 5 kunjungan, pemain boleh menolak paling banyak 3 kali. Jadwal dan is
 
 ### Pembeli pergi
 
-Waktu sabar berhenti saat popup Siapkan atau buku harian terbuka. Kalau waktunya habis, muncul kartu "X pergi" (Kepuasan −6, barang di counter kembali ke stok) yang harus diketuk sebelum pembeli berikutnya datang.
+Waktu sabar berhenti saat popup Siapkan atau buku harian terbuka. Kalau waktunya habis, muncul kartu "X pergi" (Kepuasan −6, barang di meja kembali ke stok) yang harus diketuk sebelum pembeli berikutnya datang.
 
 ### Rak telur
 
