@@ -185,3 +185,8 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Urutan warna: biru muda, biru terang, biru pucat, kuning hangat, oranye sore, jingga. Matahari kecil bergerak melengkung dari kiri ke kanan.
 - Jam dinding: kedua jarum langsung loncat ke posisi baru setiap pengunjung baru datang, tanpa animasi putar.
 - Setiap perubahan berjalan halus sekitar 2,5 detik.
+
+## Pegawai sebagai tamu
+
+- Kalau yang datang pegawai (Teh Imas hari 4, Mbak Rini minta tambahan seragam hari 9, Asep hari 10), papan nama dan meja menulis **pegawai**, bukan tamu ("Pegawai, tidak belanja").
+- Mbak Rini minta tambahan biaya seragam hari 9 sebagai pengunjung pertama, sebelum pembeli.
