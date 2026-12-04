@@ -174,5 +174,6 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Ada simpanan: **Lanjutkan** (menampilkan hari dan Kas Kopdes) di atas, **Mulai Baru** di bawah. Mulai Baru meminta konfirmasi karena simpanan lama akan ditimpa.
 - Belum ada simpanan: **Mulai Baru** di atas, Lanjutkan abu-abu.
 - Game tersimpan otomatis di browser setiap pagi (awal hari). Lanjutkan membuka pagi hari terakhir yang tersimpan.
+- Format simpanan: `localStorage['kopdesSave'] = {v: 1, s: {...}}`. Hanya kolom yang perlu dibawa antar hari yang disimpan (hari, kas, dompet, meter, pegawai, tunggakan, flags cerita, catatan, event terjadwal, warga pindah, status ormas, fitur yang sudah terbuka). Antrean pembeli, stok, dan isi meja dibuat ulang tiap pagi. Simpanan dengan versi lain diabaikan; naikkan `SAVE_VER` kalau struktur state berubah.
 - Setelah game over atau ending, simpanan dihapus dan "Main lagi" kembali ke layar depan.
 - Tombol ✕ di kanan atas HUD membuka konfirmasi "Keluar ke layar depan?" (kemajuan sejak pagi hilang, simpanan pagi tetap ada).
