@@ -512,7 +512,7 @@ function drawOrder(c){const d=$('#dord');if(!d||!c.order)return;const pat=d.quer
 function kasbonGossip(c,nm){if(c.story||c.claim)return;const inSQ=Object.values(SQ).flat().some(([,it])=>it.id===c.id)||Object.values(WA).flat().some(w=>w[0]===nm)||['Bu Haji Romlah','Bu Tejo','Teh Imas','Bu RT','Pak RT'].includes(nm);
  const stay=[['Bu Haji Romlah',`Kemarin ${nm} ngebon di kopdes ya? Jangan ditunggu, Pak. Dari dulu memang nggak niat bayar.`],['Bu Tejo',`Hati-hati sama ${nm}, Pak. Utang di warung sebelah juga belum lunas.`],['Teh Imas',`${nm} tadi pagi lewat depan kopdes, pura-pura nggak lihat. 🙈`]],
  move=[['Bu RT',`${nm} katanya pindah ke rumah anaknya di Bekasi. Utangnya di kopdes gimana tuh?`],['Pak RT',`Ada yang lihat ${nm}? Rumahnya kosong, katanya merantau ke Batam.`]];
- const mv=!inSQ&&Math.random()<.4,g=pick(mv?move:stay).slice();if(g[0]===nm)g[0]='Bu RT';if(mv)(S.moved||(S.moved=[])).push(c.id);S.later.push({day:S.day+1+rnd(2),wa:g})}
+ const mv=!inSQ&&Math.random()<.4,g=pick(mv?move:stay).slice();if(g[0]===nm)g[0]='Bu RT';if(mv)(S.moved||(S.moved=[])).push(c.id);S.later.push({day:S.day+1+rnd(2),wa:g,rmNote:'kb'+S.day+c.id})}
 function isKasbon(c){return c.type==='free'&&!c.claim&&(S.day<3||/nanti|besok|ngebon|gajian|bayar/i.test(c.line||''))}
 function joined(k){return S.day>=STAFF[k].join&&!S.staff[k].gone}
 
@@ -538,7 +538,7 @@ function startDay(){saveGame();S.dst={};S.pegNew=0;if(S.day>=3&&rules(S.day).som
  if(S.listrikDebt>0){m.push('Listrik nunggak: toko gelap, kulkas mati. Kepuasan −5.');chg(0,-5)}
  if(S.bersihDebt>0){m.push('Uang kebersihan belum dibayar: sampah menumpuk di depan toko. Kepuasan −3.');chg(0,-3)}
  if(S.tengPen){chg(0,-4);S.tengPen=false}
- S.waToday=[];S.later=S.later.filter(x=>{if(x.day!==d)return true;if(x.t)m.push(x.t);if(x.wa)S.waToday.push(x.wa);if(x.di||x.dk)chg(x.di||0,x.dk||0);if(x.fn)x.fn();if(x.k)LATERK[x.k]();return false});
+ S.waToday=[];S.later=S.later.filter(x=>{if(x.day!==d)return true;if(x.t)m.push(x.t);if(x.wa)S.waToday.push(x.wa);if(x.rmNote)S.notes=S.notes.filter(n=>n.id!==x.rmNote);if(x.di||x.dk)chg(x.di||0,x.dk||0);if(x.fn)x.fn();if(x.k)LATERK[x.k]();return false});
  S.notes=S.notes.filter(n=>n.until?d<=n.until:d-n.day<=3);
  S.lockNight=S.tiredNext?'capek':'';S.tiredNext=false;if(S.hpGone&&S.hpGone<d&&S.hpGone!==999)S.hpGone=0;
  if(S.silat){m.push(pick(['Semalam Pak Kades cerita panjang soal masa mudanya. "Kopdes aman ya, Dik. Saya pantau."','Pak Kades membocorkan rahasia: "Setoran itu yang penting lancar, Dik. Caranya terserah."','Pak Kades titip salam untuk Pak Camat. Kamu tidak kenal Pak Camat.']));S.silat=false;S.flags.budi=(S.flags.budi||0)+1}
