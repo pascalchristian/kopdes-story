@@ -544,8 +544,8 @@ function startDay(){saveGame();S.dst={};S.pegNew=0;if(S.day>=3&&rules(S.day).som
   if(k==='ujang'){S.att[k]=d===5?'hadir':'absen';al.push([k,d===5?'Hadir. Duduk di pojok, main HP, lalu pulang jam 10.':'Tidak datang. Online di grup WA.']);continue}
   if(s.unpaid>=3){s.gone=true;if(k==='asep'){m.push('Asep bikin video "Kerja di Kopdes Gak Digaji". 40 ribu views. Integritas −10.');chg(-10,0)}else m.push(nm+' mengundurkan diri. "Maaf Pak, saya juga butuh makan."');continue}
   S.att[k]=s.unpaid===0?'hadir':s.unpaid===1?'telat':'absen';if(k==='rini'&&S.flags.riniBolos===d){S.att[k]='absen';al.push([k,'Izin. "Maaf Pak, ngurus seragam anak sendiri."']);continue}
-  al.push([k,s.unpaid===0?'Hadir, pegang stasiun '+STAFF[k].st+'.':s.unpaid===1?'Telat. "Lagi di jalan, Pak." Baru datang setelah dua pembeli.':'Bolos seharian. Gaji belum dibayar dua kali.'])}
- if(al.some(([k])=>S.att[k]&&S.att[k]!=='hadir')){S.bookNew=1;S.pegNew=1}
+  al.push([k,s.unpaid===0?'Hadir, pegang '+STAFF[k].st+'.':s.unpaid===1?'Telat. "Lagi di jalan, Pak." Baru datang setelah dua pembeli.':'Bolos seharian. Gaji belum dibayar dua kali.'])}
+ if(al.some(([k])=>k!=='ujang'&&S.att[k]&&S.att[k]!=='hadir')){S.bookNew=1;S.pegNew=1}
  for(const k in S.att)if(STAFF[k].st&&S.att[k]==='absen'&&(STAFF[k].st!=='telur'||d>=8))S.lockNight=S.lockNight||'manual';
  S.morning=m;S.attList=al;
  const r=RULES[d];S.queue=genQueue();const need={minyak:0,beras:0,telur:0};
