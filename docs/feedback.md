@@ -2,7 +2,7 @@
 
 Tampungan feedback untuk prototipe hari 1–10. Belum diputuskan atau dikerjakan kecuali ditandai. Sumber: playtest oleh agent terpisah (4 Desember 2026, dua run, layar 360×640) dan catatan Pascal.
 
-Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai
+Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai di prototipe
 
 ## A. Inti gameplay (perlu diputuskan dulu)
 
@@ -14,24 +14,24 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai
 | A4 | **Bobot moral rata** | Menolak Mbah Inah yang sakit dan menolak Mas Gilang endorse hasilnya sama (+3 Integritas, −4 Kepuasan) | Efek berbeda per karakter dan per alasan | ⬜ |
 | A5 | **Setoran membingungkan.** Kesannya pungli, tapi menolak bayar memotong Integritas | WA: "Setoran itu apa sih?" dijawab "Urusan dinas" | Pertegas: setoran itu kewajiban resmi (Integritas) atau pungli (Kepuasan Pak Kades)? | ⬜ |
 | A6 | **Uang terlalu mudah** | Hari 7 kas Rp 2,26 jt, setoran Rp 750 rb bukan dilema. Akhir run 1 DP Anton terlampaui | Seimbangkan ulang harga, stok, tagihan, dan setoran | ⬜ |
-| A7 | **Hapus mekanik takaran dikurangi diam-diam** (keputusan Pascal). Di prototipe masih ada: memberi ≥80% pesanan bisa lolos dengan bayaran penuh, peluang ketahuan 20% (40% saat Asep live), catatan harian "skim", kartu Asep "jangan sampai takaranmu masuk kamera" | — | Hapus dari kode. Memberi kurang selalu ketahuan, bayar sesuai yang diterima, Kepuasan − | 🟨 diputuskan, belum diterapkan |
+| A7 | **Hapus mekanik takaran dikurangi diam-diam** (keputusan Pascal). Di prototipe masih ada: memberi ≥80% pesanan bisa lolos dengan bayaran penuh, peluang ketahuan 20% (40% saat Asep live), catatan harian "skim", kartu Asep "jangan sampai takaranmu masuk kamera" | — | Hapus dari kode. Memberi kurang selalu ketahuan, bayar sesuai yang diterima, Kepuasan − | ✅ |
 
 ## B. Onboarding dan kejelasan
 
 | # | Masalah | Usulan awal | Status |
 | --- | --- | --- | --- |
-| B1 | **Integritas dan Kepuasan tidak pernah dijelaskan** (catatan Pascal) | Petugas kabupaten menjelaskan Integritas ("habis = dipecat"), Pak Kades menjelaskan Kepuasan ("habis = didemo"). Bar di HUD berkedip saat disebut | ⬜ |
+| B1 | **Integritas dan Kepuasan tidak pernah dijelaskan** (catatan Pascal) | Petugas kabupaten menjelaskan Integritas ("habis = dipecat"), Pak Kades menjelaskan Kepuasan ("habis = didemo"). Bar di HUD berkedip saat disebut | ✅ |
 | B2 | **Kas Kopdes dan Kas Pribadi tidak jelas** (catatan Pascal). Kas Pribadi tidak terlihat di HUD, di layar malam keduanya bercampur, jadi keputusan soal uang pribadi tidak jelas | HUD dua chip 🏪 Kas Kopdes dan 👛 Kas Pribadi (muncul setelah Anton, angka disingkat). Layar malam dipisah jadi Buku Kas Kopdes dan Kantong Pribadi, "sisihkan dikit" jadi baris pindah 🏪 → 👛. Efek di popup selalu memakai ikon dompet. Dijelaskan petugas (hari 1) dan Anton (hari 3). Perlu mockup | ⬜ |
-| B3 | "Ketuk → untuk lanjut" tidak jelas maksudnya tombol merah, bukan kotak dialog | Kotak dialog tamu juga bisa diketuk untuk lanjut, atau teksnya menyebut tombol panah merah | ⬜ |
-| B4 | Cara menunjuk aturan diajarkan setelah kasus pertama (Bu Tejo 8 kg) | Pak RT datang sebelum Bu Tejo, atau Bu Tejo menunggu sampai diajari | ⬜ |
+| B3 | "Ketuk → untuk lanjut" tidak jelas maksudnya tombol merah, bukan kotak dialog | Kotak dialog tamu juga bisa diketuk untuk lanjut, atau teksnya menyebut tombol panah merah | ✅ |
+| B4 | Cara menunjuk aturan diajarkan setelah kasus pertama (Bu Tejo 8 kg) | Pak RT datang sebelum Bu Tejo, atau Bu Tejo menunggu sampai diajari | ✅ |
 | B5 | Asep memperkenalkan diri di tengah hari 10, padahal sudah bekerja sejak pagi | Asep jadi tamu pertama di hari 10 | ⬜ |
 | B6 | Petugas bilang "kontrak 30 hari", prototipe cuma 10 hari | Biarkan 30 hari, tapi layar akhir prototipe menyebut "Bersambung" | ⬜ |
-| B7 | Label "Minta gratis" untuk pembeli yang minta bayar nanti (mulai hari 5) | Label "Bayar nanti" untuk kasbon, "Minta gratis" untuk gratis | ⬜ |
+| B7 | Label "Minta gratis" untuk pembeli yang minta bayar nanti (mulai hari 5) | Label "Bayar nanti" untuk kasbon, "Minta gratis" untuk gratis | ✅ |
 | B8 | Ancaman ormas di penolakan pertama tidak terasa punya akibat | Beri isyarat bahwa mereka akan kembali, misalnya catatan harian atau entri Catatan | ⬜ |
-| B9 | **Buku aturan tidak jelas** (catatan Pascal): fungsinya dan cara menunjuk aturan tidak dijelaskan lebih awal, tab Harga tidak relevan, dan isinya bukan cuma aturan | Ganti nama jadi **Buku harian** dengan tab Aturan, Catatan, Pegawai (tab Harga dihapus). Pak Kades menjelaskan di hari 1, Pak RT mempraktikkan di hari 3 sebelum kasus pertama. Lihat design.md | 🟨 diputuskan, belum diterapkan |
-| B10 | **Catatan baru tidak terlihat** (catatan Pascal) | Titik merah atau angka di atas tombol kuning saat ada catatan atau perubahan pegawai baru. Tamu awal menyuruh mengecek ("Coba dicek catatannya, Pak") | 🟨 diputuskan, belum diterapkan |
-| B11 | **Nama hari dan tanggal membingungkan** (catatan Pascal) | Selalu pakai nomor hari: "hari 4", "DP hari 14". HUD tanpa nama hari | 🟨 diputuskan, docs sudah diubah, prototipe belum |
-| B12 | **Batas aturan berubah-ubah tanpa alasan** (catatan Pascal) | Progres lewat aturan baru. Aturan lama tidak berubah, kecuali ada cerita sehari sebelumnya. Hapus aturan "angka batas berubah tiap hari" | 🟨 diputuskan, docs sudah diubah, prototipe belum |
+| B9 | **Buku aturan tidak jelas** (catatan Pascal): fungsinya dan cara menunjuk aturan tidak dijelaskan lebih awal, tab Harga tidak relevan, dan isinya bukan cuma aturan | Ganti nama jadi **Buku harian** dengan tab Aturan, Catatan, Pegawai (tab Harga dihapus). Pak Kades menjelaskan di hari 1, Pak RT mempraktikkan di hari 3 sebelum kasus pertama. Lihat design.md | ✅ |
+| B10 | **Catatan baru tidak terlihat** (catatan Pascal) | Titik merah atau angka di atas tombol kuning saat ada catatan atau perubahan pegawai baru. Tamu awal menyuruh mengecek ("Coba dicek catatannya, Pak") | ✅ |
+| B11 | **Nama hari dan tanggal membingungkan** (catatan Pascal) | Selalu pakai nomor hari: "hari 4", "DP hari 14". HUD tanpa nama hari | ✅ |
+| B12 | **Batas aturan berubah-ubah tanpa alasan** (catatan Pascal) | Progres lewat aturan baru. Aturan lama tidak berubah, kecuali ada cerita sehari sebelumnya. Hapus aturan "angka batas berubah tiap hari" | ✅ |
 
 ## C. UI dan tata letak
 
@@ -39,11 +39,11 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai
 | --- | --- | --- | --- |
 | C1 | Waktu sabar pembeli jalan terus saat popup Siapkan terbuka. Pembeli pergi tanpa terasa, lalu barang di counter bisa terserahkan ke pembeli berikutnya yang minta gratis | Bekukan waktu saat popup terbuka. Saat pembeli pergi, tampilkan kartu "X pergi" yang harus diketuk dulu | ⬜ |
 | C2 | Modal buku aturan di tengah layar dan bergeser saat ganti tab. Tab Catatan muncul dan hilang, posisi tab lain ikut pindah. Salah ketuk mengenai ✕ | Modal menempel di atas dengan tinggi tetap, tab tidak berpindah posisi | ⬜ |
-| C3 | Di popup gaji, "Kasih amplop" muncul di posisi tombol "Terima" (hari 10), jadi tidak sengaja menyuap | Tombol utama selalu di posisi yang sama, opsi berisiko dipisah dan diberi warna lain | ⬜ |
+| C3 | Di popup gaji, "Kasih amplop" muncul di posisi tombol "Terima" (hari 10), jadi tidak sengaja menyuap | Tombol utama selalu di posisi yang sama, opsi berisiko dipisah dan diberi warna lain | ✅ |
 | C4 | Saat telur ditambah (hari 8), tombol panah naik dan kepala karakter terpotong | Posisi counter dan tombol tetap berapa pun jumlah barisnya | ⬜ |
 | C5 | Rak telur makin penuh telur retak (8 dari 10 di hari 9). Tanda retak terlalu kecil | Tombol "Buang retak" atau rak diganti tiap pesanan. Tanda retak lebih besar dan kontras. Header popup menampilkan sisa pesanan | ⬜ |
 | C6 | Baris tagihan malam bisa tercentang atau terlepas karena ketukan nyasar saat layar berganti | Jeda singkat sebelum layar malam bisa diketuk, atau toggle hanya lewat kotak centang | ⬜ |
-| C7 | Tombol debug menutupi konten di banyak layar | Pindahkan ke pojok yang kosong atau sembunyikan di balik ketukan panjang | ⬜ |
+| C7 | Tombol debug menutupi konten di banyak layar | Pindahkan ke pojok yang kosong atau sembunyikan di balik ketukan panjang | ✅ |
 | C8 | Stempel hasil menutupi teks dan tombol, kadang terpotong di tepi | Posisikan stempel di area toko | ⬜ |
 | C9 | Tombol "Main lagi" terpotong di layar tamat | Layar tamat bisa di-scroll atau tombolnya menempel di bawah | ⬜ |
 
@@ -51,24 +51,24 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai
 
 | # | Keputusan | Status |
 | --- | --- | --- |
-| F1 | Petugas kabupaten di hari gajian selalu jadi tamu pertama, tidak muncul di tengah | 🟨 docs sudah diubah, prototipe belum |
-| F2 | Setoran juga jadi tamu pertama, dan diingatkan lewat grup WA sehari sebelumnya | 🟨 docs sudah diubah, prototipe belum |
-| F3 | Hapus mekanik toko tutup di tengah hari | 🟨 docs sudah diubah, prototipe belum |
-| F4 | Paling banyak 8 pengunjung per hari, termasuk tamu cerita | 🟨 docs sudah diubah, prototipe belum |
+| F1 | Petugas kabupaten di hari gajian selalu jadi tamu pertama, tidak muncul di tengah | ✅ |
+| F2 | Setoran juga jadi tamu pertama, dan diingatkan lewat grup WA sehari sebelumnya | ✅ |
+| F3 | Hapus mekanik toko tutup di tengah hari | ✅ |
+| F4 | Paling banyak 8 pengunjung per hari, termasuk tamu cerita | ✅ |
 
 ## D. Bug
 
 | # | Bug | Langkah | Status |
 | --- | --- | --- | --- |
-| D1 | Kelebihan tuang tetap dicap PAS dan Integritas +2 | Hari 3, pesanan 2 L, tuang 2,5 L | ⬜ |
-| D2 | Error console `<rect> attribute height: A negative value` | Buka popup tuang minyak | ⬜ |
-| D3 | Barang gratis ke ormas tidak masuk hitungan "Barang gratis" | Hari 6, beri beras ke ormas, lihat ringkasan | ⬜ |
-| D4 | Tombol "Matikan lampu" mati tanpa penjelasan saat kas setelah bayar negatif, dan uang ditulis "Rp -27.500" | Kas rendah setelah setoran penuh | ⬜ |
+| D1 | Kelebihan tuang tetap dicap PAS dan Integritas +2 | Hari 3, pesanan 2 L, tuang 2,5 L | ✅ |
+| D2 | Error console `<rect> attribute height: A negative value` | Buka popup tuang minyak | ✅ |
+| D3 | Barang gratis ke ormas tidak masuk hitungan "Barang gratis" | Hari 6, beri beras ke ormas, lihat ringkasan | ✅ |
+| D4 | Tombol "Matikan lampu" mati tanpa penjelasan saat kas setelah bayar negatif, dan uang ditulis "Rp -27.500" | Kas rendah setelah setoran penuh | ✅ |
 | D5 | HUD uang tidak sama dengan layar tamat | Selesaikan hari 10 | ⬜ |
-| D6 | Teks bertentangan: "gaji masih diproses" di layar tamat dan "gaji belum cair" di catatan hari gajian. Laporan gaji hanya mengecek status kebersihan saat itu. WA "takarannya pas" muncul walau Bu Tejo tidak datang | — | ⬜ |
-| D7 | Dialog ganda saat menunjuk batas beras ke Bu Tejo ("Ya udah deh. Ya udah, beras 5 kg aja.") | Hari 3 | ⬜ |
+| D6 | Teks bertentangan: "gaji masih diproses" di layar tamat dan "gaji belum cair" di catatan hari gajian. Laporan gaji hanya mengecek status kebersihan saat itu. WA "takarannya pas" muncul walau Bu Tejo tidak datang | — | ✅ |
+| D7 | Dialog ganda saat menunjuk batas beras ke Bu Tejo ("Ya udah deh. Ya udah, beras 5 kg aja.") | Hari 3 | ✅ |
 | D8 | Pegawai kadang tidak menyiapkan pesanan setelah pembeli sebelumnya pergi (belum pasti bisa diulang) | Hari 9, Mbah Wati pergi, Mbah Karto datang | ⬜ |
-| D9 | Sisa kode ormas lama (tagihan uang keamanan malam) tidak terpakai | — | ⬜ |
+| D9 | Sisa kode ormas lama (tagihan uang keamanan malam) tidak terpakai | — | ✅ |
 | D10 | "Dua pria berjaket ormas" digambar satu sprite | — | ⬜ |
 
 ## E. Konten
@@ -77,7 +77,7 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai
 | --- | --- | --- |
 | E1 | Dialog dan catatan harian cepat berulang (Pak RT "saya yang usulkan", Mbah Karto "anaknya siapa", endorse Gilang 3 hari berturut-turut, catatan tangki air dan Pak Ujang) | ⬜ |
 | E2 | Dialog tidak cocok dengan pesanan (Teh Euis "mau goreng banyak" tapi beli 1 L, Mbah Wati "beli sedikit saja" tapi beli banyak) | ⬜ |
-| E3 | Layar tamat menyebut Teh Imas sebagai fitur versi lengkap, padahal sudah ada | ⬜ |
+| E3 | Layar tamat menyebut Teh Imas sebagai fitur versi lengkap, padahal sudah ada | ✅ |
 
 ## Yang dinilai bagus (pertahankan)
 - Humor lokal: "Kecuali RT", "Petugas hati?", Pak Ujang.
