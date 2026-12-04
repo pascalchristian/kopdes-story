@@ -65,6 +65,9 @@ Hari 30 tidak ada pagi, siang, atau tamu. Setelah malam hari 29, game langsung m
    - Halaman 1: grup WA warga dan papan aturan. Aturan yang berubah dari kemarin diberi tanda BARU. Kalau aturan lebih dari 4, aturan lama diringkas jadi satu baris yang bisa dibuka. Kotak WA yang menyusut di layar pendek, papan aturan selalu utuh.
    - Halaman 2, "Sebelum buka": stok kiriman hari ini (jumlah dan harga), kartu cerita kuning untuk momen baru (pegawai baru, barang baru), perkiraan pembeli plus kabar tamu, kabar pagi, dan status pegawai (Hadir, Telat, Bolos, Grup WA).
 2. **Siang:** antrean pembeli dan tamu di meja kasir.
+   - **Paling banyak 8 pengunjung per hari**, termasuk tamu cerita. Jangan sampai 10.
+   - **Tamu penting selalu datang pertama:** petugas kabupaten di hari gajian (5, 10, 15, 20, 25) dan Pak Kades di hari setoran (7, 14, 21, 28).
+   - **Setoran diingatkan lewat grup WA sehari sebelumnya**, misalnya Pak Kades di hari 6: "Besok setoran perdana ya, Dik." 
 3. **Malam:** catatan harian, buku kas, tagihan, dan satu kegiatan malam.
 
 ## Siang
@@ -194,9 +197,9 @@ Penolakan menumpuk, dan akibatnya ke diri manajer, bukan ke kopdes:
 
 Karena ada 5 kunjungan, pemain boleh menolak paling banyak 3 kali. Jadwal dan isi kunjungan ada di [`story-events.md`](story-events.md).
 
-### Toko tutup lebih awal
+### Toko tutup lebih awal (dihapus)
 
-Kepuasan di bawah 25 di tengah hari, atau (rencana) pelanggaran terekam saat Asep live. Sisa antrean hilang beserta pendapatannya.
+Mekanik toko tutup di tengah hari dihapus dulu. Semua pengunjung di antrean selalu datang. Game over tetap terjadi kalau Integritas atau Kepuasan habis.
 
 ## Gaji manajer (rencana)
 

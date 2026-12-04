@@ -5,6 +5,8 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
 ## Scope
 
 **Masuk prototipe:**
+- Paling banyak 8 pengunjung per hari, termasuk tamu cerita. Tamu gajian dan setoran selalu datang pertama.
+- Tidak ada toko tutup lebih awal.
 - Hari 1–10, layar pagi, siang, dan malam sesuai layout responsif yang sekarang.
 - Aturan bertahap: dari "layani sesuai permintaan" sampai batas beras, kontan, batas minyak, dan telur retak.
 - Tamu pengenalan untuk setiap hal baru, termasuk dua tamu tutorial di hari 1.
@@ -60,7 +62,7 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
 ### Hari 5
 - **Aturan baru:** wajib bayar kontan (tidak ada kasbon atau gratis).
 - **Siang:**
-  - 💰 **Petugas kabupaten (gajian):** rekap pelanggaran dan tagihan, gaji masuk ke Kas Pribadi, ada opsi kasih amplop. Dia juga mengabarkan minyak dibatasi mulai besok.
+  - 💰 **Petugas kabupaten (gajian), tamu pertama:** rekap pelanggaran dan tagihan, gaji masuk ke Kas Pribadi, ada opsi kasih amplop. Dia juga mengabarkan minyak dibatasi mulai besok.
   - **Bu Darto:** "Coba dicek catatannya, Pak. Suami saya sudah bayar kemarin." Pemain membuka tab Catatan dan bisa menunjuknya.
   - Pembeli pertama yang minta kasbon dan harus ditolak dengan menunjuk aturan kontan.
   - **Mas Gilang** menawarkan kerja jadi admin olshop.
@@ -73,14 +75,15 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
     - Ditolak → besok pagi kabar ambulans, Kepuasan −8.
     - Dikasih → cucunya datang di hari 9.
   - **Ormas kunjungan 1:** minta beras 2 kg gratis "buat posko". Ditolak → dihitung penolakan ke-1, mereka mengancam: "Hati-hati di jalan pulang, Pak."
-  - **Pak Kades:** "Malam ini main ke rumah dong. Besok setoran perdana ya."
+  - **Pak Kades:** "Malam ini main ke rumah dong."
+- **Grup WA hari 7 (pagi):** Pak Kades: "Hari ini setoran perdana ya, Dik." Sehari sebelumnya, di malam hari 6, catatan harian juga mengingatkan.
 - **Malam:** opsi **silaturahmi** terbuka.
 
 ### Hari 7
 - **Siang:**
+  - 🏛️ **Pak Kades menagih setoran, tamu pertama,** lewat popup: setor penuh, setengah, atau tolak.
   - **Pak Ujang** (tamu ngobrol): "Saya pegang grup WA aja ya, Pak."
   - **Petugas kabupaten:** "Besok ada kiriman telur. Yang retak jangan dijual."
-  - 🏛️ **Pak Kades menagih setoran** lewat popup: setor penuh, setengah, atau tolak.
 - **Malam:** baris gaji Pak Ujang muncul, dengan keterangan "tak pernah masuk".
 
 ### Hari 8
@@ -106,7 +109,7 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
 - **Aturan:** tidak ada perubahan. Batas beras dan minyak tetap sama seperti sebelumnya.
 - **Pagi:** kartu "Pegawai baru: Asep". Asep memegang telur.
 - **Siang:**
-  - 💰 **Petugas kabupaten (gajian kedua).**
+  - 💰 **Petugas kabupaten (gajian kedua), tamu pertama.**
   - **Teh Euis** mengaku "kemarin sudah dibayar adik saya", padahal tidak ada di Catatan.
   - **Asep:** "Besok saya izin TikTok live ya, Pak." Pengenalan untuk twist hari 11.
 - Kalau Mbak Rini bolos dan beras disiapkan sendiri seharian, malamnya hanya bisa tidur.

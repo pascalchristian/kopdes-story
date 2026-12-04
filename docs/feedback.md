@@ -47,6 +47,15 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai
 | C8 | Stempel hasil menutupi teks dan tombol, kadang terpotong di tepi | Posisikan stempel di area toko | ⬜ |
 | C9 | Tombol "Main lagi" terpotong di layar tamat | Layar tamat bisa di-scroll atau tombolnya menempel di bawah | ⬜ |
 
+## C2. Alur siang (keputusan Pascal)
+
+| # | Keputusan | Status |
+| --- | --- | --- |
+| F1 | Petugas kabupaten di hari gajian selalu jadi tamu pertama, tidak muncul di tengah | 🟨 docs sudah diubah, prototipe belum |
+| F2 | Setoran juga jadi tamu pertama, dan diingatkan lewat grup WA sehari sebelumnya | 🟨 docs sudah diubah, prototipe belum |
+| F3 | Hapus mekanik toko tutup di tengah hari | 🟨 docs sudah diubah, prototipe belum |
+| F4 | Paling banyak 8 pengunjung per hari, termasuk tamu cerita | 🟨 docs sudah diubah, prototipe belum |
+
 ## D. Bug
 
 | # | Bug | Langkah | Status |
