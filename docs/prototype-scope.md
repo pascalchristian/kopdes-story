@@ -193,13 +193,4 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 
 ## Tab Pegawai
 
-Tiap pegawai menampilkan bagian yang dipegang dan status hari ini:
-
-| Status | Kapan | Keterangan |
-| --- | --- | --- |
-| Hadir | Gaji dibayar | — |
-| Telat → Hadir | Gaji belum dibayar 1× | "Datang setelah 2 pembeli", lalu "Tadi telat" |
-| Tidak masuk | Gaji belum dibayar 2× | "Gaji belum dibayar dua kali" |
-| Tidak masuk | Mbak Rini, tambahan seragam tidak dibayar | "Urus seragam anak (tambahan tidak dibayar)" |
-| Tidak masuk | Pak Ujang, selalu | "Tidak pernah datang, cuma aktif di grup WA" |
-| Mundur | Gaji belum dibayar 3× | "Sudah mengundurkan diri" (tetap tampil di daftar) |
+Format sederhana: nama pegawai di kiri, status hari ini di kanan: **Hadir**, **Telat** (gaji belum dibayar 1×; jadi Hadir setelah dia datang), **Tidak masuk** (gaji belum dibayar 2×, Mbak Rini saat tambahan seragam tidak dibayar, Pak Ujang selalu), atau **Mundur** (gaji belum dibayar 3×, tetap tampil di daftar).
