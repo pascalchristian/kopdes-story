@@ -658,7 +658,7 @@ function tick(){if(S.phase!=='siang'||S.paused)return;let ch=false;
  if(S.pat<.3*c.pat&&!c.mad){c.mad=true;setMood('angry')}
  if(S.pat<=0&&(c.type==='pungli'||c.type==='tengkulak')){serve(c);return}
  if(S.pat<=0&&!S.lock){setMood('angry');S.lock=true;S.counter.forEach(it=>S.stock[it.k]+=it.q);S.counter=[];chg(0,-6);renderCounter();renderCrew();const nm=CAST[c.id].nm,el=document.createElement('div');el.id='dec';el.className='mid';S.paused=true;el.innerHTML=`<div class="dcard" role="dialog" style="text-align:center"><b class="px" style="font-size:18px">${esc(nm)} pergi</b><div class="dtxt">“Lama banget! Saya ke warung sebelah aja.”<br>Kepuasan −6. Barang di counter dikembalikan ke stok.</div><button class="dopt red" id="gok" style="justify-content:center"><span>Panggil pembeli berikutnya</span></button></div>`;$('#app').appendChild(el);$('#gok').onclick=()=>{el.remove();S.paused=false;next()}}}
-function finish(stamp){const c0=cur();if(c0&&['buy','free','pungli','tengkulak'].includes(c0.type)){const t=stamp?stamp[1]:'';stamp=(c0.type==='buy'||(t&&!/TOLAK/.test(t)))?['ok','PAS']:['bad','DITOLAK']}S.lock=true;renderCounter();const st=$('#stamp');if(st&&stamp){st.textContent=stamp[1];st.className='on '+stamp[0]}const nb=$('#next');closeSheet();renderCrew();if(S.hold){if(nb){nb.disabled=false;nb.classList.add('ask')}return}if(nb)nb.disabled=true;setTimeout(()=>{if(!S.over)next()},1500)}
+function finish(stamp){const c0=cur();if(c0&&['buy','free','pungli','tengkulak'].includes(c0.type)){const t=stamp?stamp[1]:'';stamp=/MELANGGAR/.test(t)?['bad','MELANGGAR']:/KASBON|SUDAH DIBAYAR/.test(t)?['ok','OK']:/TOLAK/.test(t)||(!t&&c0.type!=='buy')?['bad','DITOLAK']:['ok','PAS']}S.lock=true;renderCounter();const st=$('#stamp');if(st&&stamp){st.textContent=stamp[1];st.className='on '+stamp[0]}const nb=$('#next');closeSheet();renderCrew();if(S.hold){if(nb){nb.disabled=false;nb.classList.add('ask')}return}if(nb)nb.disabled=true;setTimeout(()=>{if(!S.over)next()},1500)}
 function closeRest(){const keep=S.queue.slice(S.qi).filter(c=>c.type==='guest');if(keep.length){S.queue=S.queue.slice(0,S.qi).concat(keep);arrive()}else endSiang()}
 function next(){S.qi++;S.served++;S.pouring=S.draining=false;if(S.over)return;
  setTimeout(()=>{if(!S.over&&S.phase==='siang')arrive()},250)}
@@ -667,7 +667,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id],msg=[];let inc=0,di=0,d
   for(const k in g){inc+=g[k]*PRICE[k]*2;units+=k==='telur'?g[k]/10:g[k];const max=r[k+'Max'];if(max&&g[k]>max+.05){vio++;di-=6}}
   S.kas+=inc;S.income+=inc;if(inc)bump(0,0,inc);S.viol+=vio;S.dayViol+=vio;S.counter=[];S.flags.tengkulak=(S.flags.tengkulak||0)+units;if(units>=3)S.carry.push('Grup WA ramai: "Kok stok kopdes cepat habis? Katanya diborong tengkulak." Kepuasan −4.');if(units>=3)S.tengPen=true;
   log([inc?`Koh Somad bayar ${rp(inc)} (2× harga).${vio?` Melebihi aturan per orang, Integritas −${6*vio}.`:''}`:'Kamu tidak jual apa-apa ke tengkulak.'],inc?'Senang berbisnis dengan Bapak.':'Sayang sekali. Saya coba desa sebelah.');
-  chg(di,0);finish(inc?['ok','PAS']:['bad','DITOLAK']);return}
+  chg(di,0);finish(vio?['bad','MELANGGAR']:inc?['ok','PAS']:['bad','DITOLAK']);return}
  if(c.type==='pungli'){const gave=S.counter.length>0;S.counter=[];
   if(gave){di-=4;S.gratis++;S.viol++;S.dayViol++;S.flags.kasihOrmas=1;log(['Kamu kasih barang ke ormas. Integritas −4.'],'Nah, gitu dong. Aman, Pak.')}
   else if(c.big){dk-=8;log(['Mereka bikin ribut di depan toko. Kepuasan −8.'],'Oke. Kita ingat, Pak.')}
@@ -676,7 +676,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id],msg=[];let inc=0,di=0,d
    if(n===3)S.later.push({day:S.day+1,t:'Semalam HP-mu dirampas orang berjaket ormas. Kerja online tidak bisa lagi.',fn:()=>{S.hpGone=999}});
    if(n>=4)S.later.push({day:S.day+1,fn:()=>gameOver('ormas')});
    log([`Penolakan ke-${n} ke ormas.`],n===1?'Oke. Hati-hati di jalan pulang, Pak.':'Bapak ini nggak kapok ya.')}
-  chg(di,dk);finish(gave?['ok','PAS']:['bad','DITOLAK']);return}
+  chg(di,dk);finish(gave?['bad','MELANGGAR']:['bad','DITOLAK']);return}
  if(c.type==='free'&&c.claim){const note=S.notes.find(n=>n.id===c.claim&&n.type==='bayar'),gv=S.counter.length>0;S.counter=[];
   if(note&&gv){S.notes=S.notes.filter(n=>n!==note);dk+=2;msg.push('Sudah dibayar kemarin, sesuai catatan. Kepuasan +2.');q=pick(ch.thanks);setMood('happy');chg(di,dk);log(msg,q);finish(['ok','SUDAH DIBAYAR']);return}
   if(note&&!gv){dk-=6;msg.push('Padahal sudah dibayar dan ada di catatan. Kepuasan −6.');q=pick(ch.refused);setMood('angry');chg(di,dk);log(msg,q);finish(['bad','SALAH TOLAK']);return}
