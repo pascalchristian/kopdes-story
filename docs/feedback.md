@@ -133,6 +133,34 @@ Simulasi F5 (Integritas mulai 30, nilai tengah hari 7/10/15/20/30; pemain tidak 
 Catatan: dengan mulai 30, sisihkan −3 membuat pemain yang hanya menyisihkan (tanpa dosa lain) kebanyakan dimutasi ke Papua. Kalau mau sisihkan saja masih Mengabdi, pakai −2 (nilai hari 30 ±64, 5% di bawah 45).
 Belum diputuskan: kasih barang ke ormas tetap −4 (karena dipaksa) atau ikut −8.
 
+| F6 | **Kepuasan** mulai 30 (sebelumnya 70), dan tabel efek per pilihan di bawah | ⬜ |
+
+| Pilihan | Integritas | Kepuasan |
+| --- | --- | --- |
+| Kasih kurang | 0 | −2 |
+| Tegakkan batas | +1 | 0 |
+| Layani pas | 0 | +2 |
+| Kasih lebih (masih di bawah batas) | −2 | +2 |
+| Kasih melebihi batas | −8 | +2 |
+| Tolak kasbon/gratis | +1 | −2 |
+| Kasih kasbon atau gratis (disamakan; kasbon non-cerita tidak pernah dibayar) | −8 | +4 |
+| Silaturahmi (malam) | +3 | +3 (sebelumnya +5) |
+| Listrik nunggak (per pagi) | 0 | −5 (tetap) |
+| Kebersihan nunggak (per pagi) | 0 | −3 (tetap) |
+
+Event cerita tetap: Mbah Inah ditolak −8, ormas ribut −8, Kang Dedi ingkar −7, WA setelah tengkulak −4, Bu Sumi bayar +3.
+
+Simulasi F6 (Kepuasan mulai 30, hari 3/7/10/15/20/30):
+
+| Tipe pemain | Kepuasan | ≥75 di hari 30 |
+| --- | --- | --- |
+| Jujur rapi, malam kerja online | 52 / 69 / 77 / 81 / 85 / 93 | 88% |
+| Jujur rapi, malam silaturahmi | 52 / 72 / 86 / 96 / 100 / 100 | 100% |
+| Jujur, 10% salah takar | 48 / 57 / 61 / 59 / 59 / 55 | 14% (Mengabdi) |
+| Jujur, 10% salah takar, silaturahmi | 48 / 60 / 70 / 74 / 81 / 92 | 79% |
+
+Pilihan malam jadi bermakna: kerja online untuk uang, silaturahmi untuk Kepuasan.
+
 ## Yang dinilai bagus (pertahankan)
 - Humor lokal: "Kecuali RT", "Petugas hati?", Pak Ujang.
 - Akibat yang terasa: Mbah Inah masuk puskesmas, Bu Sumi melunasi plus tip, grup WA mengeluh setelah tengkulak.
