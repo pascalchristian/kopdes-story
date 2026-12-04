@@ -111,6 +111,12 @@ Kerja online maksimal 4 malam sebelum hari 14 (mulai hari 6, wajib tidur sesudah
 | --- | --- | --- |
 | F2 | Pegawai yang sudah mundur tidak mengunci opsi malam, padahal pemain menyiapkan barangnya sendiri. Samakan dengan pegawai bolos? | ⬜ |
 | F3 | Kerja online tidak ada risiko selain malam berikutnya wajib tidur. Pertimbangkan risiko kecil (telat bangun, Kepuasan turun) supaya bukan jalan pintas aman | ⬜ |
+| F4 | **Setoran 750rb → 650rb** dan **kas awal 300rb → 100rb** | ⬜ |
+
+Alasan F4 (3.000 simulasi 30 hari per skenario, hari 4 termasuk bayaran Bu Sumi dan Pak Darto):
+- Dengan setoran 750rb, sisa bersih setelah setoran hanya ±48rb per minggu, sehingga pemain jujur yang melayani 90% pesanan punya risiko gagal setor ±44%. Terlalu berat.
+- Kas awal hampir tidak memengaruhi setoran pertama (penjualan 6 hari pertama sudah ±850rb). Fungsinya hanya membayar tagihan hari 1 dan jadi bantalan jangka panjang.
+- Dengan setoran 650rb dan kas awal 100rb: jujur 100% aman (0%), jujur 90% gagal setor ±11%, sisihkan tiap malam tanpa tengkulak ±30%, sisihkan plus tengkulak aman. Kas setelah setoran hari 7 sekitar 412rb, kas akhir hari 30 (jujur) sekitar 1,28jt.
 
 ## Yang dinilai bagus (pertahankan)
 - Humor lokal: "Kecuali RT", "Petugas hati?", Pak Ujang.
