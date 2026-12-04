@@ -21,7 +21,8 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Tanpa layar pagi.** Langsung mulai siang. **Belum ada aturan dan belum ada buku harian**, jadi kasbon masih boleh.
 - **Siang:**
   1. **Petugas kabupaten** (tamu pertama): kontrak 30 hari, gajian tiap 5 hari, setoran tiap 7 hari, evaluasi hari 30, dan arti **Integritas**.
-  2. **Pak Kades** (tamu kedua): cara kerja toko (tombol Siapkan, counter, tombol panah merah), sisa stok dijual kulakan malam hari, kiriman stok tiap pagi, dan arti **Kepuasan**.
+  Petugas juga menjelaskan: barang yang tidak laku sore hari **dikembalikan ke kabupaten**, tidak jadi uang. (Ini yang bikin tawaran tengkulak menggoda.)
+  2. **Pak Kades** (tamu kedua): cara kerja toko (tombol Siapkan, counter, tombol panah merah), kiriman stok tiap pagi, dan arti **Kepuasan**.
   3. Sekitar 4 pembeli, cuma minyak dan beras.
 - **Malam:** catatan harian, buku kas, listrik, kebersihan. Kegiatan malam hanya tidur.
 
@@ -75,11 +76,12 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 
 ### Hari 8
 - **Aturan baru:** telur retak dilarang dijual.
-- **Pagi, grup WA:** pesan pribadi Anton: "Sisihin dikit tiap malam, nggak ada yang ngitung." Kotak telur muncul di stok kiriman.
+- **Pagi:** kotak telur muncul di stok kiriman.
 - **Siang:**
   1. **Petugas kabupaten** (tamu pertama): "Mulai hari ini kopdes jual telur. Yang retak jangan dijual." Baris Telur muncul dengan tombol Siapkan.
-  2. **Kang Dedi** menyogok Rp 50rb: "Besok minyak 4 liter ya." Kalau diterima, catatan: "Kang Dedi kasih amplop Rp 50rb, minta minyak 4 L hari 9."
-- **Malam:** baris **"Sisihkan dikit"** muncul.
+  2. **Anton** (tamu kedua, kalau sudah kenal): "Tiap malam sisihin 50 ribu dari kas kopdes. Nggak ada yang ngitung." Membuka "Sisihkan dikit".
+  3. **Kang Dedi** menyogok Rp 50rb: "Besok minyak 4 liter ya." Kalau diterima, catatan: "Kang Dedi kasih amplop Rp 50rb, minta minyak 4 L hari 9."
+- **Malam:** baris **"Sisihkan dikit"** muncul: tetap Rp 50rb per malam (angka nanti diseimbangkan), pindah dari Kas Kopdes ke Kas Pribadi. Tidak pernah ketahuan dan tidak mengurangi Integritas; hanya muncul sebagai flavour di epilog ending kabur.
 
 ### Hari 9
 - **Pagi, grup WA:** Pak Darto: "Ada orang kota nanya-nanya mau borong beras."
@@ -136,3 +138,19 @@ Angka batas tidak berubah setelah diumumkan.
 ## Catatan UI
 - **Chip dompet di HUD** (mulai hari 5) berdampingan tanpa jarak.
 - **Catatan di buku harian** tidak menampilkan "hari x" di sisi kanan. Setiap catatan menulis sendiri harinya, misalnya "Pak Darto sudah bayar beras 3 kg untuk Bu Darto, diambil hari 5".
+
+## Gajian petugas kabupaten (hari 5, 10, ...)
+
+Petugas mengecek tiga hal:
+
+1. Ada pelanggaran aturan dalam 5 hari terakhir atau tidak.
+2. Listrik dan kebersihan lunas (tidak nunggak) hari itu.
+3. Semua pegawai digaji tiap malam selama 5 hari terakhir. Pegawai yang sudah mundur tidak dihitung.
+
+| Yang tidak beres | Gaji |
+| --- | --- |
+| 0 | Gaji pokok + bonus Rp 200rb |
+| 1 | Gaji pokok saja |
+| 2 atau 3 | Gaji pokok − Rp 100rb |
+
+Popup gajian menampilkan tiga baris ✓/✗ lalu jumlah yang diterima ke Kas Pribadi.

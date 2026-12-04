@@ -53,7 +53,7 @@ Hindari istilah teknis dan istilah yang membocorkan mekanik masa depan:
 ### Hari 1: dua tamu tutorial (rencana)
 
 1. **Petugas kabupaten** (tamu pertama): menjelaskan kontrak. Ada aturan dari kabupaten (hari ini cuma layani sesuai permintaan pembeli), gajian tiap 5 hari, setoran tiap 7 hari sebesar Rp 750 ribu (angka masih bisa diatur), dan evaluasi di hari 30.
-2. **Pak Kades** (tamu kedua): mengajari cara kerja toko. Ikuti aturan, taruh barang di counter lalu serahkan untuk dijual, sisa stok malam dijual kulakan, dan tiap pagi ada kiriman stok dari kabupaten.
+2. **Pak Kades** (tamu kedua): mengajari cara kerja toko. Ikuti aturan, taruh barang di counter lalu serahkan untuk dijual, dan tiap pagi ada kiriman stok dari kabupaten.
 
 ### Hari 30: langsung evaluasi (rencana)
 
@@ -219,17 +219,15 @@ Mekanik toko tutup di tengah hari dihapus dulu. Semua pengunjung di antrean sela
 Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas kabupaten datang sebagai tamu keputusan: me-review 5 hari terakhir lalu membayar gaji ke **Kas Pribadi**. Kedatangannya dikabarkan sehari sebelumnya ("Besok petugas kabupaten datang, Dik. Rapikan toko.").
 
 - **Gaji pokok:** sekitar Rp 600 ribu per 5 hari.
-- **Bonus atau penalti** dari pelanggaran 5 hari terakhir:
+- **Evaluasi 3 hal:** (1) ada pelanggaran dalam 5 hari terakhir, (2) listrik dan kebersihan lunas hari itu, (3) semua pegawai digaji tiap malam selama 5 hari terakhir (pegawai yang sudah mundur tidak dihitung).
 
-| Pelanggaran | Hasil |
+| Yang tidak beres | Hasil |
 | --- | --- |
-| 0 | Bonus +Rp 200 ribu ("Teladan!") |
-| 1–2 | Gaji penuh |
-| 3–5 | Potong Rp 150 ribu |
-| 6+ | Potong Rp 300 ribu + SP (Integritas −10) |
-| Listrik atau kebersihan nunggak saat petugas kabupaten datang | Potong tambahan Rp 100 ribu |
+| 0 | Gaji pokok + bonus Rp 200 ribu |
+| 1 | Gaji pokok saja |
+| 2 atau lebih | Gaji pokok − Rp 100 ribu |
 
-- Popup gajian menampilkan rekap singkat lalu gaji yang diterima. Opsi kasih amplop ke petugas dihapus untuk sekarang.
+- Popup gajian menampilkan checklist ✓/✗ lalu gaji yang diterima. Tidak ada opsi amplop ke petugas.
 - Pelanggaran jadi punya harga nyata: memotong uang tiket ke Jepang.
 
 **Jadwal uang (rencana):**
@@ -248,13 +246,13 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas kabupaten datang sebagai tamu keput
 
 Twist-nya: pemain yang meminjam di hari 21 mengandalkan gaji hari 25 untuk melunasi di hari 26, padahal gaji itu telat.
 
-Petugas kabupaten (gajian) menggantikan sidak acak (sidak acak bisa tetap ada sebagai kejutan). Petugas kabupaten hari 25 sekaligus jadi sidak besar: buku kas diperiksa, selisih dari "sisihkan dikit" bisa ketahuan.
+Petugas kabupaten (gajian) menggantikan sidak acak (sidak acak bisa tetap ada sebagai kejutan). "Sisihkan dikit" tidak pernah ketahuan.
 
 ## Dua kas (diputuskan)
 
 - **HUD:** dua chip, ikon toko 🏪 untuk **Kas Kopdes** (kuning) dan ikon dompet 👛 untuk **Kas Pribadi** (biru). Angka disingkat ("2,26 jt", "450 rb"). Perubahan uang muncul di chip yang benar. Chip Kas Pribadi muncul setelah Anton.
 - **Saat Kas Pribadi pertama muncul** (setelah Anton hari 3): popup "Sekarang ada dua kas" yang menjelaskan ikon pertama = Kas Kopdes, ikon kedua = Kas Pribadi.
-- **Malam:** dipisah jadi **Buku Kas Kopdes** (penjualan, kulakan, tagihan, sisa kas) dan **Kantong Pribadi** (gaji, kerja online, hadiah, palakan, isi kantong, target DP). "Sisihkan dikit" jadi baris pindah 🏪 → 👛 di antara keduanya.
+- **Malam:** dipisah jadi **Buku Kas Kopdes** (penjualan, tagihan, sisa kas) dan **Kantong Pribadi** (gaji, kerja online, hadiah, palakan, isi kantong, target DP). "Sisihkan dikit" jadi baris pindah 🏪 → 👛 di antara keduanya.
 - **Popup keputusan:** setiap efek uang diberi ikon dompetnya.
 
 ## Pegawai
@@ -273,9 +271,9 @@ Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin 
 ## Malam
 
 - **Catatan harian:** flavour singkat tentang kejadian hari ini.
-- **Buku kas:** penjualan dan sisa stok yang dijual kulakan.
+- **Buku kas:** penjualan dan tagihan. Sisa stok tidak dijual: dikembalikan ke kabupaten (dijelaskan petugas hari 1), jadi tawaran tengkulak lebih menggoda.
 - **Tagihan:** listrik, kebersihan, gaji per pegawai, uang keamanan ormas (hanya di malam setelah ormas memintanya, opsional). Listrik atau kebersihan nunggak menurunkan Kepuasan dan gagal saat sidak.
-- **Sisihkan dikit** (prototipe: setelah Anton hari 9; rencana: dikenalkan Anton lewat WA hari 8): sebagian keuntungan masuk Kas Pribadi, Integritas −1.
+- **Sisihkan dikit** (dikenalkan Anton sebagai tamu kedua hari 8): tetap Rp 50 ribu per malam pindah dari Kas Kopdes ke Kas Pribadi. Tidak mengurangi Integritas dan tidak pernah ketahuan; hanya jadi flavour di epilog ending kabur.
 - **Kegiatan malam:** di awal hanya **Tidur**. Opsi lain terbuka setelah dikenalkan tamu **(rencana)**:
 
 | Opsi | Dibuka oleh | Efek |

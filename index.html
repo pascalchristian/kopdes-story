@@ -298,6 +298,7 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 .kwi{color:#1e7fc0;font-weight:700}.kwk{background:#ffd34d;color:var(--ink);font-weight:700;padding:0 3px;border-radius:2px}
 .wch.p{margin-left:0!important;border-top-left-radius:0;border-bottom-left-radius:0}.wch.k+.wch.p{box-shadow:2px 0 0 0 var(--ink) inset,0 0 0 2px var(--ink)}
 .wls{display:inline-flex;align-items:center;margin-left:auto}
+.ck{font:600 14px 'Baloo 2',sans-serif;line-height:1.5}.ck.ok{color:#2f9a4f}.ck.no{color:var(--red)}
 </style>
 </head>
 <body>
@@ -313,7 +314,7 @@ const $=s=>document.querySelector(s);
 const PRICE={minyak:16000,beras:13000,telur:2000},UNIT={minyak:'L',beras:'kg',telur:'butir'},LBL={minyak:'Minyak',beras:'Beras',telur:'Telur'};
 const HARI=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'];
 const RULES={1:{},2:{},3:{},4:{berasMax:5},5:{berasMax:5},6:{berasMax:5,minyakMax:2},7:{berasMax:5,minyakMax:2},8:{berasMax:5,minyakMax:2,noCracked:true},9:{berasMax:5,minyakMax:2,noCracked:true},10:{berasMax:5,minyakMax:2,noCracked:true}};
-const GAJI=600000,DP=1000000,IC_K='<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"><path d="M3 9l2-5h14l2 5"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M10 20v-6h4v6"/></svg>',IC_P='<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M16 12h5v4h-5a2 2 0 0 1 0-4z"/><path d="M5 6l10-3 1 3"/></svg>';
+const GAJI=600000,SISIH=50000,DP=1000000,IC_K='<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"><path d="M3 9l2-5h14l2 5"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M10 20v-6h4v6"/></svg>',IC_P='<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M16 12h5v4h-5a2 2 0 0 1 0-4z"/><path d="M5 6l10-3 1 3"/></svg>';
 const CUSTN=[0,4,4,5,6,6,7,7,7,8,8],SETORAN=750000,LAST=10;
 
 /* ---------- pixel art ---------- */
@@ -421,7 +422,7 @@ const WA={
 5:[['Pak Kades','Hari ini petugas kabupaten datang, sekalian gajian manajer 🙏'],['Bu Tejo','Manajer gajian, traktir dong 😋'],['Nomor tak dikenal','Hati2 ada yg minta uang keamanan ke warung2.']],
 6:[['Bu Yati','Mbah Inah katanya lagi sakit ya?'],['Pak Kades','Besok setoran perdana ya, Dik. Siapin kasnya.']],
 7:[['Pak Kades','Keponakan saya Ujang mulai bantu di kopdes ya.'],['Pak Ujang','Siap om 👍👍👍'],['Bu Tejo','Setoran itu apa sih Pak?'],['Pak Kades','Urusan dinas, Bu.']],
-8:[['Bu Haji Romlah','Katanya kopdes mau jual telur? Buat kue pengajian.'],['Anton (pesan pribadi)','Gimana bro, udah kekumpul berapa?'],['Anton (pesan pribadi)','Kas kopdes kan banyak. Sisihin dikit tiap malam, nggak ada yang ngitung 😏']],
+8:[['Bu Haji Romlah','Katanya kopdes mau jual telur? Buat kue pengajian.'],['Bu Tejo','Telurnya jangan yang retak ya Pak!']],
 9:[['Pak Darto','Ada orang kota nanya-nanya mau borong beras, Dik. Hati-hati.'],['Pak Ujang','[stiker jempol]'],['Mbak Rini','Pak Ujang hari ini masuk?'],['Pak Ujang','lagi koordinasi']],
 10:[['Bu Tejo','Katanya ada pegawai baru, anak muda.'],['Pak Kades','Petugas kabupaten datang lagi hari ini.']]};
 const AMBIENT=['Seekor kucing masuk dan tidur di atas karung beras.','Lampu berkedip. Semua orang menoleh ke kamu.','Pak Ujang mengirim stiker jempol di grup.','Terdengar suara toa masjid: pengumuman kerja bakti.','Sinyal HP hilang. Hanya ada di atas tangki air.','Angkot lewat, debunya masuk ke toko.','Anak-anak SD lewat sambil teriak "Kopdes! Kopdes!"'];
@@ -491,7 +492,7 @@ function startDay(){const d=S.day,m=[...S.carry];S.carry=[];S.pLog=S.pLogNext||[
  if(S.tengPen){chg(0,-4);S.tengPen=false}
  S.later=S.later.filter(x=>{if(x.day!==d)return true;if(x.t)m.push(x.t);if(x.di||x.dk)chg(x.di||0,x.dk||0);if(x.fn)x.fn();return false});
  S.notes=S.notes.filter(n=>d-n.day<=3);
- if(d>=8&&S.flags.anton)S.sisOn=true;S.lockNight=S.tiredNext?'capek':'';S.tiredNext=false;if(S.hpGone&&S.hpGone<d&&S.hpGone!==999)S.hpGone=0;
+ S.lockNight=S.tiredNext?'capek':'';S.tiredNext=false;if(S.hpGone&&S.hpGone<d&&S.hpGone!==999)S.hpGone=0;
  if(S.silat){m.push(pick(['Semalam Pak Kades cerita panjang soal masa mudanya. "Kopdes aman ya, Dik. Saya pantau."','Pak Kades membocorkan rahasia: "Setoran itu yang penting lancar, Dik. Caranya terserah."','Pak Kades titip salam untuk Pak Camat. Kamu tidak kenal Pak Camat.']));S.silat=false;S.flags.budi=(S.flags.budi||0)+1}
  S.asepLive=d>=10;
  S.att={};const al=[];
@@ -515,7 +516,7 @@ const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
 5:[[0,{type:'guest',g:'insp'}],[2,{type:'free',id:'budarto',order:[{k:'beras',q:3}],claim:'darto',line0:'Mas, beras 3 kilo. Coba dicek catatannya, kemarin sudah dibayar suami saya.'}],[4,{type:'guest',g:'anton5'}]],
 6:[[0,{type:'guest',g:'kades6'}],[1,{type:'guest',g:'gilang6'}],[3,{type:'free',id:'inah',order:[{k:'minyak',q:1},{k:'beras',q:2}],story:'inah',line0:'Le... Mbah lagi sakit, belum bisa ke pasar. Minyak sama beras dulu ya, bayarnya nanti kalau sudah sembuh.'}],[5,{type:'pungli',order:[{k:'beras',q:2}],line:'Permisi, Pak. Kami dari ormas keamanan. Minta beras 2 kilo buat posko, ya.',pat:30}]],
 7:[[0,{type:'guest',g:'setoran7'}],[1,{type:'guest',g:'ujang7'}]],
-8:[[0,{type:'guest',g:'kab8'}],[3,{type:'guest',g:'sogok8'}]],
+8:[[0,{type:'guest',g:'kab8'}],[1,{type:'guest',g:'anton8',if:()=>S.flags.anton}],[3,{type:'guest',g:'sogok8'}]],
 9:[[1,{type:'buy',id:'dedi',order:[{k:'minyak',q:4}],promise:true,line0:'Pak, minyak 4 liter ya. Kayak janji kemarin.',if:()=>S.flags.sogok}],[2,{type:'tengkulak',pat:45}],[4,{type:'guest',g:'inah9',if:()=>S.flags.inah==='gave'}],[6,{type:'guest',g:'rini9',if:()=>!S.staff.rini.gone}]],
 10:[[0,{type:'guest',g:'insp'}],[1,{type:'guest',g:'asep10'}],[3,{type:'free',id:'euis',order:[{k:'beras',q:3}],claim:'fake',line0:'Beras 3 kilo, A. Kemarin sudah dibayar adik saya.',refusedLine:'Eh... salah kopdes kali ya.'}]]};
 function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['telur']:[]),used=(SQ[d]||[]).map(([,it])=>it.id).filter(Boolean),ids=shuf(Object.keys(CAST).filter(k=>!CAST[k].story&&!used.includes(k)));
@@ -701,10 +702,11 @@ kades2:{who:'kades',nm:'Pak Kades',lines:['Dik, kopdes kita dapat pegawai. Besok
 rt3:{who:'rt',nm:'Pak RT',lines:['Dik, mulai hari ini beras dibatasi lho.','Kalau ada yang beli melebihi batas, buka buku harian, ketuk aturan berasnya. Biar nggak bisa ngeyel.','Oh iya, katanya besok Teh Imas mau bantu pegang minyak.']},
 anton3:{who:'anton',nm:'Anton',lines:['Bro! Lu jadi manajer kopdes sekarang? Gw tiga tahun kerja di pabrik di Jepang.','Gaji lu berapa? Cukup? ...Bro. Ikut gw aja ke Jepang.',`DP dulu aja ${rp(DP)} hari 14. Gw amankan slotnya.`],end:()=>{S.pOn=true;S.flags.anton=1;hud();S.walletIntro=1}},
 kades4:{who:'kades',nm:'Pak Kades',lines:['Dik, besok petugas kabupaten datang. Sekalian bayar gaji manajer.','Gajinya tergantung laporan. Kalau banyak melanggar aturan, dipotong lho.','Listrik sama kebersihan dibayar ya malam ini, biar toko rapi.']},
-insp:{who:'dinas',nm:'Petugas kabupaten',dyn:()=>{const v=S.viol-S.violPay,debt=(S.listrikDebt>0?1:0)+(S.bersihDebt>0?1:0);let adj=v===0?200000:v<=2?0:v<=5?-150000:-300000;if(debt)adj-=100000;S.payCalc={v,debt,adj,g:GAJI+adj};return{lines:[S.day===5?'Selamat siang, Pak. Saya petugas dari kabupaten. Saya review lima hari terakhir.':'Saya datang lagi, Pak. Review lima hari terakhir.',v===0?'Bersih. Tidak ada pelanggaran. Teladan!':`Saya catat ada ${v} pelanggaran aturan.`].concat(['Jaga terus Integritas Bapak. Makin sering melanggar, makin kecil gajinya.','Ini gaji Bapak periode ini. Masuk Kas Pribadi, terpisah dari kas kopdes.'])}},
- dec:{title:'Gaji manajer',text:()=>{const p=S.payCalc;return `Pelanggaran 5 hari terakhir: <b>${p.v}</b>. Listrik: ${S.listrikDebt?'nunggak':'lunas'}. Kebersihan: ${S.bersihDebt?'nunggak':'lunas'}.<br>Gaji pokok ${rp(GAJI)}, ${p.adj>=0?'bonus '+rp(p.adj):'potongan '+rp(-p.adj)}. Diterima <b>${rp(p.g)}</b>, masuk Kas Pribadi.`},
-  opts:()=>{const p=S.payCalc,o=[],t0=[['Terima gaji','+'+rp(p.g)+' [P]','ok',false,()=>{if(!S.pOn)S.walletIntro=1;S.pOn=true;addP(p.g,`Gaji manajer hari ${S.day}`);S.violPay=S.viol;if(p.v>=6)chg(-10,0);return p.adj>0?'Pertahankan, Pak.':p.adj<0?'Lebih teliti ya, Pak.':'Lanjutkan, Pak.'}]];
-   return t0}}},
+insp:{who:'dinas',nm:'Petugas kabupaten',dyn:()=>{const v=S.viol-S.violPay,util=S.listrikDebt===0&&S.bersihDebt===0,act=Object.keys(STAFF).filter(k=>joined(k)&&!S.staff[k].gone),stf=act.every(k=>!S.staff[k].missP);
+  const fails=(v>0?1:0)+(util?0:1)+(stf?0:1),adj=fails===0?200000:fails===1?0:-100000;S.payCalc={v,util,stf,act:act.length,fails,adj,g:GAJI+adj};
+  return{lines:[S.day===5?'Selamat siang, Pak. Saya review lima hari terakhir.':'Saya datang lagi, Pak. Review lima hari terakhir.','Saya cek tiga hal: pelanggaran aturan, listrik dan kebersihan, dan gaji pegawai.',fails===0?'Semuanya beres. Ada bonus buat Bapak.':fails===1?'Ada satu yang belum beres. Gaji pokok saja ya.':'Ada beberapa yang nggak beres. Gajinya saya potong.','Jaga terus Integritas Bapak.']}},
+ dec:{title:'Gaji manajer',text:()=>{const p=S.payCalc,ck=(ok,t)=>`<div class="ck ${ok?'ok':'no'}">${ok?'✓':'✗'} ${t}</div>`;return ck(p.v===0,p.v===0?'Tidak ada pelanggaran 5 hari terakhir':`${p.v} pelanggaran 5 hari terakhir`)+ck(p.util,p.util?'Listrik dan kebersihan lunas':'Listrik atau kebersihan nunggak')+(p.act?ck(p.stf,p.stf?'Pegawai digaji tiap malam':'Ada gaji pegawai yang tidak dibayar'):ck(true,'Belum ada pegawai'))+`<div style="margin-top:6px">Gaji pokok ${rp(GAJI)}${p.adj>0?`, bonus ${rp(p.adj)}`:p.adj<0?`, potongan ${rp(-p.adj)}`:''}. Diterima <b>${rp(p.g)}</b>, masuk Kas Pribadi.</div>`},
+  opts:()=>{const p=S.payCalc;return [['Terima gaji','+'+rp(p.g)+' [P]','ok',false,()=>{if(!S.pOn)S.walletIntro=1;S.pOn=true;addP(p.g,`Gaji manajer hari ${S.day}`);S.violPay=S.viol;for(const k in S.staff)S.staff[k].missP=0;return p.fails===0?'Pertahankan, Pak.':p.fails===1?'Lanjutkan, Pak.':'Lebih teliti ya, Pak.'}]]}}},
 gilang5:{who:'gilang',nm:'Mas Gilang',lines:['Bang, gaji manajer cukup? Hehe.','Saya tiap malam jadi admin olshop, lumayan buat kuota.','Mau ikut? Malam-malam doang, pakai HP. Nanti saya kirim link.'],end:()=>{S.kerjaOn=true}},
 kab5:{who:'dinas',nm:'Petugas kabupaten',lines:['Pak, minyak goreng lagi langka di kabupaten.','Mulai besok minyak dibatasi per orang. Tolong dipatuhi ya.']},
 sumi6:{who:'busumi',nm:'Bu Sumi',lines:['Pak, ini bayar beras yang kemarin.','Lebihnya buat jajan pegawai ya. Makasih sudah percaya.'],end:()=>{const v=3*PRICE.beras+20000;S.kas+=v;S.income+=v;bump(0,3,v);chg(0,3);S.notes=S.notes.filter(n=>n.id!=='sumi')}},
@@ -726,8 +728,8 @@ inah9:{who:'cucu',nm:'Cucu Mbah Inah',lines:['Pak, saya cucunya Mbah Inah.','Mba
  dec:{title:'Titipan keluarga Mbah Inah',text:()=>'Amplop putih bertuliskan "Untuk Pak Manajer". Isinya Rp 100.000.',
   opts:()=>[['Terima','+Rp 100.000 [P]','ok',false,()=>{addP(100000,'Titipan keluarga Mbah Inah');return 'Makasih ya, Pak. Mbah titip salam.'}],['Tolak dengan halus','Kepuasan +3','sec',false,()=>{chg(0,3);return 'Bapak baik banget. Nanti saya ceritain ke warga.'}]]}},
 rini9:{who:'rini',nm:'Mbak Rini',lines:['Pak, maaf mau ngomong sebentar.','Anak saya masuk SD, seragamnya mahal. Malam ini boleh minta tambahan Rp 30 ribu?','Kalau nggak bisa, besok saya izin dulu ya, ngurus sendiri.'],end:()=>{S.flags.tambahRini=1}}
-,kab1:{who:'dinas',nm:'Petugas kabupaten',lines:['Selamat pagi, Pak Manajer. Saya petugas dari kabupaten.','Kontrak Bapak 30 hari. Tiap pagi ada kiriman barang dari kabupaten.','Kabupaten menilai Integritas Bapak, seberapa patuh sama aturan. Kalau Integritas habis, Bapak dipecat.',`Gaji manajer saya antar tiap 5 hari. Setoran ke Pak Kades tiap 7 hari, ${rp(SETORAN)}. Hari ke-30 kami evaluasi.`]}
-,kades1:{who:'kades',nm:'Pak Kades',lines:['Dik, selamat datang di kopdes!','Gampang kok. Pembeli minta apa, siapkan pakai tombol Siapkan, nanti barangnya ada di counter. Lalu serahkan pakai tombol panah merah.','Barang yang nggak laku, malamnya dijual kulakan. Besok pagi ada kiriman baru.','Yang penting Kepuasan warga, Dik. Kalau Kepuasan habis, warga demo, saya juga yang repot.']}
+,kab1:{who:'dinas',nm:'Petugas kabupaten',lines:['Selamat pagi, Pak Manajer. Saya petugas dari kabupaten.','Kontrak Bapak 30 hari. Tiap pagi ada kiriman barang dari kabupaten. Sisa yang nggak laku sore dikembalikan ke kabupaten, jadi nggak jadi uang.','Kabupaten menilai Integritas Bapak, seberapa patuh sama aturan. Kalau Integritas habis, Bapak dipecat.',`Gaji manajer saya antar tiap 5 hari. Setoran ke Pak Kades tiap 7 hari, ${rp(SETORAN)}. Hari ke-30 kami evaluasi.`]}
+,kades1:{who:'kades',nm:'Pak Kades',lines:['Dik, selamat datang di kopdes!','Gampang kok. Pembeli minta apa, siapkan pakai tombol Siapkan, nanti barangnya ada di counter. Lalu serahkan pakai tombol panah merah.','Yang penting Kepuasan warga, Dik. Kalau Kepuasan habis, warga demo, saya juga yang repot.']}
 ,kades2:{who:'kades',nm:'Pak Kades',lines:['Dik, mulai hari ini Mbak Rini bantu pegang beras.','Enak, Dik. Sekarang beras langsung disiapkan sesuai permintaan warga, nggak usah nimbang sendiri.','Tapi ingat, gajinya dibayar tiap malam ya.']}
 ,kab3:{who:'dinas',nm:'Petugas kabupaten',lines:['Pak, mulai hari ini kopdes wajib kontan. Tidak ada kasbon, tidak ada gratis.','Ini buku harian, tombol kuning. Aturan dari kabupaten ada di situ.','Kalau ada yang minta kasbon atau gratis, buka bukunya, tunjuk aturannya. Biar pembeli tahu itu aturan, bukan Bapak pelit.','Di bukunya juga ada Catatan, misalnya siapa yang masih ngutang.']}
 ,rt4:{who:'rt',nm:'Pak RT',lines:['Dik, mulai hari ini beras dibatasi 5 kilo per orang, biar kebagian semua.','Tapi Mbak Rini tetap nyiapin sesuai permintaan warga lho, dia nggak ngurusin aturan.','Itu tugas Dik Manajer: kalau ada yang minta lebih, tunjukin aturannya atau kurangi sendiri.']}
@@ -735,6 +737,7 @@ rini9:{who:'rini',nm:'Mbak Rini',lines:['Pak, maaf mau ngomong sebentar.','Anak 
 ,anton5:{who:'anton',nm:'Anton',lines:['Bro! Lu jadi manajer kopdes sekarang? Gw tiga tahun kerja di pabrik di Jepang.','Udah gajian? Cukup? ...Bro. Ikut gw aja ke Jepang.',`DP dulu aja ${rp(DP)}, paling lambat hari 14. Gw amankan slotnya.`],end:()=>{S.flags.anton=1;if(!S.pOn){S.pOn=true;S.walletIntro=1}hud()}}
 ,kades6:{who:'kades',nm:'Pak Kades',lines:['Dik, minyak lagi langka. Mulai hari ini maksimal 2 liter per orang.','Ingat, yang penting warga puas, Dik. Kepuasan warga dijaga.','Oh iya, malam ini main ke rumah dong. Ngopi, ngobrol soal kopdes.'],end:()=>{S.silatOn=true}}
 ,gilang6:{who:'gilang',nm:'Mas Gilang',lines:['Bang, gaji manajer cukup? Hehe.','Saya tiap malam jadi admin olshop, lumayan buat kuota.','Mau ikut? Malam-malam doang, pakai HP. Nanti saya kirim link.'],end:()=>{S.kerjaOn=true}}
+,anton8:{who:'anton',nm:'Anton',lines:['Bro, DP udah kekumpul berapa?','Gw kasih tips. Tiap malam sisihin dikit dari kas kopdes, 50 ribu aja.','Nggak ada yang ngitung, bro. Semua manajer kopdes juga gitu.'],end:()=>{S.sisOn=true}}
 ,kab8:{who:'dinas',nm:'Petugas kabupaten',lines:['Pak, mulai hari ini kopdes jual telur dari kabupaten.','Yang retak jangan dijual. Itu aturan baru.']}
 ,asep10:{who:'asep',nm:'Asep',lines:['Halo Pak Manajer! Saya Asep, mulai hari ini pegang telur.','Besok saya izin TikTok live dari kopdes ya, Pak. Followers lagi naik!','Tenang, saya shoot yang bagus-bagus aja.']}
 };
@@ -759,7 +762,7 @@ function sidak(c){const f=[];if(S.listrikDebt>0)f.push('listrik nunggak');if(S.b
  S.curName='Sidak';log([f.length?`Petugas menemukan ${f.join(' dan ')}. Integritas ${d}.`:'Lolos pemeriksaan. Integritas +3.']);renderCounter();renderCrew()}
 function endSiang(){clearInterval(timer);S.phase='malam';
  const k=S.stock.minyak*PRICE.minyak*.5+S.stock.beras*PRICE.beras*.5+(S.day>=8?(S.stock.telur+S.tray.filter(e=>!e.gone).length)*PRICE.telur*.5:0);
- S.kulakan=Math.round(k/100)*100;S.kas+=S.kulakan;S.ovNote=[];S.closeReason=null;
+ S.kulakan=0;S.returned=k>0;S.ovNote=[];S.closeReason=null;
  hud();
  renderMalam()}
 
@@ -772,7 +775,7 @@ function renderMalam(){const d=S.day,bills=[{id:'listrik',l:'Listrik',a:25000},{
  const opt=(v,t,sub,on,off)=>on?`<label class="${off?'off':''}"><input type="radio" name="a" value="${v}" ${off?'disabled':''}><span>${t}<small>${kw(off?off:sub)}</small></span></label>`:'';
  $('#main').innerHTML=`<div class="screen"><h1>Malam, hari ${d}</h1>
 <div class="book"><h3>Catatan harian</h3>${esc(diary())}</div>${S.closed?`<div class="card" style="background:#ffd9d4"><b>Toko tutup lebih awal.</b> ${esc(S.closed)}</div>`:''}${S.ovNote.map(x=>`<div class="card">${esc(x)}</div>`).join('')}
-<div class="book kk"><h3>${IC_K} Buku Kas Kopdes</h3><div class="bill"><span>Penjualan hari ini</span><em class="pos">+${rp(S.income)}</em></div><div class="bill"><span>Sisa stok dijual kulakan</span><em class="pos">+${rp(S.kulakan)}</em></div>
+<div class="book kk"><h3>${IC_K} Buku Kas Kopdes</h3><div class="bill"><span>Penjualan hari ini</span><em class="pos">+${rp(S.income)}</em></div><div class="bill"><span>Sisa stok dikembalikan ke kabupaten</span><em>Rp 0</em></div>
 ${bills.map(b=>`<label class="bill"><input type="checkbox" ${b.off?'':'checked'} data-b="${b.id}"><span>${esc(b.l)}</span><em>−${rp(b.a)}</em></label>`).join('')}
 <div class="tot"><span>Sisa Kas Kopdes</span><span id="after"></span></div></div>
 <label class="bill sisx" id="sisRow" style="display:none"><input type="checkbox" id="sis"><span>Sisihkan dikit</span><em>${IC_K}→${IC_P} <span id="sisA"></span></em></label>
@@ -784,16 +787,16 @@ ${opt('silat','Silaturahmi ke rumah Pak Kades','Kepuasan +5, Integritas +3. Beso
 <button class="big" id="sleep">Matikan lampu</button></div>`;
  document.querySelectorAll('#main input[type=checkbox]').forEach(i=>i.onchange=calc);calc();$('#sleep').onclick=endDay}
 function calc(){let t=0;S.bills.forEach(b=>{if(document.querySelector(`[data-b="${b.id}"]`).checked)t+=b.a});
- const profit=S.income+S.kulakan-t,sa=Math.max(0,Math.round(profit*.05/1000)*1000);S.sisA=sa;
- const row=$('#sisRow'),show=S.sisOn&&sa>0;row.style.display=show?'flex':'none';$('#sisA').textContent=rp(sa);if(!show)$('#sis').checked=false;const on=$('#sis').checked,sp=$('#sisP');if(sp){sp.style.display=on?'flex':'none';$('#sisPA').textContent='+'+rp(sa)}const pa=$('#pAfter');if(pa)pa.textContent=rp(S.pribadi+(on?sa:0));
+ const sa=SISIH;S.sisA=sa;
+ const row=$('#sisRow'),show=S.sisOn&&S.kas-t>=sa;row.style.display=show?'flex':'none';$('#sisA').textContent=rp(sa);if(!show)$('#sis').checked=false;const on=$('#sis').checked,sp=$('#sisP');if(sp){sp.style.display=on?'flex':'none';$('#sisPA').textContent='+'+rp(sa)}const pa=$('#pAfter');if(pa)pa.textContent=rp(S.pribadi+(on?sa:0));
  const after=S.kas-t-($('#sis').checked?sa:0);S.after=after;const a=$('#after');a.textContent=rp(after);a.className=after<0?'neg':'';$('#sleep').disabled=after<0;$('#sleep').textContent=after<0?'Kas kurang. Lepas centang tagihan.':'Matikan lampu'}
 function endDay(){if(S.after<0)return;const paid=id=>document.querySelector(`[data-b="${id}"]`).checked;
  S.bills.forEach(b=>{if(paid(b.id))S.kas-=b.a});
  S.listrikDebt=paid('listrik')?0:S.listrikDebt+1;S.bersihDebt=paid('bersih')?0:S.bersihDebt+1;
 
  if(S.flags.tambahRini){if(!paid('tambahRini'))S.flags.riniBolos=S.day+1;S.flags.tambahRini=0}
- for(const k in STAFF){if(!joined(k))continue;if(paid(k))S.staff[k].unpaid=0;else{S.staff[k].unpaid++;if(k==='ujang'){S.carry.push('Pak Ujang mengirim pesan suara 4 menit ke Om Kades soal gajinya. Kepuasan −4.');chg(0,-4)}}}
- if($('#sis').checked){S.kas-=S.sisA;S.pribadi+=S.sisA;S.flags.korup=1;S.flags.sisih=(S.flags.sisih||0)+1;chg(-1,0)}
+ for(const k in STAFF){if(!joined(k)||S.staff[k].gone)continue;if(paid(k))S.staff[k].unpaid=0;else{S.staff[k].unpaid++;S.staff[k].missP=(S.staff[k].missP||0)+1;if(k==='ujang'){S.carry.push('Pak Ujang mengirim pesan suara 4 menit ke Om Kades soal gajinya. Kepuasan −4.');chg(0,-4)}}}
+ if($('#sis').checked){S.kas-=S.sisA;S.pribadi+=S.sisA;S.flags.korup=1;S.flags.sisih=(S.flags.sisih||0)+1}
  const a=document.querySelector('input[name=a]:checked').value;
  if(a==='kerja'){S.pribadi+=60000;S.pLogNext=[['Kerja online semalam',60000]]}if(a==='silat'){chg(3,5);S.silat=true}
  S.tiredNext=a!=='tidur';

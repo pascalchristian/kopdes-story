@@ -16,7 +16,7 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | Hari | Tamu | Yang dibuka besok (atau malam itu) |
 | --- | --- | --- |
 | 1 | Petugas kabupaten (tamu pertama): aturan dari kabupaten, gajian tiap 5 hari, setoran tiap 7 hari Rp 750 ribu, evaluasi hari 30 | Tutorial kontrak |
-| 1 | Pak Kades (tamu kedua): ikuti aturan, taruh barang di counter untuk dijual, sisa stok malam dijual kulakan, kiriman stok tiap pagi | Tutorial toko |
+| 1 | Pak Kades (tamu kedua): ikuti aturan, taruh barang di counter untuk dijual, kiriman stok tiap pagi | Tutorial toko |
 | 2 | Bu Sumi minta kasbon (masih boleh) | Event bersambung pertama |
 | 2 | Pak Kades: "Besok Mbak Rini mulai bantu, Dik. Dia pegang beras." | Pegawai pertama, tombol − + |
 | 2 | Pak Kades: "Beras subsidi dibatasi ya, biar kebagian semua." | Aturan batas beras |
@@ -35,7 +35,7 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | 12 | Pak Darto: "Ada orang kota nanya-nanya borong beras, Dik." | Tengkulak (Haji Asim) |
 | 12 | Pak RT: "Kopdes kemarin hampir kemalingan. Ikut ronda, Dik?" | Opsi malam: ronda |
 | 13 | Pak RT: "Ada yang beli buat dijual lagi di warungnya!" | Aturan dilarang jual lagi |
-| 7 | Anton (WA pribadi, hari 8): "Kas kopdes kan banyak, ambil dikit nggak ada yang ngitung." | "Sisihkan dikit" |
+| 8 | Anton (tamu kedua setelah petugas): "Sisihin 50 ribu tiap malam, nggak ada yang ngitung." | "Sisihkan dikit" |
 | 17 | Mas Rendy menyelipkan brosur pinjol | Pinjol |
 
 ## 2. Twist harian
@@ -77,7 +77,7 @@ Anton datang **sebelum gaji pertama**, supaya Kas Pribadi langsung punya tujuan.
 | 3 | Anton mampir (tamu ngobrol): "Ikut gw ke Jepang, bro. DP dulu aja **Rp 1 juta hari 14**, gw amankan slotnya." Kas Pribadi muncul dengan target DP. Pelunasan belum disebut |
 | 5 | Gaji pertama masuk ke Kas Pribadi. Progres tampil di "Sebelum buka" |
 | 5 | Mas Gilang mengenalkan kerja online |
-| 8 | WA pribadi Anton membuka "sisihkan dikit" |
+| 8 | Anton datang lagi (tamu kedua setelah petugas) dan mengajari "sisihkan dikit" Rp 50 rb per malam |
 | 12 | Anton kirim foto apartemen di Jepang |
 | 14 | Pinjol ditawarkan dulu, lalu **Anton menagih DP Rp 1 juta** (tamu keputusan). Bayar → "Sip. Lunasin **Rp 2 juta hari 21** ya, buat tiket sama visa." Target di "Sebelum buka" berganti ke pelunasan. Tidak bayar → slot hilang, jalur kabur tertutup |
 | 21 | Pinjol ditawarkan lagi, lalu **Anton menagih pelunasan Rp 2 juta**. Lunas → "Siap-siap, bro. Berangkat mulai **hari 27**." Tidak bayar → slot hilang |
@@ -90,7 +90,7 @@ Anton datang **sebelum gaji pertama**, supaya Kas Pribadi langsung punya tujuan.
 | --- | --- | --- |
 | Gaji | Hari 5 | Pelanggaran memotong gaji; gaji hari 25 dirapel ke hari 30 |
 | Kerja online | Hari 5 | Capek: malam berikutnya hanya bisa tidur |
-| Sisihkan dikit | Hari 8 | Dihitung korupsi; Integritas − |
+| Sisihkan dikit | Hari 8 | Rp 50 rb per malam; tidak pernah ketahuan, hanya flavour epilog kabur |
 | Hadiah dan sogokan | Acak | Hadiah tulus aman; sogokan dihitung korupsi dan menjebak keputusan besok |
 | Pinjol | Hari 14 dan 21 | Bunga 50%, jatuh tempo 5 hari, bisa berujung digebukin |
 
@@ -183,7 +183,6 @@ Variasi yang lucu: Pak Ujang minta tambahan padahal tidak pernah kerja, dan Asep
 | **Mbak Rini pinjam uang** | Hari 15+ | Butuh Rp 200 ribu untuk anaknya | Kasih → dia tidak akan mundur walau gaji telat. Tolak → diam-diam cari kerja lain |
 | **Tengkulak balas dendam** | Setelah 2× ditolak | Buka warung di seberang | Pembeli harian berkurang |
 | **Lomba kopdes terbaik** | Kabar hari 10, nilai hari 15 | Juri menyamar jadi pembeli biasa | Dilayani pas → Kepuasan dan Integritas naik besar. Salah → Pak Kades malu di depan Camat |
-| **Petugas kabupaten hari 25** | Hari 25 (gajian) | Buku kas diperiksa, selisih dari "sisihkan dikit" ketahuan | Jujur → Integritas −. Suap → Kas Pribadi −, bisa gagal dan viral. Salahkan Pak Ujang → dia dipecat, Kades marah besar |
 | **Protes gaji** | Hari 20 (gaji tidak cair) | Pilihan di popup gajian | Protes ke Kades → Integritas +, setoran naik. Diam → tidak ada efek |
 
 ## 5. Draft jadwal 30 hari
@@ -199,7 +198,7 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 5 | Bayar kontan | 💰 Gaji (petugas kabupaten sekalian kabari minyak dibatasi besok). Bu Darto ambil. Pembeli minta kasbon pertama yang harus ditolak. → Mas Gilang: kerja online | — |
 | 6 | Minyak maks | Mbah Inah sakit. Ormas minta beras. → Pak Kades: silaturahmi, setoran besok | — |
 | 7 | | 🏛️ Setoran 1. Pak Ujang gabung. → telur | — |
-| 8 | Telur retak | Telur mulai dijual. WA Anton: sisihkan dikit. Kang Dedi menyogok | — |
+| 8 | Telur retak | Telur mulai dijual. Anton (tamu kedua): sisihkan dikit. Kang Dedi menyogok | — |
 | 9 | | Kang Dedi menagih janji. Tengkulak. Cucu Mbah Inah. Mbak Rini minta tambahan | — |
 | 10 | | 💰 Gaji. Asep gabung. Penipu "sudah dibayar". → Asep izin live | — |
 | 11 | | Tunjuk aturan mulai wajib di beberapa pembeli. Ormas minta uang Rp 50 rb | Asep live |
