@@ -157,7 +157,7 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 
 ## Buku harian dan kasbon
 
-- Hari 1, **Pak Kades** (tamu kedua) sekalian mengenalkan tombol kuning: buku harian, isinya daftar harga dulu.
+- Hari 1, **Pak Kades** (tamu kedua) menjelaskan Siapkan, panah merah, cara batal ("tekan barangnya di meja, nanti balik ke stok"), lalu mengenalkan tombol kuning: buku harian, isinya daftar harga dulu.
 - Hari 2, Pak Kades mengenalkan Mbak Rini dan menyebut daftar pegawai di buku harian: tab **Pegawai** muncul.
 - Hari 2, Bu Sumi kasbon dan membuka tab **Catatan**. Setelah kasbon dikasih, layar menunggu pemain menekan panah dulu (panah merah biasa, seperti tamu yang tidak belanja) supaya penjelasannya terbaca.
 - Hari 3, petugas menambahkan tab **Aturan** di tombol yang sama.
