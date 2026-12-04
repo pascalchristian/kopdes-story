@@ -153,4 +153,11 @@ Petugas mengecek tiga hal:
 | 1 | Gaji pokok saja |
 | 2 atau 3 | Gaji pokok − Rp 100rb |
 
-Popup gajian menampilkan tiga baris ✓/✗ lalu jumlah yang diterima ke Kas Pribadi.
+Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menulis gaji yang diterima; bonus atau potongan disebut hanya kalau ada.
+
+## Buku harian dan kasbon
+
+- Tombol kuning (buku harian) muncul hari 2 saat Bu Sumi kasbon: dia menunjuk tombol kuning, isinya baru tab Catatan.
+- Hari 3 petugas menambahkan tab Aturan di tombol yang sama.
+- Mulai hari 3, pegawai tetap menyiapkan barang untuk pembeli kasbon. Panah merah = kasbon dikasih: barang keluar, utang dicatat, pelanggaran (Integritas −6, Kepuasan +4). Menolak = tunjuk aturan "Wajib bayar kontan". Pembeli acak tidak pernah membayar kasbonnya.
+- Barang kurang: pembeli tetap bayar sesuai yang didapat, Kepuasan tetap turun.
