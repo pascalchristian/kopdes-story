@@ -174,3 +174,4 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Belum ada simpanan: **Mulai Baru** di atas, Lanjutkan abu-abu.
 - Game tersimpan otomatis di browser setiap pagi (awal hari). Lanjutkan membuka pagi hari terakhir yang tersimpan.
 - Setelah game over atau ending, simpanan dihapus dan "Main lagi" kembali ke layar depan.
+- Tombol ✕ di kanan atas HUD membuka konfirmasi "Keluar ke layar depan?" (kemajuan sejak pagi hilang, simpanan pagi tetap ada).
