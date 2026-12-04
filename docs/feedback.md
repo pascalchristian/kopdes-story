@@ -14,6 +14,7 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai
 | A4 | **Bobot moral rata** | Menolak Mbah Inah yang sakit dan menolak Mas Gilang endorse hasilnya sama (+3 Integritas, −4 Kepuasan) | Efek berbeda per karakter dan per alasan | ⬜ |
 | A5 | **Setoran membingungkan.** Kesannya pungli, tapi menolak bayar memotong Integritas | WA: "Setoran itu apa sih?" dijawab "Urusan dinas" | Pertegas: setoran itu kewajiban resmi (Integritas) atau pungli (Kepuasan Pak Kades)? | ⬜ |
 | A6 | **Uang terlalu mudah** | Hari 7 kas Rp 2,26 jt, setoran Rp 750 rb bukan dilema. Akhir run 1 DP Anton terlampaui | Seimbangkan ulang harga, stok, tagihan, dan setoran | ⬜ |
+| A7 | **Hapus mekanik takaran dikurangi diam-diam** (keputusan Pascal). Di prototipe masih ada: memberi ≥80% pesanan bisa lolos dengan bayaran penuh, peluang ketahuan 20% (40% saat Asep live), catatan harian "skim", kartu Asep "jangan sampai takaranmu masuk kamera" | — | Hapus dari kode. Memberi kurang selalu ketahuan, bayar sesuai yang diterima, Kepuasan − | 🟨 diputuskan, belum diterapkan |
 
 ## B. Onboarding dan kejelasan
 

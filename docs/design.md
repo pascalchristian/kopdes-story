@@ -132,11 +132,11 @@ Buku aturan punya tab **Catatan** di sebelah Hari ini, Harga, dan Pegawai. Isiny
 | Melebihi batas aturan | −6 | +5 |
 | Memberi gratis | −6 | +8 |
 | Menolak gratis atau kasbon | +3 | −4 |
-| Memberi kurang dari hak | 0 | −1 s.d. −5 |
+| Memberi kurang dari pesanan, tanpa alasan aturan | 0 | −3, pembeli protes dan bayar sesuai yang diterima |
 
 ### Menyiapkan barang tanpa pegawai
 
-Muncul sebagai popup dari bawah kalau staf tidak ada (layout di belakang tidak bergerak): tahan untuk menuang minyak, ketuk sendok beras, ketuk butir telur. Hanya di sini takaran bisa "dikurangi dikit". Sisanya ikut dijual kulakan malam hari. Kalau ketahuan, Integritas −8; kalau ketahuan saat Asep live TikTok, toko tutup lebih awal.
+Muncul sebagai popup dari bawah kalau staf tidak ada (layout di belakang tidak bergerak): tahan untuk menuang minyak, ketuk sendok beras, ketuk butir telur. Tidak ada mekanik mengurangi takaran diam-diam (dihapus): memberi kurang dari pesanan selalu ketahuan pembeli dan tidak memberi untung tersembunyi.
 
 ### Tamu
 
@@ -185,7 +185,7 @@ Karena ada 5 kunjungan, pemain boleh menolak paling banyak 3 kali. Jadwal dan is
 
 ### Toko tutup lebih awal
 
-Takaran ketahuan saat Asep live, sidak menemukan dua pelanggaran, atau Kepuasan di bawah 25 di tengah hari. Sisa antrean hilang beserta pendapatannya.
+Kepuasan di bawah 25 di tengah hari, atau (rencana) pelanggaran terekam saat Asep live. Sisa antrean hilang beserta pendapatannya.
 
 ## Gaji manajer (rencana)
 
