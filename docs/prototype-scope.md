@@ -166,3 +166,11 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Mulai hari 3, pegawai tetap menyiapkan barang untuk pembeli kasbon. Panah merah = kasbon dikasih: barang keluar, utang dicatat, pelanggaran (Integritas −6, Kepuasan +4). Menolak = tunjuk aturan "Wajib bayar kontan". Pembeli acak tidak pernah membayar kasbonnya.
 - Barang kurang: pembeli tetap bayar sesuai yang didapat, Kepuasan tetap turun.
 - Stempel hasil pelayanan, tanpa alasan: **PAS** (barang diserahkan), **OK** (barang dikasih sebagian, kasbon hari 1–2, barang yang sudah dibayar sesuai catatan), **DITOLAK** (termasuk pembeli yang tidak dikasih apa-apa), dan **MELANGGAR**. Detailnya terlihat dari bubble angka di dekat tamu.
+
+## Layar depan dan simpanan
+
+- Layar depan memakai desain senja dari mockup (Cover C): judul Kopdes Manager Story, tagline "Satu kopdes. Banyak godaan.", empat warga di depan kopdes.
+- Ada simpanan: **Lanjutkan** (menampilkan hari dan Kas Kopdes) di atas, **Mulai Baru** di bawah. Mulai Baru meminta konfirmasi karena simpanan lama akan ditimpa.
+- Belum ada simpanan: **Mulai Baru** di atas, Lanjutkan abu-abu.
+- Game tersimpan otomatis di browser setiap pagi (awal hari). Lanjutkan membuka pagi hari terakhir yang tersimpan.
+- Setelah game over atau ending, simpanan dihapus dan "Main lagi" kembali ke layar depan.

@@ -304,6 +304,21 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 .fxi{display:block;width:16px;height:9px;border-radius:2px;box-shadow:0 0 0 2px var(--ink)}
 @keyframes fxup{0%{opacity:0;transform:translateY(8px) scale(.8)}12%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0;transform:translateY(-22px)}}
 .dopt small .nw{white-space:nowrap;display:inline-flex;align-items:center;gap:3px}.dopt small svg{display:inline-block;flex:none}
+.cover{flex:1;display:flex;flex-direction:column;min-height:0;background:#3a2414}
+.cvsky{position:relative;flex:1;min-height:0;overflow:hidden;background:#f08a5d}
+.cvb{position:absolute;left:-25%;width:150%;bottom:-20px;height:auto;display:block}
+.cvtitle{position:absolute;left:0;right:0;top:26px;text-align:center;line-height:.92}
+.cvtitle .t1{font-size:20px;color:#fff;letter-spacing:3px;text-shadow:2px 2px 0 #2a1a0e}
+.cvtitle .t2{font-size:44px;color:#ffd34d;-webkit-text-stroke:2px #2a1a0e;text-shadow:3px 3px 0 #2a1a0e}
+.cvtitle .t3{font-size:30px;color:#fff;-webkit-text-stroke:2px #2a1a0e;text-shadow:3px 3px 0 #d6262f}
+.cvtag{position:absolute;left:0;right:0;top:142px;text-align:center;font-size:13px;color:#2a1a0e}
+.cvppl{position:absolute;left:0;right:0;bottom:4px;display:flex;justify-content:center;align-items:flex-end;gap:10px}
+.cvppl svg{width:56px;height:70px;display:block}
+.cvfoot{flex:none;border-top:3px solid #2a1a0e;padding:14px 16px 10px;display:flex;flex-direction:column;gap:10px}
+.cvbtn{min-height:56px;font-size:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;color:#fff}
+.cvbtn small{font:600 13px 'Baloo 2',sans-serif;opacity:.9}
+.cvbtn.ok{background:#2f9a4f}.cvbtn.red{background:#d6262f}.cvbtn.off{background:#b9ab95;color:#6e5f4b}
+.cvmeta{display:flex;justify-content:space-between;font:500 11px 'Pixelify Sans',monospace;color:#c9b08a}
 </style>
 </head>
 <body>
@@ -496,11 +511,28 @@ function isKasbon(c){return c.type==='free'&&!c.claim&&(S.day<3||/nanti|besok|ng
 function joined(k){return S.day>=STAFF[k].join&&!S.staff[k].gone}
 
 /* ---------- pagi ---------- */
-function startDay(){S.dst={};S.pegNew=0;if(S.day>=3&&rules(S.day).some(r=>!rules(S.day-1).includes(r))){S.bookNew=1;S.ruleNew=1}if(S.day>=2)S.bookOn=1;if(S.day>=3)S.pegOn=1;const d=S.day,m=[...S.carry];S.carry=[];S.pLog=S.pLogNext||[];S.pLogNext=[];S.report=[];S.okCount=0;S.dayViol=0;S.daySkim=0;
+const LATERK={palak:()=>addP(-150000,'Dipalak di jembatan'),hp:()=>{S.hpGone=999},ormasOver:()=>gameOver('ormas')};
+const SAVEK='kopdesSave1';
+function saveGame(){try{const o={...S};delete o.queue;delete o.counter;delete o.bd;localStorage.setItem(SAVEK,JSON.stringify(o))}catch(e){}}
+function loadSave(){try{const t=localStorage.getItem(SAVEK);return t?JSON.parse(t):null}catch(e){return null}}
+function clearSave(){try{localStorage.removeItem(SAVEK)}catch(e){}}
+function continueGame(){const o=loadSave();if(!o){showCover();return}S={...o,queue:[],counter:[],over:false,paused:false,lock:false};$('#hud').style.display='';startDay()}
+const COVER_SVG=`<svg viewBox="0 0 120 90" class="cvb"><defs><linearGradient id="skf08a5d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a5d"/><stop offset="1" stop-color="#ffd08a"/></linearGradient></defs><rect width="120" height="90" fill="url(#skf08a5d)"/><circle cx="96" cy="16" r="7" fill="#fff0c0"/><rect x="14" y="12" width="14" height="3" fill="#fff"/><rect x="17" y="10" width="8" height="2" fill="#fff"/><path d="M0 58 Q20 46 40 56 T80 54 T120 52 V90 H0Z" fill="#7cc46a"/><rect x="6" y="40" width="2" height="22" fill="#6b4a2a"/><path d="M7 40 l-7 3 M7 40 l7 3 M7 40 l-5 -4 M7 40 l5 -4" stroke="#3f8f3a" stroke-width="2.4"/><rect x="110" y="42" width="2" height="20" fill="#6b4a2a"/><path d="M111 42 l-7 3 M111 42 l7 3 M111 42 l-5 -4 M111 42 l5 -4" stroke="#3f8f3a" stroke-width="2.4"/><rect x="22" y="40" width="76" height="34" fill="#f4e3c3"/><rect x="22" y="40" width="76" height="1" fill="#2a1a0e"/><rect x="22" y="73" width="76" height="1" fill="#2a1a0e"/><rect x="22" y="40" width="1" height="34" fill="#2a1a0e"/><rect x="97" y="40" width="1" height="34" fill="#2a1a0e"/><path d="M16 41 L60 24 L104 41 Z" fill="#b8402a" stroke="#2a1a0e" stroke-width="1"/><rect x="28" y="32" width="64" height="9" fill="#d6262f"/><rect x="28" y="36.5" width="64" height="4.5" fill="#fff"/><rect x="28" y="32" width="64" height="9" fill="none" stroke="#2a1a0e" stroke-width="1"/><text x="60" y="36" font-family="Pixelify Sans,monospace" font-size="3.6" fill="#fff" text-anchor="middle" font-weight="700">KOPDES MERAH PUTIH</text><text x="60" y="40" font-family="Pixelify Sans,monospace" font-size="2.6" fill="#8f1420" text-anchor="middle">Desa Sukamundur</text><rect x="52" y="52" width="16" height="22" fill="#6b4a2a"/><rect x="52" y="52" width="16" height="22" fill="none" stroke="#2a1a0e"/><rect x="60" y="52" width="0.6" height="22" fill="#2a1a0e"/><rect x="28" y="48" width="18" height="14" fill="#9fd3f0"/><rect x="28" y="48" width="18" height="14" fill="none" stroke="#2a1a0e"/><rect x="36.7" y="48" width="0.6" height="14" fill="#2a1a0e"/><rect x="74" y="48" width="18" height="14" fill="#9fd3f0"/><rect x="74" y="48" width="18" height="14" fill="none" stroke="#2a1a0e"/><rect x="82.7" y="48" width="0.6" height="14" fill="#2a1a0e"/><rect x="24.0" y="44" width="3.6" height="3" fill="#d6262f"/><rect x="31.2" y="44" width="3.6" height="3" fill="#d6262f"/><rect x="38.4" y="44" width="3.6" height="3" fill="#d6262f"/><rect x="45.6" y="44" width="3.6" height="3" fill="#d6262f"/><rect x="52.8" y="44" width="3.6" height="3" fill="#d6262f"/><rect x="60.0" y="44" width="3.6" height="3" fill="#d6262f"/><rect x="67.2" y="44" width="3.6" height="3" fill="#d6262f"/><rect x="74.4" y="44" width="3.6" height="3" fill="#d6262f"/><rect x="81.6" y="44" width="3.6" height="3" fill="#d6262f"/><rect x="88.8" y="44" width="3.6" height="3" fill="#d6262f"/><rect x="0" y="74" width="120" height="16" fill="#c9a06a"/><rect x="0" y="74" width="120" height="1" fill="#2a1a0e"/><rect x="26" y="66" width="6" height="8" fill="#efe6d0"/><rect x="26" y="66" width="6" height="8" fill="none" stroke="#2a1a0e" stroke-width=".6"/><rect x="33" y="68" width="5" height="6" fill="#efe6d0"/><rect x="33" y="68" width="5" height="6" fill="none" stroke="#2a1a0e" stroke-width=".6"/><rect x="84" y="66" width="4" height="8" fill="#f2b933"/><rect x="89" y="66" width="4" height="8" fill="#f2b933"/><rect x="84" y="66" width="9" height="8" fill="none" stroke="#2a1a0e" stroke-width=".6"/></svg>`;
+function showCover(){clearInterval(timer);$('#modal').classList.remove('on');const dx=$('#dec');if(dx)dx.remove();$('#hud').style.display='none';const sv=loadSave();
+ const ppl=['yati','rini','anton','imas'].map(k=>person(NPC[k]||CAST[k].L,'happy')).join('');
+ const btn=(id,t,sub,cls,dis)=>`<button id="${id}" class="cvbtn ${cls}" ${dis?'disabled':''}><span class="px">${t}</span>${sub?`<small>${esc(sub)}</small>`:''}</button>`;
+ const info=sv?`Hari ${sv.day} · Kas Kopdes ${kasS(sv.kas)}`:'Belum ada simpanan';
+ $('#main').innerHTML=`<div class="cover"><div class="cvsky">${COVER_SVG}<div class="cvtitle"><div class="px t1">KOPDES</div><div class="px t2">MANAGER</div><div class="px t3">STORY</div></div><div class="px cvtag">Satu kopdes. Banyak godaan.</div><div class="cvppl">${ppl}</div></div>
+<div class="cvfoot">${sv?btn('cvCont','Lanjutkan',info,'ok')+btn('cvNew','Mulai Baru','','red'):btn('cvNew','Mulai Baru','','red')+btn('cvCont','Lanjutkan',info,'off',true)}<div class="cvmeta"><span>v0.1 prototipe</span><span>Hari 1–10</span></div></div></div>`;
+ $('#cvNew').onclick=()=>{if(!loadSave()){$('#hud').style.display='';newGame();return}
+  const el=document.createElement('div');el.id='dec';el.innerHTML=`<div class="dcard" role="dialog" aria-label="Mulai baru"><b class="px" style="font-size:18px">Mulai dari hari 1?</b><div class="dtxt">Simpanan lama (${esc(info)}) akan ditimpa. Bu Tejo pasti tetap ingat kamu.</div><button class="dopt red" id="cvYes"><span>Ya, mulai baru</span></button><button class="dopt sec" id="cvNo"><span>Batal</span></button></div>`;$('#app').appendChild(el);
+  $('#cvNo').onclick=()=>el.remove();$('#cvYes').onclick=()=>{el.remove();clearSave();$('#hud').style.display='';newGame()}};
+ const c=$('#cvCont');if(c&&sv)c.onclick=continueGame}
+function startDay(){saveGame();S.dst={};S.pegNew=0;if(S.day>=3&&rules(S.day).some(r=>!rules(S.day-1).includes(r))){S.bookNew=1;S.ruleNew=1}if(S.day>=2)S.bookOn=1;if(S.day>=3)S.pegOn=1;const d=S.day,m=[...S.carry];S.carry=[];S.pLog=S.pLogNext||[];S.pLogNext=[];S.report=[];S.okCount=0;S.dayViol=0;S.daySkim=0;
  if(S.listrikDebt>0){m.push('Listrik nunggak: toko gelap, kulkas mati. Kepuasan −5.');chg(0,-5)}
  if(S.bersihDebt>0){m.push('Uang kebersihan belum dibayar: sampah menumpuk di depan toko. Kepuasan −3.');chg(0,-3)}
  if(S.tengPen){chg(0,-4);S.tengPen=false}
- S.later=S.later.filter(x=>{if(x.day!==d)return true;if(x.t)m.push(x.t);if(x.di||x.dk)chg(x.di||0,x.dk||0);if(x.fn)x.fn();return false});
+ S.later=S.later.filter(x=>{if(x.day!==d)return true;if(x.t)m.push(x.t);if(x.di||x.dk)chg(x.di||0,x.dk||0);if(x.fn)x.fn();if(x.k)LATERK[x.k]();return false});
  S.notes=S.notes.filter(n=>n.until?d<=n.until:d-n.day<=3);
  S.lockNight=S.tiredNext?'capek':'';S.tiredNext=false;if(S.hpGone&&S.hpGone<d&&S.hpGone!==999)S.hpGone=0;
  if(S.silat){m.push(pick(['Semalam Pak Kades cerita panjang soal masa mudanya. "Kopdes aman ya, Dik. Saya pantau."','Pak Kades membocorkan rahasia: "Setoran itu yang penting lancar, Dik. Caranya terserah."','Pak Kades titip salam untuk Pak Camat. Kamu tidak kenal Pak Camat.']));S.silat=false;S.flags.budi=(S.flags.budi||0)+1}
@@ -671,9 +703,9 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id],msg=[];let inc=0,di=0,d
   if(gave){di-=4;S.gratis++;S.viol++;S.dayViol++;S.flags.kasihOrmas=1;log(['Kamu kasih barang ke ormas. Integritas −4.'],'Nah, gitu dong. Aman, Pak.')}
   else if(c.big){dk-=8;log(['Mereka bikin ribut di depan toko. Kepuasan −8.'],'Oke. Kita ingat, Pak.')}
   else{S.ormasNo=(S.ormasNo||0)+1;const n=S.ormasNo;S.notes=S.notes.filter(x=>x.id!=='ormas');addNote({id:'ormas',type:'info',t:n===1?'Ormas bilang: "Hati-hati di jalan pulang, Pak."':n===2?'Ormas ditolak lagi. Pulang lewat jembatan malam ini, hati-hati.':'Ormas makin marah. Kalau menolak lagi, bisa gawat.',day:S.day,until:S.day+6});
-   if(n===2)S.later.push({day:S.day+1,t:'Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150.000.',fn:()=>{addP(-150000,'Dipalak di jembatan')}});
-   if(n===3)S.later.push({day:S.day+1,t:'Semalam HP-mu dirampas orang berjaket ormas. Kerja online tidak bisa lagi.',fn:()=>{S.hpGone=999}});
-   if(n>=4)S.later.push({day:S.day+1,fn:()=>gameOver('ormas')});
+   if(n===2)S.later.push({day:S.day+1,t:'Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150.000.',k:'palak'});
+   if(n===3)S.later.push({day:S.day+1,t:'Semalam HP-mu dirampas orang berjaket ormas. Kerja online tidak bisa lagi.',k:'hp'});
+   if(n>=4)S.later.push({day:S.day+1,k:'ormasOver'});
    log([`Penolakan ke-${n} ke ormas.`],n===1?'Oke. Hati-hati di jalan pulang, Pak.':'Bapak ini nggak kapok ya.')}
   chg(di,dk);finish(gave?['bad','MELANGGAR']:['bad','DITOLAK']);return}
  if(c.type==='free'&&c.claim){const note=S.notes.find(n=>n.id===c.claim&&n.type==='bayar'),gv=S.counter.length>0;S.counter=[];
@@ -830,7 +862,7 @@ function endScreen(o){clearInterval(timer);$('#modal').classList.remove('on');co
 <div class="kor"><div class="m"><span>WARTA SUKAMUNDUR</span><span>Hari ${S.day}</span></div><h2>${esc(o.head)}</h2><p>${esc(o.body)}</p></div>
 <div class="st2">${st('Bertahan',S.day+' hari')}${st('Setoran',S.flags.kurangSetor?'Macet':S.day>=7?'Lancar':'Belum ada')}${st('Integritas',Math.max(0,S.integ))}${st('Kepuasan',Math.max(0,S.kep))}${st('Kas Kopdes',kasS(S.kas))}${st('Kas Pribadi',S.pOn?kasS(S.pribadi):'—')}</div>
 ${o.epi?`<div class="tapi"><b>${esc(o.epiL||'Epilog')}</b>${o.epi.map(esc).join('<br>')}</div>`:''}</div>
-<div class="efoot"><button class="big" id="again">Main lagi</button></div>`;$('#again').onclick=()=>{$('#hud').style.display='';newGame()}}
+<div class="efoot"><button class="big" id="again">Main lagi</button></div>`;clearSave();$('#again').onclick=()=>showCover()}
 function gameOver(t){const G0={
  viral:{tag:'INTEGRITAS HABIS',ill:'phone',illbg:'#3b2412',head:'Manajer Kopdes Viral, Dipecat Kabupaten',body:S.flags.sogok?'Rekaman manajer menerima amplop ditonton jutaan kali. Petugas kabupaten datang pukul 7 pagi dengan surat pemberhentian.':'Video manajer kopdes yang terus melanggar aturan ditonton jutaan kali. Petugas kabupaten datang pukul 7 pagi dengan surat pemberhentian.',epi:['Pak Ujang mengirim stiker jempol ke grup.']},
  demo:{tag:'KEPUASAN HABIS',ill:'crowd',illbg:'#e9e0d3',head:'Warga Sukamundur Demo Kopdes',body:'Puluhan warga membawa spanduk "TURUNKAN!" ke depan kopdes. Bu Tejo memimpin orasi dengan TOA pinjaman masjid. Pak Kades minta manajer dicopot sore itu juga.'},
@@ -848,7 +880,7 @@ function dbg(){const p=$('#dbg');const B=[['Skip hari',()=>{clearInterval(timer)
  ['Integritas +10',()=>chg(10,0)],['Integritas −10',()=>chg(-10,0)],['Kepuasan +10',()=>chg(0,10)],['Kepuasan −10',()=>chg(0,-10)]];
  p.innerHTML='';B.forEach(([l,f])=>{const b=document.createElement('button');b.textContent=l;b.style.cssText='min-height:36px;font-size:13px;padding:2px 4px';b.onclick=f;p.appendChild(b)})}
 $('#dbgBtn').onclick=()=>{const p=$('#dbg');if(p.style.display==='grid')p.style.display='none';else{dbg();p.style.display='grid'}};
-newGame();
+showCover();
 }
 </script>
 </body>
