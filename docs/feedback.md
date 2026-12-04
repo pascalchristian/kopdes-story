@@ -141,10 +141,10 @@ Belum diputuskan: kasih barang ke ormas tetap −4 (karena dipaksa) atau ikut �
 | Tegakkan batas | +1 | 0 |
 | Layani pas | 0 | +2 |
 | Kasih lebih (masih di bawah batas) | −2 | +3 |
-| Kasih melebihi batas | −8 | +4 |
+| Kasih melebihi batas | −8 | +3 |
 | Tolak kasbon/gratis | +1 | −2 |
 | Kasih kasbon atau gratis (disamakan; kasbon non-cerita tidak pernah dibayar) | −8 | +4 |
-| Silaturahmi (malam) | +3 | +3 (sebelumnya +5) |
+| Silaturahmi (malam) | +1 (sebelumnya +3) | +3 (sebelumnya +5) |
 | Listrik nunggak (per pagi) | 0 | −5 (tetap) |
 | Kebersihan nunggak (per pagi) | 0 | −3 (tetap) |
 
@@ -161,7 +161,9 @@ Simulasi F6 (Kepuasan mulai 30, hari 3/7/10/15/20/30):
 
 Pilihan malam jadi bermakna: kerja online untuk uang, silaturahmi untuk Kepuasan.
 
-Secara flavour, pembeli yang dapat lebih selalu lebih senang daripada yang dilayani pas: pas +2, lebih di bawah batas +3, lebih di atas batas +4 (setara kasbon/gratis). Harganya ada di Integritas.
+Silaturahmi Integritas +1 (bukan +3) supaya tidak menghapus penalti sisihkan −3: pemain yang menyisihkan tiap malam sambil rajin silaturahmi berakhir Mengabdi (±57 Integritas di hari 30), bukan Pahlawan. Pemain jujur tetap Pahlawan.
+
+Secara flavour, pembeli yang dapat lebih selalu lebih senang daripada yang dilayani pas: pas +2, lebih di bawah batas +3, lebih di atas batas +3. Harganya ada di Integritas (−2 dan −8).
 
 ## Yang dinilai bagus (pertahankan)
 - Humor lokal: "Kecuali RT", "Petugas hati?", Pak Ujang.
