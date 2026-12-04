@@ -187,3 +187,7 @@ Angka balancing terbaru, mulai Integritas 30 / Kepuasan 30, 2000 run per gaya ma
 | Korup (sogok, lewat batas 30%, sisihkan, tengkulak, ormas) | 54 (45–57) | 68 (59–77) | 0 / 96 / 4 / 0 |
 
 Temuan: Integritas pemain jujur tetap tinggi (87–91), Kepuasan yang jadi penentu Teladan. Gaya korup masih dapat Aman 96%.
+
+## Bersih-bersih kode (5 Des 2026)
+
+Dihapus karena tidak pernah terjadi di prototipe: sidak, ormas bawa massa (Kepuasan −8), kartu "Toko tutup lebih awal", flag `kasihOrmas`/`korup`/`tolakSetor`, 9 dialog tamu lama (anton3, dinas7, gilang5, kab4, kab5, kades4, rt1, rt3, sumi6), 6 fungsi kosong atau tak terpanggil, dan isian state yang hanya ditulis (asepLive, closeReason, daySkim, demoToday, kulakan, ovr, returned, taken). Pak Darto hari 8 (peringatan tengkulak) dipasang lagi sebagai tamu terakhir hari 8.

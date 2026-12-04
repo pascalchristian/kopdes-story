@@ -81,7 +81,8 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
   1. **Petugas kabupaten** (tamu pertama): "Mulai hari ini kopdes jual telur. Yang retak jangan dijual." Baris Telur muncul dengan tombol Siapkan.
   2. **Anton** (tamu kedua, kalau sudah kenal): "Tiap malam sisihin 50 ribu dari kas kopdes. Nggak ada yang ngitung." Membuka "Sisihkan dikit".
   3. **Kang Dedi** menyogok Rp 50rb: "Besok minyak 4 liter ya." Kalau diterima, catatan: "Kang Dedi kasih amplop Rp 50rb, minta minyak 4 L hari 9."
-- **Malam:** baris **"Sisihkan dikit"** muncul: tetap Rp 50rb per malam (angka nanti diseimbangkan), pindah dari Kas Kopdes ke Kas Pribadi. Tidak pernah ketahuan dan tidak mengurangi Integritas; hanya muncul sebagai flavour di epilog ending kabur.
+  4. **Pak Darto** (tamu): "Dik, kemarin ada orang kota nanya-nanya ke rumah saya. Mau borong beras katanya, bayar dobel. Hati-hati, nanti warga nggak kebagian." Aba-aba sebelum tengkulak datang di hari 9.
+- **Malam:** baris **"Sisihkan dikit"** muncul: tetap Rp 50rb per malam (angka nanti diseimbangkan), pindah dari Kas Kopdes ke Kas Pribadi. Tidak pernah ketahuan, tapi Integritas −3 tiap malam, dengan kalimat flavour di layar pagi berikutnya.
 
 ### Hari 9
 - **Pagi, grup WA:** Pak Darto: "Ada orang kota nanya-nanya mau borong beras."
