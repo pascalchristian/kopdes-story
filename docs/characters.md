@@ -51,11 +51,11 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
 - **Peran:** teman SMA yang kerja di pabrik di Jepang. Pembuka jalur ending **#KaburAjaDulu**.
 - **Sifat:** santai, sok sukses, suka pamer. Bicara gaya Jakarta ("gw", "lu", "bro").
 - **Mekanik:**
-  - Hari 3: datang, membuka **Kas Pribadi**, minta **DP Rp 1 juta tanggal 14**
+  - Hari 3: datang, membuka **Kas Pribadi**, minta **DP Rp 1 juta hari 14**
   - Hari 8: WA pribadi yang membuka **"sisihkan dikit"**
   - Hari 12: kirim foto apartemen di Jepang
-  - Hari 14: menagih DP, lalu minta **pelunasan Rp 2 juta tanggal 21**
-  - Hari 21: menagih pelunasan, lalu "siap-siap berangkat tanggal 27"
+  - Hari 14: menagih DP, lalu minta **pelunasan Rp 2 juta hari 21**
+  - Hari 21: menagih pelunasan, lalu "siap-siap berangkat hari 27"
   - Hari 27–29: opsi malam **Kabur ke Jepang**
 - **Ciri bicara:** "Kabur aja dulu, bro."
 
@@ -107,7 +107,7 @@ Aturan gaji pegawai: 1× telat bayar → telat masuk, 2× → bolos, 3× → mun
 | Karakter | Muncul | Peran | Ciri |
 | --- | --- | --- | --- |
 | **Bu Tejo** | Sering | Ratu gosip grup WA. Contoh pertama pembeli yang melebihi batas (hari 3) | "Saya ceritain ke grup lho!" |
-| **Bu Sumi** | Hari 2, 4 | Kasbon di hari 2 (masih boleh), sekaligus tutorial tab Catatan. Kalau dipercaya, kembali bayar lebih di hari 4 | "Jumat saya bayar, sumpah." |
+| **Bu Sumi** | Hari 2, 4 | Kasbon di hari 2 (masih boleh), sekaligus tutorial tab Catatan. Kalau dipercaya, kembali bayar lebih di hari 4 | "Hari 4 saya bayar, sumpah." |
 | **Mbah Inah** | Hari 6 | Nenek sakit minta gratis. Ditolak → masuk puskesmas, Kepuasan turun besar | "Le, Mbah lagi sakit." |
 | **Cucu Mbah Inah** | Hari 9 | Kalau Mbah Inah ditolong, membawa amplop terima kasih (hadiah tulus) | Sopan, anak kota |
 | **Pak Darto** | Hari 4, 8 | Petani. Bayar duluan untuk istrinya (tab Catatan). Mengabarkan Haji Asim | "Wereng lagi banyak, Mas." |

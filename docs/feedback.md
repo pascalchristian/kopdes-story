@@ -28,6 +28,10 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai
 | B6 | Petugas bilang "kontrak 30 hari", prototipe cuma 10 hari | Biarkan 30 hari, tapi layar akhir prototipe menyebut "Bersambung" | ⬜ |
 | B7 | Label "Minta gratis" untuk pembeli yang minta bayar nanti (mulai hari 5) | Label "Bayar nanti" untuk kasbon, "Minta gratis" untuk gratis | ⬜ |
 | B8 | Ancaman ormas di penolakan pertama tidak terasa punya akibat | Beri isyarat bahwa mereka akan kembali, misalnya catatan harian atau entri Catatan | ⬜ |
+| B9 | **Buku aturan tidak jelas** (catatan Pascal): fungsinya dan cara menunjuk aturan tidak dijelaskan lebih awal, tab Harga tidak relevan, dan isinya bukan cuma aturan | Ganti nama jadi **Buku harian** dengan tab Aturan, Catatan, Pegawai (tab Harga dihapus). Pak Kades menjelaskan di hari 1, Pak RT mempraktikkan di hari 3 sebelum kasus pertama. Lihat design.md | 🟨 diputuskan, belum diterapkan |
+| B10 | **Catatan baru tidak terlihat** (catatan Pascal) | Titik merah atau angka di atas tombol kuning saat ada catatan atau perubahan pegawai baru. Tamu awal menyuruh mengecek ("Coba dicek catatannya, Pak") | 🟨 diputuskan, belum diterapkan |
+| B11 | **Nama hari dan tanggal membingungkan** (catatan Pascal) | Selalu pakai nomor hari: "hari 4", "DP hari 14". HUD tanpa nama hari | 🟨 diputuskan, docs sudah diubah, prototipe belum |
+| B12 | **Batas aturan berubah-ubah tanpa alasan** (catatan Pascal) | Progres lewat aturan baru. Aturan lama tidak berubah, kecuali ada cerita sehari sebelumnya. Hapus aturan "angka batas berubah tiap hari" | 🟨 diputuskan, docs sudah diubah, prototipe belum |
 
 ## C. UI dan tata letak
 

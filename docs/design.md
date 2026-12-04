@@ -38,7 +38,7 @@ Pemain di awal tidak tahu akan ada pegawai, telur, gaji, atau kabur. Jadi UI han
 - **Hari 1 tanpa layar pagi.** Game langsung mulai dari siang, karena dua tamu tutorial (petugas kabupaten, lalu Pak Kades) yang menjelaskan semuanya. Layar pagi muncul mulai hari 2.
 - **Layar pagi hari-hari awal sederhana.** Tidak ada bagian pegawai sebelum pegawai pertama dikenalkan (Pak Kades hari 2, Mbak Rini masuk hari 3). Tidak ada kotak telur sebelum telur dikenalkan (hari 7, dijual mulai hari 8). Tidak ada baris target Anton sebelum Anton datang.
 - **Siang:** baris Telur baru muncul hari 8. Tombol − + baru muncul di baris yang sudah ada pegawainya.
-- **Buku aturan:** tab Catatan muncul setelah catatan pertama (hari 2, utang Bu Sumi), tab Pegawai setelah pegawai pertama.
+- **Buku harian:** tab Catatan muncul setelah catatan pertama (hari 2, utang Bu Sumi), tab Pegawai setelah pegawai pertama.
 - **Malam:** baris gaji pegawai, Kas Pribadi, "sisihkan dikit", dan opsi malam selain tidur muncul setelah dikenalkan.
 - **HUD:** cukup hari, Kas Kopdes, dan dua meter dari awal.
 
@@ -76,7 +76,7 @@ Dari atas ke bawah, setiap informasi punya satu tempat tetap:
 1. **HUD:** hari, Kas Kopdes, dua meter. Perubahan angka muncul sebentar di sebelah meternya.
 2. **Toko:** pembeli pixel di tengah.
 3. **Kotak dialog:** papan nama, ucapan pembeli (bisa di-scroll), dan pesanan.
-4. **Counter:** barang yang sudah disiapkan, tombol buku aturan, dan tombol serahkan (→).
+4. **Counter:** barang yang sudah disiapkan, tombol buku harian, dan tombol serahkan (→).
 5. **Baris barang:** Minyak, Beras, Telur. Wajah staf (atau ikon barang), stok, dan tombol − angka +. Kalau pegawai tidak ada: tombol "Siapkan" yang membuka popup menyiapkan barang (tuang, timbang, atau ambil telur) dengan strip pesanan dan stok; setelah Taruh, popup tertutup sendiri. Nama staf tidak ditulis.
 
 Layoutnya responsif: area toko menyusut lebih dulu (minimal 96 px), dialog, counter, dan baris staf tingginya tetap. Target terkecil 360×560.
@@ -85,7 +85,7 @@ Layoutnya responsif: area toko menyusut lebih dulu (minimal 96 px), dialog, coun
 
 1. Pembeli datang dan bicara. **Staf langsung menyiapkan barang sesuai permintaan pembeli**, termasuk jumlah yang melanggar aturan dan permintaan gratis.
 2. Pemain menegakkan aturan dengan salah satu cara:
-   - **Tunjuk aturan:** buka buku aturan, ketuk aturan yang dilanggar. Pembeli mengubah pesanannya (misalnya "Ya udah, 3 kilo aja") dan staf ikut menyesuaikan. Bisa diulang untuk beberapa aturan.
+   - **Tunjuk aturan:** buka buku harian, ketuk aturan yang dilanggar. Pembeli mengubah pesanannya (misalnya "Ya udah, 3 kilo aja") dan staf ikut menyesuaikan. Bisa diulang untuk beberapa aturan.
    - **Ubah jumlah sendiri** dengan tombol −/+. Tidak ada penalti selama hasilnya benar.
 3. Tekan → untuk menyerahkan. Reaksi pembeli muncul di kotak dialog, counter diberi stempel (PAS, SESUAI ATURAN, MELANGGAR, DITOLAK), lalu pembeli berikutnya masuk.
 
@@ -97,7 +97,7 @@ Sebagian pembeli (dan ormas) minta gratis atau "bayar nanti". Staf tetap menyiap
 
 ### Aturan kabupaten bertahap (rencana)
 
-Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Layani sesuai permintaan pembeli"**. Kasbon masih boleh di hari-hari awal, cocok dengan cerita Bu Sumi. Aturan **"Wajib bayar kontan"** (mencakup kasbon dan gratis) baru datang di hari 5. Aturan baru ditambahkan paling banyak satu tiap 2–3 hari, selalu dikenalkan tamu sehari sebelumnya, dan tampil dengan tanda BARU di papan kapur dan buku aturan selama 2 hari.
+Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Layani sesuai permintaan pembeli"**. Kasbon masih boleh di hari-hari awal, cocok dengan cerita Bu Sumi. Aturan **"Wajib bayar kontan"** (mencakup kasbon dan gratis) baru datang di hari 5. Aturan baru ditambahkan paling banyak satu tiap 2–3 hari, selalu dikenalkan tamu sehari sebelumnya, dan tampil dengan tanda BARU di papan kapur dan buku harian selama 2 hari.
 
 | Hari | Dikenalkan oleh | Aturan baru | Yang dipelajari |
 | --- | --- | --- | --- |
@@ -106,22 +106,33 @@ Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Layani sesuai pe
 | 5 | Petugas kabupaten | Wajib bayar kontan | Menolak kasbon dan gratis |
 | 6 | Petugas kabupaten | Minyak maks 2 L/orang | Dua batas sekaligus |
 | 8 | Petugas kabupaten | Telur retak dilarang dijual | Cek barang, bukan cuma jumlah |
-| 11 | Pak Kades | Angka batas berubah tiap hari | Wajib baca papan aturan pagi |
 | 14 | Pak RT | Dilarang beli untuk dijual lagi | Membaca ucapan pembeli |
 | 17 | Petugas kabupaten | Lansia boleh beras 2× batas | Pengecualian aturan |
 | 20 | Camat (WA) | Satu orang sekali belanja per hari | Mengingat siapa yang sudah datang |
 | 24+ | Campuran | Aturan dicabut dan ditukar | Tetap waspada |
 
+- **Aturan lama tidak berubah diam-diam.** Progresnya berupa aturan baru, bukan angka batas yang naik-turun tiap hari. Kalau batas memang berubah (misalnya kiriman beras seret), harus ada cerita sehari sebelumnya dari tamu atau grup WA supaya pemain siap.
 - Paling banyak sekitar 5 aturan aktif sehari. Aturan yang dicabut diumumkan di grup WA.
 - Tunjuk aturan wajib baru berlaku setelah pemain lancar (sekitar hari 11) dan juga dikenalkan tamu.
 
-### Catatan di buku aturan (rencana)
+### Buku harian (rencana, menggantikan "buku aturan")
 
-Buku aturan punya tab **Catatan** di sebelah Hari ini, Harga, dan Pegawai. Isinya otomatis dari obrolan penting, misalnya "Pak Darto sudah bayar beras 3 kg untuk istrinya, diambil besok". Catatan bisa **ditunjuk** ke pembeli seperti aturan: pembeli yang jujur dilayani gratis tanpa melanggar, pembeli yang mengaku-ngaku langsung ketahuan ("Eh... salah orang kali, Pak").
+Tombol kuning di counter membuka **Buku harian** dengan tiga tab. Tab Harga dihapus karena tidak relevan.
 
-- Melayani klaim yang ada di catatan = tidak melanggar.
-- Memberi gratis ke klaim yang tidak ada di catatan = pelanggaran biasa.
-- Catatan hilang setelah dipakai atau setelah 3 hari.
+| Tab | Isi | Muncul |
+| --- | --- | --- |
+| **Aturan** | Aturan hari ini. Ketuk aturan untuk menunjukkannya ke pembeli | Hari 1 |
+| **Catatan** | Otomatis dari obrolan penting: utang, barang yang sudah dibayar, janji sogokan. Bisa ditunjuk ke pembeli | Setelah catatan pertama |
+| **Pegawai** | Status pegawai: siapa masuk, telat, bolos, atau mundur, dan gaji yang tertunggak | Setelah pegawai pertama |
+
+- **Dijelaskan sejak awal.** Pak Kades di hari 1 menyebut fungsi buku harian dan cara menunjuk aturan ("Kalau pembeli minta melebihi aturan, buka buku harian, ketuk aturannya"). Pak RT di hari 3 mempraktikkannya sebelum kasus pertama.
+- **Notifikasi.** Kalau ada catatan atau perubahan baru (pembeli ngutang, pegawai bolos), tombol kuning diberi titik merah atau angka kecil sampai bukunya dibuka.
+- **Tamu awal menyuruh mengecek.** Misalnya Bu Darto: "Coba dicek catatannya, Pak. Suami saya sudah bayar kemarin."
+- Melayani klaim yang ada di catatan = tidak melanggar. Memberi gratis ke klaim yang tidak ada di catatan = pelanggaran biasa. Catatan hilang setelah dipakai atau setelah 3 hari.
+
+### Hari dan tanggal
+
+Semua penyebutan waktu memakai **nomor hari** (hari 1, hari 2, ...), tidak memakai nama hari (Senin, Selasa) atau tanggal. Contoh: "Suami saya ambil hari 4", "DP-nya hari 14". HUD menampilkan "Hari 5", bukan "Hari 5 · Jumat".
 
 ### Penilaian
 
@@ -150,7 +161,7 @@ Prototipe sekarang (hari 1–10):
 | Hari | Tamu dan event |
 | --- | --- |
 | 2 | Pak Kades: Mbak Rini besok, beras dibatasi |
-| 3 | Bu Tejo kasbon, Pak RT mengajari buku aturan, Anton (target tiket) |
+| 3 | Bu Tejo kasbon, Pak RT mengajari buku harian, Anton (target tiket) |
 | 4 | Bu Sumi kasbon, Pak Darto bayar duluan untuk istrinya, Pak Kades: petugas kabupaten besok |
 | 5 | Petugas kabupaten (gajian), Bu Darto mengambil yang sudah dibayar, Mas Gilang (kerja online), petugas kabupaten (minyak dibatasi) |
 | 6 | Bu Sumi bayar (kalau dipercaya), Mbah Inah sakit, ormas minta beras, Pak Kades (silaturahmi, setoran besok) |
@@ -283,9 +294,9 @@ Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris
 ### #KaburAjaDulu
 
 - Target dibuka bertahap lewat Anton:
-  - Hari 3: "DP dulu aja Rp 1 juta tanggal 14."
-  - Hari 14, setelah DP dibayar: "Lunasin Rp 2 juta tanggal 21."
-  - Hari 21, setelah lunas: "Siap-siap, berangkat mulai tanggal 27."
+  - Hari 3: "DP dulu aja Rp 1 juta hari 14."
+  - Hari 14, setelah DP dibayar: "Lunasin Rp 2 juta hari 21."
+  - Hari 21, setelah lunas: "Siap-siap, berangkat mulai hari 27."
 - Kalau DP atau pelunasan tidak dibayar, slotnya hilang dan jalur kabur tertutup.
 - Mulai malam hari 27 muncul opsi kegiatan malam **"Kabur ke Jepang"**. Memilihnya langsung memicu ending kabur.
 - Kalau sampai malam hari 29 opsi itu tidak dipilih, game lanjut ke evaluasi hari 30.

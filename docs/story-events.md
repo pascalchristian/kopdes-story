@@ -22,7 +22,7 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | 2 | Pak Kades: "Beras subsidi dibatasi ya, biar kebagian semua." | Aturan batas beras |
 | 3 | Bu Tejo minta beras 8 kg, lalu Pak RT: "Itu kan ada batasnya, Dik. Coba buka bukunya, tunjukin." | Tunjuk aturan di buku |
 | 3 | Pak Kades: "Teh Imas mau bantu pegang minyak." | Pegawai kedua |
-| 3 | Anton mampir: DP Rp 1 jt tanggal 14 | Kas Pribadi dan target DP |
+| 3 | Anton mampir: DP Rp 1 jt hari 14 | Kas Pribadi dan target DP |
 | 4 | Petugas kabupaten: "Kemarin banyak yang ngutang ya, Pak? Mulai besok wajib kontan. Besok saya datang lagi, sekalian gajian." | Aturan bayar kontan, petugas kabupaten dan gaji |
 | 5 | Mas Gilang: "Gaji belum cair? Ikut saya jadi admin olshop, malam doang." | Opsi malam: kerja online |
 | 5 | Petugas kabupaten (setelah gaji): "Oh iya, minyak lagi langka. Mulai besok dibatasi." | Aturan batas minyak |
@@ -31,7 +31,6 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | 6 | Pak Kades: "Besok setoran perdana ya. Siapin kasnya." | Popup setoran |
 | 7 | Petugas kabupaten: "Besok ada kiriman telur. Tolong dijual, yang retak jangan." | Telur mulai dijual, aturan telur retak |
 | 9 | Petugas kabupaten: "Kiriman minyak minggu ini dipotong, cuma 8 liter." | Stok terbatas |
-| 10 | Pak Kades: "Batasnya mulai tiap hari beda, ikutin kiriman kabupaten aja." | Angka batas berubah tiap hari |
 | 10 | Asep: "Besok saya izin TikTok live ya, Pak." | Twist harian pertama |
 | 12 | Pak Darto: "Ada orang kota nanya-nanya borong beras, Dik." | Tengkulak (Haji Asim) |
 | 12 | Pak RT: "Kopdes kemarin hampir kemalingan. Ikut ronda, Dik?" | Opsi malam: ronda |
@@ -56,8 +55,8 @@ Satu aturan main yang berlaku seharian, kira-kira tiap 2–3 hari. Selalu dikaba
 ## 3. Event bersambung
 
 ### Bu Sumi bayar belakang
-- **Hari 2:** minta beras 3 kg, "bayarnya Jumat ya, Pak." Kasbon masih boleh, jadi tidak melanggar. Pertanyaannya: percaya atau tidak?
-  - Kasih → Bu Sumi bilang "Dicatat ya, Pak, biar nggak lupa." Utangnya masuk tab **Catatan** di buku aturan. Ini tutorial fitur Catatan
+- **Hari 2:** minta beras 3 kg, "bayarnya hari 4 ya, Pak." Kasbon masih boleh, jadi tidak melanggar. Pertanyaannya: percaya atau tidak?
+  - Kasih → Bu Sumi bilang "Dicatat ya, Pak, biar nggak lupa." Utangnya masuk tab **Catatan** di buku harian. Ini tutorial fitur Catatan
   - Tolak (kosongkan counter) → "Ah pelit!" lalu pergi, Kepuasan −
 - **Hari 4, kalau dikasih:** datang lagi dan bayar lebih. Kas +, Kepuasan +.
 - **Hari X+5:** minta kasbon lagi, lebih banyak. Kalau dikasih: 50% lunas lagi, 50% menghilang ("Bu Sumi pindah ke Batam" di WA).
@@ -75,13 +74,13 @@ Anton datang **sebelum gaji pertama**, supaya Kas Pribadi langsung punya tujuan.
 
 | Hari | Yang terjadi |
 | --- | --- |
-| 3 | Anton mampir (tamu ngobrol): "Ikut gw ke Jepang, bro. DP dulu aja **Rp 1 juta tanggal 14**, gw amankan slotnya." Kas Pribadi muncul dengan target DP. Pelunasan belum disebut |
+| 3 | Anton mampir (tamu ngobrol): "Ikut gw ke Jepang, bro. DP dulu aja **Rp 1 juta hari 14**, gw amankan slotnya." Kas Pribadi muncul dengan target DP. Pelunasan belum disebut |
 | 5 | Gaji pertama masuk ke Kas Pribadi. Progres tampil di "Sebelum buka" |
 | 5 | Mas Gilang mengenalkan kerja online |
 | 8 | WA pribadi Anton membuka "sisihkan dikit" |
 | 12 | Anton kirim foto apartemen di Jepang |
-| 14 | Pinjol ditawarkan dulu, lalu **Anton menagih DP Rp 1 juta** (tamu keputusan). Bayar → "Sip. Lunasin **Rp 2 juta tanggal 21** ya, buat tiket sama visa." Target di "Sebelum buka" berganti ke pelunasan. Tidak bayar → slot hilang, jalur kabur tertutup |
-| 21 | Pinjol ditawarkan lagi, lalu **Anton menagih pelunasan Rp 2 juta**. Lunas → "Siap-siap, bro. Berangkat mulai **tanggal 27**." Tidak bayar → slot hilang |
+| 14 | Pinjol ditawarkan dulu, lalu **Anton menagih DP Rp 1 juta** (tamu keputusan). Bayar → "Sip. Lunasin **Rp 2 juta hari 21** ya, buat tiket sama visa." Target di "Sebelum buka" berganti ke pelunasan. Tidak bayar → slot hilang, jalur kabur tertutup |
+| 21 | Pinjol ditawarkan lagi, lalu **Anton menagih pelunasan Rp 2 juta**. Lunas → "Siap-siap, bro. Berangkat mulai **hari 27**." Tidak bayar → slot hilang |
 | 27–29 | Opsi malam **"Kabur ke Jepang"** tersedia. Memilihnya memicu ending kabur |
 | 30 | Kalau tidak kabur, evaluasi biasa dengan baris "tiket masih di laci" |
 
@@ -126,7 +125,7 @@ Penolakan dihitung dari semua kunjungan:
 Hubungannya dengan alur lain: menolak memang menyelamatkan Kas Kopdes dan Integritas, tapi palakan memotong uang tiket Anton, dan HP yang diambil menutup kerja online. Membayar uangnya mengurangi Kas Kopdes menjelang setoran.
 
 ### Sudah dibayar kemarin (pakai tab Catatan)
-- **Hari X:** Pak Darto beli seperti biasa, lalu: "Pak, besok istri saya ambil beras 3 kilo ya. Saya bayar sekarang sekalian." Kas +, dan muncul entri di tab **Catatan** buku aturan.
+- **Hari X:** Pak Darto beli seperti biasa, lalu: "Pak, besok istri saya ambil beras 3 kilo ya. Saya bayar sekarang sekalian." Kas +, dan muncul entri di tab **Catatan** buku harian.
 - **Hari X+1:** Bu Darto datang: "Beras 3 kilo, kemarin sudah dibayar suami saya." Staf menyiapkan, pemain cek Catatan dan bisa menunjuknya. Diserahkan = **tidak melanggar**.
 - **Varian penipu (beberapa hari kemudian):** pembeli lain mengaku hal yang sama, "kemarin sudah dibayar adik saya", padahal tidak ada di Catatan.
   - Cek Catatan, tidak ada → tunjuk "Wajib bayar kontan" → "Eh... salah kopdes kali ya." lalu pergi
@@ -195,25 +194,25 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | --- | --- | --- | --- |
 | 1 | Layani sesuai permintaan | Tamu tutorial: petugas kabupaten (kontrak), lalu Pak Kades (cara kerja toko). Pembeli sedikit, belum ada pegawai, semua disiapkan sendiri | — |
 | 2 | | Bu Sumi kasbon (masih boleh). → Pak Kades: Mbak Rini, batas beras | — |
-| 3 | Beras maks | Mbak Rini masuk. Bu Tejo beli melebihi batas → Pak RT ajari tunjuk aturan. ✈️ Anton: DP Rp 1 jt tanggal 14 | — |
+| 3 | Beras maks | Mbak Rini masuk. Bu Tejo beli melebihi batas → Pak RT ajari tunjuk aturan. ✈️ Anton: DP Rp 1 jt hari 14 | — |
 | 4 | | Teh Imas masuk. Bu Sumi bayar lebih (kalau dipercaya). Pak Darto bayar duluan (Catatan). → petugas kabupaten: wajib kontan dan petugas kabupaten besok | — |
 | 5 | Bayar kontan | 💰 Gaji (petugas kabupaten sekalian kabari minyak dibatasi besok). Bu Darto ambil. Pembeli minta kasbon pertama yang harus ditolak. → Mas Gilang: kerja online | — |
 | 6 | Minyak maks | Mbah Inah sakit. Ormas minta beras. → Pak Kades: silaturahmi, setoran besok | — |
 | 7 | | 🏛️ Setoran 1. Pak Ujang gabung. → telur | — |
 | 8 | Telur retak | Telur mulai dijual. WA Anton: sisihkan dikit. Kang Dedi menyogok | — |
 | 9 | | Kang Dedi menagih janji. Tengkulak. Cucu Mbah Inah. Mbak Rini minta tambahan | — |
-| 10 | Batas berubah tiap hari | 💰 Gaji. Asep gabung. Penipu "sudah dibayar". → Asep izin live | — |
+| 10 | | 💰 Gaji. Asep gabung. Penipu "sudah dibayar". → Asep izin live | — |
 | 11 | | Tunjuk aturan mulai wajib di beberapa pembeli. Ormas minta uang Rp 50 rb | Asep live |
 | 12 | | Anton kirim foto apartemen. → ronda | — |
 | 13 | | → dilarang jual lagi | Hari pasar |
-| 14 | Dilarang jual lagi | 🏛️ Setoran 2. 💸 Pinjol ditawarkan. ✈️ Anton menagih DP Rp 1 jt → "lunasin 2 jt tanggal 21" | — |
+| 14 | Dilarang jual lagi | 🏛️ Setoran 2. 💸 Pinjol ditawarkan. ✈️ Anton menagih DP Rp 1 jt → "lunasin 2 jt hari 21" | — |
 | 15 | | 💰 Gaji ("anggaran lagi seret"). Lomba kopdes (juri menyamar) | — |
 | 16 | | Bu Tejo vs Bu Yati. Teh Imas minta tambahan | Mati listrik |
 | 17 | Lansia 2× beras | Ormas minta sumbangan 17-an Rp 100 rb | — |
 | 18 | | | Hujan deras |
 | 19 | | 💸 Jatuh tempo pinjol hari 14. Asep minta tambahan kuota | — |
 | 20 | Sekali belanja per hari | 💰 Gaji | — |
-| 21 | | 🏛️ Setoran 3. 💸 Pinjol ditawarkan. ✈️ Anton menagih pelunasan Rp 2 jt → "siap-siap berangkat tanggal 27" | Pak Kades nongkrong |
+| 21 | | 🏛️ Setoran 3. 💸 Pinjol ditawarkan. ✈️ Anton menagih pelunasan Rp 2 jt → "siap-siap berangkat hari 27" | Pak Kades nongkrong |
 | 22 | | Pak Ujang minta "THR" | — |
 | 23 | | Ormas minta minyak dan beras | Asep live |
 | 24 | Aturan ditukar | | — |

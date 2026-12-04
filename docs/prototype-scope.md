@@ -10,8 +10,8 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
 - Tamu pengenalan untuk setiap hal baru, termasuk dua tamu tutorial di hari 1.
 - Petugas kabupaten: tutorial, pengumuman aturan, dan gajian hari 5 dan 10.
 - Setoran hari 7.
-- Anton hari 3 dengan target DP Rp 1 juta tanggal 14 (prototipe berhenti sebelum DP ditagih).
-- Tab Catatan di buku aturan, bisa ditunjuk ke pembeli.
+- Anton hari 3 dengan target DP Rp 1 juta hari 14 (prototipe berhenti sebelum DP ditagih).
+- Tab Catatan di buku harian, bisa ditunjuk ke pembeli.
 - Ormas versi baru: kunjungan 1 di hari 6 (minta barang), penolakan dihitung.
 - Opsi malam dibuka tamu (kerja online hari 5, silaturahmi hari 6), aturan capek baru.
 - Event bersambung: Bu Sumi, Mbah Inah, Kang Dedi, Mbak Rini minta tambahan.
@@ -22,7 +22,7 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
 
 ## Event hari 1–10
 
-### Hari 1 · Senin
+### Hari 1
 - **Tanpa layar pagi.** Langsung mulai siang.
 - **Aturan:** layani sesuai permintaan pembeli. Kasbon masih boleh.
 - **Siang:**
@@ -31,24 +31,24 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
   3. Sekitar 4 pembeli, cuma minyak dan beras, disiapkan dengan tombol "Siapkan".
 - **Malam:** catatan harian, buku kas, listrik dan kebersihan. Kegiatan malam hanya tidur.
 
-### Hari 2 · Selasa
+### Hari 2
 - **Pagi:** grup WA, papan aturan, stok kiriman. Belum ada bagian pegawai.
 - **Siang:**
-  - **Bu Sumi** minta kasbon beras 3 kg: "Jumat saya bayar." Masih boleh, jadi pemain tinggal memutuskan percaya atau tidak.
-    - **Tutorial Catatan:** kalau dikasih, Bu Sumi bilang "Dicatat ya, Pak, biar nggak lupa." Tab Catatan muncul di buku aturan dengan entri utangnya.
+  - **Bu Sumi** minta kasbon beras 3 kg: "Hari 4 saya bayar." Masih boleh, jadi pemain tinggal memutuskan percaya atau tidak.
+    - **Tutorial Catatan:** kalau dikasih, Bu Sumi bilang "Dicatat ya, Pak, biar nggak lupa." Tab Catatan muncul di buku harian dengan entri utangnya.
     - Kalau ditolak: "Ah pelit!", Kepuasan sedikit turun.
   - **Pak Kades:** "Besok Mbak Rini mulai bantu pegang beras. Beras juga mulai dibatasi."
 
-### Hari 3 · Rabu
+### Hari 3
 - **Aturan baru:** beras maks 5 kg per orang.
 - **Pagi:** kartu cerita "Pegawai baru: Mbak Rini". Bagian pegawai mulai muncul.
 - **Siang:**
   - Mbak Rini masuk. Baris Beras menampilkan wajahnya dan tombol − +.
   - **Bu Tejo** minta beras 8 kg, lalu **Pak RT**: "Itu ada batasnya, Dik. Buka bukunya, tunjukin." Dia juga bilang besok Teh Imas mulai bantu.
-  - **Anton:** "Ikut gw ke Jepang, bro. DP dulu Rp 1 juta tanggal 14." Kas Pribadi muncul.
+  - **Anton:** "Ikut gw ke Jepang, bro. DP dulu Rp 1 juta hari 14." Kas Pribadi muncul.
 - **Malam:** baris gaji Mbak Rini muncul.
 
-### Hari 4 · Kamis
+### Hari 4
 - **Pagi:** kartu "Pegawai baru: Teh Imas". Baris target "DP Anton: Rp 0 / Rp 1 juta · 10 hari lagi".
 - **Siang:**
   - Teh Imas masuk dan memegang minyak.
@@ -57,16 +57,16 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
   - **Petugas kabupaten:** "Kemarin banyak yang ngutang ya, Pak? Mulai besok wajib kontan. Besok saya datang lagi, sekalian gajian."
 - **Malam:** gaji Rini dan Imas.
 
-### Hari 5 · Jumat
+### Hari 5
 - **Aturan baru:** wajib bayar kontan (tidak ada kasbon atau gratis).
 - **Siang:**
   - 💰 **Petugas kabupaten (gajian):** rekap pelanggaran dan tagihan, gaji masuk ke Kas Pribadi, ada opsi kasih amplop. Dia juga mengabarkan minyak dibatasi mulai besok.
-  - **Bu Darto** mengambil beras "yang sudah dibayar suami". Pemain bisa menunjuk Catatan.
+  - **Bu Darto:** "Coba dicek catatannya, Pak. Suami saya sudah bayar kemarin." Pemain membuka tab Catatan dan bisa menunjuknya.
   - Pembeli pertama yang minta kasbon dan harus ditolak dengan menunjuk aturan kontan.
   - **Mas Gilang** menawarkan kerja jadi admin olshop.
 - **Malam:** opsi **kerja online** terbuka.
 
-### Hari 6 · Sabtu
+### Hari 6
 - **Aturan baru:** minyak maks 2 L per orang.
 - **Siang:**
   - **Mbah Inah** sakit dan minta minyak serta beras gratis.
@@ -76,14 +76,14 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
   - **Pak Kades:** "Malam ini main ke rumah dong. Besok setoran perdana ya."
 - **Malam:** opsi **silaturahmi** terbuka.
 
-### Hari 7 · Minggu
+### Hari 7
 - **Siang:**
   - **Pak Ujang** (tamu ngobrol): "Saya pegang grup WA aja ya, Pak."
   - **Petugas kabupaten:** "Besok ada kiriman telur. Yang retak jangan dijual."
   - 🏛️ **Pak Kades menagih setoran** lewat popup: setor penuh, setengah, atau tolak.
 - **Malam:** baris gaji Pak Ujang muncul, dengan keterangan "tak pernah masuk".
 
-### Hari 8 · Senin
+### Hari 8
 - **Aturan baru:** telur retak dilarang dijual.
 - **Pagi:** kartu "Telur mulai dijual". Kotak telur muncul di stok. WA pribadi dari Anton: "Sisihin dikit tiap malam, nggak ada yang ngitung."
 - **Siang:**
@@ -92,7 +92,7 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
   - **Pak Darto:** "Ada orang kota mau borong beras, bayar dobel."
 - **Malam:** baris **"Sisihkan dikit"** muncul.
 
-### Hari 9 · Selasa
+### Hari 9
 - **Siang:**
   - **Kang Dedi** minta minyak 4 L, padahal batasnya 2 L. Hanya terjadi kalau sogokannya diterima.
     - Dikasih 4 L → pelanggaran.
@@ -102,8 +102,8 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
   - **Mbak Rini** minta tambahan Rp 30 ribu untuk seragam SD anaknya.
 - **Malam:** baris "Tambahan Mbak Rini". Kalau tidak dibayar, besok dia bolos.
 
-### Hari 10 · Rabu
-- **Aturan:** batas beras dan minyak berubah angkanya.
+### Hari 10
+- **Aturan:** tidak ada perubahan. Batas beras dan minyak tetap sama seperti sebelumnya.
 - **Pagi:** kartu "Pegawai baru: Asep". Asep memegang telur.
 - **Siang:**
   - 💰 **Petugas kabupaten (gajian kedua).**
