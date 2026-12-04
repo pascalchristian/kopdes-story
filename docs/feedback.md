@@ -79,6 +79,39 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai di prototipe
 | E2 | Dialog tidak cocok dengan pesanan (Teh Euis "mau goreng banyak" tapi beli 1 L, Mbah Wati "beli sedikit saja" tapi beli banyak) | ⬜ |
 | E3 | Layar tamat menyebut Teh Imas sebagai fitur versi lengkap, padahal sudah ada | ✅ |
 
+## F. Balancing uang (ditampung, belum diterapkan)
+
+Dihitung dari antrean pembeli game sendiri, tanpa memainkan. 300 sampel per hari untuk hari 1–10, 2.000 simulasi 30 hari. Hari 11–30 diasumsikan sama seperti hari 10. Asumsi: pemain jujur, semua pembeli dilayani pas, semua tagihan dibayar.
+
+**Kas Kopdes**
+- Pendapatan per hari: hari 1–2 ±155rb, hari 3 ±287rb, hari 4–6 160–220rb, hari 7–10 240–270rb.
+- Pengeluaran per hari: listrik 25rb + kebersihan 10rb + 30rb per pegawai, jadi 35rb (hari 1), 65rb (2–3), 95rb (4–6), 125rb (7–9), 155rb (10+).
+- Setoran 750rb tiap 7 hari. Setelah hari 10, sisa bersih sekitar 55rb per minggu. Peluang kas tidak cukup saat setoran 1,7%.
+- Sisihkan dikit (350rb per minggu) bertabrakan dengan setoran. Pertahankan, ketegangan ini bagus.
+- Setoran sebaiknya tetap 750rb. Kalimat Pak Kades "minggu depan naik sedikit" cukup jadi lelucon.
+
+**Kas Pribadi**
+
+| # | Usulan | Status |
+| --- | --- | --- |
+| F1 | Gaji pokok manajer 600rb → **400rb**, bonus 200rb → **150rb**, potongan tetap 100rb. Gaji per gajian 550 / 400 / 300rb | ⬜ |
+
+Alasan: dengan 600/200rb, pemain jujur sudah punya 1,4–1,85jt di hari 14, jauh di atas DP Anton 1jt, jadi sisihkan dan pinjol tidak menggoda. Dengan 400/150rb, sampai hari 14:
+
+| Kerja online | Tanpa bonus | 1× bonus | 2× bonus |
+| --- | --- | --- | --- |
+| 0× | 800rb ❌ | 950rb ❌ | 1,10jt ✅ |
+| 2× | 920rb ❌ | 1,07jt ✅ | 1,22jt ✅ |
+| 3× | 980rb ❌ | 1,13jt ✅ | 1,28jt ✅ |
+| 4× (maks) | 1,04jt ✅ | 1,19jt ✅ | 1,34jt ✅ |
+
+Kerja online maksimal 4 malam sebelum hari 14 (mulai hari 6, wajib tidur sesudahnya), bisa berkurang kalau pegawai bolos dan opsi malam terkunci.
+
+| # | Catatan terkait | Status |
+| --- | --- | --- |
+| F2 | Pegawai yang sudah mundur tidak mengunci opsi malam, padahal pemain menyiapkan barangnya sendiri. Samakan dengan pegawai bolos? | ⬜ |
+| F3 | Kerja online tidak ada risiko selain malam berikutnya wajib tidur. Pertimbangkan risiko kecil (telat bangun, Kepuasan turun) supaya bukan jalan pintas aman | ⬜ |
+
 ## Yang dinilai bagus (pertahankan)
 - Humor lokal: "Kecuali RT", "Petugas hati?", Pak Ujang.
 - Akibat yang terasa: Mbah Inah masuk puskesmas, Bu Sumi melunasi plus tip, grup WA mengeluh setelah tengkulak.
