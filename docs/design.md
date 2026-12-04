@@ -340,3 +340,8 @@ Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris
 - Twist harian dan event bersambung dari [`story-events.md`](story-events.md).
 - Tengkulak ikut dibatasi otomatis saat aturan batas per orang ditunjuk.
 - Perluasan ke 30 hari dengan setoran mingguan dan petugas kabupaten hari 25.
+
+
+## Telur retak
+
+Telur retak hanya visual untuk minigame memilih telur. Stok hanya menghitung telur utuh; telur retak tidak mengurangi stok dan dibuang saat pembeli berikutnya datang. Telur retak hanya muncul kalau rak penuh (10 butir), jadi pembeli selalu bisa dapat sampai batas 8 butir.

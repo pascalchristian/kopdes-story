@@ -550,9 +550,11 @@ function startDay(){saveGame();S.dst={};S.pegNew=0;if(S.day>=3&&rules(S.day).som
  S.queue.forEach(c=>{if(c.order)c.order.forEach(o=>{need[o.k]+=Math.min(o.q,r[o.k+'Max']||99)})});
  S.stock={minyak:r.minyakStock||Math.ceil(need.minyak*1.15+1),beras:Math.ceil(need.beras*1.15+1),telur:d>=8?Math.ceil(need.telur*1.15)+4:0};
  S.ovr={};S.taken={};S.closed=null;S.closeReason=null;S.demoToday=false;S.pour=0;S.scale=0;S.tray=[];fillTray();S.tab='minyak';S.counter=[];S.income=0;S.served=0;S.qi=0;S.phase='pagi';hud();if(!S.over){if(d===1)startSiang();else renderPagi()}}
-function fillTray(){/* isi slot kosong dari gudang; telur retak dibuang saat diganti. Telur baru kadang retak. */const first=!S.tray||!S.tray.length;if(first)S.tray=Array.from({length:10},()=>({gone:true}));
- S.tray.forEach((e,i)=>{if(e.sel)e.sel=false;if((e.gone||e.cr)&&S.stock.telur>0){S.stock.telur--;S.tray[i]={cr:Math.random()<.06,sel:false}}else if(e.cr)S.tray[i]={gone:true}});
- if(first){const ok=S.tray.map((e,i)=>[e,i]).filter(([e])=>!e.gone&&!e.cr);if(ok.length>=8&&!S.tray.some(e=>e.cr))ok[rnd(ok.length)][0].cr=true}}
+function fillTray(){/* telur retak hanya visual: tidak diambil dari stok */const first=!S.tray||!S.tray.length;if(first)S.tray=Array.from({length:10},()=>({gone:true}));
+ S.tray.forEach((e,i)=>{e.sel=false;if(e.cr)S.tray[i]={gone:true}});
+ S.tray.forEach((e,i)=>{if(e.gone&&S.stock.telur>0){S.stock.telur--;S.tray[i]={cr:false,sel:false}}});
+ const ok=S.tray.map((e,i)=>i).filter(i=>!S.tray[i].gone),ncr=first?1+rnd(2):(Math.random()<.4?1:0);
+ shuf(ok).slice(0,ok.length===10?ncr:0).forEach(i=>{S.tray[i].cr=true;S.stock.telur++})}
 const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
 2:[[0,{type:'guest',g:'kades2'}],[2,{type:'free',id:'busumi',order:[{k:'beras',q:3}],story:'sumi',line0:'Pak, beras 3 kilo ya. Bayarnya hari 4, pas suami gajian.'}]],
 3:[[0,{type:'guest',g:'kab3'}],[2,{type:'free',id:'yati',order:[{k:'beras',q:2}],line0:'Pak, dompet ketinggalan. Bayar besok ya?'}]],
