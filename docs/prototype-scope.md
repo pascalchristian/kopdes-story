@@ -11,6 +11,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Waktu selalu pakai nomor hari**, termasuk di catatan: "diambil hari 5", bukan "diambil besok".
 - Istilah: tidak ada "stasiun" atau "kerjakan sendiri". Tombolnya **"Siapkan"**.
 - Tidak ada toko tutup lebih awal.
+- **Warna kata meter konsisten dengan HUD.** Di dialog, catatan, dan popup, kata **Integritas** selalu ditulis biru (seperti bar-nya) dan **Kepuasan** selalu kuning. Supaya terbaca di latar krem, kuningnya dipakai sebagai sorotan di belakang teks gelap (atau teks kuning tua), bukan teks kuning terang.
 
 **Belum masuk (hari 11 ke atas):** twist harian (Asep live), pinjol, tagihan DP Anton, ormas kunjungan 2–5, gaji telat, ending hari 30. Prototipe ditutup dengan layar pratinjau evaluasi setelah malam hari 10.
 
@@ -51,7 +52,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 
 ### Hari 5
 - **Siang:**
-  1. 💰 **Petugas kabupaten** (tamu pertama, gajian): rekap pelanggaran, gaji masuk ke **Kas Pribadi**. Chip Kas Pribadi muncul di HUD bersama popup "Sekarang ada dua kas".
+  1. 💰 **Petugas kabupaten** (tamu pertama, gajian): rekap pelanggaran, gaji masuk ke **Kas Pribadi**. Dia mengingatkan: "Jaga terus Integritas Bapak. Makin sering melanggar, makin kecil gajinya." Chip Kas Pribadi muncul di HUD bersama popup "Sekarang ada dua kas".
   2. **Bu Darto:** "Coba dicek catatannya, Pak. Suami saya sudah bayar." Pemain menunjuk Catatan.
   3. **Anton:** "Ikut gw ke Jepang, bro. DP dulu Rp 1jt, paling lambat hari 14." Target DP muncul di layar pagi dan di Kantong Pribadi.
 - **Malam:** Kantong Pribadi muncul di layar malam.
@@ -60,7 +61,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Aturan baru:** minyak maksimal 2 L per orang.
 - **Pagi, grup WA:** Pak Kades: "Besok setoran perdana ya, Dik. Siapin kasnya."
 - **Siang:**
-  1. **Pak Kades** (tamu pertama): "Minyak lagi langka, mulai hari ini maksimal 2 liter per orang. Oh iya, malam ini main ke rumah dong."
+  1. **Pak Kades** (tamu pertama): "Minyak lagi langka, mulai hari ini maksimal 2 liter per orang. Ingat, yang penting warga puas, Dik. Oh iya, malam ini main ke rumah dong."
   2. **Mas Gilang** (tamu kedua): menawarkan kerja jadi admin olshop malam hari.
   3. **Mbah Inah** sakit dan minta gratis. Ditolak → besok pagi kabar ambulans, Kepuasan −8. Dikasih → cucunya datang hari 9.
   4. **Ormas kunjungan 1:** minta beras 2 kg gratis "buat posko". Ditolak → penolakan ke-1, mereka mengancam.
@@ -68,7 +69,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 
 ### Hari 7
 - **Siang:**
-  1. 🏛️ **Pak Kades** (tamu pertama): menagih **setoran Rp 750rb** lewat popup (setor penuh, setengah, atau tolak).
+  1. 🏛️ **Pak Kades** (tamu pertama): menagih **setoran Rp 750rb** lewat popup (setor penuh, setengah, atau tolak). Sebelum menagih: "Gimana warga, Dik? Puas? Kepuasan warga itu nomor satu."
   2. **Pak Ujang** (tamu kedua): "Om Kades nyuruh saya bantu. Saya pegang grup WA aja ya, Pak."
 - **Malam:** baris gaji Pak Ujang muncul, dengan keterangan "tak pernah masuk".
 
@@ -107,6 +108,10 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 | 8–10 | + Telur retak dilarang dijual |
 
 Angka batas tidak berubah setelah diumumkan.
+
+## Pengingat meter
+- **Petugas kabupaten** mengingatkan Integritas setiap gajian (hari 5 dan 10).
+- **Pak Kades** sesekali mengingatkan Kepuasan warga: di hari 6 dan 7, dan di grup WA kalau Kepuasan sedang rendah (misalnya di bawah 40: "Dik, warga banyak yang ngeluh nih").
 
 ## Aturan umum hari 1–10
 - **Capek:** setelah kerja online atau silaturahmi, malam berikutnya hanya bisa tidur. Begitu juga kalau pegawai bolos dan barangnya disiapkan sendiri seharian.

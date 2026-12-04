@@ -134,6 +134,10 @@ Tombol kuning di counter membuka **Buku harian** dengan tiga tab. Tab Harga diha
 - **Tamu awal menyuruh mengecek.** Misalnya Bu Darto: "Coba dicek catatannya, Pak. Suami saya sudah bayar kemarin."
 - Melayani klaim yang ada di catatan = tidak melanggar. Memberi gratis ke klaim yang tidak ada di catatan = pelanggaran biasa. Catatan hilang setelah dipakai atau setelah 3 hari.
 
+### Warna kata meter
+
+Kata **Integritas** di teks mana pun (dialog, catatan, popup) memakai warna biru seperti bar-nya di HUD, dan **Kepuasan** memakai kuning (sebagai sorotan di belakang teks gelap supaya terbaca). Petugas kabupaten mengingatkan Integritas tiap gajian, Pak Kades sesekali mengingatkan Kepuasan warga.
+
 ### Hari dan tanggal
 
 Semua penyebutan waktu memakai **nomor hari** (hari 1, hari 2, ...), tidak memakai nama hari (Senin, Selasa) atau tanggal. Contoh: "Suami saya ambil hari 4", "DP-nya hari 14". HUD menampilkan "Hari 5", bukan "Hari 5 · Jumat".
