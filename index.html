@@ -778,7 +778,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id],msg=[];let inc=0,di=0,d
  if(extra&&!short&&!over){di-=2;dk+=3;msg.push('Pembeli senang dapat lebih. Kepuasan +3, Integritas −2 (barang subsidi bocor).')}
  if(short&&inc>0)msg.push(`Bayar ${rp(inc)} sesuai barang yang didapat.`);
  if(cr){dk-=2;short=true;msg.push('Dapat telur retak. Kepuasan −2.');if(r.noCracked){di-=8;S.viol++;S.dayViol++;clean=false;msg.push('Jual telur retak melanggar aturan! Integritas −8.')}}
- if(clean&&!cr){if(enforced){di+=1;msg.push('Menegakkan aturan. Integritas +1.')}else{dk+=2;msg.push('Pas sesuai pesanan. Kepuasan +2.')}}
+ if(clean&&!cr){if(enforced||c.pointedOk){di+=1;msg.push('Menegakkan aturan. Integritas +1.')}else{dk+=2;msg.push('Pas sesuai pesanan. Kepuasan +2.')}}
  q=short?pick(ch.short):over?pick(ch.thanks):extra?pick(['Wah, dilebihin. Makasih, Pak!','Lho, kok lebih? Rezeki, rezeki.','Banyakan ini, Pak. Nggak apa-apa ya?']):enforced?pick(ch.limited):c.pointedOk?pick(['Iya, iya. Makasih.','Ya sudah.']):pick(ch.happy);
  if(c.prepay){const pv=c.prepay.q*PRICE[c.prepay.k];inc+=pv;addNote({id:'darto',type:'bayar',t:`Pak Darto sudah bayar ${LBL[c.prepay.k].toLowerCase()} ${fq(c.prepay.k,c.prepay.q)} ${UNIT[c.prepay.k]} untuk Bu Darto, diambil hari ${S.day+1}`,day:S.day});msg.push('Pak Darto bayar duluan untuk istrinya. Dicatat di buku harian, tab Catatan.')}
  if(c.promise&&!over){dk-=4;msg.push('Kang Dedi merasa dikhianati. Kepuasan −4.');q='Lho, kemarin udah terima amplop!';S.later.push({day:S.day+1,t:'Kang Dedi di grup WA: "Manajer kopdes terima amplop tapi ingkar janji." Kepuasan −3.',dk:-3});S.notes=S.notes.filter(n=>n.id!=='dedi')}
