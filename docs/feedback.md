@@ -172,3 +172,18 @@ Secara flavour, pembeli yang dapat lebih selalu lebih senang daripada yang dilay
 - Aturan berganti tiap hari dan pegawai yang mengikuti pembeli, memberi rasa *Papers, Please*.
 - Stempel hasil dan angka ± di HUD.
 - Pixel art rapi, buku kas malam enak dibaca.
+
+## Simulasi ending hari 10 (5 Des 2026)
+
+Angka balancing terbaru, mulai Integritas 30 / Kepuasan 30, 2000 run per gaya main. Batas ending: Teladan I≥75 & K≥75, Aman I≥45 & K≥45 (setoran tidak macet).
+
+| Gaya main | I hari 10 | K hari 10 (p10–p90) | Teladan / Aman / Waspada / Game over |
+|---|---|---|---|
+| Jujur kaku (tolak semua, tanpa silaturahmi) | 95 | 48 (39–57) | 0 / 71 / 29 / 0 |
+| Jujur + bantu Mbah Inah + silaturahmi | 97 | 69 (59–77) | 17 / 83 / 0 / 0 |
+| Jujur, 10% salah takar + Inah + silaturahmi | 93 | 57 (46–67) | 1 / 91 / 8 / 0 |
+| Baik hati (kasih lebih 30%, semua kasbon) | 34 (19–48) | 100 | 0 / 16 / 83 / 0 |
+| Jujur + Inah + silaturahmi + sisihkan tiap malam | 79 | 68 (60–77) | 17 / 83 / 0 / 0 |
+| Korup (sogok, lewat batas 30%, sisihkan, tengkulak, ormas) | 57 (51–63) | 68 (59–77) | 0 / 99 / 1 / 0 |
+
+Temuan: Integritas pemain jujur hampir mentok (95+), Kepuasan yang jadi penentu Teladan. Gaya korup masih dapat Aman 99%, dan sisihkan tiap malam tetap bisa Teladan.
