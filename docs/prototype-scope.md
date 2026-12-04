@@ -70,13 +70,14 @@ Dokumen ini adalah spesifikasi untuk prototipe berikutnya di `index.html`. Desai
 
 ### Hari 6
 - **Aturan baru:** minyak maks 2 L per orang.
+- **Pagi, grup WA:** Pak Kades: "Besok setoran perdana ya, Dik. Siapin kasnya."
 - **Siang:**
   - **Mbah Inah** sakit dan minta minyak serta beras gratis.
     - Ditolak → besok pagi kabar ambulans, Kepuasan −8.
     - Dikasih → cucunya datang di hari 9.
   - **Ormas kunjungan 1:** minta beras 2 kg gratis "buat posko". Ditolak → dihitung penolakan ke-1, mereka mengancam: "Hati-hati di jalan pulang, Pak."
   - **Pak Kades:** "Malam ini main ke rumah dong."
-- **Grup WA hari 7 (pagi):** Pak Kades: "Hari ini setoran perdana ya, Dik." Sehari sebelumnya, di malam hari 6, catatan harian juga mengingatkan.
+
 - **Malam:** opsi **silaturahmi** terbuka.
 
 ### Hari 7
