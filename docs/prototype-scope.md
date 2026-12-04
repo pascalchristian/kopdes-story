@@ -55,7 +55,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Siang:**
   1. 💰 **Petugas kabupaten** (tamu pertama, gajian): rekap pelanggaran, gaji masuk ke **Kas Pribadi**. Dia mengingatkan: "Jaga terus Integritas Bapak. Makin sering melanggar, makin kecil gajinya." Chip Kas Pribadi muncul di HUD bersama popup "Sekarang ada dua kas".
   2. **Bu Darto:** "Coba dicek catatannya, Pak. Suami saya sudah bayar." Pemain menunjuk Catatan.
-  3. **Anton:** "Ikut gw ke Jepang, bro. DP dulu Rp 1jt, paling lambat hari 14." Target DP muncul di layar pagi dan di Kantong Pribadi.
+  3. **Anton:** "Ikut gw ke Jepang, bro. DP dulu Rp 1jt, hari 14 gw ambil." Target DP muncul di layar pagi dan di Kantong Pribadi.
 - **Malam:** Kantong Pribadi muncul di layar malam.
 
 ### Hari 6
@@ -162,7 +162,7 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Hari 2, Bu Sumi kasbon dan membuka tab **Catatan**. Setelah kasbon dikasih, layar menunggu pemain menekan panah dulu (panah merah biasa, seperti tamu yang tidak belanja) supaya penjelasannya terbaca.
 - Hari 3, petugas menambahkan tab **Aturan** di tombol yang sama.
 - Setiap ada aturan baru (hari 3, 4, 6, 8), tombol kuning dapat titik merah dan tab Aturan diberi tanda sampai dibuka. Begitu juga tab Pegawai kalau ada pegawai telat atau bolos hari itu.
-- Catatan berisi kejadian penting, bukan cuma utang: janji DP ke Anton (sampai hari 14), ancaman ormas, janji Kang Dedi, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
+- Catatan berisi kejadian penting, bukan cuma utang: janji bayar DP ke Anton di hari 14, ancaman ormas, janji Kang Dedi, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
 - Mulai hari 3, pegawai tetap menyiapkan barang untuk pembeli kasbon. Panah merah = kasbon dikasih: barang keluar, utang dicatat, pelanggaran (Integritas −6, Kepuasan +4). Menolak = tunjuk aturan "Wajib bayar kontan". Pembeli acak tidak pernah membayar kasbonnya. Satu atau dua hari kemudian muncul gosip di grup WA tentang dia ("Dari dulu memang nggak niat bayar", "pura-pura nggak lihat"). Warga yang tidak punya peran cerita kadang dikabarkan pindah ke kota lain, dan sesudahnya tidak muncul lagi sebagai pembeli. Begitu gosip muncul, catatan kasbonnya dihapus dari buku harian. Tidak berlaku untuk tamu cerita dan ormas.
 - Barang kurang: pembeli tetap bayar sesuai yang didapat, Kepuasan tetap turun.
 - Barang lebih dari pesanan, berlaku untuk minyak, beras, dan telur (tanpa toleransi: lebih 0,05 L atau 0,25 kg sudah dihitung lebih, telur lebih 1 butir juga; masih di bawah batas aturan): pembeli hanya bayar sesuai pesanan, berkomentar senang ("Wah, dilebihin. Makasih, Pak!"), Kepuasan +1, stempel OK, dan tercatat di catatan harian malam.
