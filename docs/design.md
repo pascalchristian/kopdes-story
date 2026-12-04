@@ -52,7 +52,7 @@ Hindari istilah teknis dan istilah yang membocorkan mekanik masa depan:
 
 ### Hari 1: dua tamu tutorial (rencana)
 
-1. **Petugas kabupaten** (tamu pertama): menjelaskan kontrak. Ada aturan dari kabupaten (hari ini cuma layani sesuai permintaan pembeli), gajian tiap 5 hari, setoran tiap 7 hari sebesar Rp 750 ribu (angka masih bisa diatur), dan evaluasi di hari 30.
+1. **Petugas kabupaten** (tamu pertama): menjelaskan kontrak. Ada aturan dari kabupaten (hari ini cuma layani sesuai permintaan pembeli), gajian tiap 5 hari, setoran tiap 7 hari sebesar Rp 650 ribu (angka masih bisa diatur), dan evaluasi di hari 30.
 2. **Pak Kades** (tamu kedua): mengajari cara kerja toko. Ikuti aturan, taruh barang di meja lalu serahkan untuk dijual, dan tiap pagi ada kiriman stok dari kabupaten.
 
 ### Hari 30: langsung evaluasi (rencana)
@@ -223,7 +223,7 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas kabupaten datang sebagai tamu keput
 
 | Yang tidak beres | Hasil |
 | --- | --- |
-| 0 | Gaji pokok + bonus Rp 200 ribu |
+| 0 | Gaji pokok Rp 400 ribu + bonus Rp 150 ribu |
 | 1 | Gaji pokok saja |
 | 2 atau lebih | Gaji pokok − Rp 100 ribu |
 
@@ -350,3 +350,30 @@ Telur retak hanya visual untuk minigame memilih telur. Stok hanya menghitung tel
 ## Font angka
 
 Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang terbaca (2 mirip 8). Semua angka 0–9 di teks berfont pixel otomatis memakai Baloo 2 lewat font gabungan `PxDigits` (unicode-range khusus angka), jadi huruf tetap pixel dan angka tetap jelas.
+
+
+## Angka balancing (diterapkan)
+
+- Kas Kopdes awal Rp 100rb. Setoran Rp 650rb tiap 7 hari.
+- Gaji manajer Rp 400rb tiap 5 hari; bonus Rp 150rb kalau tiga syarat beres, potongan Rp 100rb kalau dua atau lebih tidak beres.
+- Integritas dan Kepuasan mulai 30.
+
+| Pilihan | Integritas | Kepuasan |
+| --- | --- | --- |
+| Kasih kurang | 0 | −2 |
+| Tegakkan batas | +1 | 0 |
+| Layani pas | 0 | +2 |
+| Kasih lebih (di bawah batas) | −2 | +3 |
+| Kasih melebihi batas | −8 | +3 |
+| Tolak kasbon/gratis | +1 | −2 |
+| Kasih kasbon atau gratis | −8 | +4 |
+| Jual telur retak (setelah aturan) | −8 | −2 |
+| Jual ke tengkulak melebihi batas | −8 per barang | — |
+| Sisihkan dikit (per malam) | −3 | — |
+| Silaturahmi (malam) | +1 | +3 |
+| Setor penuh / setengah / semua sisa kas / tolak | +5 / −15 / −25 / −40 | — |
+| Listrik / kebersihan nunggak (per pagi) | — | −5 / −3 |
+| Kasih barang ke ormas | −4 | — |
+
+- Pegawai yang bolos atau sudah mundur (yang memegang barang) mengunci opsi malam karena manajer menyiapkan barang sendiri.
+- WA Pak Kades soal Kepuasan muncul kalau Kepuasan di bawah 20.

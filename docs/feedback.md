@@ -94,7 +94,7 @@ Dihitung dari antrean pembeli game sendiri, tanpa memainkan. 300 sampel per hari
 
 | # | Usulan | Status |
 | --- | --- | --- |
-| F1 | Gaji pokok manajer 600rb → **400rb**, bonus 200rb → **150rb**, potongan tetap 100rb. Gaji per gajian 550 / 400 / 300rb | ⬜ |
+| F1 | Gaji pokok manajer 600rb → **400rb**, bonus 200rb → **150rb**, potongan tetap 100rb. Gaji per gajian 550 / 400 / 300rb | ✅ |
 
 Alasan: dengan 600/200rb, pemain jujur sudah punya 1,4–1,85jt di hari 14, jauh di atas DP Anton 1jt, jadi sisihkan dan pinjol tidak menggoda. Dengan 400/150rb, sampai hari 14:
 
@@ -109,16 +109,16 @@ Kerja online maksimal 4 malam sebelum hari 14 (mulai hari 6, wajib tidur sesudah
 
 | # | Catatan terkait | Status |
 | --- | --- | --- |
-| F2 | Pegawai yang sudah mundur tidak mengunci opsi malam, padahal pemain menyiapkan barangnya sendiri. Samakan dengan pegawai bolos? | ⬜ |
+| F2 | Pegawai yang sudah mundur tidak mengunci opsi malam, padahal pemain menyiapkan barangnya sendiri. Samakan dengan pegawai bolos? | ✅ |
 | F3 | ~~Beri risiko pada kerja online~~ Dibatalkan: kerja online adalah opsi jujur. Harganya sudah berupa waktu (malam berikutnya wajib tidur, maksimal 4× sebelum hari 14, bersaing dengan silaturahmi, terkunci kalau pegawai bolos). Hitungan F1 sudah menganggap kerja online bagian dari jalan jujur | ❌ dibatalkan |
-| F4 | **Setoran 750rb → 650rb** dan **kas awal 300rb → 100rb** | ⬜ |
+| F4 | **Setoran 750rb → 650rb** dan **kas awal 300rb → 100rb** | ✅ |
 
 Alasan F4 (3.000 simulasi 30 hari per skenario, hari 4 termasuk bayaran Bu Sumi dan Pak Darto):
 - Dengan setoran 750rb, sisa bersih setelah setoran hanya ±48rb per minggu, sehingga pemain jujur yang melayani 90% pesanan punya risiko gagal setor ±44%. Terlalu berat.
 - Kas awal hampir tidak memengaruhi setoran pertama (penjualan 6 hari pertama sudah ±850rb). Fungsinya hanya membayar tagihan hari 1 dan jadi bantalan jangka panjang.
 - Dengan setoran 650rb dan kas awal 100rb: jujur 100% aman (0%), jujur 90% gagal setor ±11%, sisihkan tiap malam tanpa tengkulak ±30%, sisihkan plus tengkulak aman. Kas setelah setoran hari 7 sekitar 412rb, kas akhir hari 30 (jujur) sekitar 1,28jt.
 
-| F5 | **Integritas**: mulai 30 (sebelumnya 70); layani pas 0; menegakkan aturan (tunjuk batas, tolak kasbon/gratis) +1; setiap pelanggaran (kasbon, gratis, lewat batas, jual tengkulak lewat batas) −8; sisihkan dikit −3 per malam (hati nurani, tetap tidak ketahuan); setoran: **setor penuh +5**, setor setengah −15, setor semua sisa kas −25, tolak bayar −40. Tanpa batas kenaikan harian. Integritas dan Kepuasan sama-sama mulai 30 | ⬜ |
+| F5 | **Integritas**: mulai 30 (sebelumnya 70); layani pas 0; menegakkan aturan (tunjuk batas, tolak kasbon/gratis) +1; setiap pelanggaran (kasbon, gratis, lewat batas, jual tengkulak lewat batas) −8; sisihkan dikit −3 per malam (hati nurani, tetap tidak ketahuan); setoran: **setor penuh +5**, setor setengah −15, setor semua sisa kas −25, tolak bayar −40. Tanpa batas kenaikan harian. Integritas dan Kepuasan sama-sama mulai 30 | ✅ |
 
 Simulasi F5 (Integritas mulai 30, nilai tengah hari 7/10/15/20/30; pemain tidak kasih kasbon/gratis kecuali cerita):
 
@@ -134,7 +134,7 @@ Catatan: dengan mulai 30, sisihkan −3 membuat pemain yang hanya menyisihkan (t
 Bonus setor penuh +5 (simulasi gabungan F5+F6, mulai 30/30): Integritas pemain jujur 38 / 48 / 70 / 88 di hari 7/10/15/20 (tanpa bonus 33 / 42 / 60 / 77), jadi Integritas tidak tertinggal terlalu jauh dari Kepuasan. Sisihkan tiap malam: 82% Mengabdi, 17% Papua. Suka kasih lebih (30% pembeli): 69% Pahlawan, 29% Mengabdi. Bonus +8 atau lebih membuat dosa kecil tertutup lagi.
 Kasih barang ke ormas: **tetap −4** untuk sekarang. Perlu balancing ulang nanti karena bisa terkena penalti dobel: barang yang dikasih ke ormas memakai stok untuk pembeli, jadi pembeli berikutnya bisa kehabisan barang dan Kepuasan ikut turun.
 
-| F6 | **Kepuasan** mulai 30 (sebelumnya 70), dan tabel efek per pilihan di bawah | ⬜ |
+| F6 | **Kepuasan** mulai 30 (sebelumnya 70), dan tabel efek per pilihan di bawah | ✅ |
 
 | Pilihan | Integritas | Kepuasan |
 | --- | --- | --- |
