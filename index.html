@@ -333,8 +333,7 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 .cvtitle{animation:cvdrop .9s cubic-bezier(.3,1.6,.5,1) both}@keyframes cvdrop{0%{transform:translateY(-140px)}60%{transform:translateY(6px)}80%{transform:translateY(-3px)}100%{transform:none}}
 @media (prefers-reduced-motion: reduce){.cover *{animation:none!important}.cv-lamp{opacity:.9}}
 #wsky,#wsun{transition:fill 2.5s ease,x 2.5s ease,y 2.5s ease}
-#whr,#wmin{transform-box:view-box;transform-origin:28px 20px}#whr{transition:transform 2.5s ease}#wmin{animation:wmin 15s linear infinite}@keyframes wmin{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion: reduce){#wmin{animation:none}}
+#whr,#wmin{transform-box:view-box;transform-origin:28px 20px}#whr,#wmin{transition:transform 2.5s ease}
 .cvsky{animation:cvskyb 24s ease-in-out infinite}.cvs1{animation:cvs1 24s ease-in-out infinite}.cvs2{animation:cvs2 24s ease-in-out infinite}
 @keyframes cvskyb{0%,100%{background:#8fd0ff}20%,80%{background:#bfe3f0}33%,67%{background:#ffd9a8}50%{background:#f08a5d}}
 @keyframes cvs1{0%,100%{stop-color:#8fd0ff}20%,80%{stop-color:#bfe3f0}33%,67%{stop-color:#ffd9a8}50%{stop-color:#f08a5d}}
@@ -646,7 +645,7 @@ function startSiang(){S.phase='siang';
 function cur(){return S.queue[S.qi]}
 function staffAt(st){for(const k in STAFF){if(STAFF[k].st!==st||!S.att[k])continue;if(S.att[k]==='hadir'||(S.att[k]==='telat'&&S.served>=2))return k}return null}
 function autofill(c){(c.order||[]).forEach(o=>{const k=staffAt(o.k);if(!k)return;if(o.k==='telur'&&S.tray){const ok=S.tray.filter(e=>!e.gone&&!e.cr).slice(0,o.q);ok.forEach(e=>e.gone=true);let a=ok.length;const more=Math.min(o.q-a,S.stock.telur);if(more>0){S.stock.telur-=more;a+=more}if(a>0)S.counter.push({k:'telur',q:a,cr:0,staff:STAFF[k].nm});return}const a=Math.min(o.q,S.stock[o.k]);if(a<=0)return;S.stock[o.k]-=a;S.counter.push({k:o.k,q:a,staff:STAFF[k].nm})})}
-function skyTick(){const sky=document.getElementById('wsky'),sun=document.getElementById('wsun'),hr=document.getElementById('whr');if(!sky)return;const n=S.queue.length,f=n>1?Math.min(1,S.qi/(n-1)):0;if(hr)hr.style.transform=`rotate(${((8+f*9)%12)*30}deg)`;
+function skyTick(){const sky=document.getElementById('wsky'),sun=document.getElementById('wsun'),hr=document.getElementById('whr');if(!sky)return;const n=S.queue.length,f=n>1?Math.min(1,S.qi/(n-1)):0;const hh=8+f*9,mn=document.getElementById('wmin');if(hr)hr.style.transform=`rotate(${(hh%12)*30}deg)`;if(mn)mn.style.transform=`rotate(${(hh-8)*360}deg)`;
  const C=[[0,'#bfe6ff','#fff3a8'],[.4,'#8fd0ff','#fff7c2'],[.55,'#a8dcf5','#fff7c2'],[.68,'#ffe6b0','#ffe27a'],[.84,'#f7b56a','#ffc94d'],[1,'#f08a5d','#ff9a4d']];let a=C[0],b=C[C.length-1];for(let i=0;i<C.length-1;i++)if(f>=C[i][0]&&f<=C[i+1][0]){a=C[i];b=C[i+1];break}
  const t=b[0]>a[0]?(f-a[0])/(b[0]-a[0]):0,mix=(x,y)=>'#'+[1,3,5].map(i=>Math.round(parseInt(x.substr(i,2),16)*(1-t)+parseInt(y.substr(i,2),16)*t).toString(16).padStart(2,'0')).join('');
  sky.setAttribute('fill',mix(a[1],b[1]));sun.setAttribute('fill',mix(a[2],b[2]));sun.setAttribute('x',(72+f*23).toFixed(1));sun.setAttribute('y',(18+Math.abs(f-.5)*2*7).toFixed(1))}
