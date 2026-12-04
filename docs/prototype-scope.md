@@ -183,5 +183,5 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 
 - Langit di jendela toko dan jam dinding mengikuti jalannya hari. Pengunjung pertama = 0% (jam 08.00, biru muda), pengunjung terakhir = 100% (jam 17.00, jingga), apa pun jumlah pengunjungnya (paling banyak 8 langkah).
 - Urutan warna: biru muda, biru terang, biru pucat, kuning hangat, oranye sore, jingga. Matahari kecil bergerak melengkung dari kiri ke kanan.
-- Jam dinding: kedua jarum bergerak per langkah, hanya saat pengunjung baru datang (sama seperti langit). Jarum panjang ikut menyapu sesuai jam yang terlewat.
+- Jam dinding: kedua jarum langsung loncat ke posisi baru setiap pengunjung baru datang, tanpa animasi putar.
 - Setiap perubahan berjalan halus sekitar 2,5 detik.
