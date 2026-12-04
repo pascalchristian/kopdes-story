@@ -246,7 +246,7 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas kabupaten datang sebagai tamu keput
 
 Twist-nya: pemain yang meminjam di hari 21 mengandalkan gaji hari 25 untuk melunasi di hari 26, padahal gaji itu telat.
 
-Petugas kabupaten (gajian) menggantikan sidak acak (sidak acak bisa tetap ada sebagai kejutan). "Sisihkan dikit" tidak pernah ketahuan.
+Petugas kabupaten (gajian) menggantikan sidak acak. Kode sidak sudah dihapus dari prototipe. "Sisihkan dikit" tidak pernah ketahuan.
 
 ## Dua kas (diputuskan)
 

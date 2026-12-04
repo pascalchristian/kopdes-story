@@ -175,7 +175,7 @@ Secara flavour, pembeli yang dapat lebih selalu lebih senang daripada yang dilay
 
 ## Simulasi ending hari 10 (5 Des 2026, dikoreksi: tanpa sidak)
 
-Angka balancing terbaru, mulai Integritas 30 / Kepuasan 30, 2000 run per gaya main. Batas ending: Teladan I≥75 & K≥75, Aman I≥45 & K≥45 (setoran tidak macet). Kunjungan petugas hari 5 dan 10 hanya gajian, tidak menambah Integritas. Fungsi `sidak()` masih ada di kode tapi tidak pernah dipanggil.
+Angka balancing terbaru, mulai Integritas 30 / Kepuasan 30, 2000 run per gaya main. Batas ending: Teladan I≥75 & K≥75, Aman I≥45 & K≥45 (setoran tidak macet). Kunjungan petugas hari 5 dan 10 hanya gajian, tidak menambah Integritas. Kode `sidak()` yang tidak terpakai sudah dihapus.
 
 | Gaya main | I hari 10 | K hari 10 (p10–p90) | Teladan / Aman / Waspada / Game over |
 |---|---|---|---|
