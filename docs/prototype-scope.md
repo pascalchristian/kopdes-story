@@ -28,7 +28,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 ### Hari 2
 - **Pagi:** grup WA dan stok kiriman. Belum ada papan aturan.
 - **Siang:**
-  1. **Pak Kades** (tamu pertama): "Mulai hari ini Mbak Rini bantu pegang beras." Mbak Rini masuk, baris Beras berganti jadi wajahnya dan tombol − +.
+  1. **Pak Kades** (tamu pertama): "Mulai hari ini Mbak Rini bantu pegang beras. Enak, Dik, sekarang beras langsung disiapkan sesuai permintaan warga, nggak usah nimbang sendiri. Tapi ingat, gajinya dibayar tiap malam ya." Mbak Rini masuk, baris Beras berganti jadi wajahnya dan tombol − +.
   2. **Bu Sumi** minta kasbon beras 3 kg: "Hari 4 saya bayar." Masih boleh. Kalau dikasih, utangnya tercatat dan nanti kelihatan di buku harian.
 - **Malam:** baris gaji Mbak Rini muncul.
 
@@ -43,7 +43,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 ### Hari 4
 - **Aturan baru:** beras maksimal 5 kg per orang.
 - **Siang:**
-  1. **Pak RT** (tamu pertama): "Mulai hari ini beras dibatasi 5 kilo per orang, biar kebagian semua. Kalau ada yang minta lebih, tunjukin aturannya."
+  1. **Pak RT** (tamu pertama): "Mulai hari ini beras dibatasi 5 kilo per orang, biar kebagian semua. Tapi Mbak Rini tetap nyiapin sesuai permintaan warga lho, dia nggak ngurusin aturan. Itu tugas Dik Manajer: kalau ada yang minta lebih, tunjukin aturannya atau kurangi sendiri."
   2. **Teh Imas** (tamu kedua): "Mulai hari ini saya pegang minyak ya, Pak." Baris Minyak berganti jadi wajahnya dan tombol − +.
   3. **Bu Tejo** minta beras 8 kg, latihan menunjuk batas beras.
   4. **Bu Sumi** datang melunasi dan memberi lebih, kalau di hari 2 dia dipercaya. Catatannya hilang.
