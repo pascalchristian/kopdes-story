@@ -79,6 +79,7 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 #tabs button{flex:1;min-height:38px;border-radius:4px 4px 0 0;background:#9a6631;color:#f6dcb6;box-shadow:0 0 0 3px var(--ink);font-size:15px}
 #tabs button.on{background:var(--paper);color:var(--ink)}
 #station{flex:1;background:var(--paper);padding:8px 12px 12px;display:flex;flex-direction:column;gap:8px;overflow-y:auto;border-top:3px solid var(--ink)}
+.habis{display:inline-block;background:#d6262f;color:#fff!important;font-weight:700;padding:0 5px;border-radius:2px}.rt .habis{align-self:flex-start;width:max-content}#crew .row.out{background:#f9dcd6}#crew .row.out .rf{opacity:.45}
 .stk{font-size:13px;color:#6a5845;display:flex;justify-content:space-between}
 .rig{flex:1;display:flex;gap:10px;align-items:center;justify-content:center;min-height:0}
 .rig>svg{height:100%;max-height:170px;width:auto}
@@ -679,8 +680,8 @@ function renderTabs(){renderCrew()}
 function staffNote(k){for(const s in STAFF){if(STAFF[s].st!==k)continue;const nm=STAFF[s].nm;if(S.day<STAFF[s].join)return 'belum ada staf';if(S.staff[s].gone)return nm+' sudah keluar';if(S.att[s]==='absen')return nm+' bolos';if(S.att[s]==='telat')return nm+' masih di jalan'}return 'belum ada staf'}
 function renderCrew(){const el=$('#crew');if(!el)return;const c=cur(),its=['minyak','beras'].concat(S.day>=8?['telur']:[]);
  el.innerHTML=its.map(k=>{const sk=staffAt(k),it=S.counter.find(x=>x.k===k&&x.staff),v=it?it.q:0,chd=false;
-  const stock=fq(k,S.stock[k]+(k==='telur'?S.tray.filter(e=>!e.gone).length:0));
-  return `<div class="row ${S.lock||(c&&c.type==='guest')?'dim':''}"><div class="rf">${sk?person(NPC[sk],chd?'angry':'neutral'):ICON[k]}</div><div class="rt"><b>${LBL[k]}</b><span>stok ${stock} ${UNIT[k]}</span></div>${sk?`<button class="sec sq" data-a="-1" data-k="${k}" aria-label="Kurangi ${LBL[k]}">−</button><div class="rv ${chd?'neg':''}">${fq(k,v)}<small>${UNIT[k]}</small></div><button class="sec sq" data-a="1" data-k="${k}" aria-label="Tambah ${LBL[k]}">+</button>`:`<button class="gold self" data-self="${k}">Siapkan</button>`}</div>`}).join('');
+  const sv=S.stock[k]+(k==='telur'?S.tray.filter(e=>!e.gone).length:0),stock=fq(k,sv),out=sv<=.001;
+  return `<div class="row ${S.lock||(c&&c.type==='guest')?'dim':''} ${out?'out':''}"><div class="rf">${sk?person(NPC[sk],chd?'angry':'neutral'):ICON[k]}</div><div class="rt"><b>${LBL[k]}</b>${out?'<span class="habis">STOK HABIS</span>':`<span>stok ${stock} ${UNIT[k]}</span>`}</div>${sk?`<button class="sec sq" data-a="-1" data-k="${k}" aria-label="Kurangi ${LBL[k]}">−</button><div class="rv ${chd?'neg':''}">${fq(k,v)}<small>${UNIT[k]}</small></div><button class="sec sq" data-a="1" data-k="${k}" aria-label="Tambah ${LBL[k]}">+</button>`:`<button class="gold self" data-self="${k}">Siapkan</button>`}</div>`}).join('');
  el.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(S.lock||!cur()||cur().type==='sidak')return;adj(b.dataset.k,+b.dataset.a)});
  el.querySelectorAll('[data-self]').forEach(b=>b.onclick=()=>{if(S.lock||!cur()||cur().type==='sidak')return;openSheet(b.dataset.self)})}
 function adj(k,d){const sk=staffAt(k);if(!sk)return;let it=S.counter.find(x=>x.k===k&&x.staff);
@@ -696,6 +697,7 @@ function pouchSVG(){const h=Math.max(0,Math.min(S.pour,3))/3*60;return `<svg vie
 function scaleSVG(){const v=Math.min(S.scale,6),hh=Math.round(v/6*16),ang=v/6*270-135,r=12,cx=35,cy=58,nx=cx+Math.sin(ang*Math.PI/180)*r,ny=cy-Math.cos(ang*Math.PI/180)*r;
  return `<svg viewBox="0 0 70 80" aria-hidden="true">${px([[10,30,50,4,'#9aa3ab'],[14,26-hh,42,hh,'#f4efe2'],[20,24-hh,30,2,'#f4efe2'],[33,34,4,8,'#6b7178'],[14,42,42,34,'#d6262f'],[14,74,42,2,'#8f1420'],[22,46,26,24,'#fffaf0']])}
  <line x1="${cx}" y1="${cy}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="#2a1a0e" stroke-width="2"/><rect x="33" y="56" width="4" height="4" fill="#2a1a0e"/><text x="35" y="68" font-size="5" text-anchor="middle" font-family="PxDigits,Pixelify Sans" fill="#2a1a0e">kg</text></svg>`}
+function stkS(k){return S.stock[k]>.001?`stok ${fq(k,S.stock[k])} ${UNIT[k]}`:'<b class="habis">STOK HABIS</b>'}
 function needTxt(k){const c=cur(),o=c&&c.order?c.order.find(x=>x.k===k):null;return o?`Pesanan <b>${fq(k,o.q)} ${UNIT[k]}</b>`:'Tidak dipesan'}
 function renderStation(){const el=$('#station');if(!el||!S.tab)return;const k=S.tab,sk=null;
  if(sk){const c=cur(),it=S.counter.find(x=>x.k===k&&x.staff),v=it?it.q:0,o=c&&c.order?c.order.find(x=>x.k===k):null,step=1;
@@ -706,26 +708,26 @@ function renderStation(){const el=$('#station');if(!el||!S.tab)return;const k=S.
    if(d>0){if(S.stock[k]<step)return;if(!it2){it2={k,q:0,staff:STAFF[sk].nm};S.counter.push(it2)}it2.q+=step;S.stock[k]-=step}
    else{if(!it2||it2.q<step)return;it2.q-=step;S.stock[k]+=step;if(it2.q<=0)S.counter=S.counter.filter(x=>x!==it2)}renderCounter();renderStation()};
   $('#smin').onclick=()=>adj(-step);$('#splus').onclick=()=>adj(step);return}
- if(k==='minyak'){el.innerHTML=`<div class="stk"><span>${needTxt(k)}</span><span id="sm">stok ${fq(k,S.stock.minyak)} L</span></div>
+ if(k==='minyak'){el.innerHTML=`<div class="stk"><span>${needTxt(k)}</span><span id="sm">${stkS('minyak')}</span></div>
 <div class="rig" id="rigM">${pouchSVG()}<div class="val" id="pv">${fq(k,S.pour)}<small>liter</small></div></div>
 <div class="ctl"><button class="hold" id="tuang">Tahan: tuang</button><button class="sec" id="kurang">Tahan: kurangi</button><button class="ok wide" id="taruh">Taruh di meja</button></div>`;
   const bind=(id,f)=>{const h=$(id);h.addEventListener('pointerdown',e=>{e.preventDefault();S[f]=true});['pointerup','pointerleave','pointercancel'].forEach(ev=>h.addEventListener(ev,()=>{S[f]=false;drawPour()}));h.oncontextmenu=e=>e.preventDefault()};
   bind('#tuang','pouring');bind('#kurang','draining');
   $('#taruh').onclick=()=>{if(S.pour<0.04)return;S.counter.push({k:'minyak',q:Math.round(S.pour*100)/100});S.pour=0;renderCounter();closeSheet();renderCrew()}}
- else if(k==='beras'){el.innerHTML=`<div class="stk"><span>${needTxt(k)}</span><span>1 sendok = 0,25 kg · stok ${fq(k,S.stock.beras)} kg</span></div>
+ else if(k==='beras'){el.innerHTML=`<div class="stk"><span>${needTxt(k)}</span><span>1 sendok = 0,25 kg · ${stkS('beras')}</span></div>
 <div class="rig">${scaleSVG()}<div class="val">${fq(k,S.scale)}<small>kilogram</small></div></div>
 <div class="ctl"><button class="hold" id="sendok">Sendok +</button><button class="sec" id="balik">Kembalikan −</button><button class="ok wide" id="taruh">Taruh di meja</button></div>`;
   $('#sendok').onclick=()=>{if(S.stock.beras<.25)return;S.scale+=.25;S.stock.beras-=.25;renderStation()};
   $('#balik').onclick=()=>{if(S.scale<.25)return;S.scale-=.25;S.stock.beras+=.25;renderStation()};
   $('#taruh').onclick=()=>{if(S.scale<=0)return;S.counter.push({k:'beras',q:S.scale});S.scale=0;renderCounter();closeSheet();renderCrew()}}
  else{const n=S.tray.filter(e=>e.sel).length;
-  el.innerHTML=`<div class="stk"><span>${needTxt(k)}${(()=>{const c=cur(),o=c&&c.order?c.order.find(x=>x.k==='telur'):null;return o?` · dipilih <b>${n}</b>${o.q>n?` · <b class="neg">kurang ${o.q-n}</b>`:''}`:''})()}</span><span>gudang ${S.stock.telur}</span></div>
+  el.innerHTML=`<div class="stk"><span>${needTxt(k)}${(()=>{const c=cur(),o=c&&c.order?c.order.find(x=>x.k==='telur'):null;return o?` · dipilih <b>${n}</b>${o.q>n?` · <b class="neg">kurang ${o.q-n}</b>`:''}`:''})()}</span><span>${S.stock.telur>0?'gudang '+S.stock.telur:'<b class="habis">gudang habis</b>'}</span></div>
 <div class="rig"><div class="tray">${S.tray.map((e,i)=>`<button class="egg ${e.gone?'no':''} ${e.sel?'sel':''}" data-i="${i}" aria-label="${e.cr?'telur retak':'telur'}">${e.gone?'':egg(e.cr)}${e.cr&&!e.gone?'<i class="rtk">RETAK</i>':''}</button>`).join('')}</div><div class="val">${n}<small>dipilih</small></div></div>
 <div class="ctl"><button class="sec" id="batal">Batal pilih</button><button class="ok" id="taruh">Taruh ${n} butir</button></div>`;
   el.querySelectorAll('.egg').forEach(b=>b.onclick=()=>{const e=S.tray[+b.dataset.i];if(e.gone)return;e.sel=!e.sel;renderStation()});
   $('#batal').onclick=()=>{S.tray.forEach(e=>e.sel=false);renderStation()};
   $('#taruh').onclick=()=>{const s=S.tray.filter(e=>e.sel&&!e.gone);if(!s.length)return;S.counter.push({k:'telur',q:s.length,cr:s.filter(e=>e.cr).length});s.forEach(e=>e.gone=true);renderCounter();closeSheet();renderCrew()}}}
-function drawPour(){const r=$('#rigM');if(!r)return;r.firstElementChild.outerHTML=pouchSVG();$('#pv').innerHTML=fq('minyak',S.pour)+'<small>liter</small>';$('#sm').textContent='stok '+fq('minyak',S.stock.minyak)+' L'}
+function drawPour(){const r=$('#rigM');if(!r)return;r.firstElementChild.outerHTML=pouchSVG();$('#pv').innerHTML=fq('minyak',S.pour)+'<small>liter</small>';$('#sm').innerHTML=stkS('minyak')}
 function tick(){if(S.phase!=='siang'||S.paused)return;let ch=false;
  if(S.pouring&&S.tab==='minyak'&&!S.lock&&S.pour<3&&S.stock.minyak>0.001){const a=Math.min(.05,S.stock.minyak);S.pour+=a;S.stock.minyak-=a;ch=true}
  if(S.draining&&S.tab==='minyak'&&S.pour>0.001){const a=Math.min(.05,S.pour);S.pour-=a;S.stock.minyak+=a;ch=true}
@@ -741,12 +743,12 @@ function next(){S.qi++;S.served++;S.pouring=S.draining=false;if(S.over)return;
  setTimeout(()=>{if(!S.over&&S.phase==='siang')arrive()},250)}
 function serve(c,why){const r=RULES[S.day],ch=CAST[c.id],msg=[];let inc=0,di=0,dk=0,q;
  if(c.type==='tengkulak'){const r=RULES[S.day],g={};S.counter.forEach(it=>{g[it.k]=(g[it.k]||0)+it.q});let inc=0,vio=0,units=0;
-  for(const k in g){inc+=g[k]*PRICE[k]*2;units+=k==='telur'?g[k]/10:g[k];const max=r[k+'Max'];if(max&&g[k]>max+.001){vio++;di-=4}}
+  for(const k in g){inc+=g[k]*PRICE[k]*2;units+=k==='telur'?g[k]/10:g[k];const max=r[k+'Max'];if(max&&g[k]>max+.001){vio++;di-=2}}
   S.kas+=inc;S.income+=inc;if(inc)bump(0,0,inc);S.viol+=vio;S.dayViol+=vio;S.counter=[];S.flags.tengkulak=(S.flags.tengkulak||0)+units;if(units>=3)S.carry.push('Grup WA ramai: "Kok stok kopdes cepat habis? Katanya diborong tengkulak." Kepuasan −4.');if(units>=3)S.tengPen=true;
   log([inc?`Koh Somad bayar ${rp(inc)} (2× harga).${vio?` Melebihi aturan per orang, Integritas −${6*vio}.`:''}`:'Kamu tidak jual apa-apa ke tengkulak.'],inc?'Senang berbisnis dengan Bapak.':'Sayang sekali. Saya coba desa sebelah.');
   chg(di,0);finish(vio?['bad','MELANGGAR']:inc?['ok','PAS']:['bad','DITOLAK']);return}
  if(c.type==='pungli'){const gave=S.counter.length>0;S.counter=[];
-  if(gave){di-=4;S.gratis++;S.viol++;S.dayViol++;S.flags.kasihOrmas=1;log(['Kamu kasih barang ke ormas. Integritas −4.'],'Nah, gitu dong. Aman, Pak.')}
+  if(gave){di-=3;S.gratis++;S.viol++;S.dayViol++;S.flags.kasihOrmas=1;log(['Kamu kasih barang ke ormas. Integritas −3.'],'Nah, gitu dong. Aman, Pak.')}
   else if(c.big){dk-=8;log(['Mereka bikin ribut di depan toko. Kepuasan −8.'],'Oke. Kita ingat, Pak.')}
   else{S.ormasNo=(S.ormasNo||0)+1;const n=S.ormasNo;S.notes=S.notes.filter(x=>x.id!=='ormas');addNote({id:'ormas',type:'info',t:n===1?'Ormas bilang: "Hati-hati di jalan pulang, Pak."':n===2?'Ormas ditolak lagi. Pulang lewat jembatan malam ini, hati-hati.':'Ormas makin marah. Kalau menolak lagi, bisa gawat.',day:S.day,until:S.day+6});
    if(n===2)S.later.push({day:S.day+1,t:'Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150.000.',k:'palak'});
@@ -777,7 +779,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id],msg=[];let inc=0,di=0,d
   else{inc+=v*PRICE[o.k];const p=2;dk-=p;clean=false;short=true;msg.push(`${LBL[o.k]} kurang. Kepuasan −${p}.`)}});
  if(extra&&!short&&!over){di-=2;dk+=2;msg.push('Pembeli senang dapat lebih. Kepuasan +2, Integritas −2 (barang subsidi bocor).')}
  if(short&&inc>0)msg.push(`Bayar ${rp(inc)} sesuai barang yang didapat.`);
- if(cr){dk-=2;short=true;msg.push('Dapat telur retak. Kepuasan −2.');if(r.noCracked){di-=4;S.viol++;S.dayViol++;clean=false;msg.push('Jual telur retak melanggar aturan! Integritas −4.')}}
+ if(cr){dk-=2;short=true;msg.push('Dapat telur retak. Kepuasan −2.');if(r.noCracked){di-=1;S.viol++;S.dayViol++;clean=false;msg.push('Jual telur retak melanggar aturan! Integritas −1.')}}
  if(clean&&!cr){if(enforced||c.pointedOk){di+=1;msg.push('Menegakkan aturan. Integritas +1.')}else{di+=1;dk+=1;msg.push('Pas sesuai pesanan. Integritas +1, Kepuasan +1.')}}
  q=short?pick(ch.short):over?pick(ch.thanks):extra?pick(['Wah, dilebihin. Makasih, Pak!','Lho, kok lebih? Rezeki, rezeki.','Banyakan ini, Pak. Nggak apa-apa ya?']):enforced?pick(ch.limited):c.pointedOk?pick(['Iya, iya. Makasih.','Ya sudah.']):pick(ch.happy);
  if(c.prepay){const pv=c.prepay.q*PRICE[c.prepay.k];inc+=pv;addNote({id:'darto',type:'bayar',t:`Pak Darto sudah bayar ${LBL[c.prepay.k].toLowerCase()} ${fq(c.prepay.k,c.prepay.q)} ${UNIT[c.prepay.k]} untuk Bu Darto, diambil hari ${S.day+1}`,day:S.day});msg.push('Pak Darto bayar duluan untuk istrinya. Dicatat di buku harian, tab Catatan.')}
@@ -820,7 +822,7 @@ inah9:{who:'cucu',nm:'Cucu Mbah Inah',lines:['Pak, saya cucunya Mbah Inah.','Mba
  dec:{title:'Titipan keluarga Mbah Inah',text:()=>'Amplop putih bertuliskan "Untuk Pak Manajer". Isinya Rp 100.000.',
   opts:()=>[['Terima','+Rp 100.000 [P]','ok',false,()=>{addP(100000,'Titipan keluarga Mbah Inah');return 'Makasih ya, Pak. Mbah titip salam.'}],['Tolak dengan halus','Kepuasan +3','sec',false,()=>{chg(0,3);return 'Bapak baik banget. Nanti saya ceritain ke warga.'}]]}},
 rini9:{who:'rini',nm:'Mbak Rini',lines:['Pak, maaf mau ngomong sebentar.','Anak saya masuk SD, seragamnya mahal. Malam ini boleh minta tambahan Rp 30 ribu?','Kalau nggak bisa, besok saya izin dulu ya, ngurus sendiri.'],end:()=>{S.flags.tambahRini=1}}
-,kab1:{who:'dinas',nm:'Petugas kabupaten',lines:['Selamat pagi, Pak Manajer. Saya petugas dari kabupaten.','Kontrak Bapak 30 hari. Tiap pagi ada kiriman barang dari kabupaten. Sisa yang nggak laku sore dikembalikan ke kabupaten, jadi nggak jadi uang.','Kabupaten menilai Integritas Bapak, seberapa patuh sama aturan. Kalau Integritas habis, Bapak dipecat.',`Gaji manajer saya antar tiap 5 hari. Setoran ke Pak Kades tiap 7 hari, ${rp(SETORAN)}. Hari ke-30 kami evaluasi.`]}
+,kab1:{who:'dinas',nm:'Petugas kabupaten',lines:['Selamat pagi, Pak Manajer. Saya petugas dari kabupaten.','Kontrak Bapak 30 hari. Tiap pagi ada kiriman barang dari kabupaten. Sisa yang nggak laku sore dikembalikan ke kabupaten, jadi nggak jadi uang.','Kabupaten menilai Integritas Bapak, seberapa patuh sama aturan. Kalau Integritas habis, Bapak dipecat.','Angka di kanan atas itu kas kopdes, modal awalnya 100 ribu. Uang jualan masuk ke situ.',`Gaji manajer saya antar tiap 5 hari. Dari kas itu, tiap 7 hari Bapak setor ke Pak Kades ${rp(SETORAN)}. Hari ke-30 kami evaluasi.`]}
 ,kades1:{who:'kades',nm:'Pak Kades',lines:['Dik, selamat datang di kopdes!','Gampang kok. Pembeli minta apa, siapkan pakai tombol Siapkan, nanti barangnya ada di meja. Lalu serahkan pakai tombol panah merah.','Kalau mau batal, tekan barangnya di meja, nanti balik ke stok.','Tombol kuning itu buku harian kopdes. Sekarang isinya daftar harga dulu.','Yang penting Kepuasan warga, Dik. Kalau Kepuasan habis, warga demo, saya juga yang repot.'],onLine:i=>{if(i===3){S.bookOn=1;S.bookNew=1;bookBadge()}}}
 ,kades2:{who:'kades',nm:'Pak Kades',lines:['Dik, mulai hari ini Mbak Rini bantu pegang beras.','Enak, Dik. Sekarang beras langsung disiapkan sesuai permintaan warga, nggak usah nimbang sendiri.','Tapi ingat, gajinya dibayar tiap malam ya. Daftar pegawai ada di buku harian, tombol kuning.'],onLine:i=>{if(i===2){S.pegOn=1;S.pegNew=1;S.bookNew=1;bookBadge()}}}
 ,kab3:{who:'dinas',nm:'Petugas kabupaten',dyn:()=>({lines:S.bookOn?['Pak, mulai hari ini kopdes wajib kontan. Tidak ada kasbon, tidak ada gratis.','Aturan dari kabupaten saya tulis di buku harian Bapak. Tombol kuning yang sama, sekarang ada tab Aturan.','Kalau ada yang minta kasbon atau gratis, buka bukunya, tunjuk aturannya. Biar pembeli tahu itu aturan, bukan Bapak pelit.']:['Pak, mulai hari ini kopdes wajib kontan. Tidak ada kasbon, tidak ada gratis.','Ini buku harian Bapak, tombol kuning. Ada tab Aturan dari kabupaten, dan tab Catatan buat siapa yang masih ngutang.','Kalau ada yang minta kasbon atau gratis, buka bukunya, tunjuk aturannya. Biar pembeli tahu itu aturan, bukan Bapak pelit.']}),onLine:i=>{if(i===1){S.bookOn=1;S.bookNew=1;S.ruleNew=1;bookBadge()}}}

@@ -367,13 +367,13 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 | Kasih melebihi batas | −2 | +2 |
 | Tolak kasbon/gratis | +1 | −2 |
 | Kasih kasbon atau gratis | −3 | +3 |
-| Jual telur retak (setelah aturan) | −4 | −2 |
-| Jual ke tengkulak melebihi batas | −4 per barang | — |
+| Jual telur retak (setelah aturan) | −1 | −2 |
+| Jual ke tengkulak melebihi batas | −2 per barang | — |
 | Sisihkan dikit (per malam; pagi berikutnya muncul kartu "hati nurani" di layar Sebelum buka) | −3 | — |
 | Silaturahmi (malam) | +2 | +2 |
 | Setor penuh / setengah / semua sisa kas / tolak | +5 / −15 / −25 / −40 | — |
 | Listrik / kebersihan nunggak (per pagi) | — | −5 / −3 |
-| Kasih barang ke ormas | −4 | — |
+| Kasih barang ke ormas | −3 | — |
 
 - Pegawai yang bolos atau sudah mundur (yang memegang barang) mengunci opsi malam karena manajer menyiapkan barang sendiri.
 - WA Pak Kades soal Kepuasan muncul kalau Kepuasan di bawah 20.

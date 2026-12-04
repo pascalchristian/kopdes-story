@@ -195,3 +195,11 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 
 Urutan pegawai di semua layar (pagi, buku harian, malam) mengikuti tanggal masuk: Mbak Rini, Teh Imas, Pak Ujang, Asep. Format sederhana: nama pegawai di kiri, status hari ini di kanan: **Hadir**, **Telat** (gaji belum dibayar 1×; jadi Hadir setelah dia datang), **Tidak masuk** (gaji belum dibayar 2×, Mbak Rini saat tambahan seragam tidak dibayar, Pak Ujang selalu), atau **Mundur** (gaji belum dibayar 3×, tetap tampil di daftar).
 - Pengunjung di layar siang bergerak idle: turun sedikit lalu kembali (bukan naik, supaya badan bawah tidak terlihat terpotong). Mati kalau HP disetel kurangi gerakan.
+
+## Stok habis
+
+Kalau stok satu barang habis, baris barang di layar siang menampilkan label merah **STOK HABIS** dan latar barisnya kemerahan. Di popup Siapkan, angka stok juga diganti label merah yang sama (telur: "gudang habis").
+
+## Tutorial kas (hari 1)
+
+Petugas kabupaten menjelaskan angka di kanan atas adalah kas kopdes (modal awal 100 ribu, uang jualan masuk ke situ) sebelum menyebut setoran 650 ribu ke Pak Kades tiap 7 hari.
