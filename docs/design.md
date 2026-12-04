@@ -79,10 +79,10 @@ Dari atas ke bawah, setiap informasi punya satu tempat tetap:
 1. **HUD:** hari, Kas Kopdes, dua meter. Perubahan angka muncul sebentar di sebelah meternya.
 2. **Toko:** pembeli pixel di tengah.
 3. **Kotak dialog:** papan nama, ucapan pembeli (bisa di-scroll), dan pesanan.
-4. **Counter:** barang yang sudah disiapkan, tombol buku harian, dan tombol serahkan (→).
+4. **Meja:** barang yang sudah disiapkan, tombol buku harian, dan tombol serahkan (→).
 5. **Baris barang:** Minyak, Beras, Telur. Wajah staf (atau ikon barang), stok, dan tombol − angka +. Kalau pegawai tidak ada: tombol "Siapkan" yang membuka popup menyiapkan barang (tuang, timbang, atau ambil telur) dengan strip pesanan dan stok; setelah Taruh, popup tertutup sendiri. Nama staf tidak ditulis.
 
-Layoutnya responsif: area toko menyusut lebih dulu (minimal 96 px), dialog, counter, dan baris staf tingginya tetap. Target terkecil 360×560.
+Layoutnya responsif: area toko menyusut lebih dulu (minimal 96 px), dialog, meja, dan baris staf tingginya tetap. Target terkecil 360×560.
 
 ### Alur per pembeli
 
@@ -90,7 +90,7 @@ Layoutnya responsif: area toko menyusut lebih dulu (minimal 96 px), dialog, coun
 2. Pemain menegakkan aturan dengan salah satu cara:
    - **Tunjuk aturan:** buka buku harian, ketuk aturan yang dilanggar. Pembeli mengubah pesanannya (misalnya "Ya udah, 3 kilo aja") dan staf ikut menyesuaikan. Bisa diulang untuk beberapa aturan.
    - **Ubah jumlah sendiri** dengan tombol −/+. Tidak ada penalti selama hasilnya benar.
-3. Tekan → untuk menyerahkan. Reaksi pembeli muncul di kotak dialog, counter diberi stempel (PAS, SESUAI ATURAN, MELANGGAR, DITOLAK), lalu pembeli berikutnya masuk.
+3. Tekan → untuk menyerahkan. Reaksi pembeli muncul di kotak dialog, meja diberi stempel (PAS, OK, DITOLAK, MELANGGAR), lalu pembeli berikutnya masuk.
 
 Menunjuk aturan yang tidak relevan hanya membuat pembeli bingung. Nanti ada hari yang mewajibkan tunjuk aturan, tapi tidak di awal.
 

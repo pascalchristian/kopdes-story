@@ -57,7 +57,7 @@ Satu aturan main yang berlaku seharian, kira-kira tiap 2–3 hari. Selalu dikaba
 ### Bu Sumi bayar belakang
 - **Hari 2:** minta beras 3 kg, "bayarnya hari 4 ya, Pak." Kasbon masih boleh, jadi tidak melanggar. Pertanyaannya: percaya atau tidak?
   - Kasih → Bu Sumi bilang "Dicatat ya, Pak, biar nggak lupa." Utangnya masuk tab **Catatan** di buku harian. Ini tutorial fitur Catatan
-  - Tolak (kosongkan counter) → "Ah pelit!" lalu pergi, Kepuasan −
+  - Tolak (kosongkan meja) → "Ah pelit!" lalu pergi, Kepuasan −
 - **Hari 4, kalau dikasih:** datang lagi dan bayar lebih. Kas +, Kepuasan +.
 - **Hari X+5:** minta kasbon lagi, lebih banyak. Kalau dikasih: 50% lunas lagi, 50% menghilang ("Bu Sumi pindah ke Batam" di WA).
 - Intinya: kebaikan kadang dibalas, kadang dimanfaatkan.
