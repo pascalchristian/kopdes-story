@@ -132,7 +132,7 @@ Simulasi F5 (Integritas mulai 30, nilai tengah hari 7/10/15/20/30; pemain tidak 
 
 Catatan: dengan mulai 30, sisihkan −3 membuat pemain yang hanya menyisihkan (tanpa dosa lain) kebanyakan dimutasi ke Papua. Kalau mau sisihkan saja masih Mengabdi, pakai −2 (nilai hari 30 ±64, 5% di bawah 45).
 Bonus setor penuh +5 (simulasi gabungan F5+F6, mulai 30/30): Integritas pemain jujur 38 / 48 / 70 / 88 di hari 7/10/15/20 (tanpa bonus 33 / 42 / 60 / 77), jadi Integritas tidak tertinggal terlalu jauh dari Kepuasan. Sisihkan tiap malam: 82% Mengabdi, 17% Papua. Suka kasih lebih (30% pembeli): 69% Pahlawan, 29% Mengabdi. Bonus +8 atau lebih membuat dosa kecil tertutup lagi.
-Belum diputuskan: kasih barang ke ormas tetap −4 (karena dipaksa) atau ikut −8.
+Kasih barang ke ormas: **tetap −4** untuk sekarang. Perlu balancing ulang nanti karena bisa terkena penalti dobel: barang yang dikasih ke ormas memakai stok untuk pembeli, jadi pembeli berikutnya bisa kehabisan barang dan Kepuasan ikut turun.
 
 | F6 | **Kepuasan** mulai 30 (sebelumnya 70), dan tabel efek per pilihan di bawah | ⬜ |
 
