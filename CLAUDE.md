@@ -56,7 +56,7 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
   - `S.later` = kejadian yang muncul di pagi hari tertentu. `S.carry` = kartu pagi besok. `S.notes` = catatan buku harian.
 - **Penilaian dua dimensi** (`serve`): semua transaksi di meja (pembeli, kasbon, ormas, tengkulak, klaim) dinilai sama.
   - Integritas: melanggar −2 (lewat kuota, lebih dari pesanan, gratis mulai hari 3); tidak melanggar +1; permintaan sah ditolak 0.
-  - Kepuasan: dapat semua +1, sebagian −1 (dibatasi sesuai aturan = 0, stempel DIBATASI), tidak dapat −2 (termasuk pergi karena kelamaan; ditolak minta gratis, tengkulak, pengepul = −1).
+  - Kepuasan: dapat semua +1, sebagian −1 (dibatasi sesuai aturan = 0, stempel DIBATASI), tidak dapat −2 (termasuk pergi karena kelamaan; DITOLAK biru (minta gratis, tengkulak, pengepul, minta lewat batas) = 0).
   - Stempel satu kata: PAS hijau, KURANG oranye, DITOLAK merah (sah) / biru (melanggar), MELANGGAR merah, DIBATASI biru.
   - Akibat cerita (ormas, WA tengkulak −4, Mbah Inah −8, Pak Bondan ingkar janji) tetap terpisah.
 - **Kasbon = minta gratis.** Hanya Bu Sumi (cerita) yang dicatat dan membayar (hari 4, Kepuasan +3). Warga biasa keceplosan tidak akan bayar (`KB_SAY`, `KB_ALL`).
