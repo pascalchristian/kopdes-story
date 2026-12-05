@@ -404,7 +404,7 @@ _Teh Imas izin tampil di daftar pegawai pagi (tanpa kartu terpisah)._
    - "Stok bakal makin mepet. Atur baik-baik ya, Dik, jangan sampai warga ribut."
 2. **Bu Tejo** (pembeli cerita, minyak 2)
    - "Pak, hati-hati sama Bu Yati. Dia itu pengepul. Berasnya kasih 2 kilo aja ya."
-   - _Setelah dilayani, masuk Catatan: "Kata Bu Tejo, Bu Yati pengepul. Beras dibatasi 2 kg" (badge buku harian dan titik tab Catatan menyala; hilang besok pagi)._
+   - _Setelah dilayani, masuk Catatan: "Bu Yati pengepul, beras dibatasi 2 kg" (badge buku harian dan titik tab Catatan menyala; hilang besok pagi)._
 3. **Bu Yati** (pembeli cerita, beras 5, masih dalam batas)
    - "Beras 5 kilo, Pak. Tadi Bu Tejo ngomong apa? Saya denger lho."
    - _Catatan Bu Tejo bisa ditunjuk ke Bu Yati: pesanan jadi 2 kg, "Lho, kok dibatasi? Itu aturan dari mana, Pak?" Dikasih 2 kg setelah itu = KURANG biasa (catatan ini cuma foil, bukan aturan). Menunjuk catatan ke pembeli lain: "Itu bukan saya, Pak."_
