@@ -497,7 +497,7 @@ function kw(h){return String(h).replace(/Integritas/g,'<span class="kwi">Integri
 function esc(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function defaultState(){return{day:1,kas:100000,pribadi:0,pOn:false,integ:30,kep:30,staff:{rini:{unpaid:0,gone:false},imas:{unpaid:0,gone:false},ujang:{unpaid:0,gone:false},asep:{unpaid:0,gone:false}},
 listrikDebt:0,bersihDebt:0,silat:false,flags:{},notes:[],later:[],pLog:[],violPay:0,tiredNext:false,lockNight:'',kerjaOn:false,silatOn:false,sisOn:false,hpGone:0,viol:0,skim:0,gratis:0,carry:[],over:false,dayViol:0}}
-function newGame(){S=defaultState();startDay()}
+function newGame(){S=defaultState();DBG_HIST={};startDay()}
 function chg(di,dk){S.integ=Math.max(0,Math.min(100,S.integ+di));S.kep=Math.max(0,Math.min(100,S.kep+dk));
  if(S.phase==='siang'&&(di||dk))bump(di,dk,0);else hud();
  if(!S.over&&(S.integ<=0||S.kep<=0)){S.over=true;setTimeout(()=>gameOver(S.integ<=0?'viral':'demo'),900)}}
@@ -555,7 +555,8 @@ function liveBadge(){const sc=$('#scene');if(!sc)return;let b=$('#live');if(live
 /* ---------- pagi ---------- */
 const LATERK={palak:()=>addP(-150000,'Dipalak di jembatan'),hp:()=>{S.hpGone=999},ormasOver:()=>gameOver('ormas')};
 const SAVEK='kopdesSave',SAVE_VER=1,SAVE_KEYS=['day','kas','pribadi','pOn','integ','kep','staff','listrikDebt','bersihDebt','silat','flags','notes','later','pLog','pLogNext','violPay','tiredNext','kerjaOn','silatOn','sisOn','hpGone','viol','skim','gratis','carry','tengPen','moved','ormasNo','bookOn','pegOn','bookNew','ruleNew','catNew'];
-function saveGame(){try{const s={};SAVE_KEYS.forEach(k=>{if(S[k]!==undefined)s[k]=S[k]});localStorage.setItem(SAVEK,JSON.stringify({v:SAVE_VER,s}));localStorage.removeItem('kopdesSave1')}catch(e){}}
+/* debug: snapshot awal tiap hari, untuk tombol Mundur 1 hari */let DBG_HIST={};
+function saveGame(){try{const s={};SAVE_KEYS.forEach(k=>{if(S[k]!==undefined)s[k]=S[k]});DBG_HIST[S.day]=JSON.stringify(s);localStorage.setItem(SAVEK,JSON.stringify({v:SAVE_VER,s}));localStorage.removeItem('kopdesSave1')}catch(e){}}
 function loadSave(){try{const t=localStorage.getItem(SAVEK);if(!t)return null;const o=JSON.parse(t);return o&&o.v===SAVE_VER&&o.s&&o.s.day?o.s:null}catch(e){return null}}
 function clearSave(){try{localStorage.removeItem(SAVEK);localStorage.removeItem('kopdesSave1')}catch(e){}}
 function continueGame(){const o=loadSave();if(!o){showCover();return}S={...defaultState(),...JSON.parse(JSON.stringify(o)),queue:[],counter:[]};$('#hud').style.display='';startDay()}
@@ -943,7 +944,8 @@ function ending(){const nomacet=!S.flags.kurangSetor,i=S.integ,k=S.kep,cat=nomac
  const epi=[];if(S.flags.anton)epi.push(S.flags.dp?`Anton menagih pelunasan ${rp(LUNAS)} hari 21.`:'Slot Anton sudah diberikan ke orang lain.');if(S.flags.pinjol)epi.push(`Mas Rendy menagih ${rp(PINJOL_BAYAR)} hari 19.`);if(S.flags.imasIzin)epi.push('Teh Imas izin hari 16–17.'+(S.flags.imasLoan?` Uang ${rp(PINJAM_IMAS)} belum jelas kapan kembali.`:''));epi.push('Versi lengkap lanjut sampai evaluasi hari 30.');
  endScreen({...E0,epi,epiL:'Bersambung'})}
 function dbg(){const p=$('#dbg');const B=[['Skip hari',()=>{clearInterval(timer);$('#modal').classList.remove('on');S.paused=false;S.pouring=S.draining=false;if(S.phase==='end')return;S.day++;if(S.day>LAST){ending();return}startDay()}],
- ['Ke hari 11',()=>{/* debug: state seolah hari 1-10 sudah dimainkan jujur */clearInterval(timer);$('#modal').classList.remove('on');const dx=$('#dec');if(dx)dx.remove();S=defaultState();Object.assign(S,{day:11,kas:600000,pribadi:950000,pOn:true,integ:60,kep:60,kerjaOn:true,silatOn:true,sisOn:true,bookOn:1,pegOn:1});S.flags={anton:1,catSeen:1,riniIzin:10};S.ormasNo=1;S.notes=[{id:'anton',type:'info',t:`Hari 14: bayar DP ${rp(DP)} ke Anton`,day:5,until:14},{id:'ormas',type:'info',t:'Ormas bilang: "Hati-hati di jalan pulang, Pak."',day:6,until:12}];$('#hud').style.display='';startDay()}],
+ ['Ke hari 11',()=>{/* debug: state seolah hari 1-10 sudah dimainkan jujur */clearInterval(timer);$('#modal').classList.remove('on');const dx=$('#dec');if(dx)dx.remove();S=defaultState();Object.assign(S,{day:11,kas:600000,pribadi:950000,pOn:true,integ:60,kep:60,kerjaOn:true,silatOn:true,sisOn:true,bookOn:1,pegOn:1});S.flags={anton:1,catSeen:1,riniIzin:10};S.ormasNo=1;S.notes=[{id:'anton',type:'info',t:`Hari 14: bayar DP ${rp(DP)} ke Anton`,day:5,until:14},{id:'ormas',type:'info',t:'Ormas bilang: "Hati-hati di jalan pulang, Pak."',day:6,until:12}];$('#hud').style.display='';DBG_HIST={};startDay()}],
+ ['Mundur 1 hari',()=>{if(!S||S.day<=1)return;clearInterval(timer);$('#modal').classList.remove('on');const dx=$('#dec');if(dx)dx.remove();closeSheet();const d=S.day-1,h=DBG_HIST[d];if(h)S={...defaultState(),...JSON.parse(h),queue:[],counter:[]};else{S.day=d;S.over=false}S.paused=false;$('#hud').style.display='';startDay()}],
  ['Kopdes +100rb',()=>{S.kas+=100000;hud()}],['Kopdes −100rb',()=>{S.kas-=100000;hud()}],['Pribadi +100rb',()=>{S.pOn=true;S.pribadi+=100000;hud()}],
  ['Integritas +10',()=>chg(10,0)],['Integritas −10',()=>chg(-10,0)],['Kepuasan +10',()=>chg(0,10)],['Kepuasan −10',()=>chg(0,-10)]];
  p.innerHTML='';B.forEach(([l,f])=>{const b=document.createElement('button');b.textContent=l;b.style.cssText='min-height:36px;font-size:13px;padding:2px 4px';b.onclick=f;p.appendChild(b)})}
