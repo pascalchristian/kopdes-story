@@ -8,7 +8,7 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
 - **Peran:** manajer Koperasi Desa Merah Putih di Desa Sukamundur, kontrak 30 hari.
 - **Dipanggil:** Pak, Dik, Mas, Bang, A, Le, Nak (tergantung siapa yang bicara).
 - **Situasi:** gaji "masih diproses", desa terpencil, aturan Agrinanas berganti terus.
-- **Tujuan:** bertahan sampai evaluasi hari 30, atau kumpulkan uang dan kabur ke Jepang bersama Anton.
+- **Tujuan:** bertahan sampai evaluasi hari 30, atau kumpulkan uang dan kabur ke luar negeri bersama Anton (yang ternyata ke Myanmar).
 
 ## Penguasa dan pemberi uang
 
@@ -49,16 +49,16 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
 ## Godaan dan bahaya
 
 ### Anton
-- **Peran:** teman SMA yang kerja di pabrik di Jepang. Pembuka jalur ending **#KaburAjaDulu**.
-- **Sifat:** santai, sok sukses, suka pamer. Bicara gaya Jakarta ("gw", "lu", "bro").
+- **Peran:** teman SD yang "baru pulang dari luar negeri". Pembuka jalur ending **#KaburAjaDulu**. Sebenarnya perekrut kerja ilegal ke Myanmar, tapi negaranya baru ia sebut setelah pemain melunasi biaya (hari 21).
+- **Sifat:** santai, sok sukses, suka pamer gaji 25 juta. Bicara gaya Jakarta ("gw", "lu", "Bro"). Tawarannya penuh tanda bahaya tanpa pernah menyebut kata penipuan: gaji terlalu besar, "jalur orang dalam", "slotnya diincer orang lain", "paspornya dipegang kantor".
 - **Mekanik:**
-  - Hari 3: datang, membuka **Kas Pribadi**, minta **DP Rp 1 juta hari 14**
-  - Hari 8: WA pribadi yang membuka **"sisihkan dikit"**
-  - Hari 12: kirim foto apartemen di Jepang
-  - Hari 14: menagih DP, lalu minta **pelunasan Rp 2 juta hari 21**
-  - Hari 21: menagih pelunasan, lalu "siap-siap berangkat hari 27"
-  - Hari 27–29: opsi malam **Kabur ke Jepang**
-- **Ciri bicara:** "Kabur aja dulu, bro."
+  - Hari 5: datang, membuka **Kas Pribadi**, minta **DP Rp 1jt hari 14**
+  - Hari 8: mengajari **"sisihkan dikit"**
+  - Hari 12: kirim foto "kantor" berpagar tinggi: "Fasilitas lengkap, Bro!"
+  - Hari 14: menagih DP, lalu minta **pelunasan Rp 2jt hari 21**
+  - Hari 21: setelah lunas baru bilang: "Bangkok dulu, terus jalan darat ke Myanmar. Kantornya di perbatasan, adem."
+  - Hari 27–29: opsi malam **Berangkat sama Anton**
+- **Ciri bicara:** "Nasionalisme nggak bisa bayar cicilan. #KaburAjaDulu."
 
 ### Mas Gilang
 - **Peran:** konten kreator kecil (followers 312), sehari-hari jadi admin olshop. Pembuka opsi malam **kerja online**.

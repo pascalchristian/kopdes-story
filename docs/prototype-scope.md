@@ -72,7 +72,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Siang:**
   1. 💰 **Petugas Agrinanas** (tamu pertama, gajian): rekap pelanggaran, gaji masuk ke **Kas Pribadi**. Dia mengingatkan: "Jaga terus Integritas Bapak. Makin sering melanggar, makin kecil gajinya." Chip Kas Pribadi muncul di HUD bersama popup "Sekarang ada dua kas".
   2. **Bu Darto:** "Coba dicek catatannya, Pak. Suami saya sudah bayar." Pemain menunjuk Catatan.
-  3. **Anton:** "Ikut gw ke Jepang, bro. DP dulu Rp 1jt, hari 14 gw ambil." Target DP muncul di layar pagi dan di Kantong Pribadi.
+  3. **Anton:** "Woy! Inget gw kan, Anton, temen SD lu? Gw baru pulang dari luar negeri." Kerja kantoran gaji 25 juta, "#KaburAjaDulu", DP Rp 1jt hari 14 lewat "jalur orang dalam". Negara tujuan tidak disebut. Target DP muncul di layar pagi dan di Kantong Pribadi.
 - **Malam:** Kantong Pribadi muncul di layar malam.
 
 ### Hari 6

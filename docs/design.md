@@ -233,7 +233,7 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas Agrinanas datang sebagai tamu keput
 | 2 atau lebih | Gaji pokok − Rp 100 ribu |
 
 - Popup gajian menampilkan checklist ✓/✗ lalu gaji yang diterima. Tidak ada opsi amplop ke petugas.
-- Pelanggaran jadi punya harga nyata: memotong uang tiket ke Jepang.
+- Pelanggaran jadi punya harga nyata: memotong uang tiket Anton.
 
 **Jadwal uang (rencana):**
 
@@ -315,30 +315,35 @@ Kalau pemain bertahan sampai hari 30 dan tidak kabur:
 | ✅ Manajer OK: kontrak diperpanjang | Setoran selalu lancar, Integritas dan Kepuasan **OK** (keduanya ≥ 45) |
 | ✈️ Dimutasi ke Papua | Setoran pernah macet (setor setengah, kurang, atau tolak), atau salah satu angka < 45 |
 
-Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris tambahan: "Tiket ke Jepang masih di laci. Kamu memilih tetap berbakti untuk negara."
+Evaluasi hari 30 selalu **memeriksa pembukuan**. Kalau pernah sisihkan atau setoran kurang, pemeriksa menemukan selisihnya, tapi memutuskan cukup **mutasi ke Papua**, tidak dipidana (ancaman pidana dari petugas hari 25 hanya gertakan). Gaji hari 25 yang belum turun dirapel di sini.
 
-### #KaburAjaDulu
+Epilog kalau tidak ikut Anton: tidak bayar DP → "Seminggu kemudian, berita TV: puluhan WNI disekap di Myanmar. Wajah Anton muncul sebagai perekrut." Sudah bayar tapi tidak berangkat → "Uang DP-nya tidak pernah kembali. Anton memblokir nomormu."
 
-> **Direvisi (5 Des 2026):** tujuan Anton diganti dari Jepang ke Myanmar (jebakan kerja). Lihat "Rencana: Anton → Myanmar" di story-events.md. Tabel di bawah adalah versi lama.
+### #KaburAjaDulu (ke Myanmar)
 
-- Target dibuka bertahap lewat Anton:
-  - Hari 3: "DP dulu aja Rp 1 juta hari 14."
-  - Hari 14, setelah DP dibayar: "Lunasin Rp 2 juta hari 21."
-  - Hari 21, setelah lunas: "Siap-siap, berangkat mulai hari 27."
-- Kalau DP atau pelunasan tidak dibayar, slotnya hilang dan jalur kabur tertutup.
-- Mulai malam hari 27 muncul opsi kegiatan malam **"Kabur ke Jepang"**. Memilihnya langsung memicu ending kabur.
-- Kalau sampai malam hari 29 opsi itu tidak dipilih, game lanjut ke evaluasi hari 30.
+Satir: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
 
-**Hasil kabur:** dasarnya *happily ever after*. Kalau ada noda, variasinya bertumpuk: headline koran diambil dari yang paling parah, sisanya jadi baris "Tapi...".
+- Anton menawarkan kerja di **luar negeri**, gaji gede, tanpa menyebut negara.
+  - Hari 5: "DP Rp 1jt aja, hari 14 gw jemput."
+  - Hari 14, setelah DP dibayar: "Lunasin Rp 2jt hari 21, buat tiket sama visa."
+  - Hari 21, setelah lunas: baru ketahuan tujuannya Myanmar ("Bangkok dulu, terus jalan darat. Kantornya di perbatasan.").
+- Kalau DP atau pelunasan tidak dibayar, slotnya hilang.
+- Hari 25 petugas Agrinanas mengancam pidana untuk setoran kurang atau pembukuan tidak cocok, dan gaji tidak turun. Hari 26 tenang. Hari 27 ormas datang lagi, hari 28 debt collector pinjol.
+- Malam hari 27–29 muncul opsi **"Berangkat sama Anton"**. Pemain mungkin tetap berangkat karena takut ancaman pidana, atau kabur dari pinjol dan ormas (berangkat sebelum hari 28 menghindari game over digebukin).
+- Kalau sampai malam hari 29 opsi itu tidak dipilih, lanjut ke evaluasi hari 30.
 
-| Kondisi | Headline / baris |
+**Ending kalau berangkat** (dicek dari atas):
+
+| Kondisi | Ending |
 | --- | --- |
-| Bersih: tidak pernah korupsi, pinjol lunas, Integritas dan Kepuasan ≥ 45 | Happily ever after di Jepang |
-| Pernah korupsi | "Manajer Kopdes Korupsi Lalu Kabur", hidup tidak tenang |
-| Integritas atau Kepuasan < 45 | "Manajer Jelek Kabur ke Jepang", diviralkan warga |
-| Pinjol belum lunas | Keluarga di desa dikejar debt collector |
+| Pernah korupsi, atau Integritas dan Kepuasan sama-sama rendah | **Terdampar:** disekap jadi admin penipuan online. Pak RT di WA: "Hati-hati, ada nomor luar negeri ngaku mantan manajer kopdes minta transfer." |
+| Kepuasan tinggi | **Diselamatkan warga:** video Bu Tejo viral, Pak RT urunan, dipulangkan |
+| Integritas tinggi | **Diselamatkan KBRI:** pulang sepi, kopdes sekarang dipegang Pak Ujang |
 
-**Korupsi** = pernah "sisihkan dikit" atau menerima sogokan.
+- Pinjol belum lunas: baris "Tapi…" (debt collector datang ke rumah orang tua).
+- Epilog ironi: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir." Rapel gaji hilang.
+- **Korupsi** = pernah "sisihkan dikit" atau menerima sogokan (jumlah minimal belum diputuskan).
+- Belum diputuskan: batas rendah/tinggi, siapa yang menyelamatkan kalau dua-duanya tinggi.
 
 ## Rencana berikutnya
 

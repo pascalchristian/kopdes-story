@@ -68,20 +68,22 @@ Satu aturan main yang berlaku seharian, kira-kira tiap 2–3 hari. Selalu dikaba
 - **Hari X+3, kalau dikasih:** Mbah Inah sehat, datang bawa pisang goreng, Integritas pulih sedikit.
 - **Varian palsu:** pembeli lain mengaku sakit, besoknya di WA "Lho, kemarin dia joget di kondangan." Kasih gratis = Integritas − tanpa imbalan. Pemain tidak pernah yakin mana yang asli.
 
-### Anton dan tiket ke Jepang (alur utama ending kabur)
+### Anton dan tiket ke luar negeri (alur utama ending kabur)
+
+> **Direvisi:** tujuan Anton sekarang Myanmar, baru diungkap hari 21. Lihat bagian "Rencana: Anton → Myanmar" di bawah; detail di tabel ini sebagian versi lama.
 
 Anton datang **sebelum gaji pertama**, supaya Kas Pribadi langsung punya tujuan.
 
 | Hari | Yang terjadi |
 | --- | --- |
-| 3 | Anton mampir (tamu ngobrol): "Ikut gw ke Jepang, bro. DP dulu aja **Rp 1 juta hari 14**, gw amankan slotnya." Kas Pribadi muncul dengan target DP. Pelunasan belum disebut |
+| 3 | Anton mampir (tamu ngobrol): "Ikut gw ke luar negeri, Bro. DP dulu aja **Rp 1 juta hari 14**, gw amankan slotnya." Kas Pribadi muncul dengan target DP. Pelunasan belum disebut |
 | 5 | Gaji pertama masuk ke Kas Pribadi. Progres tampil di "Sebelum buka" |
 | 5 | Mas Gilang mengenalkan kerja online |
 | 8 | Anton datang lagi (tamu kedua setelah petugas) dan mengajari "sisihkan dikit" Rp 50 rb per malam |
-| 12 | Anton kirim foto apartemen di Jepang |
+| 12 | Anton kirim foto "kantor" berpagar tinggi: "Fasilitas lengkap, Bro!" |
 | 14 | Pinjol ditawarkan dulu, lalu **Anton menagih DP Rp 1 juta** (tamu keputusan). Bayar → "Sip. Lunasin **Rp 2 juta hari 21** ya, buat tiket sama visa." Target di "Sebelum buka" berganti ke pelunasan. Tidak bayar → slot hilang, jalur kabur tertutup |
 | 21 | Pinjol ditawarkan lagi, lalu **Anton menagih pelunasan Rp 2 juta**. Lunas → "Siap-siap, bro. Berangkat mulai **hari 27**." Tidak bayar → slot hilang |
-| 27–29 | Opsi malam **"Kabur ke Jepang"** tersedia. Memilihnya memicu ending kabur |
+| 27–29 | Opsi malam **"Berangkat sama Anton"** tersedia. Memilihnya memicu ending kabur (Myanmar) |
 | 30 | Kalau tidak kabur, evaluasi biasa dengan baris "tiket masih di laci" |
 
 **Sumber uang pribadi, masing-masing ada harganya:**

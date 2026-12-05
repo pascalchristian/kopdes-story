@@ -112,10 +112,11 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
    - "Mas, beras 3 kilo. Coba dicek catatannya, kemarin sudah dibayar suami saya."
    - _Catatan Pak Darto ada → dikasih: stempel PAS, catatan hilang._
 3. **Anton** (tamu)
-   - "Bro! Lu jadi manajer kopdes sekarang? Gw tiga tahun kerja di pabrik di Jepang."
-   - "Udah gajian? Cukup? ...Bro. Ikut gw aja ke Jepang."
-   - "DP dulu aja Rp 1jt, hari 14 gw ambil. Gw amankan slotnya."
-   - _Membuka kartu "DP Anton" di layar pagi._
+   - "Bro! DP udah kekumpul berapa? Slotnya udah diincer orang lain nih."
+   - "Gw kasih tips. Tiap malam sisihin dikit dari kas kopdes, 50 ribu aja."
+   - "Nggak ada yang ngitung, Bro. Anggap aja pinjem. Nanti dari sana lu balikin sepuluh kali lipat."
+   - "Hari 14, Bro. Bawa duitnya, bawa paspor. Paspornya nanti dipegang kantor, biar aman."
+   - _Membuka "Sisihkan dikit" di layar malam._
 
 ## Hari 6
 
