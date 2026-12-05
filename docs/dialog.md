@@ -425,16 +425,16 @@ _(kalau Bu Yati dikurangi)_
 **Siang**
 1. **Petugas Agrinanas** (tamu pertama)
    - "Selamat pagi, Pak Manajer. Ada update SOP dalam rangka HUT RI."
-   - "Mulai hari ini lansia boleh beli minyak maksimal 4 liter. Program apresiasi warga senior."
+   - "Mulai hari ini lansia boleh beli minyak maksimal 3 liter. Program apresiasi warga senior."
    - "Daftar lansia sudah saya catat di buku harian Bapak, tab Catatan. Jangan sampai salah, Pak."
-   - _Aturan baru di papan: "Lansia: minyak maks 4 L". Catatan: "Lansia (minyak maks 4 L): Mbah Wati, Mbah Karto, Mbah Inah"_
-2. **Bu Tejo** (pembeli cerita, minyak 4: bukan lansia)
-   - "Minyak 4 liter, Pak. Saya juga udah nenek-nenek kok."
+   - _Aturan baru di papan: "Lansia: minyak maks 3 L". Catatan: "Lansia (minyak maks 3 L): Mbah Wati, Mbah Karto, Mbah Inah"_
+2. **Bu Tejo** (pembeli cerita, minyak 3: bukan lansia)
+   - "Minyak 3 liter, Pak. Saya juga udah nenek-nenek kok."
    - _Dibatasi 2 L (tunjuk aturan minyak atau aturan lansia): "Ih, saya kan punya cucu tiga!"_
-3. **Mbah Karto** (pembeli cerita, minyak 4). Mulai hari 17 lansia acak (Mbah Wati / Mbah Karto) separuhnya beli minyak 3–4 L
-   - Mbah Karto: "Le, minyak 4 liter. Kata petugas, mbah sekarang boleh."
+3. **Mbah Karto** (pembeli cerita, minyak 3). Mulai hari 17 lansia acak (Mbah Wati / Mbah Karto) separuhnya beli minyak 3 L
+   - Mbah Karto: "Le, minyak 3 liter. Kata petugas, mbah sekarang boleh."
    - Mbah Wati: "Nak, minyak 3 liter ya. Mbah kan lansia."
-   - _Dikasih kurang dari 4 → KURANG: "Lho, katanya lansia boleh, Le?" Menunjuk aturan minyak ke lansia juga dijawab kalimat ini (pesanan tidak dipotong). Dikasih penuh: "Wis, apik. Petugasnya bener."_
+   - _Dikasih kurang dari 3 → KURANG: "Lho, katanya lansia boleh, Le?" Menunjuk aturan minyak ke lansia juga dijawab kalimat ini (pesanan tidak dipotong). Dikasih penuh: "Wis, apik. Petugasnya bener."_
 
 ### Hari 18
 
