@@ -202,7 +202,7 @@ Sudah diperbaiki:
 - ✅ P5. Hint hari 7 "Sore nanti Pak Kades datang" → "Pak Kades datang hari ini".
 - ✅ P6. Catatan malam "DP Anton paling lambat hari 14" → "dibayar hari 14".
 - ✅ P7. Teks tengkulak "Koh Somad" → Haji Asim.
-- ✅ P8. "Sekitar n pembeli" dan label x/y sekarang sama-sama menghitung semua pengunjung selain tamu cerita.
+- ✅ P8. Kartu pagi "Sekitar n pengunjung" dan label x/y sama-sama menghitung semua pengunjung: pembeli, tamu, pegawai, ormas, tengkulak. Semua papan nama menampilkan x/y (tamu: "tamu · 3/8").
 - ✅ P22. Telur yang dibatalkan dari meja sekarang balik ke rak (utuh dan retak), bukan ke gudang. Berlaku juga saat pembeli pergi dan saat tunjuk aturan kontan.
 - ✅ P23. Rak/gudang telur disederhanakan: satu inventori, rak hanya visual, telur retak cuma hiasan (tidak bisa diketuk), aturan dan penalti telur retak dihapus. Menggantikan P1 dan P22.
 - ✅ P12. Saldo di HUD saat malam ikut berubah sesuai centang tagihan dan sisihkan.
