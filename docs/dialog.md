@@ -587,8 +587,8 @@ _(kalau Bu Yati dikurangi)_
 - **Mas Rendy**
   - Berutang: "Pak, jatuh tempo lagi. Rp X." / "Lagi seret ya? Saya ngerti, gaji belum cair kan."
     - **Bayar Rp X** [P] → "Lunas, Pak! Rendy bangga sama Bapak."
-    - **Minta mundur ke 28** (teror tiap pagi sampai lunas) → "Boleh, Pak. Hari 28 ya. Itu yang terakhir lho."
-    - **Tutup pakai pinjaman baru** (utang ×1,5, dibulatkan ke Rp 25rb, jatuh tempo 28) → "Beres, Pak! Utang baru hari 28. Gampang kan?"
+    - **Minta mundur ke 28** (keterangan: "Utang tetap Rp X · teror tiap pagi") → "Boleh, Pak. Hari 28 ya. Itu yang terakhir lho."
+    - _(Tutup pakai pinjaman baru hanya ada di hari 21, supaya tidak dobel dengan mundur.)_
     - **Pinjam Rp 1jt** (+Rp 1jt [P], utang +Rp 1,5jt, jatuh tempo 28) → "Sip, sudah cair! Hari 28 saya mampir ya, Pak."
   - Tidak berutang: "Pak, denger-denger gaji belum cair ya? Rendy siap bantu." / "Rp 1jt, balikin Rp 1,5jt hari 28. Cair 5 menit."
     - **Pinjam Rp 1jt** / **Tolak** → "Oke, Pak. Kalau berubah pikiran, WA saya."

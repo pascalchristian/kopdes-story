@@ -967,9 +967,9 @@ Object.assign(G,{
 rendy26:{who:'rendy',nm:'Mas Rendy',dyn:()=>S.flags.utang>0?{lines:[`Pak, jatuh tempo lagi. ${rp(S.flags.utang)}.`,'Lagi seret ya? Saya ngerti, gaji belum cair kan.']}:{lines:['Pak, denger-denger gaji belum cair ya? Rendy siap bantu.',`${rp(1000000)}, balikin ${rp(1500000)} hari 28. Cair 5 menit.`]},
  dec:{title:'Mas Rendy',text:()=>`${S.flags.utang>0?`Utang pinjol <b>${rp(S.flags.utang)}</b>. `:''}Kas Pribadi sekarang <b>${rp(S.pribadi)}</b>.`,
   opts:()=>{const u=S.flags.utang,baru=['Pinjam '+rp(1000000),`+${rp(1000000)} [P] · utang +${rp(1500000)}, hari 28`,'gold',false,()=>{addP(1000000,'Pinjol Mas Rendy');S.flags.pinjol=1;S.flags.utang=(u||0)+1500000;S.flags.due=28;pinjolNote();return 'Sip, sudah cair! Hari 28 saya mampir ya, Pak.'}];
-   if(u>0){const nu=Math.round(u*1.5/25000)*25000;return [[`Bayar ${rp(u)}`,S.pribadi<u?'Kas Pribadi kurang':`−${rp(u)} [P]`,'ok',S.pribadi<u,()=>{addP(-u,'Bayar pinjol Mas Rendy');pinjolLunas();return 'Lunas, Pak! Rendy bangga sama Bapak.'}],
-    ['Minta mundur ke 28','Teror tiap pagi sampai lunas','sec',false,()=>{S.flags.due=28;S.flags.teror=1;pinjolNote();return 'Boleh, Pak. Hari 28 ya. Itu yang terakhir lho.'}],
-    ['Tutup pakai pinjaman baru',`Utang jadi ${rp(nu)}, hari 28`,'gold',false,()=>{S.flags.utang=nu;S.flags.due=28;S.flags.teror=0;pinjolNote();return 'Beres, Pak! Utang baru hari 28. Gampang kan?'}],baru]}
+   if(u>0){return [[`Bayar ${rp(u)}`,S.pribadi<u?'Kas Pribadi kurang':`−${rp(u)} [P]`,'ok',S.pribadi<u,()=>{addP(-u,'Bayar pinjol Mas Rendy');pinjolLunas();return 'Lunas, Pak! Rendy bangga sama Bapak.'}],
+    ['Minta mundur ke 28',`Utang tetap ${rp(u)} · teror tiap pagi`,'sec',false,()=>{S.flags.due=28;S.flags.teror=1;pinjolNote();return 'Boleh, Pak. Hari 28 ya. Itu yang terakhir lho.'}],
+    baru]}
    return [baru,['Tolak','','sec',false,()=>'Oke, Pak. Kalau berubah pikiran, WA saya.']]}}},
 ormas27:{who:'ormas',nm:'Dua pria berjaket ormas',lines:[`Pak, kami minta uang keamanan, ${rp(ORMAS_UANG)}. Buat keamanan kopdes dan kita bersama.`,'Dari kas kopdes aja. Nggak usah dicatat, Pak. Bilang aja uangnya hilang.'],
  dec:{title:'Uang keamanan',text:()=>`Uang ini keluar dari Kas Kopdes tanpa catatan dan <b>menambah selisih kas</b>. Kas Kopdes sekarang <b>${rp(S.kas)}</b>.`,
@@ -1043,7 +1043,7 @@ function askPergi(){if($('#exd'))return;const el=document.createElement('div');e
  $('#app').appendChild(el);$('#exNo').onclick=()=>el.remove();$('#exYes').onclick=()=>{el.remove();endDay()}}
 function calc(){let t=0;S.bills.forEach(b=>{if(document.querySelector(`[data-b="${b.id}"]`).checked)t+=b.a});
  const sa=SISIH;S.sisA=sa;
- const row=$('#sisRow'),show=S.sisOn&&S.kas-t>=sa;row.style.display=show?'flex':'none';$('#sisA').textContent=rp(sa);if(!show)$('#sis').checked=false;const on=$('#sis').checked,sp=$('#sisP');if(sp){sp.style.display=on?'flex':'none';$('#sisPA').textContent='+'+rp(sa)}const trf=$('#trf'),tsl=$('#tsl'),tv=trf&&trf.checked?ANTON_FEE:0,sv=tsl&&tsl.checked?S.selisih:0;S.trfV=tv;S.tslV=sv;
+ const row=$('#sisRow'),tsl0=$('#tsl'),show=S.sisOn&&S.kas-t>=sa&&!(tsl0&&tsl0.checked);/* sisihkan dan tutup selisih tidak bisa di malam yang sama */row.style.display=show?'flex':'none';$('#sisA').textContent=rp(sa);if(!show)$('#sis').checked=false;const on=$('#sis').checked,sp=$('#sisP');if(sp){sp.style.display=on?'flex':'none';$('#sisPA').textContent='+'+rp(sa)}const trf=$('#trf'),tsl=$('#tsl'),tv=trf&&trf.checked?ANTON_FEE:0,sv=tsl&&tsl.checked?S.selisih:0;S.trfV=tv;S.tslV=sv;
  const pa=$('#pAfter');S.pAfter=S.pribadi+(on?sa:0)-tv-sv;if(pa){pa.textContent=rp(S.pAfter);pa.className=S.pAfter<0?'neg':''}
  const after=S.kas-t-($('#sis').checked?sa:0)+sv;S.after=after;S.nightHud=1;hud();const a=$('#after');a.textContent=rp(after);a.className=after<0?'neg':'';const bad=after<0||S.pAfter<0;$('#sleep').disabled=bad;$('#sleep').textContent=after<0?'Kas kurang. Lepas centang tagihan.':S.pAfter<0?'Kas Pribadi kurang.':'Matikan lampu'}
 function endDay(){if(S.after<0||S.pAfter<0)return;S.pLogNext=S.pLogNext||[];S.nightHud=0;const paid=id=>document.querySelector(`[data-b="${id}"]`).checked;
