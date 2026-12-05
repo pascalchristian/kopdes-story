@@ -729,6 +729,9 @@ function tick(){if(S.phase!=='siang'||S.paused)return;let ch=false;
 function finish(stamp){const c0=cur();if(c0&&['buy','free','pungli','tengkulak'].includes(c0.type)){const ds=S.dst||(S.dst={}),key=stamp[1];ds[key]=(ds[key]||0)+1}S.lock=true;renderCounter();const st=$('#stamp');if(st&&stamp){st.textContent=stamp[1];st.className='on '+stamp[0]}const nb=$('#next');closeSheet();renderCrew();if(S.hold){if(nb)nb.disabled=false;return}if(nb)nb.disabled=true;setTimeout(()=>{if(!S.over)next()},1500)}
 function next(){S.qi++;S.served++;S.pouring=S.draining=false;if(S.over)return;
  setTimeout(()=>{if(!S.over&&S.phase==='siang')arrive()},250)}
+/* kasbon warga biasa tidak pernah dibayar: setelah dikasih mereka keceplosan */
+const KB_ALL=['Wah, polos banget Pak Manajer ini. Makasih ya!','Hehe, makasih, Pak. Bayarnya... nanti, kapan-kapan.','Manajer baru emang beda ya. Yang lama mah nggak mempan.','Siap, Pak. Nanti kalau inget, saya bayar.','Alhamdulillah. Rezeki nggak ke mana, utang juga nggak ke mana-mana.','Makasih, Pak! Jangan ditungguin ya, hehe.'];
+const KB_SAY={yati:'Makasih, Pak. Jangan bilang Bu Tejo ya. Dia juga belum saya bayar.',tejo:'Nah gitu dong. Manajer yang lama pelit, bon saya di sana juga belum lunas.',dedi:'Mantap, Kang! Bayarnya nunggu ojol rame. Tahun depan mungkin.',euis:'Makasih, A. Catatannya hilang juga nggak apa-apa kok.',karto:'Le, kamu baik. Mbah doain. Bayarnya pakai doa ya.'};
 function serve(c,why){const r=RULES[S.day],ch=CAST[c.id]||{},msg=[];let di=0,dk=0,q,inc=0;
  /* penilaian dua dimensi: Integritas = ada aturan dilanggar?  Kepuasan = sesuai permintaan? */
  const g={};S.counter.forEach(it=>{g[it.k]=(g[it.k]||0)+it.q});S.counter=[];
@@ -756,6 +759,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id]||{},msg=[];let di=0,dk=
  /* kalimat pembeli */
  q=viol?(extra&&!over&&paid?pick(['Wah, dilebihin. Makasih, Pak!','Lho, kok lebih? Rezeki, rezeki.','Banyakan ini, Pak. Nggak apa-apa ya?']):pick(ch.thanks||['Makasih, Pak.'])):!gave?(c.refusedLine||pick(ch.refused||['Ya sudah.'])):!full?pick((ask&&capped?ch.limited:ch.short)||['Ya sudah.']):pick((paid?ch.happy:ch.thanks)||['Makasih, Pak.']);
  if(c.claim==='fake'&&gave)q='Hehe, makasih ya, A.';
+ if(gave&&c.type==='free'&&!c.story&&!c.claim&&isKasbon(c))q=KB_SAY[c.id]||pick(KB_ALL);
  /* cerita: efek lama tetap */
  if(c.type==='tengkulak'){const units=Object.entries(g).reduce((a,[k,v])=>a+(k==='telur'?v/10:v),0);S.flags.tengkulak=(S.flags.tengkulak||0)+units;if(units>=3){S.carry.push('Grup WA ramai: "Kok stok kopdes cepat habis? Katanya diborong tengkulak." Kepuasan −4.');S.tengPen=true}
   q=!gave?'Sayang sekali. Saya coba desa sebelah.':viol?'Senang berbisnis dengan Bapak.':'Cuma segini? Ya sudah, sesuai aturan.'}

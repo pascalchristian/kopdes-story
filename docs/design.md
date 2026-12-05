@@ -109,7 +109,7 @@ Semua transaksi di meja dinilai dengan dua pertanyaan yang sama, termasuk kasbon
 
 ### Minta gratis atau kasbon
 
-Kasbon = minta gratis dengan alasan. Petugas kabupaten di hari 3: "Kasbon itu cuma alasan minta gratis, Pak. Nggak bakal dibayar." Yang benar-benar kembali membayar hanya event cerita (Bu Sumi), jadi catatan utang hanya ada untuk event itu. Kasbon warga biasa tidak dicatat dan tidak ada gosip WA.
+Kasbon = minta gratis dengan alasan. Petugas kabupaten di hari 3: "Kasbon itu cuma alasan minta gratis, Pak. Nggak bakal dibayar." Yang benar-benar kembali membayar hanya event cerita (Bu Sumi), jadi catatan utang hanya ada untuk event itu. Kasbon warga biasa tidak dicatat dan tidak ada gosip WA. Setelah dikasih (hari mana pun), warga biasa keceplosan bahwa mereka tidak akan bayar, misalnya "Wah, polos banget Pak Manajer ini" atau kalimat khusus per karakter (Bu Yati: "Jangan bilang Bu Tejo ya. Dia juga belum saya bayar."). Ini foreshadow di hari 1–2 dan menegaskan omongan petugas di hari 3.
 
 ### Aturan kabupaten bertahap (rencana)
 
