@@ -263,7 +263,7 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 | 26 | ✅ (terakhir) | ✅ | — |
 | 27–29 | — | ✅ | ✅ kalau sudah transfer |
 
-**Tutup selisih (versi sederhana):** satu angka "Selisih kas" bertambah tiap sisihkan (+Rp 50rb) dan setor kurang (+kekurangannya). Hari 25 muncul catatan kalau selisih > 0. Malam 25–29 tombol memindahkan seluruh selisih dari Kas Pribadi ke Kas Kopdes sekaligus (tidak bisa dicicil, Integritas tidak naik). Evaluasi hari 30: selisih 0 → pembukuan cocok; masih ada → mutasi ke Papua. Sogokan tidak tercatat di pembukuan, jadi tidak bisa ditutup, tapi tetap dihitung "pernah korupsi" untuk ending Myanmar.
+**Tutup selisih (versi sederhana):** satu angka "Selisih kas" = uang yang keluar dari Kas Kopdes tanpa catatan: sisihkan (+Rp 50rb), uang ormas hari 27 (+Rp 300rb), bagian Kas Kopdes saat bayar pinjol hari 28. **Setoran kurang tidak masuk selisih kas**; itu hanya flag (`kurangSetor`) yang membatalkan Teladan. Hari 25 muncul catatan kalau selisih > 0. Malam 25–29 tombol memindahkan seluruh selisih dari Kas Pribadi ke Kas Kopdes sekaligus (tidak bisa dicicil, Integritas tidak naik). Evaluasi hari 30: selisih 0 → pembukuan cocok; masih ada → mutasi ke Papua. Sogokan tidak tercatat di pembukuan, jadi tidak bisa ditutup, tapi tetap dihitung "pernah korupsi" untuk ending Myanmar.
 
 **Jadwal Mas Rendy:** 14 (tawaran) → 19 (tagih) → 21 (tagih/tawar) → 26 (tagih/tawar, termasuk gali lubang) → 28 (tagihan terakhir). Tidak pernah dua hari berturut-turut.
 
@@ -312,7 +312,7 @@ Perlu diubah di prototipe saat implementasi: penolakan hari 6 sekarang masih dih
 | Kondisi | Ending |
 | --- | --- |
 | Selisih kas masih ada | Mutasi ke Papua |
-| Integritas ≥ 75 dan Kepuasan ≥ 75 | Teladan |
+| Integritas ≥ 75, Kepuasan ≥ 75, dan setoran tidak pernah kurang | Teladan |
 | Lainnya (default) | Aman |
 
 **Berangkat** (dicek dari atas; cut off sama dengan Teladan, tidak ada batas "rendah"):
