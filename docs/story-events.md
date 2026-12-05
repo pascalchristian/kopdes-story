@@ -227,6 +227,18 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 30 | | Tanpa tamu, langsung evaluasi: Teladan, OK, atau dimutasi ke Papua. Gaji hari 25 dirapel | — |
 
 
+## Rencana hari 16–20 (disepakati 5 Des 2026, belum di prototipe)
+
+| Hari | Event |
+| --- | --- |
+| 16 | Teh Imas izin (hari 1/2), pemain tuang minyak sendiri. Bu Tejo minta Bu Yati jangan dikasih banyak, lalu Bu Yati datang beli beras (dalam batas). Dilayani atau tidak, besok pagi WA: Bu Tejo dan Bu Yati berantem, Pak RT menengahi "permintaan warga bukan aturan". |
+| 17 | Petugas Agrinanas tamu pertama: mulai hari ini **lansia boleh minyak maks 4 L**. Aturan muncul di papan dan tab Aturan. Tab Catatan memuat daftar lansia (Mbah Wati, Mbah Karto, Mbah Inah) supaya pemain tidak menebak. Teh Imas izin (hari 2/2). Ormas minta barang untuk lomba 17-an (penolakan dihitung seperti biasa; tolak ke-3 = HP dirampas). |
+| 18 | Kalau Teh Imas dipinjami: **Kang Ujo** datang sendiri, memperkenalkan diri sebagai suami Teh Imas, bayar Rp 250rb ke Kas Pribadi, foreshadow calo. Kalau tidak dipinjami: Teh Imas datang sendiri, nada datar. Tanpa twist hujan. |
+| 19 | Hanya kalau ambil pinjol: Mas Rendy menagih Rp 750rb. Bayar → lunas. Tidak cukup → mundur ke hari 21, teror WA tiap pagi. Tidak ambil pinjol → Mas Rendy tidak datang. |
+| 20 | Petugas Agrinanas gajian seperti biasa (tanpa mengingatkan setoran/Anton). Tengkulak datang (sehari sebelum setoran 21). WA pagi dari Anton (pribadi) soal pelunasan besok. |
+
+Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA pinjol (usulan Kepuasan −2 per pagi); dialog per hari.
+
 ## Rencana: Anton → Myanmar dan klimaks hari 21–30 (ditampung 5 Des 2026)
 
 Pesan satirnya: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
