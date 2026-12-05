@@ -233,7 +233,7 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 
 ## Bayar duluan acak
 
-- Hari 6–14, peluang 20% per hari (maks satu): satu pembeli acak membayar barang untuk besok. Di baris pesanan, barang titipannya tampil terpisah dengan label "Untuk besok" (hanya pembeli dengan pesanan maks 2 barang, supaya muat). Uang masuk Kas Kopdes kalau dia dilayani; catatan otomatis di tab Catatan.
+- Hari 6–14, peluang 20% per hari (maks satu): satu pembeli acak membayar barang untuk besok. Di baris pesanan, barang titipannya tampil terpisah dengan label "Besok" (hanya pembeli dengan pesanan maks 2 barang, supaya muat). Uang masuk Kas Kopdes kalau dia dilayani; catatan otomatis di tab Catatan.
 - Hari berikutnya orang yang sama pasti datang di paruh awal antrean, label "Katanya sudah dibayar". Tunjuk catatannya → PAS. Ditolak → DITOLAK merah, Kepuasan −2. Barangnya ikut dihitung di kiriman.
 - Tidak ada bayar duluan di hari 15 (hari terakhir), jadi catatan tidak pernah hangus.
 - Penipu acak mulai hari 11 (peluang 10%): mengaku sudah bayar tanpa catatan. Tunjuk "Wajib bayar kontan" → DITOLAK biru.
