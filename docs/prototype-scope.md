@@ -158,7 +158,7 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 
 - Hari 1, **Pak Kades** (tamu kedua) menjelaskan Siapkan, panah merah, cara batal ("tekan barangnya di meja, nanti balik ke stok"), lalu mengenalkan tombol kuning: buku harian, isinya tab Aturan (aturan pertama: "Kasih sesuai pesanan") dan tab Harga.
 - Hari 2, Pak Kades mengenalkan Mbak Rini dan menyebut daftar pegawai di buku harian: tab **Pegawai** muncul.
-- Hari 2, Bu Sumi kasbon dan membuka tab **Catatan**. Penjelasan tab Catatan ada di kalimat pertama Bu Sumi ("Dicatat di buku harian aja, nanti ada tab Catatan."), jadi setelah dikasih pembeli berikutnya datang otomatis seperti biasa.
+- Hari 2, Bu Sumi kasbon dan membuka tab **Catatan**. Bu Sumi: "Pak, ngutang beras 3 kilo dulu ya. Hari 4 saya bayar, pas suami gajian. Catat aja di buku Bapak." Setelah dikasih: "Nah, udah kecatat tuh di buku kuning. Hari 4 saya lunasin, Pak." Pembeli berikutnya datang otomatis.
 - Hari 3, petugas menambah aturan wajib kontan di tab **Aturan** (tab ini sudah ada sejak hari 1). Papan aturan di layar pagi muncul mulai hari 2.
 - Setiap ada aturan baru (hari 3, 4, 6, 8), tombol kuning dapat titik merah dan tab Aturan diberi tanda sampai dibuka. Begitu juga tab Pegawai kalau ada pegawai telat atau bolos hari itu.
 - Catatan berisi kejadian penting, bukan cuma utang: janji bayar DP ke Anton di hari 14, ancaman ormas, janji Kang Dedi, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
