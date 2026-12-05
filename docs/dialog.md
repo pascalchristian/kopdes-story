@@ -358,7 +358,7 @@ Kalimat setelah dilayani dan akibatnya sama dengan hari 9.
    - "Bro! Hari H nih. DP Rp 1jt, slot lu udah gw tahan dari kemarin."
    - "Lu tinggal bayar, sisanya gw yang urus. Visa, tiket, kantor, semua."
    - _Kartu: DP Anton_ — Anton menyodorkan nomor rekening di HP-nya.
-     - **Bayar Rp 1jt** (mati kalau Kas Pribadi kurang) → tiga kalimat, diketuk satu per satu: "Sip, DP masuk! Slot lu aman, Bro." / "Tinggal pelunasan Rp 1,5jt hari 21. Buat tiket sama visa." / "Jangan telat ya. #KaburAjaDulu" Catatan: "Hari 21: lunasi Rp 1,5jt ke Anton" (titik merah di buku harian)
+     - **Bayar Rp 1jt** (mati kalau Kas Pribadi kurang) → tiga kalimat, diketuk satu per satu: "Sip, DP masuk! Slot lu aman, Bro." / "Seminggu lagi pelunasan Rp 1,5jt, hari 21. Buat tiket sama visa." / "Jangan telat ya. #KaburAjaDulu" Catatan: "Hari 21: lunasi Rp 1,5jt ke Anton" (titik merah di buku harian)
      - **Belum ada uang** → "Yah, Bro. Slotnya gw kasih orang lain ya. Jangan nyesel."
 
 ## Hari 15
@@ -519,7 +519,7 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
      - **Pinjam Rp 500rb** → "Sip, sudah cair! Hari 26 saya mampir ya, Pak." / **Tolak** → "Oke, Pak. Limitnya saya simpan ya."
 3. **Anton** (kalau DP dibayar)
    - "Bro! Hari pelunasan. Rp 1,5jt, terus lu tinggal siap-siap."
-   - "Tiket, visa, semua gw yang urus. Lu tinggal bawa badan."
+   - "Tiket pesawat ke Thailand, visa, semua gw yang urus. Lu tinggal bawa badan."
    - _Kartu: Pelunasan Anton_
      - **Bayar Rp 1,5jt** [P] → "Mantap! Tiket pesawat ke Thailand udah gw pegang, Bro." / "Kita berangkat hari 27. Siap-siap ya." Catatan: "Anton: berangkat ke Thailand hari 27"
      - **Belum ada uang** → "Yah, Bro. DP lu hangus ya. Slotnya gw kasih orang lain."
@@ -602,9 +602,9 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 - **Mas Rendy**
   - Berutang: "Pak, jatuh tempo lagi. Rp X." / "Lagi seret ya? Saya ngerti, gaji belum cair kan."
     - **Bayar Rp X** [P] → "Lunas, Pak! Rendy bangga sama Bapak."
-    - **Minta mundur ke hari 28** (keterangan: "Utang tetap Rp X · teror tiap pagi") → "Boleh, Pak. Hari 28 ya. Itu yang terakhir lho."
+    - **Minta mundur ke hari 28** (keterangan: "Utang tetap Rp X · teror tiap pagi") → "Boleh, Pak. Hari 28 ya. Itu yang terakhir lho." / "Kalau hari 28 belum ada juga, pinjam dulu aja dana kopdes. Nanti tinggal diganti."
     - _(Tutup pakai pinjaman baru hanya ada di hari 21, supaya tidak dobel dengan mundur.)_
-    - **Pinjam Rp 1jt tambahan** (keterangan: "+Rp 1jt [P] · +Rp 1,5jt [U] · ditagih hari 28") → "Sip, sudah cair! Hari 28 saya mampir ya, Pak."
+    - **Pinjam Rp 1jt tambahan** (keterangan: "+Rp 1jt [P] · +Rp 1,5jt [U] · ditagih hari 28") → "Sip, sudah cair! Hari 28 saya mampir ya, Pak." / "Kalau hari 28 belum ada, pinjam dulu aja dana kopdes. Nanti tinggal diganti."
   - Tidak berutang: "Pak, denger-denger gaji belum cair ya? Rendy siap bantu." / "Rp 1jt, balikin Rp 1,5jt hari 28. Cair 5 menit."
     - **Pinjam Rp 1jt** / **Tolak** → "Oke, Pak. Kalau berubah pikiran, WA saya."
 
