@@ -578,8 +578,9 @@ function startDay(){saveGame();S.dst={};S.pegNew=0;if(S.day>=3&&rules(S.day).som
  for(const k in STAFF)if(STAFF[k].st&&STAFF[k].join<=d&&(S.att[k]==='absen'||S.staff[k].gone)&&(STAFF[k].st!=='telur'||d>=8))S.lockNight=S.lockNight||'manual';
  S.morning=m;S.attList=al;
  const r=RULES[d];S.queue=genQueue();const need={minyak:0,beras:0,telur:0};
- S.queue.forEach(c=>{if(c.order&&(c.type==='buy'||(c.claim&&c.claim!=='fake')))c.order.forEach(o=>{need[o.k]+=Math.min(o.q,r[o.k+'Max']||99)})});/* kiriman pas untuk pembeli yang bayar + cadangan 10% + 1 */
- S.stock={minyak:r.minyakStock||Math.ceil(need.minyak*1.1+1),beras:Math.ceil(need.beras*1.1+1),telur:d>=8?Math.ceil(need.telur*1.1+1):0};
+ /* kiriman: hari 1-2 semua permintaan (gratis masih boleh) ×1,25+1; hari 3-5 pembeli bayar ×1,25+1; hari 6+ (minyak langka) pembeli bayar ×1,1+1 */const allReq=d<=2,buf=d<=5?1.25:1.1;
+ S.queue.forEach(c=>{if(c.order&&(allReq?c.type!=='tengkulak':(c.type==='buy'||(c.claim&&c.claim!=='fake'))))c.order.forEach(o=>{need[o.k]+=Math.min(o.q,r[o.k+'Max']||99)})});
+ S.stock={minyak:r.minyakStock||Math.ceil(need.minyak*buf+1),beras:Math.ceil(need.beras*buf+1),telur:d>=8?Math.ceil(need.telur*buf+1):0};
  S.pour=0;S.scale=0;S.eggSel=[];S.crPos=[];S.tab='minyak';S.counter=[];S.income=0;S.served=0;S.qi=0;S.phase='pagi';hud();if(!S.over){if(d===1)startSiang();else renderPagi()}}
 function newTray(){/* rak telur hanya visual; retak cuma hiasan */S.eggSel=[];S.crPos=shuf([...Array(10).keys()]).slice(0,rnd(3))}
 function trayView(){let left=S.stock.telur;return [...Array(10).keys()].map(i=>S.crPos.includes(i)?'cr':left-->0?'ok':'no')}
@@ -813,7 +814,7 @@ rini9:{who:'rini',nm:'Mbak Rini',lines:['Pak, maaf mau ngomong sebentar.','Anak 
 ,rt4:{who:'rt',nm:'Pak RT',lines:['Dik, mulai hari ini beras dibatasi 5 kilo per orang, biar kebagian semua.','Tapi Mbak Rini tetap nyiapin sesuai permintaan warga lho, dia nggak ngurusin aturan.','Itu tugas Dik Manajer: kalau ada yang minta lebih, tunjukin aturannya atau kurangi sendiri.']}
 ,imas4:{who:'imas',nm:'Teh Imas',lines:['Pak, mulai hari ini saya pegang minyak ya.','Minyak tumpah itu dosa, Pak. Saya takar yang rapi.'],end:()=>{S.pegNew=1;S.bookNew=1;bookBadge()}}
 ,anton5:{who:'anton',nm:'Anton',lines:['Bro! Lu jadi manajer kopdes sekarang? Gw tiga tahun kerja di pabrik di Jepang.','Udah gajian? Cukup? ...Bro. Ikut gw aja ke Jepang.',`DP dulu aja ${rp(DP)}, hari 14 gw ambil. Gw amankan slotnya.`],end:()=>{S.flags.anton=1;addNote({id:'anton',type:'info',t:`Hari 14: bayar DP ${rp(DP)} ke Anton`,day:S.day,until:14});if(!S.pOn){S.pOn=true;S.walletIntro=1}hud()}}
-,kades6:{who:'kades',nm:'Pak Kades',lines:['Dik, minyak lagi langka. Mulai hari ini maksimal 2 liter per orang.','Ingat, yang penting warga puas, Dik. Kepuasan warga dijaga.','Oh iya, malam ini main ke rumah dong. Ngopi, ngobrol soal kopdes.'],end:()=>{S.silatOn=true}}
+,kades6:{who:'kades',nm:'Pak Kades',lines:['Dik, minyak lagi langka. Kiriman dari kabupaten mulai dikurangi.','Makanya mulai hari ini minyak maksimal 2 liter per orang, biar semua kebagian.','Ingat, yang penting warga puas, Dik. Kepuasan warga dijaga.','Oh iya, malam ini main ke rumah dong. Ngopi, ngobrol soal kopdes.'],end:()=>{S.silatOn=true}}
 ,gilang6:{who:'gilang',nm:'Mas Gilang',lines:['Bang, gaji manajer cukup? Hehe.','Saya tiap malam jadi admin olshop, lumayan buat kuota.','Mau ikut? Malam-malam doang, pakai HP. Nanti saya kirim link.'],end:()=>{S.kerjaOn=true}}
 ,anton8:{who:'anton',nm:'Anton',lines:['Bro, DP udah kekumpul berapa?','Gw kasih tips. Tiap malam sisihin dikit dari kas kopdes, 50 ribu aja.','Nggak ada yang ngitung, bro. Semua manajer kopdes juga gitu.'],end:()=>{S.sisOn=true}}
 ,kab8:{who:'dinas',nm:'Petugas kabupaten',lines:['Pak, mulai hari ini kopdes jual telur dari kabupaten.','Harganya 2 ribu sebutir. Sudah saya tulis di daftar harga.']}

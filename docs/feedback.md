@@ -226,4 +226,4 @@ Belum:
 
 ## Penilaian dua dimensi (5 Des 2026) ✅
 
-Semua transaksi di meja dinilai di dua dimensi: Integritas (melanggar −2 / tidak +1 / tolak permintaan sah 0) dan Kepuasan (semua +1 / sebagian −1 / tidak dapat −2). Kasbon = gratis; hanya event cerita yang membayar. Stempel satu kata dengan warna (PAS, KURANG, DITOLAK, MELANGGAR, DIBATASI). Kiriman stok = pesanan pembeli bayar × 1,1 + 1. Tengkulak tetap terima apa saja (dalam kuota PAS, lewat kuota MELANGGAR, tolak DITOLAK biru). Amplop Dedi −2. Pembeli pergi −2. Kemungkinan perlu simulasi ulang batas ending.
+Semua transaksi di meja dinilai di dua dimensi: Integritas (melanggar −2 / tidak +1 / tolak permintaan sah 0) dan Kepuasan (semua +1 / sebagian −1 / tidak dapat −2). Kasbon = gratis; hanya event cerita yang membayar. Stempel satu kata dengan warna (PAS, KURANG, DITOLAK, MELANGGAR, DIBATASI). Kiriman stok bertahap: hari 1–2 semua permintaan ×1,25+1, hari 3–5 pembeli bayar ×1,25+1, hari 6+ (minyak langka) ×1,1+1. Tengkulak tetap terima apa saja (dalam kuota PAS, lewat kuota MELANGGAR, tolak DITOLAK biru). Amplop Dedi −2. Pembeli pergi −2. Kemungkinan perlu simulasi ulang batas ending.
