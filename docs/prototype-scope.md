@@ -18,10 +18,15 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 ## Event hari 1–10
 
 ### Hari 1
-- **Tanpa layar pagi.** Langsung mulai siang. **Belum ada aturan dan belum ada buku harian**, jadi kasbon masih boleh.
+- **Tanpa layar pagi.** Langsung mulai siang. Aturan pertama ("Kasih sesuai pesanan") dikenalkan Pak Kades; kasbon masih boleh.
 - **Siang:**
-  1. **Petugas kabupaten** (tamu pertama): kontrak 30 hari, gajian tiap 5 hari, setoran tiap 7 hari, evaluasi hari 30, dan arti **Integritas**.
-  Petugas juga menjelaskan: barang yang tidak laku sore hari **dikembalikan ke kabupaten**, tidak jadi uang. (Ini yang bikin tawaran tengkulak menggoda.)
+  1. **Petugas kabupaten** (tamu pertama), 6 kalimat:
+     - "Selamat pagi, Pak Manajer! Saya dari kabupaten. Selamat bergabung di Kopdes Merah Putih Sukamundur."
+     - "Bapak lulusan pelatihan loncat ring api kemarin, kan? Bagus. Di sini apinya lebih panas, Pak: ibu-ibu antre minyak."
+     - "Kontraknya 30 hari. Kiriman barang datang tiap pagi, jumlahnya terbatas. Tugas Bapak atur supaya semua warga kebagian."
+     - "Kabupaten menilai Integritas Bapak, bar biru di atas. Patuh aturan, naik. Kalau habis, Bapak dipecat. Nggak ada remedial loncat api."
+     - "Angka di kanan atas itu kas kopdes, modalnya 100 ribu. Tiap 7 hari setor 650 ribu ke Pak Kades."
+     - "Gaji Bapak saya antar tiap 5 hari. Semangat, Pak! Manajer sebelumnya cuma tahan dua minggu." 
   2. **Pak Kades** (tamu kedua): cara kerja toko (tombol Siapkan, meja, tombol panah merah), kiriman stok tiap pagi, dan arti **Kepuasan**.
   3. Sekitar 4 pembeli, cuma minyak dan beras.
 - **Malam:** catatan harian, buku kas, listrik, kebersihan. Kegiatan malam hanya tidur.
