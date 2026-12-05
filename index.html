@@ -708,7 +708,7 @@ function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['te
  /* Pak Bondan: kembali menagih janji, atau nyogok lagi (15%, hari 10-27). Menggantikan satu pembeli acak */
  let bd=false;const bdIns=c=>{if(q.length>=8){const i=q.map(x=>x.type==='buy'&&!x.line0&&!x.resell&&!x.claim).lastIndexOf(true);if(i>=0)q.splice(i,1)}q.splice(1+rnd(Math.max(1,Math.ceil(q.length/2))),0,c)};
  if(S.bondanRet&&S.bondanRet.day===d){const r=S.bondanRet;bd=true;bdIns({type:'buy',id:'bondan',order:[{k:r.k,q:r.q}],promise:true,pat:36,line0:fill(pick(BD_BACK),brg(r.k,r.q),'Pak'),say:{full:pick(BD_OK)}})}
- else if(d>=10&&d<=27&&!pp&&Math.random()<.25){bd=true;bdIns({type:'guest',g:'bondanR'})}
+ else if(d>=10&&d<=27&&!pp&&Math.random()<(d>=15?.5:.25)){bd=true;bdIns({type:'guest',g:'bondanR'})}
  /* bayar duluan: satu pembeli acak, paling banyak satu per hari, tidak di hari terakhir */
  if(!bd&&d>=6&&d<LAST-1&&Math.random()<.35){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&x.order.length<=2&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),pl=fill(pick(PP_PAY),brg(p.k,p.q),ch.call);c.prepay={...p,nid:'pp'+d};c.line0=pl}}
  /* penipu acak */
