@@ -268,8 +268,10 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 **Tagihan pinjol hari 28** (kartu keputusan Mas Rendy):
 1. **Bayar penuh sendiri** — dari Kas Pribadi (mati kalau tidak cukup).
 2. **Bayar pakai Kas Kopdes** — Kas Pribadi dipakai dulu sampai 0, sisanya dari Kas Kopdes; bagian dari Kas Kopdes menambah selisih kas. Mati kalau Kas Pribadi + Kas Kopdes tidak cukup.
-3. **Panggil beking ormas** — hanya muncul kalau memberi ke ormas di kunjungan 2–4 (3 dari 3). Debt collector mundur.
-4. **Tolak** → game over.
+3. **Panggil beking ormas** — selalu tampil; aktif hanya kalau memberi ke ormas di kunjungan 2–4 (3 dari 3). Kalau tidak memenuhi: abu-abu dengan keterangan "Kurang akrab dengan ormas". Debt collector mundur.
+4. **Tolak** → game over (teks game over umum, sama dengan game over lain).
+
+Urutan hari 28: Mas Rendy dulu, baru setoran 4 (opsi 2 bisa membuat setoran kurang). Tombol opsi 2 menyebut angkanya (−Kas Pribadi, −Kas Kopdes, Selisih kas +X).
 
 Masih terbuka: hari 23, Pak Hendra. Ormas: lihat bagian Rencana ormas.
 
@@ -284,7 +286,7 @@ Empat kunjungan. Ormas tanpa nama pemimpin.
 | 3 | 19 | Barang melebihi batas aturan | Dihitung |
 | 4 | 27 | **Uang dari Kas Kopdes** (uang keamanan terakhir). Kartu keputusan dan dialog harus jelas bahwa uang ini keluar tanpa catatan dan **menambah selisih kas** (catatan "Selisih kas" yang muncul hari 25 ikut bertambah) | Dihitung |
 
-**Penolakan (hanya kunjungan 2–4):** tolak ke-1 → dipalak Rp 150rb (Kas Pribadi), ke-2 → dipalak Rp 150rb lagi, ke-3 → digebukin, game over. (HP dirampas dihapus.)
+**Penolakan (hanya kunjungan 2–4):** tolak ke-1 → diancam (flavour text di kartu pagi besoknya, tanpa efek), ke-2 → dipalak Rp 150rb (Kas Pribadi), ke-3 → game over di pagi hari 28, kecuali diselamatkan Asep viral. (HP dirampas dihapus.)
 
 **Memberi 3 dari 3:** ormas jadi beking. Hari 28 saat Mas Rendy menagih dan pemain tidak bisa bayar, ormas muncul dan debt collector mundur: tidak game over karena pinjol. (Uang hari 27 tetap menambah selisih kas.)
 
