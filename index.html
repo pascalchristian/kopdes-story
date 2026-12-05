@@ -1084,8 +1084,8 @@ function endDay(){if(S.after<0||S.pAfter<0)return;S.pLogNext=S.pLogNext||[];S.ni
 
  for(const k in STAFF){if(!joined(k)||S.staff[k].gone||isIzin(k,S.day))continue;/* izin tidak digaji dan tidak dihitung tunggakan */if(paid(k))S.staff[k].unpaid=0;else{S.staff[k].unpaid++;S.staff[k].missP=(S.staff[k].missP||0)+1;if(k==='ujang'){S.carry.push('Pak Ujang mengirim pesan suara 4 menit ke Om Kades soal gajinya. Kepuasan −4.');chg(0,-4)}}}
  if($('#sis').checked){S.kas-=S.sisA;S.pribadi+=S.sisA;S.selisih=(S.selisih||0)+S.sisA;if(S.day>=25)selisihNote();S.flags.sisih=(S.flags.sisih||0)+1;chg(-3,0);S.carry.push(pick([`Semalam ${rp(S.sisA)} dari kas kopdes pindah ke dompetmu. Tidak ada yang tahu, kecuali kamu. Integritas −3.`,'Kamu mimpi Pak Kades membuka buku kas. Bangun dengan keringat dingin. Integritas −3.',`Uang ${rp(S.sisA)} semalam terasa berat di dompet. Tidur jadi tidak nyenyak. Integritas −3.`]))}
- if(S.trfV){S.pribadi-=S.trfV;S.flags.transfer=1;S.pLogNext.push(['Transfer ke Anton',-S.trfV]);S.notes=S.notes.filter(n=>n.id!=='antonfee')}
- if(S.tslV){S.pribadi-=S.tslV;S.kas+=S.tslV;S.pLogNext.push(['Tutup selisih kas',-S.tslV]);S.carry.push(`Semalam ${rp(S.tslV)} dari kantong pribadi masuk ke kas kopdes. Buku kas sekarang cocok.`);S.selisih=0;S.notes=S.notes.filter(n=>n.id!=='selisih')}
+ if(S.trfV){S.pribadi-=S.trfV;S.flags.transfer=1;S.notes=S.notes.filter(n=>n.id!=='antonfee')}
+ if(S.tslV){S.pribadi-=S.tslV;S.kas+=S.tslV;S.carry.push(`Semalam ${rp(S.tslV)} dari kantong pribadi masuk ke kas kopdes. Buku kas sekarang cocok.`);S.selisih=0;S.notes=S.notes.filter(n=>n.id!=='selisih')}
  const a=document.querySelector('input[name=a]:checked').value;
  if(a==='pergi'){endingMyanmar();return}
  if(a==='kerja'){S.pribadi+=60000;S.pLogNext.push(['Kerja online semalam',60000])}if(a==='silat'){chg(2,2);S.silat=true}
