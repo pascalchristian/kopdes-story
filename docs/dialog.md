@@ -636,7 +636,7 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
    - _Kartu: Tagihan terakhir_
      - **Bayar penuh** [P] → "Lunas! Senang berbisnis, Pak."
      - **Bayar pakai Kas Kopdes** (−Rp a [P], −Rp b [K] · Selisih kas +Rp b) → "Lunas! Asal duitnya ada, Pak." _(disembunyikan kalau Kas Pribadi cukup)_
-     - **Panggil beking ormas** (abu-abu: "Kurang akrab dengan ormas") → "Dua pria berjaket ormas berdiri di belakangmu." / ""Ini wilayah kami. Manajer ini orang kami."" / "Tim penagih Mas Rendy pergi tanpa bicara."
+     - **Panggil beking ormas** (abu-abu: "Kurang akrab dengan ormas") → "Eh... bapak-bapak jaket hitam di belakang Bapak itu siapa?" / "Oh, orang ormas. Oke, oke, Pak. Utangnya anggap lunas." / "Tim, kita cabut. Sekarang."
      - **Tolak** → "Oke. Tim lapangan, silakan masuk." lalu game over
 2. **Pak Kades** (setoran keempat)
    - "Setoran terakhir sebelum evaluasi, Dik. Rp 800rb."
