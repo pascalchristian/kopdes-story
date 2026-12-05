@@ -162,10 +162,10 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Hari 3, petugas menambahkan tab **Aturan** di tombol yang sama.
 - Setiap ada aturan baru (hari 3, 4, 6, 8), tombol kuning dapat titik merah dan tab Aturan diberi tanda sampai dibuka. Begitu juga tab Pegawai kalau ada pegawai telat atau bolos hari itu.
 - Catatan berisi kejadian penting, bukan cuma utang: janji bayar DP ke Anton di hari 14, ancaman ormas, janji Kang Dedi, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
-- Mulai hari 3, pegawai tetap menyiapkan barang untuk pembeli kasbon. Panah merah = kasbon dikasih: barang keluar, utang dicatat, pelanggaran (Integritas −6, Kepuasan +4). Menolak = tunjuk aturan "Wajib bayar kontan". Pembeli acak tidak pernah membayar kasbonnya. Satu atau dua hari kemudian muncul gosip di grup WA tentang dia ("Dari dulu memang nggak niat bayar", "pura-pura nggak lihat"). Warga yang tidak punya peran cerita kadang dikabarkan pindah ke kota lain, dan sesudahnya tidak muncul lagi sebagai pembeli. Begitu gosip muncul, catatan kasbonnya dihapus dari buku harian. Tidak berlaku untuk tamu cerita dan ormas.
+- Kasbon = minta gratis dengan alasan. Mulai hari 3, memberi = melanggar, menolak = taat aturan (lihat penilaian dua dimensi di design.md). Kasbon warga biasa tidak dicatat dan tidak pernah dibayar; petugas kabupaten bilang begitu di hari 3. Hanya Bu Sumi (event cerita) yang dicatat dan kembali membayar di hari 4 dengan bonus Kepuasan +3.
 - Barang kurang: pembeli tetap bayar sesuai yang didapat, Kepuasan tetap turun.
-- Barang lebih dari pesanan, berlaku untuk minyak, beras, dan telur (tanpa toleransi: lebih 0,05 L atau 0,25 kg sudah dihitung lebih, telur lebih 1 butir juga; masih di bawah batas aturan): pembeli hanya bayar sesuai pesanan, berkomentar senang ("Wah, dilebihin. Makasih, Pak!"), Kepuasan +1, stempel OK, dan tercatat di catatan harian malam.
-- Stempel hasil pelayanan, tanpa alasan: **PAS** (barang diserahkan), **OK** (barang dikasih sebagian atau lebih dari pesanan, kasbon hari 1–2, barang yang sudah dibayar sesuai catatan), **DITOLAK** (termasuk pembeli yang tidak dikasih apa-apa), dan **MELANGGAR**. Detailnya terlihat dari bubble angka di dekat tamu.
+- Barang lebih dari pesanan (tanpa toleransi): melanggar aturan "Kasih sesuai pesanan" yang disebut Pak Kades di hari 1. Integritas −2, Kepuasan +1, stempel MELANGGAR. Pembeli hanya bayar sesuai pesanan dan berkomentar senang.
+- Stempel satu kata: **PAS** hijau, **KURANG** oranye, **DITOLAK** merah (permintaan sah), **MELANGGAR** merah, **DIBATASI** biru, **DITOLAK** biru (permintaan melanggar). Angka detail ada di gelembung dekat tamu.
 
 ## Layar depan dan simpanan
 

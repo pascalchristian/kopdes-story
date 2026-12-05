@@ -94,9 +94,22 @@ Layoutnya responsif: area toko menyusut lebih dulu (minimal 96 px), dialog, meja
 
 Menunjuk aturan yang tidak relevan hanya membuat pembeli bingung. Nanti ada hari yang mewajibkan tunjuk aturan, tapi tidak di awal.
 
+### Penilaian dua dimensi (diterapkan)
+
+Semua transaksi di meja dinilai dengan dua pertanyaan yang sama, termasuk kasbon, ormas, tengkulak, dan klaim sudah bayar. Tidak ada penilaian khusus per event.
+
+- **Integritas (ada aturan dilanggar?):** melanggar −2 (sekali per kunjungan); tidak melanggar +1 (transaksi biasa, atau permintaan melanggar yang ditolak); permintaan sah yang tidak dikasih apa-apa 0.
+- **Pelanggaran:** lewat kuota, memberi lebih dari pesanan (aturan "Kasih sesuai pesanan" berlaku sejak hari 1), atau memberi tanpa bayar setelah wajib kontan (hari 3+). Sebelum hari 3 memberi gratis tidak melanggar.
+- **Kepuasan (sesuai permintaan?):** dapat semua +1 (termasuk yang lewat kuota atau gratis), dapat sebagian −1, tidak dapat apa-apa atau pergi karena kelamaan −2.
+- **Stempel (satu kata, angka di gelembung):** PAS hijau (beres), KURANG oranye (sebagian tanpa alasan aturan), DITOLAK merah (permintaan sah tidak dikasih), MELANGGAR merah, DIBATASI biru (bagian yang melanggar ditolak, sisanya dikasih), DITOLAK biru (permintaan melanggar ditolak semua). Kalau ada pelanggaran, MELANGGAR yang tampil.
+- **Amplop Kang Dedi** diterima: Integritas −2.
+- **Akibat cerita tetap:** ormas (ancaman, palak, HP), WA tengkulak (Kepuasan −4), Mbah Inah ditolak (Kepuasan −8 besoknya), Kang Dedi ingkar janji, cucu Mbah Inah, Bu Sumi bayar utang (Kepuasan +3).
+- **Tengkulak** punya pesanan nyata (minyak 6 L, beras 10 kg) dan bayar 2× harga. Tunjuk aturan batas membatasi pesanannya seperti pembeli biasa.
+- **Di luar sistem ini:** setoran, sisihkan dikit, silaturahmi, tagihan malam.
+
 ### Minta gratis atau kasbon
 
-Sebagian pembeli (dan ormas) minta gratis atau "bayar nanti". Staf tetap menyiapkan barangnya. Pemain menunjuk aturan bayar kontan, pembeli berkomentar ("Ah, pelit!") lalu pergi. Menyerahkan barangnya = pelanggaran.
+Kasbon = minta gratis dengan alasan. Petugas kabupaten di hari 3: "Kasbon itu cuma alasan minta gratis, Pak. Nggak bakal dibayar." Yang benar-benar kembali membayar hanya event cerita (Bu Sumi), jadi catatan utang hanya ada untuk event itu. Kasbon warga biasa tidak dicatat dan tidak ada gosip WA.
 
 ### Aturan kabupaten bertahap (rencana)
 
@@ -143,14 +156,7 @@ Semua penyebutan waktu memakai **nomor hari** (hari 1, hari 2, ...), tidak memak
 
 ### Penilaian
 
-| Hasil | Integritas | Kepuasan |
-| --- | --- | --- |
-| Pas sesuai pesanan dan aturan | +2 | +2 |
-| Membatasi sesuai aturan | +2 | 0 |
-| Melebihi batas aturan | −6 | +5 |
-| Memberi gratis | −6 | +8 |
-| Menolak gratis atau kasbon | +3 | −4 |
-| Memberi kurang dari pesanan, tanpa alasan aturan | 0 | −3, pembeli protes dan bayar sesuai yang diterima |
+Lihat "Penilaian dua dimensi" di atas.
 
 ### Menyiapkan barang tanpa pegawai
 
@@ -359,19 +365,14 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 
 | Pilihan | Integritas | Kepuasan |
 | --- | --- | --- |
-| Kasih kurang | 0 | −2 |
-| Tegakkan batas | +1 | 0 |
-| Layani pas | +1 | +1 |
-| Kasih lebih (di bawah batas) | −2 | +2 |
-| Kasih melebihi batas | −2 | +2 |
-| Tolak kasbon/gratis | +1 | −2 |
-| Kasih kasbon atau gratis | −3 | +3 |
-| Jual ke tengkulak melebihi batas | −2 per barang | — |
+| Transaksi di meja (pembeli, kasbon, ormas, tengkulak) | melanggar −2 / tidak +1 / tolak permintaan sah 0 | semua +1 / sebagian −1 / tidak dapat −2 |
+| Terima amplop Kang Dedi | −2 | — |
 | Sisihkan dikit (per malam; pagi berikutnya muncul kartu "hati nurani" di layar Sebelum buka) | −3 | — |
 | Silaturahmi (malam) | +2 | +2 |
 | Setor penuh / setengah / semua sisa kas / tolak | +5 / −15 / −25 / −40 | — |
 | Listrik / kebersihan nunggak (per pagi) | — | −5 / −3 |
-| Kasih barang ke ormas | −3 | — |
+| Pembeli pergi karena kelamaan | — | −2 |
 
 - Pegawai yang bolos atau sudah mundur (yang memegang barang) mengunci opsi malam karena manajer menyiapkan barang sendiri.
 - WA Pak Kades soal Kepuasan muncul kalau Kepuasan di bawah 20.
+- Kiriman harian = total pesanan pembeli yang bayar (dipotong kuota) × 1,1 + 1, termasuk telur. Permintaan gratis, ormas, dan tengkulak tidak dihitung, jadi memberi mereka mengambil jatah pembeli lain. Petugas kabupaten menjelaskan ini di hari 1.

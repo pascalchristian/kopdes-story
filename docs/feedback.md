@@ -223,3 +223,7 @@ Belum:
 - P20. Sapaan pembeli tidak cocok dengan pesanan (Teh Euis "minyak" saat beli beras).
 - P21. "Kontrak 30 hari" di prototipe 10 hari.
 - Kritik desain: hari 4+ cuma ketuk panah, uang tidak menekan, Kepuasan pemain jujur tertahan, dialog acak berulang.
+
+## Penilaian dua dimensi (5 Des 2026) ✅
+
+Semua transaksi di meja dinilai di dua dimensi: Integritas (melanggar −2 / tidak +1 / tolak permintaan sah 0) dan Kepuasan (semua +1 / sebagian −1 / tidak dapat −2). Kasbon = gratis; hanya event cerita yang membayar. Stempel satu kata dengan warna (PAS, KURANG, DITOLAK, MELANGGAR, DIBATASI). Kiriman stok = pesanan pembeli bayar × 1,1 + 1. Tengkulak punya pesanan nyata. Amplop Dedi −2. Pembeli pergi −2. Kemungkinan perlu simulasi ulang batas ending.
