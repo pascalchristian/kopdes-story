@@ -48,8 +48,9 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 .msg{background:#fff;border-radius:8px;padding:4px 9px;max-width:88%;font-size:15px;box-shadow:0 1px 0 rgba(0,0,0,.12)}
 .msg i{display:block;font-style:normal;font-weight:800;font-size:13px}
 /* pesan WA muncul satu per satu, jatuh dari atas lalu memantul */
-.wab .msg{animation:waIn .5s cubic-bezier(.34,1.6,.64,1) both;animation-delay:calc(var(--i,0)*.3s + .2s)}
-@keyframes waIn{from{opacity:0;transform:translateY(-14px)}60%{opacity:1}to{opacity:1;transform:none}}
+.wab{gap:0;padding-bottom:2px}.wab .msg{margin-bottom:6px;overflow:hidden;animation:waIn .6s cubic-bezier(.34,1.6,.64,1) both;animation-delay:calc(var(--i,0)*.3s + .2s)}
+/* tinggi pesan tumbuh dari 0 supaya tidak ada ruang kosong; pesan lama terdorong naik */
+@keyframes waIn{0%{opacity:0;max-height:0;margin-bottom:0;padding-top:0;padding-bottom:0;transform:translateY(-14px)}25%{opacity:.4;max-height:140px;margin-bottom:6px;padding-top:4px;padding-bottom:4px}100%{opacity:1;max-height:140px;margin-bottom:6px;padding-top:4px;padding-bottom:4px;transform:none}}
 @media (prefers-reduced-motion:reduce){.wab .msg{animation:none}}
 .msg.sys{align-self:center;background:#fdf3c4;font-size:13px;text-align:center;max-width:100%}
 .msg.dm{background:#dcf8c6;align-self:flex-end}
@@ -659,7 +660,7 @@ ${st?`<div class="story"><div class="si">${st.k?person(NPC[st.k],'happy'):ICON[s
 ${S.morning.map(x=>`<div class="card">${kw(esc(x))}</div>`).join('')}
 ${S.attList.length?'<div class="lbl">Pegawai</div>':''}${S.attList.length?`<div class="peg">${S.attList.map(([k,t])=>{const a=k==='ujang'?(S.att.ujang==='hadir'?'hadir':'wa'):isIzin(k,S.day)?'izin':S.att[k],[l,c]=stag[a]||stag.hadir;return `<div class="pgt" title="${esc(t)}"><div class="pf">${person(NPC[k],'neutral')}</div><b>${STAFF[k].nm}</b><span class="stg" style="background:${c}">${l}</span></div>`}).join('')}</div>`:''}`}
  $('#main').innerHTML=`<div class="screen pg">${body}</div><div class="foot"><button class="big" id="go">${btn}</button></div>`;
- const w=$('#wab');if(w)w.scrollTop=w.scrollHeight;
+ const w=$('#wab');if(w){/* ikuti pesan terbawah selama animasi */const end=Date.now()+w.children.length*300+1000;(function f(){if(!w.isConnected)return;w.scrollTop=w.scrollHeight;if(Date.now()<end)requestAnimationFrame(f)})()}
  const ob=$('#oldb');if(ob)ob.onclick=()=>{const l=$('#oldl');l.hidden=!l.hidden;ob.textContent=l.hidden?'Lihat ▾':'Tutup ▴'};
  $('#go').onclick=()=>{if(S.mp<1){S.mp++;pagePagi()}else startSiang()}}
 
