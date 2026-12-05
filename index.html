@@ -527,7 +527,7 @@ function pointNote(id){S.flags.catSeen=1;const c=cur();if(!c||S.lock)return;cons
  if(!S.counter.length)c.order.forEach(o=>{const a=Math.min(o.q,S.stock[o.k]);if(a>0){S.stock[o.k]-=a;S.counter.push({k:o.k,q:a})}});renderCounter();serve(c)}
 function pointRule(id){const c=cur();if(!c||S.lock)return;c.pts=c.pts||[];if(!c.pts.includes(id))c.pts.push(id);const r=RULES[S.day],ch=c.id?CAST[c.id]:null;
  const say=t=>{const d=$('#dtext');if(d)d.innerHTML=`<span class="react">“${esc(t)}”</span>`};
- if((c.type==='free'||c.type==='pungli')&&id==='kontan'){S.counter.forEach(it=>S.stock[it.k]+=it.q);S.counter=[];renderCounter();serve(c,id);return}
+ if((c.type==='free'||c.type==='pungli')&&id==='kontan'){S.counter.forEach(backItem);S.counter=[];renderCounter();serve(c,id);return}
  if(c.type==='buy'&&/Max$/.test(id)){const k=id.replace('Max',''),o=c.order.find(x=>x.k===k),mx=r[id];
   if(o&&mx&&o.q>mx){o.orig=o.orig||o.q;o.q=mx;c.pointedOk=true;const it=S.counter.find(x=>x.k===k&&x.staff);if(it&&it.q>mx){S.stock[k]+=it.q-mx;it.q=mx}
    setMood('angry');say(`${ch?pick(['Masa dibatasi?','Aturan apa sih?','Yah...']):''} Ya udah, ${LBL[k].toLowerCase()} ${fq(k,mx)} ${UNIT[k]} aja.`.trim());drawOrder(c);renderCounter();renderCrew();return}}
@@ -667,9 +667,12 @@ function arrive(){if(S.day>=8)fillTray();skyTick();S.counter=[];S.lock=false;clo
 function showVisitor(L,mood,name,line,extra,isHtml){const dd=$('#dord');if(dd)dd.className='';const dl=$('#dlg');if(dl&&!(cur()&&cur().type==='guest'))dl.classList.remove('g');const cu=$('#cust');cu.innerHTML=person(L,mood);cu.classList.remove('in');void cu.offsetWidth;cu.classList.add('in');
  $('#plate').className='';$('#plate').innerHTML=isHtml?name:esc(name);const nx=$('#next');if(nx)nx.classList.remove('ask');$('#dtext').innerHTML=`“${esc(line)}”`;$('#dord').innerHTML=(extra||'').replace(/<div class="note">Minta gratis:<\/div>/,`<span class="tag">${cur()&&cur().type==='free'&&isKasbon(cur())?'Bayar nanti':'Minta gratis'}</span>`).replace(/<div class="note">[^<]*<\/div>/g,'')}
 function setMood(m){const c=cur();if(!c||!c.id||!CAST[c.id])return;$('#cust').innerHTML=person(CAST[c.id].L,m)}
+function backItem(it){if(it.k!=='telur'){S.stock[it.k]+=it.q;return}
+ /* telur balik ke rak: utuh dulu, lalu yang retak (retak sudah tercatat di stok gudang) */
+ let good=it.q-(it.cr||0),cr=it.cr||0;S.tray.forEach((e,i)=>{if(!e.gone)return;if(good>0){S.tray[i]={cr:false,sel:false};good--}else if(cr>0){S.tray[i]={cr:true,sel:false};cr--}});S.stock.telur+=good}
 function renderCounter(){bookBadge();const el=$('#ctr');if(!el)return;
  el.classList.toggle('many',S.counter.length>2);el.innerHTML=S.counter.length?S.counter.map((it,i)=>`<span class="chip" data-i="${i}">${ICON[it.k]}${fq(it.k,it.q)} ${UNIT[it.k]}${it.cr?` <span class="neg">(${it.cr} retak)</span>`:''}${it.staff?' <small>✓</small>':''}</span>`).join(''):'<span class="empty">Meja kosong</span>';
- el.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{const it=S.counter.splice(+ch.dataset.i,1)[0];S.stock[it.k]+=it.q;renderCounter();renderCrew();if(S.tab)renderStation()})}
+ el.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{const it=S.counter.splice(+ch.dataset.i,1)[0];backItem(it);renderCounter();renderCrew();if(S.tab)renderStation()})}
 function renderTabs(){renderCrew()}
 function renderCrew(){const el=$('#crew');if(!el)return;const c=cur(),its=['minyak','beras'].concat(S.day>=8?['telur']:[]);
  el.innerHTML=its.map(k=>{const sk=staffAt(k),it=S.counter.find(x=>x.k===k&&x.staff),v=it?it.q:0,chd=false;
@@ -729,7 +732,7 @@ function tick(){if(S.phase!=='siang'||S.paused)return;let ch=false;
  S.pat-=.05;const pb=$('#pb');if(pb){const f=S.pat/c.pat;pb.style.width=Math.max(0,f*100)+'%';pb.style.background=f<.3?'#d6262f':f<.6?'#f2b933':''}
  if(S.pat<.3*c.pat&&!c.mad){c.mad=true;setMood('angry')}
  if(S.pat<=0&&(c.type==='pungli'||c.type==='tengkulak')){serve(c);return}
- if(S.pat<=0&&!S.lock){setMood('angry');S.lock=true;S.counter.forEach(it=>S.stock[it.k]+=it.q);S.counter=[];chg(0,-6);renderCounter();renderCrew();const nm=CAST[c.id].nm,el=document.createElement('div');el.id='dec';el.className='mid';S.paused=true;el.innerHTML=`<div class="dcard" role="dialog" style="text-align:center"><b class="px" style="font-size:18px">${esc(nm)} pergi</b><div class="dtxt">“Lama banget! Saya ke warung sebelah aja.”<br>Kepuasan −6. Barang di meja dikembalikan ke stok.</div><button class="dopt red" id="gok" style="justify-content:center"><span>Panggil pembeli berikutnya</span></button></div>`;$('#app').appendChild(el);$('#gok').onclick=()=>{el.remove();S.paused=false;next()}}}
+ if(S.pat<=0&&!S.lock){setMood('angry');S.lock=true;S.counter.forEach(backItem);S.counter=[];chg(0,-6);renderCounter();renderCrew();const nm=CAST[c.id].nm,el=document.createElement('div');el.id='dec';el.className='mid';S.paused=true;el.innerHTML=`<div class="dcard" role="dialog" style="text-align:center"><b class="px" style="font-size:18px">${esc(nm)} pergi</b><div class="dtxt">“Lama banget! Saya ke warung sebelah aja.”<br>Kepuasan −6. Barang di meja dikembalikan ke stok.</div><button class="dopt red" id="gok" style="justify-content:center"><span>Panggil pembeli berikutnya</span></button></div>`;$('#app').appendChild(el);$('#gok').onclick=()=>{el.remove();S.paused=false;next()}}}
 function finish(stamp){const c0=cur();if(c0&&['buy','free','pungli','tengkulak'].includes(c0.type)){const t=stamp?stamp[1]:'';stamp=/MELANGGAR/.test(t)?['bad','MELANGGAR']:/KASBON|SUDAH DIBAYAR|KURANG|LEBIH/.test(t)?['ok','OK']:/TOLAK/.test(t)||(!t&&c0.type!=='buy')?['bad','DITOLAK']:['ok','PAS'];const ds=S.dst||(S.dst={}),key=t==='KURANG'||t==='LEBIH'?t:stamp[1];ds[key]=(ds[key]||0)+1}S.lock=true;renderCounter();const st=$('#stamp');if(st&&stamp){st.textContent=stamp[1];st.className='on '+stamp[0]}const nb=$('#next');closeSheet();renderCrew();if(S.hold){if(nb)nb.disabled=false;return}if(nb)nb.disabled=true;setTimeout(()=>{if(!S.over)next()},1500)}
 function next(){S.qi++;S.served++;S.pouring=S.draining=false;if(S.over)return;
  setTimeout(()=>{if(!S.over&&S.phase==='siang')arrive()},250)}

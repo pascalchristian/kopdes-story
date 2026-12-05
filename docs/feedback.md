@@ -203,6 +203,7 @@ Sudah diperbaiki:
 - ✅ P6. Catatan malam "DP Anton paling lambat hari 14" → "dibayar hari 14".
 - ✅ P7. Teks tengkulak "Koh Somad" → Haji Asim.
 - ✅ P8. "Sekitar n pembeli" dan label x/y sekarang sama-sama menghitung semua pengunjung selain tamu cerita.
+- ✅ P22. Telur yang dibatalkan dari meja sekarang balik ke rak (utuh dan retak), bukan ke gudang. Berlaku juga saat pembeli pergi dan saat tunjuk aturan kontan.
 - ✅ P12. Saldo di HUD saat malam ikut berubah sesuai centang tagihan dan sisihkan.
 
 Belum:
