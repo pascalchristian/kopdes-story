@@ -239,6 +239,34 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 
 Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA pinjol (usulan Kepuasan −2 per pagi); dialog per hari.
 
+## Rencana hari 21–28 (draft 5 Des 2026, belum di prototipe)
+
+| Hari | Event |
+| --- | --- |
+| 21 | 🏛️ Setoran 3. ✈️ Anton menagih pelunasan Rp 2jt. Setelah lunas cuma bilang: "Tiket pesawat ke Bangkok udah gw pegang, Bro." (pemain mengira Thailand). Tidak bayar → DP hangus, Anton batal. 💸 Mas Rendy menagih sisa utang hari 14 (kalau ada) dan/atau menawarkan pinjaman baru, jatuh tempo hari 26. |
+| 22 | Pak Ujang minta THR (+Rp 50rb di baris gaji malam; tidak dibayar → besok Pak Kades sindir di WA). WA Anton: foto tiket Jakarta–Bangkok. |
+| 23 | Belum diputuskan (aturan baru "Sekali belanja per hari" / "aturan ditukar", twist Pak Kades nongkrong). |
+| 24 | ✈️ Anton datang: butuh tambahan Rp 1jt untuk transportasi darat dari Bangkok ke Myanmar ("kantornya di perbatasan, adem"), paling lambat hari 26. **Pertama kali Myanmar disebut.** Malam 24–26: tombol "Transfer ke Anton (−Rp 1jt)". Pak Hendra belum diputuskan (usulan: korban Anton, hari 24 atau 25). |
+| 25 | 💰 Petugas Agrinanas: gaji manajer tidak cair (dirapel hari 30), peringatan evaluasi hari 30 memeriksa pembukuan. Kalau ada selisih, catatan "Selisih kas: Rp X". Malam 25: tombol "Tutup selisih" muncul pertama kali. |
+| 26 | 💸 Mas Rendy: bayar utang hari 21 / minta mundur ke 28 / bayar pakai pinjaman baru / pinjaman baru Rp 1jt dibayar Rp 1,5jt hari 28. Malam 26: kesempatan terakhir transfer ke Anton; tidak transfer → besok WA "DP hangus, Bro", opsi berangkat tidak muncul. |
+| 27–29 | Opsi malam "Berangkat sama Anton" (hanya kalau sudah transfer). |
+| 28 | 🏛️ Setoran 4. 💸 Mas Rendy menagih semua sisa utang. Tidak bisa bayar → game over, kecuali sudah berangkat malam 27 (keputusan final masih terbuka). |
+
+**Tombol layar malam**
+
+| Malam | Transfer ke Anton | Tutup selisih | Berangkat |
+| --- | --- | --- | --- |
+| 24 | ✅ | — | — |
+| 25 | ✅ | ✅ | — |
+| 26 | ✅ (terakhir) | ✅ | — |
+| 27–29 | — | ✅ | ✅ kalau sudah transfer |
+
+**Tutup selisih (versi sederhana):** satu angka "Selisih kas" bertambah tiap sisihkan (+Rp 50rb) dan setor kurang (+kekurangannya). Hari 25 muncul catatan kalau selisih > 0. Malam 25–29 tombol memindahkan seluruh selisih dari Kas Pribadi ke Kas Kopdes sekaligus (tidak bisa dicicil, Integritas tidak naik). Evaluasi hari 30: selisih 0 → pembukuan cocok; masih ada → mutasi ke Papua. Sogokan tidak tercatat di pembukuan, jadi tidak bisa ditutup, tapi tetap dihitung "pernah korupsi" untuk ending Myanmar.
+
+**Jadwal Mas Rendy:** 14 (tawaran) → 19 (tagih) → 21 (tagih/tawar) → 26 (tagih/tawar, termasuk gali lubang) → 28 (tagihan terakhir). Tidak pernah dua hari berturut-turut.
+
+Masih terbuka: hari 23, Pak Hendra, kunjungan ormas berikutnya, game over hari 28.
+
 ## Rencana: Anton → Myanmar dan klimaks hari 21–30 (ditampung 5 Des 2026)
 
 Pesan satirnya: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
@@ -248,7 +276,8 @@ Pesan satirnya: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
 | 5 | Anton menawarkan kerja di **luar negeri**, gaji gede, tanpa menyebut negara. DP Rp 1jt hari 14. "Nasionalisme nggak bisa bayar cicilan. #KaburAjaDulu." |
 | 8 | Anton mengajari "sisihkan dikit". "Hari 14, Bro. Bawa duitnya aja, sisanya gw yang urus." (paspor tidak disebut) |
 | 14 | DP dibayar → "Lunasin Rp 2jt hari 21, buat tiket sama visa." |
-| 21 | Setelah lunas baru ketahuan: "Bangkok dulu, terus jalan darat ke Myanmar. Kantornya di perbatasan, adem." |
+| 21 | Setelah lunas: "Tiket pesawat ke Bangkok udah gw pegang." (pemain mengira Thailand) |
+| 24 | Anton minta tambahan Rp 1jt untuk jalan darat ke Myanmar. Myanmar baru terungkap di sini. |
 | 25 | Petugas datang: hari 30 evaluasi; setoran kurang atau pembukuan tidak cocok itu pidana, bisa dipenjara. Gaji tidak turun ("anggarannya belum cair"), dirapel hari 30. |
 | 26 | Hari tenang (jeda sebelum klimaks). |
 | 27 | Ormas datang lagi. Opsi malam "Berangkat sama Anton" terbuka (27–29). |
