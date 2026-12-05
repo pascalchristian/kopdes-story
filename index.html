@@ -434,6 +434,8 @@ romlah:{nm:'Bu Haji Romlah',call:'Nak',L:{skin:'#e7b98f',hair:'hijab',hc:'#fffff
  greet:['Assalamualaikum. Buat masak di pengajian.','Yang bagus ya, buat tamu.','Alhamdulillah kopdes sudah buka.'],
  happy:['Alhamdulillah, berkah kopdesnya.'],short:['Astaghfirullah, timbangannya kurang.'],limited:['Ya sudah, sabar itu sebagian dari iman.'],
  free:['Buat pengajian, masa bayar, Nak?'],thanks:['Semoga jadi amal jariyah.'],refused:['Ya sudah. Nanti saya doakan saja.']},
+bondan:{nm:'Pak Bondan',call:'Pak',story:true,L:{skin:'#c98b5e',hair:'short',hc:'#1c1c1c',shirt:'#b5651d',collar:'#6e3a12',mus:true},
+ greet:['Pak, minyak 4 liter ya. Kayak janji kemarin.'],happy:['Mantap, Pak. Hajatan aman.'],short:['Lho, kok cuma segini?'],limited:['Lho, kok cuma segini?'],free:['Bayar nanti ya.'],thanks:['Mantap! Hajatan aman, Pak.'],refused:['Ya sudah.']},
 dedi:{nm:'Kang Dedi',call:'Kang',L:{skin:'#b97a50',hair:'cap',hc:'#2f9a4f',shirt:'#2f9a4f',collar:'#1e6b37'},
  greet:['Cepet ya Kang, ada orderan.','Titipan ibu-ibu komplek nih.','Hujan di jalan, Kang. Basah semua.'],
  happy:['Siap, makasih Kang!'],short:['Waduh, nanti saya diomelin.'],limited:['Yah, ya udah lah.'],
@@ -592,7 +594,7 @@ const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
 6:[[0,{type:'guest',g:'kades6'}],[1,{type:'guest',g:'gilang6'}],[3,{type:'free',id:'inah',order:[{k:'minyak',q:1},{k:'beras',q:2}],story:'inah',ask:'gratis',line0:'Le... Mbah lagi sakit, uang pensiun belum cair. Minyak sama beras sedikit saja ya, Mbah minta. Mbah nggak punya uang, Le.'}],[5,{type:'pungli',order:[{k:'beras',q:2}],line:'Permisi, Pak. Kami dari ormas keamanan. Minta beras 2 kilo buat posko, ya.',pat:30}]],
 7:[[0,{type:'guest',g:'setoran7'}],[1,{type:'guest',g:'ujang7'}]],
 8:[[0,{type:'guest',g:'kab8'}],[1,{type:'guest',g:'anton8'}],[3,{type:'guest',g:'sogok8'}],[5,{type:'guest',g:'darto8'}]],
-9:[[1,{type:'buy',id:'dedi',order:[{k:'minyak',q:4}],promise:true,line0:'Pak, minyak 4 liter ya. Kayak janji kemarin.',if:()=>S.flags.sogok}],[2,{type:'tengkulak',pat:45}],[4,{type:'guest',g:'inah9',if:()=>S.flags.inah==='gave'}],[0,{type:'guest',g:'rini9',if:()=>!S.staff.rini.gone}]],
+9:[[1,{type:'buy',id:'bondan',order:[{k:'minyak',q:4}],promise:true,line0:'Pak, minyak 4 liter ya. Kayak janji kemarin.',if:()=>S.flags.sogok}],[2,{type:'tengkulak',pat:45}],[4,{type:'guest',g:'inah9',if:()=>S.flags.inah==='gave'}],[0,{type:'guest',g:'rini9',if:()=>!S.staff.rini.gone}]],
 10:[[0,{type:'guest',g:'insp'}],[1,{type:'guest',g:'asep10'}],[3,{type:'free',id:'euis',order:[{k:'beras',q:3}],claim:'fake',line0:'Beras 3 kilo, A. Kemarin sudah dibayar adik saya.',refusedLine:'Eh... salah kopdes kali ya.'}]]};
 function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['telur']:[]),used=(SQ[d]||[]).map(([,it])=>it.id).filter(Boolean),ids=shuf(Object.keys(CAST).filter(k=>!CAST[k].story&&!used.includes(k)&&!(S.moved||[]).includes(k)));
  const qty=k=>k==='minyak'?1+rnd(3):k==='beras'?1+rnd(6):3+rnd(6);
@@ -771,7 +773,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id]||{},msg=[];let di=0,dk=
  if(c.story){S.flags[c.story]=gave?'gave':'refused';
   if(c.story==='inah'&&!gave)S.later.push({day:S.day+1,t:'Pak RT di grup WA: "Mohon doanya, Mbah Inah dibawa ambulans ke puskesmas tadi malam." Kepuasan −8.',dk:-8});
   if(c.story==='sumi'&&gave){addNote({id:'sumi',type:'utang',t:'Bu Sumi utang beras 3 kg, janji bayar hari 4',day:S.day});q='Nah, udah kecatat tuh di buku kuning. Hari 4 saya lunasin, Pak.'}}
- if(c.promise&&!over){dk-=4;q='Lho, kemarin udah terima amplop!';S.later.push({day:S.day+1,t:'Kang Dedi di grup WA: "Manajer kopdes terima amplop tapi ingkar janji." Kepuasan −3.',dk:-3});S.notes=S.notes.filter(n=>n.id!=='dedi')}
+ if(c.promise&&!over){dk-=4;q='Lho, kemarin udah terima amplop!';S.later.push({day:S.day+1,t:'Pak Bondan di grup WA: "Manajer kopdes terima amplop tapi ingkar janji." Kepuasan −3.',dk:-3});S.notes=S.notes.filter(n=>n.id!=='bondan')}
  setMood(!gave||!full||(c.promise&&!over)?'angry':'happy');chg(di,dk);log(msg,q);finish(stamp)}
 const G={
 kab1:{who:'dinas',nm:'Petugas kabupaten',lines:['Selamat pagi, Pak Manajer. Saya petugas dari kabupaten.','Kontrak Bapak 30 hari. Tiap pagi ada kiriman barang, aturannya ditempel di papan.','Kabupaten menilai Integritas Bapak, seberapa patuh sama aturan. Kalau Integritas habis, Bapak dipecat.',`Gaji manajer saya antar tiap 5 hari. Setoran ke Pak Kades tiap 7 hari, ${rp(SETORAN)}.`,'Hari ke-30 kami evaluasi. Semoga betah, Pak.']},
@@ -802,9 +804,9 @@ setoran7:{who:'kades',nm:'Pak Kades',dyn:()=>({lines:['Gimana warga, Dik? Puas? 
    if(S.kas>=h)o.push(['Setor setengah dulu',`−${rp(h)} [K] · Integritas −15`,'gold',false,()=>{S.kas-=h;bump(0,0,-h);chg(-15,0);S.flags.kurangSetor=1;return 'Setengah dulu ya. Sisanya saya catat, Dik.'}]);
    else o.push(['Setor semua yang ada',`−${rp(S.kas)} [K] · Integritas −25`,'gold',S.kas<=0,()=>{const k=S.kas;S.kas=0;bump(0,0,-k);chg(-25,0);S.flags.kurangSetor=1;return 'Minggu depan jangan begini lagi, Dik.'}]);
    o.push(['Tolak bayar','Integritas −40','red',false,()=>{chg(-40,0);S.flags.kurangSetor=1;return 'Oh. Begitu ya, Dik. Saya catat.'}]);return o}}},
-sogok8:{who:'dedi',nm:'Kang Dedi',lines:['Pak manajer, ini ada sedikit buat rokok.','Besok saya mau beli minyak 4 liter ya. Buat hajatan.'],
- dec:{title:'Amplop dari Kang Dedi',text:()=>'Kang Dedi menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50.000. Batas minyak sekarang 2 liter per orang.',
-  opts:()=>[['Terima','+Rp 50.000 [P] · Integritas −2','gold',false,()=>{addP(50000,'Amplop Kang Dedi');chg(-2,0);S.viol++;S.flags.sogok=1;addNote({id:'dedi',type:'janji',t:`Kang Dedi kasih amplop Rp 50rb, minta minyak 4 L hari ${S.day+1}`,day:S.day});return 'Mantap, Pak. Besok ya.'}],['Tolak','Integritas +3','ok',false,()=>{chg(3,0);return 'Yah, Bapak kaku amat.'}]]}},
+sogok8:{who:'bondan',nm:'Pak Bondan',lines:['Pak Manajer, saya Bondan, yang punya katering di ujung desa. Ini ada sedikit buat rokok.','Besok saya mau beli minyak 4 liter ya. Buat hajatan anak saya.'],
+ dec:{title:'Amplop dari Pak Bondan',text:()=>'Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas minyak sekarang 2 liter per orang.',
+  opts:()=>[['Terima','+Rp 50rb [P] · Integritas −2','gold',false,()=>{addP(50000,'Amplop Pak Bondan');chg(-2,0);S.viol++;S.flags.sogok=1;addNote({id:'bondan',type:'janji',t:`Pak Bondan kasih amplop Rp 50rb, minta minyak 4 L hari ${S.day+1}`,day:S.day});return 'Mantap, Pak. Besok ya.'}],['Tolak','Integritas +3','ok',false,()=>{chg(3,0);return 'Yah, Bapak kaku amat.'}]]}},
 darto8:{who:'darto',nm:'Pak Darto',lines:['Dik, kemarin ada orang kota nanya-nanya ke rumah saya.','Mau borong beras katanya, bayar dobel. Hati-hati, nanti warga nggak kebagian.']},
 inah9:{who:'cucu',nm:'Cucu Mbah Inah',lines:['Pak, saya cucunya Mbah Inah.','Mbah sudah sehat. Ini titipan dari Bapak saya di Jakarta, katanya terima kasih sudah nolong Mbah.'],
  dec:{title:'Titipan keluarga Mbah Inah',text:()=>'Amplop putih bertuliskan "Untuk Pak Manajer". Isinya Rp 100.000.',

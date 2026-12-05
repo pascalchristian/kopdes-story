@@ -198,8 +198,8 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 5 | Bayar kontan | 💰 Gaji (petugas kabupaten sekalian kabari minyak dibatasi besok). Bu Darto ambil. Pembeli minta kasbon pertama yang harus ditolak. → Mas Gilang: kerja online | — |
 | 6 | Minyak maks | Mbah Inah sakit. Ormas minta beras. → Pak Kades: silaturahmi, setoran besok | — |
 | 7 | | 🏛️ Setoran 1. Pak Ujang gabung. → telur | — |
-| 8 | Telur | Telur mulai dijual. Anton (tamu kedua): sisihkan dikit. Kang Dedi menyogok | — |
-| 9 | | Kang Dedi menagih janji. Tengkulak. Cucu Mbah Inah. Mbak Rini minta tambahan | — |
+| 8 | Telur | Telur mulai dijual. Anton (tamu kedua): sisihkan dikit. Pak Bondan menyogok | — |
+| 9 | | Pak Bondan menagih janji. Tengkulak. Cucu Mbah Inah. Mbak Rini minta tambahan | — |
 | 10 | | 💰 Gaji. Asep gabung. Penipu "sudah dibayar". → Asep izin live | — |
 | 11 | | Tunjuk aturan mulai wajib di beberapa pembeli. Ormas minta uang Rp 50 rb | Asep live |
 | 12 | | Anton kirim foto apartemen. → ronda | — |

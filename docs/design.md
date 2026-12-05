@@ -102,8 +102,8 @@ Semua transaksi di meja dinilai dengan dua pertanyaan yang sama, termasuk kasbon
 - **Pelanggaran:** lewat kuota, memberi lebih dari pesanan (aturan "Kasih sesuai pesanan" berlaku sejak hari 1), atau memberi tanpa bayar setelah wajib kontan (hari 3+). Sebelum hari 3 memberi gratis tidak melanggar.
 - **Kepuasan (sesuai permintaan?):** dapat semua +1 (termasuk yang lewat kuota atau gratis), dapat sebagian −1, tidak dapat apa-apa atau pergi karena kelamaan −2.
 - **Stempel (satu kata, angka di gelembung):** PAS hijau (beres), KURANG oranye (sebagian tanpa alasan aturan), DITOLAK merah (permintaan sah tidak dikasih), MELANGGAR merah, DIBATASI biru (bagian yang melanggar ditolak, sisanya dikasih), DITOLAK biru (permintaan melanggar ditolak semua). Kalau ada pelanggaran, MELANGGAR yang tampil.
-- **Amplop Kang Dedi** diterima: Integritas −2.
-- **Akibat cerita tetap:** ormas (ancaman, palak, HP), WA tengkulak (Kepuasan −4), Mbah Inah ditolak (Kepuasan −8 besoknya), Kang Dedi ingkar janji, cucu Mbah Inah, Bu Sumi bayar utang (Kepuasan +3).
+- **Amplop Pak Bondan** diterima: Integritas −2.
+- **Akibat cerita tetap:** ormas (ancaman, palak, HP), WA tengkulak (Kepuasan −4), Mbah Inah ditolak (Kepuasan −8 besoknya), Pak Bondan ingkar janji, cucu Mbah Inah, Bu Sumi bayar utang (Kepuasan +3).
 - **Tengkulak** tetap menerima apa saja yang ditaruh dan bayar 2× harga. Ada yang dijual lewat kuota per orang: MELANGGAR (−2 / +1). Semua dalam kuota: PAS (+1 / +1). Tidak dijual apa-apa: DITOLAK biru (+1 / −2).
 - **Di luar sistem ini:** setoran, sisihkan dikit, silaturahmi, tagihan malam.
 
@@ -179,8 +179,8 @@ Prototipe sekarang (hari 1–10):
 | 5 | Petugas kabupaten (gajian), Bu Darto mengambil yang sudah dibayar, Mas Gilang (kerja online), petugas kabupaten (minyak dibatasi) |
 | 6 | Bu Sumi bayar (kalau dipercaya), Mbah Inah sakit, ormas minta beras, Pak Kades (silaturahmi, setoran besok) |
 | 7 | Pak Ujang gabung, petugas kabupaten (telur besok), setoran perdana |
-| 8 | Kang Dedi menyogok, Pak Darto: ada tengkulak (Haji Asim) |
-| 9 | Kang Dedi menagih janji, tengkulak, cucu Mbah Inah (hadiah), Mbak Rini minta tambahan |
+| 8 | Pak Bondan menyogok, Pak Darto: ada tengkulak (Haji Asim) |
+| 9 | Pak Bondan menagih janji, tengkulak, cucu Mbah Inah (hadiah), Mbak Rini minta tambahan |
 | 10 | Petugas kabupaten (gajian), penipu "sudah dibayar" |
 
 Jadwal tamu 30 hari (pengenalan mekanik, event bersambung) ada di [`story-events.md`](story-events.md).
@@ -366,7 +366,7 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 | Pilihan | Integritas | Kepuasan |
 | --- | --- | --- |
 | Transaksi di meja (pembeli, kasbon, ormas, tengkulak) | melanggar −2 / tidak +1 / tolak permintaan sah 0 | semua +1 / sebagian −1 / tidak dapat −2 |
-| Terima amplop Kang Dedi | −2 | — |
+| Terima amplop Pak Bondan | −2 | — |
 | Sisihkan dikit (per malam; pagi berikutnya muncul kartu "hati nurani" di layar Sebelum buka) | −3 | — |
 | Silaturahmi (malam) | +2 | +2 |
 | Setor penuh / setengah / semua sisa kas / tolak | +5 / −15 / −25 / −40 | — |

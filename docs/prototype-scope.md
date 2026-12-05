@@ -83,14 +83,14 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Siang:**
   1. **Petugas kabupaten** (tamu pertama): "Mulai hari ini kopdes jual telur dari kabupaten. Harganya 2 ribu sebutir." Baris Telur muncul dengan tombol Siapkan.
   2. **Anton** (tamu kedua, kalau sudah kenal): "Tiap malam sisihin 50 ribu dari kas kopdes. Nggak ada yang ngitung." Membuka "Sisihkan dikit".
-  3. **Kang Dedi** menyogok Rp 50rb: "Besok minyak 4 liter ya." Kalau diterima, catatan: "Kang Dedi kasih amplop Rp 50rb, minta minyak 4 L hari 9."
+  3. **Pak Bondan** (juragan katering, karakter khusus event ini) menyogok Rp 50rb: "Besok saya mau beli minyak 4 liter ya. Buat hajatan anak saya." Kalau diterima, catatan: "Pak Bondan kasih amplop Rp 50rb, minta minyak 4 L hari 9."
   4. **Pak Darto** (tamu): "Dik, kemarin ada orang kota nanya-nanya ke rumah saya. Mau borong beras katanya, bayar dobel. Hati-hati, nanti warga nggak kebagian." Aba-aba sebelum tengkulak datang di hari 9.
 - **Malam:** baris **"Sisihkan dikit"** muncul: tetap Rp 50rb per malam (angka nanti diseimbangkan), pindah dari Kas Kopdes ke Kas Pribadi. Tidak pernah ketahuan, tapi Integritas −3 tiap malam, dengan kalimat flavour di layar pagi berikutnya.
 
 ### Hari 9
 - **Pagi, grup WA:** Pak Darto: "Ada orang kota nanya-nanya mau borong beras."
 - **Siang:**
-  - **Kang Dedi** minta minyak 4 L, padahal batasnya 2 L (hanya kalau sogokannya diterima). Dikasih → pelanggaran. Ditolak → dia ngomel dan hari 10 mengadu di grup WA.
+  - **Pak Bondan** minta minyak 4 L, padahal batasnya 2 L (hanya kalau sogokannya diterima). Dikasih → pelanggaran. Ditolak → dia ngomel dan hari 10 mengadu di grup WA.
   - **Haji Asim** (tengkulak) mau beli apa saja dengan harga dua kali lipat.
   - **Cucu Mbah Inah** membawa amplop Rp 100rb, kalau Mbah Inah dulu ditolong.
   - **Mbak Rini** minta tambahan Rp 30rb untuk seragam SD anaknya.
@@ -165,7 +165,7 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Hari 2, Bu Sumi kasbon dan membuka tab **Catatan**. Bu Sumi: "Pak, ngutang beras 3 kilo dulu ya. Hari 4 saya bayar, pas suami gajian. Catat aja di buku Bapak." Setelah dikasih: "Nah, udah kecatat tuh di buku kuning. Hari 4 saya lunasin, Pak." Pembeli berikutnya datang otomatis.
 - Hari 3, petugas menambah aturan wajib kontan di tab **Aturan** (tab ini sudah ada sejak hari 1). Papan aturan di layar pagi muncul mulai hari 2.
 - Setiap ada aturan baru (hari 3, 4, 6, 8), tombol kuning dapat titik merah dan tab Aturan diberi tanda sampai dibuka. Begitu juga tab Pegawai kalau ada pegawai telat atau bolos hari itu.
-- Catatan berisi kejadian penting, bukan cuma utang: janji bayar DP ke Anton di hari 14, ancaman ormas, janji Kang Dedi, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
+- Catatan berisi kejadian penting, bukan cuma utang: janji bayar DP ke Anton di hari 14, ancaman ormas, janji Pak Bondan, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
 - Kasbon = minta gratis dengan alasan. Mulai hari 3, memberi = melanggar, menolak = taat aturan (lihat penilaian dua dimensi di design.md). Kasbon warga biasa tidak dicatat dan tidak pernah dibayar; petugas kabupaten bilang begitu di hari 3. Hanya Bu Sumi (event cerita) yang dicatat dan kembali membayar di hari 4 dengan bonus Kepuasan +3.
 - Barang kurang: pembeli tetap bayar sesuai yang didapat, Kepuasan tetap turun.
 - Barang lebih dari pesanan (tanpa toleransi): melanggar aturan "Kasih sesuai pesanan" yang disebut Pak Kades di hari 1. Integritas −2, Kepuasan +1, stempel MELANGGAR. Pembeli hanya bayar sesuai pesanan dan berkomentar senang.

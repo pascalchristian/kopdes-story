@@ -114,7 +114,8 @@ Aturan gaji pegawai: 1× telat bayar → telat masuk, 2× → bolos, 3× → mun
 | **Cucu Mbah Inah** | Hari 9 | Kalau Mbah Inah ditolong, membawa amplop terima kasih (hadiah tulus) | Sopan, anak kota |
 | **Pak Darto** | Hari 4, 8 | Petani. Bayar duluan untuk istrinya (tab Catatan). Mengabarkan Haji Asim | "Wereng lagi banyak, Mas." |
 | **Bu Darto** | Hari 5 | Mengambil beras yang sudah dibayar suaminya | "Kemarin sudah dibayar suami saya." |
-| **Kang Dedi** | Hari 8, 9 | Ojek. Menyogok untuk minyak 4 L, besoknya menagih janji | "Cepet ya Kang, ada orderan." |
+| **Kang Dedi** | Acak | Ojek, pembeli biasa | "Cepet ya Kang, ada orderan." |
+| **Pak Bondan** | Hari 8, 9 | Juragan katering di ujung desa, berkumis, baju cokelat. Menyogok Rp 50rb untuk minyak 4 L buat hajatan anaknya, besoknya menagih janji. Hanya muncul di event ini | "Ini ada sedikit buat rokok." |
 | **Bu Yati** | Sering | Musuh bebuyutan Bu Tejo. Event "Bu Tejo vs Bu Yati" | "Jangan bilang Bu Tejo ya, Pak." |
 | **Bu Haji Romlah** | Sering | Pengurus pengajian. Twist "pengajian akbar" | "Semoga jadi amal jariyah." |
 | **Mbah Karto** | Sering | Veteran, nostalgia harga zaman dulu | "Jaman mbah dulu ndak gini." |
