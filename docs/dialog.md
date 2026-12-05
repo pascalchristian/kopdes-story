@@ -186,7 +186,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
 1. **Petugas Agrinanas** (tamu)
    - "Pak, ada SKU baru dari gudang Agrinanas: telur."
    - "Harganya 2 ribu sebutir. Sudah saya update di daftar harga."
-   - _Telur baru muncul di tab Harga buku harian mulai hari 8._
+   - _Telur baru muncul di tab Harga buku harian mulai hari 8. Setelah kalimat ini, badge buku harian dan titik tab Harga menyala._
 2. **Anton** (tamu)
    - "Bro, DP udah kekumpul berapa?"
    - "Gw kasih tips. Tiap malam sisihin dikit dari kas kopdes, 50 ribu aja."
