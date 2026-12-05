@@ -302,6 +302,29 @@ Empat kunjungan. Ormas tanpa nama pemimpin.
 
 Perlu diubah di prototipe saat implementasi: penolakan hari 6 sekarang masih dihitung (`ormasNo`) dan memberi catatan ancaman.
 
+## Rencana ending versi 30 hari (disepakati 5 Des 2026)
+
+- **Hari 30:** tanpa tamu, langsung layar ending (rapel gaji, evaluasi).
+- **Berangkat dengan Anton:** layar ending langsung muncul setelah memilih berangkat (malam 27–29); hari sisanya dilewati.
+
+**Bertahan** (dicek dari atas):
+
+| Kondisi | Ending |
+| --- | --- |
+| Selisih kas masih ada | Mutasi ke Papua |
+| Integritas ≥ 75 dan Kepuasan ≥ 75 | Teladan |
+| Lainnya (default) | Aman |
+
+**Berangkat** (dicek dari atas; cut off sama dengan Teladan, tidak ada batas "rendah"):
+
+| Kondisi | Ending |
+| --- | --- |
+| Kepuasan ≥ 75 (termasuk kalau Integritas juga ≥ 75) | Diselamatkan warga |
+| Integritas ≥ 75 | Diselamatkan KBRI |
+| Lainnya (default) | Terdampar, disekap jadi admin penipuan online |
+
+Epilog: sumbangan Rp 1jt hari 23 → "berkat manajer kopdes anak-anak bisa sekolah lagi"; tidak ikut Anton → berita TV WNI disekap di Myanmar, Anton perekrut; berangkat → ironi "evaluasi hari 30 cuma isi formulir", rapel gaji hilang.
+
 ## Rencana: Anton → Myanmar dan klimaks hari 21–30 (ditampung 5 Des 2026)
 
 Pesan satirnya: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
@@ -335,4 +358,4 @@ Epilog ironi: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir." Pinj
 
 Korupsi = sekali saja "sisihkan dikit", atau menerima sogokan.
 
-Belum diputuskan: batas rendah/tinggi, siapa yang menyelamatkan kalau dua-duanya tinggi. (Pak Hendra dibuang.)
+Sudah diputuskan: lihat Rencana ending versi 30 hari di atas. (Pak Hendra dibuang.)
