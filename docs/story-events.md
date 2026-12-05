@@ -246,9 +246,10 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 | 21 | 🏛️ Setoran 3. ✈️ Anton menagih pelunasan Rp 2jt. Setelah lunas cuma bilang: "Tiket pesawat ke Bangkok udah gw pegang, Bro." (pemain mengira Thailand). Tidak bayar → DP hangus, Anton batal. 💸 Mas Rendy menagih sisa utang hari 14 (kalau ada) dan/atau menawarkan pinjaman baru, jatuh tempo hari 26. |
 | 22 | Pak Ujang minta THR (+Rp 50rb di baris gaji malam; tidak dibayar → besok Pak Kades sindir di WA). WA Anton: foto tiket Jakarta–Bangkok. |
 | 23 | Pak RT: atap sekolah bocor, warga urunan. Sumbangan dari Kas Pribadi: **Rp 1jt → Kepuasan +50** (flag ending: "berkat manajer kopdes anak-anak bisa sekolah lagi"); **Rp 500rb → +20**; **Rp 150rb → +5**; **Rp 0 → tanpa efek**. Pemain mengira Kas Pribadi sudah tidak dibutuhkan (Anton lunas), lalu hari 24 Anton minta Rp 1jt lagi. |
-| 24 | ✈️ Anton datang: butuh tambahan Rp 1jt untuk transportasi darat dari Bangkok ke Myanmar ("kantornya di perbatasan, adem"), paling lambat hari 26. **Pertama kali Myanmar disebut.** Malam 24–26: tombol "Transfer ke Anton (−Rp 1jt)". Pak Hendra belum diputuskan (usulan: korban Anton, hari 24 atau 25). |
+| 24 | ✈️ Anton datang: butuh tambahan Rp 1jt untuk transportasi darat dari Bangkok ke Myanmar ("kantornya di perbatasan, adem"), paling lambat hari 26. **Pertama kali Myanmar disebut.** Malam 24–26: tombol "Transfer ke Anton (−Rp 1jt)". |
 | 25 | 💰 Petugas Agrinanas: gaji manajer tidak cair (dirapel hari 30), peringatan evaluasi hari 30 memeriksa pembukuan. Kalau ada selisih, catatan "Selisih kas: Rp X". Malam 25: tombol "Tutup selisih" muncul pertama kali. |
 | 26 | 💸 Mas Rendy: bayar utang hari 21 / minta mundur ke 28 / bayar pakai pinjaman baru / pinjaman baru Rp 1jt dibayar Rp 1,5jt hari 28. Malam 26: kesempatan terakhir transfer ke Anton; tidak transfer → besok WA "DP hangus, Bro", opsi berangkat tidak muncul. |
+| 27 | 🚚 Tengkulak (Haji Asim) datang, sehari sebelum setoran 4. Ormas kunjungan ke-4 (minta Rp 300rb Kas Kopdes). |
 | 27–29 | Opsi malam "Berangkat sama Anton" (hanya kalau sudah transfer). |
 | 28 | 🏛️ Setoran 4. 💸 Mas Rendy menagih semua sisa utang. Tidak bisa bayar → game over, kecuali sudah berangkat malam 27 (keputusan final masih terbuka). |
 
@@ -273,7 +274,7 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 
 Urutan hari 28: Mas Rendy dulu, baru setoran 4 (opsi 2 bisa membuat setoran kurang). Tombol opsi 2 menyebut angkanya (−Kas Pribadi, −Kas Kopdes, Selisih kas +X).
 
-Masih terbuka: Pak Hendra. Ormas: lihat bagian Rencana ormas.
+Dibuang: Pak Hendra (mantan manajer) dan twist Pak Kades nongkrong. Ormas: lihat bagian Rencana ormas.
 
 ## Rencana ormas (disepakati 5 Des 2026, belum di prototipe)
 

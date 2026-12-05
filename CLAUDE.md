@@ -80,6 +80,6 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
 ## Keputusan terbuka
 
 - Batas "rendah/tinggi" untuk ending Myanmar, dan siapa yang menyelamatkan kalau Integritas dan Kepuasan sama-sama tinggi.
-- Pak Hendra (mantan manajer) jadi korban Anton atau tidak.
 - Simulasi ulang batas ending setelah sistem dua dimensi.
+- Rencana hari 16–28 dan alur ormas baru ada di `docs/story-events.md` (belum diimplementasi).
 - Sisa temuan playtest di `docs/feedback.md` (P3 alasan hasil tidak tampil, P4 "Bertahan 11 hari", P9–P11, P13, P15–P21).
