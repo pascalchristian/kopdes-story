@@ -104,7 +104,7 @@ Semua transaksi di meja dinilai dengan dua pertanyaan yang sama, termasuk kasbon
 - **Stempel (satu kata, angka di gelembung):** PAS hijau (beres), KURANG oranye (sebagian tanpa alasan aturan), DITOLAK merah (permintaan sah tidak dikasih), MELANGGAR merah, DIBATASI biru (bagian yang melanggar ditolak, sisanya dikasih), DITOLAK biru (permintaan melanggar ditolak semua). Kalau ada pelanggaran, MELANGGAR yang tampil.
 - **Amplop Kang Dedi** diterima: Integritas −2.
 - **Akibat cerita tetap:** ormas (ancaman, palak, HP), WA tengkulak (Kepuasan −4), Mbah Inah ditolak (Kepuasan −8 besoknya), Kang Dedi ingkar janji, cucu Mbah Inah, Bu Sumi bayar utang (Kepuasan +3).
-- **Tengkulak** punya pesanan nyata (minyak 6 L, beras 10 kg) dan bayar 2× harga. Tunjuk aturan batas membatasi pesanannya seperti pembeli biasa.
+- **Tengkulak** tetap menerima apa saja yang ditaruh dan bayar 2× harga. Ada yang dijual lewat kuota per orang: MELANGGAR (−2 / +1). Semua dalam kuota: PAS (+1 / +1). Tidak dijual apa-apa: DITOLAK biru (+1 / −2).
 - **Di luar sistem ini:** setoran, sisihkan dikit, silaturahmi, tagihan malam.
 
 ### Minta gratis atau kasbon
