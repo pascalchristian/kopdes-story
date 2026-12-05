@@ -245,7 +245,7 @@ Urutan pegawai di semua layar (pagi, buku harian, malam) mengikuti tanggal masuk
 
 ## Animasi grup WA
 
-Pesan di grup WA pagi muncul satu per satu dari atas ke bawah (jeda sekitar 0,45 detik), tiap pesan jatuh sedikit lalu memantul ke posisinya. Mati kalau HP disetel kurangi gerakan.
+Pesan di grup WA pagi muncul satu per satu dari atas ke bawah (jeda sekitar 0,45 detik), tiap pesan naik dari bawah lalu memantul ke posisinya, seperti aplikasi chat. Mati kalau HP disetel kurangi gerakan.
 
 ## Stok habis
 
