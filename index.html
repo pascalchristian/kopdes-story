@@ -47,9 +47,9 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 .wab{padding:8px;display:flex;flex-direction:column;gap:6px}
 .msg{background:#fff;border-radius:8px;padding:4px 9px;max-width:88%;font-size:15px;box-shadow:0 1px 0 rgba(0,0,0,.12)}
 .msg i{display:block;font-style:normal;font-weight:800;font-size:13px}
-/* pesan WA muncul satu per satu, naik dari bawah lalu memantul */
-.wab .msg{animation:waIn .5s cubic-bezier(.34,1.6,.64,1) both;animation-delay:calc(var(--i,0)*.45s + .2s)}
-@keyframes waIn{from{opacity:0;transform:translateY(18px)}60%{opacity:1}to{opacity:1;transform:none}}
+/* pesan WA muncul satu per satu, jatuh dari atas lalu memantul */
+.wab .msg{animation:waIn .5s cubic-bezier(.34,1.6,.64,1) both;animation-delay:calc(var(--i,0)*.3s + .2s)}
+@keyframes waIn{from{opacity:0;transform:translateY(-14px)}60%{opacity:1}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.wab .msg{animation:none}}
 .msg.sys{align-self:center;background:#fdf3c4;font-size:13px;text-align:center;max-width:100%}
 .msg.dm{background:#dcf8c6;align-self:flex-end}
