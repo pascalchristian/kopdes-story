@@ -259,3 +259,11 @@ Tombol debug **"Mundur 1 hari"** memulihkan state di awal hari sebelumnya (snaps
 ## Balasan kartu keputusan terlalu cepat hilang (5 Des 2026) ✅
 
 Pesan pelunasan Anton hari 14 hilang dalam 1,5 detik, jadi pemain tidak tahu ada pelunasan Rp 2jt hari 21. Sekarang semua balasan setelah kartu keputusan menunggu ketukan "→" (bisa beberapa kalimat, dengan penghitung 1/3). Balasan Anton setelah DP dipecah jadi tiga kalimat, dan catatan pelunasan memberi titik merah di buku harian.
+
+## Tampungan 5 Des 2026: setoran jadi kriteria evaluasi petugas ke-4
+
+- Gajian petugas sekarang menilai 3 hal (pelanggaran, listrik/kebersihan, gaji pegawai). Tambah kriteria ke-4: **setoran ke Pak Kades**.
+- Hanya dinilai di gajian yang 5 hari sebelumnya ada setoran: hari 10 (setoran 7), hari 15 (setoran 14), hari 25 (setoran 21). Gajian hari 20 tidak menyebut setoran.
+- Setoran kurang → dihitung satu kegagalan (bonus gaji turun satu tingkat). Kalimat: "Setoran ke Pak Kades kemarin kurang, Pak. Pusat nanya." Setoran penuh: "Setoran minggu ini lancar."
+- Flag `kurangSetor` tetap membatalkan Teladan; setoran kurang **tidak** masuk selisih kas.
+- Status: dicatat, belum diimplementasi (berlaku juga untuk prototipe hari 10 dan 15).
