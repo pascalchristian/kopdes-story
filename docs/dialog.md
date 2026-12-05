@@ -476,8 +476,9 @@ _Tidak ada tamu cerita. Teh Imas masih izin._
      - "Nomor tak dikenal kirim 40 pesan: "BAYAR UTANG ANDA." Ibu-ibu grup WA ikut dapat. Kepuasan −2."
      - "Foto KTP-mu disebar ke grup WA warga dengan tulisan "DICARI". Kepuasan −2."
 2. **Ormas** (kunjungan ke-3, minta gratis: minyak 4 L)
-   - Asep live: "Itu masih ngerekam? ...Ya udah. Minyak 4 liter, buat syukuran posko."
-   - Tanpa live: "Pak, posko mau syukuran. Minyak 4 liter ya, buat goreng-goreng."
+   - Asep live: "Itu masih ngerekam? ...Ya udah. Minyak 4 liter, buat syukuran posko. Kalau kurang, kasih semua yang ada."
+   - Tanpa live: "Pak, posko mau syukuran. Minyak 4 liter ya, buat goreng-goreng. Kalau kurang, ambil semua aja."
+   - _Kalau stok minyak kurang dari 4 L dan semua dikasih, dihitung dikasih penuh (bukan penolakan, Kepuasan +1)._
    - _Penolakan ke-1: "Oke. Hati-hati di jalan pulang, Pak." Ke-2: "Bapak ini nggak kapok ya."_
 
 _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi selama masih berutang, seperti kartu Anton._
@@ -540,6 +541,8 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
     - **Tetap Rp 30rb** → "Hmm. Kita lihat saja nanti, Pak."
 
 ### Hari 23
+
+**Kartu pagi (halaman 2):** "Semalam hujan deras sampai subuh. Kabarnya atap SD Sukamundur ambrol sebagian."
 
 **Grup WA pagi** (dari keputusan Pak Ujang)
 - Dinaikkan: **Pak Ujang:** Terima kasih Pak Manajer! Semangat kerja saya naik 33%. / **Pak RT:** Kerjanya kapan?
