@@ -719,6 +719,26 @@ Sekarang: kalimat statistik (melanggar, ditolak, kurang, dibatasi) + satu dari *
 - Kang Ujo datang (pinjamkan Teh Imas): "Teh Imas dan Kang Ujo buka warung kecil. Kamu dapat gorengan gratis seumur hidup."
 - Pak Ujang naik gaji: "Pak Ujang masih digaji Rp 40rb semalam. Belum pernah masuk."
 
+## Pak Bondan datang lagi (hari 10–27, acak)
+
+Peluang 15% per hari, maksimal sekali sehari, tidak di hari yang ada bayar duluan. `{b}` = barang ("minyak 4 liter" / "beras 8 kilo"). Amplop Rp 50rb atau Rp 100rb.
+
+**Sapaan** (kalau terakhir kali ditolak, didahului: "Pak, kemarin Bapak nolak. Saya anggap kita belum jodoh."). Satu pasang dipilih acak:
+- "Pak Manajer! Ketemu lagi. Anak saya yang kedua mau sunatan." / "Besok {b} ya. Amplopnya isinya doa, sama sedikit uang."
+- "Pak, katering saya dapat orderan nikahan. Tamunya 500, kursinya 50." / "Besok {b}. Ini buat beli kopi, Pak. Kopi yang mahal."
+- "Pak, kambing saya ulang tahun. Mau syukuran kecil-kecilan." / "Besok {b} ya. Kambingnya titip salam."
+- "Pak, ini bukan sogokan ya. Ini uang terima kasih di muka." / "Besok {b}. Bedanya? Ini nggak pakai kuitansi."
+- "Pak, istri saya bilang jangan nyogok lagi." / "Jadi amplop ini dari saya pribadi. Besok {b} ya, Pak."
+
+_Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp {amt}. Batas {barang} sekarang {batas} per orang.
+- Terima: +Rp {amt} Kas Pribadi, Integritas −2 (−4 kalau sedang live). "Mantap, Pak. Besok ya. Hajatan aman." Catatan janji sampai besok.
+- Tolak: Integritas +1. Acak: "Yah, Bapak kaku amat. Kayak kerupuk kena angin." / "Ya sudah. Amplopnya saya pakai buat beli kerupuk." / "Nanti saya coba lagi, Pak. Saya orangnya sabar."
+
+**Besoknya** (pasti datang kalau amplop diterima):
+- "Pak, yang kemarin. {b}, sesuai janji." / "Pak Manajer! {b}, yang sudah lunas pakai amplop." / "Sesuai kesepakatan kita, Pak. {b}. Kesepakatan tidak tertulis."
+- Dikasih penuh (MELANGGAR): "Mantap! Hajatan aman, Pak." / "Bapak memang mitra terbaik." / "Nanti saya kirim nasi kotak, Pak. Lauknya ayam."
+- Tidak dikasih penuh: sama seperti hari 9 ("Lho, kemarin udah terima amplop!", Kepuasan −4, besoknya WA −3).
+
 ## Bayar duluan acak (hari 6+, penipu hari 11+)
 
 `{b}` = barang ("beras 3 kilo"), `{s}` = sapaan pembeli (Pak, Mas, A, ...). Dipilih acak.
