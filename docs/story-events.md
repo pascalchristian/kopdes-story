@@ -255,4 +255,6 @@ Epilog ironi: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir." Pinj
 
 **Kalau bertahan:** evaluasi hari 30 tetap **memeriksa pembukuan**. Kalau pernah sisihkan atau setoran kurang, pemeriksa menemukan selisihnya, tapi memutuskan cukup **mutasi ke Papua**, tidak dipidana. Hukuman paling berat di game = mutasi. Epilog kalau tidak ikut Anton: "Seminggu kemudian, berita TV: puluhan WNI disekap di Myanmar. Wajah Anton muncul sebagai perekrut."
 
-Belum diputuskan: batas rendah/tinggi, siapa yang menyelamatkan kalau dua-duanya tinggi, berapa kali sisihkan = korupsi, Pak Hendra (mantan manajer) jadi korban Anton atau tidak.
+Korupsi = sekali saja "sisihkan dikit", atau menerima sogokan.
+
+Belum diputuskan: batas rendah/tinggi, siapa yang menyelamatkan kalau dua-duanya tinggi, Pak Hendra (mantan manajer) jadi korban Anton atau tidak.

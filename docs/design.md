@@ -342,7 +342,7 @@ Satir: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
 
 - Pinjol belum lunas: baris "Tapi…" (debt collector datang ke rumah orang tua).
 - Epilog ironi: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir." Rapel gaji hilang.
-- **Korupsi** = pernah "sisihkan dikit" atau menerima sogokan (jumlah minimal belum diputuskan).
+- **Korupsi** = pernah "sisihkan dikit" (sekali saja sudah dihitung) atau menerima sogokan.
 - Belum diputuskan: batas rendah/tinggi, siapa yang menyelamatkan kalau dua-duanya tinggi.
 
 ## Rencana berikutnya
