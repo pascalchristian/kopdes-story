@@ -298,7 +298,7 @@ Empat kunjungan. Ormas tanpa nama pemimpin.
 
 **Detail yang sudah diputuskan:**
 - Game over penolakan ke-3: pagi hari 28 langsung pindah ke layar ending (dihadang di jembatan). Pemain yang berangkat dengan Anton malam 27 lolos.
-- Uang hari 27: **Rp 300rb**, lewat kartu keputusan (bukan meja). Dialog: "Nggak usah dicatat, Pak. Bilang aja uangnya hilang." Pilihan Kasih: −Rp 300rb [K] · Selisih kas +Rp 300rb · Integritas −2. Setelah dikasih, catatan selisih langsung diperbarui ("termasuk uang ormas Rp 300rb").
+- Uang hari 27: **Rp 300rb**, lewat kartu keputusan (bukan meja). Dialog: "Nggak usah dicatat, Pak. Bilang aja uangnya hilang." Pilihan Kasih: −Rp 300rb [K] · Selisih kas +Rp 300rb · Integritas −2. Setelah dikasih, catatan selisih langsung diperbarui ("termasuk uang ormas Rp 300rb"). Di Buku Kas Kopdes malam itu tercatat sebagai "Biaya keamanan".
 - Pemain tanpa utang pinjol yang memberi 3/3 tidak mendapat manfaat beking (wajar).
 - Hari 6: ancaman kecil tetap diucapkan ("Hati-hati di jalan pulang, Pak") tapi **tanpa catatan** di buku harian.
 
