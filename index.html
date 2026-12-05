@@ -169,7 +169,7 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 #dtext .react{color:var(--blue);font-weight:700;font-style:italic}
 #dord{margin-top:auto;display:flex;gap:6px;align-items:center;overflow:hidden;flex-wrap:nowrap}
 #dord .ord{display:flex;gap:6px;flex-wrap:nowrap}#dord .pat{flex:1;min-width:30px;margin:0}
-.tag{background:#ffe1a8;border-radius:3px;padding:0 6px;font-weight:800;font-size:13px;white-space:nowrap}
+.ppl{display:flex;gap:4px;align-items:center;border-left:2px dashed #c9b48a;padding-left:6px;flex:none}.tag{background:#ffe1a8;border-radius:3px;padding:0 6px;font-weight:800;font-size:13px;white-space:nowrap}
 #counter{position:relative}
 #stamp{display:none;position:absolute;z-index:6;white-space:nowrap;pointer-events:none;left:12px;top:10px;transform:rotate(-6deg);border:4px solid;font:700 21px var(--px);padding:1px 10px;background:rgba(255,250,240,.93);letter-spacing:1px;pointer-events:none}
 #stamp.on{display:block;animation:stp .25s}#stamp.bad{color:var(--red)}#stamp.ok{color:var(--ok)}#stamp.blue{color:#2a6fc0}#stamp.orange{color:#d07a12}
@@ -549,7 +549,8 @@ function pointRule(id){const c=cur();if(!c||S.lock)return;c.pts=c.pts||[];if(!c.
   if(o&&mx&&o.q>mx){o.orig=o.orig||o.q;o.q=mx;c.pointedOk=true;const it=S.counter.find(x=>x.k===k&&x.staff);if(it&&it.q>mx){S.stock[k]+=it.q-mx;it.q=mx}
    setMood('angry');say(`${ch?pick(['Masa dibatasi?','Aturan apa sih?','Yah...']):''} Ya udah, ${LBL[k].toLowerCase()} ${fq(k,mx)} ${UNIT[k]} aja.`.trim());drawOrder(c);renderCounter();renderCrew();return}}
  say(pick(['Hah? Saya nggak melanggar itu kok, Pak.','Maksudnya apa, Pak? Saya cuma mau belanja.','Lho, itu kan nggak ada hubungannya.']))}
-function drawOrder(c){const d=$('#dord');if(!d||!c.order)return;const pat=d.querySelector('.pat');d.innerHTML=(c.type==='free'?`<span class="tag">${c.claim?'Katanya sudah dibayar':isKasbon(c)?'Bayar nanti':'Minta gratis'}</span>`:c.type==='pungli'?'<span class="tag">Minta gratis</span>':'')+'<div class="ord">'+c.order.map(o=>(o.orig?`<span class="oi strike">${fq(o.k,o.orig)}</span>`:'')+`<span class="oi">${ICON[o.k]}${fq(o.k,o.q)} ${UNIT[o.k]}</span>`).join('')+'</div>';if(pat)d.appendChild(pat)}
+function ppHtml(c){const p=c.prepay;return p?`<span class="ppl"><span class="tag">Untuk besok</span><span class="oi">${ICON[p.k]}${fq(p.k,p.q)} ${UNIT[p.k]}</span></span>`:''}
+function drawOrder(c){const d=$('#dord');if(!d||!c.order)return;const pat=d.querySelector('.pat');d.innerHTML=(c.type==='free'?`<span class="tag">${c.claim?'Katanya sudah dibayar':isKasbon(c)?'Bayar nanti':'Minta gratis'}</span>`:c.type==='pungli'?'<span class="tag">Minta gratis</span>':'')+'<div class="ord">'+c.order.map(o=>(o.orig?`<span class="oi strike">${fq(o.k,o.orig)}</span>`:'')+`<span class="oi">${ICON[o.k]}${fq(o.k,o.q)} ${UNIT[o.k]}</span>`).join('')+'</div>'+ppHtml(c);if(pat)d.appendChild(pat)}
 function isKasbon(c){return c.type==='free'&&!c.claim&&c.ask!=='gratis'&&(S.day<3||/nanti|besok|ngebon|gajian|bayar/i.test(c.line||''))}
 function joined(k){return S.day>=STAFF[k].join&&!S.staff[k].gone}
 function isIzin(k,d){return k==='rini'?S.flags.riniIzin===d:k==='imas'?(d===16||d===17)&&!!S.flags.imasIzin:false}
@@ -638,7 +639,7 @@ function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['te
   const n=d<=2?1:d<=7?1+rnd(2):2+rnd(2);q.push({type:'buy',id,order:shuf(items).slice(0,n).map(k=>({k,q:qty(k)})),pat:Math.max(24,40-d)})}
  st.forEach(([at,it])=>{const c={...it,pat:it.pat||36};if(c.order)c.order=c.order.map(o=>({...o}));q.splice(Math.min(at,q.length),0,c)});
  /* bayar duluan: satu pembeli acak, paling banyak satu per hari, tidak di hari terakhir */
- if(d>=6&&d<LAST&&Math.random()<.2){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),pl=fill(pick(PP_PAY),brg(p.k,p.q),ch.call);c.prepay={...p,nid:'pp'+d};c.line0=pl}}
+ if(d>=6&&d<LAST&&Math.random()<.2){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&x.order.length<=2&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),pl=fill(pick(PP_PAY),brg(p.k,p.q),ch.call);c.prepay={...p,nid:'pp'+d};c.line0=pl}}
  /* penipu acak */
  if(d>=11&&Math.random()<.1){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&!x.prepay&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),b=brg(p.k,p.q);Object.assign(c,{type:'free',claim:'fake',order:[p],pat:30,line0:fill(isFem(ch)&&Math.random()<.4?PP_FAKE_F:pick(PP_FAKE),b,ch.call),refusedLine:pick(['Oh... masa sih? Ya udah deh.','Kok nggak ada ya? Lain kali aja.']),gaveLine:`Makasih, ${ch.call}. Hehe.`})}}
  /* pengambil titipan kemarin: pasti datang, di paruh awal antrean */
@@ -700,6 +701,7 @@ function arrive(){if(S.day>=8)newTray();skyTick();liveBadge();S.counter=[];S.loc
  autofill(c);
  const ord=c.order.map(o=>`<span class="oi">${ICON[o.k]}${fq(o.k,o.q)} ${UNIT[o.k]}</span>`).join('');
  showVisitor(ch.L,c.type==='free'?'neutral':'happy',`${ch.nm}${qn()}`,c.line,`${c.type==='free'?(c.claim?'<span class="tag">Katanya sudah dibayar</span>':'<div class="note">Minta gratis:</div>'):''}<div class="ord">${ord}</div><div class="pat"><i id="pb" style="width:100%"></i></div>`,true);
+ if(c.prepay){const o=$('#dord .ord');if(o)o.insertAdjacentHTML('afterend',ppHtml(c))}
  renderCounter();renderTabs();renderStation()}
 function showVisitor(L,mood,name,line,extra,isHtml){const dd=$('#dord');if(dd)dd.className='';const dl=$('#dlg');if(dl&&!(cur()&&cur().type==='guest'))dl.classList.remove('g');const cu=$('#cust');cu.innerHTML=person(L,mood);cu.classList.remove('in');void cu.offsetWidth;cu.classList.add('in');
  $('#plate').className='';$('#plate').innerHTML=isHtml?name:esc(name);const nx=$('#next');if(nx)nx.classList.remove('ask');$('#dtext').innerHTML=`“${esc(line)}”`;$('#dord').innerHTML=(extra||'').replace(/<div class="note">Minta gratis:<\/div>/,`<span class="tag">${cur()&&cur().type==='free'&&isKasbon(cur())?'Bayar nanti':'Minta gratis'}</span>`).replace(/<div class="note">[^<]*<\/div>/g,'')}
