@@ -257,7 +257,7 @@ Petugas Agrinanas (gajian) menggantikan sidak acak. Kode sidak sudah dihapus dar
 
 - **HUD:** dua chip, ikon toko 🏪 untuk **Kas Kopdes** (kuning) dan ikon dompet 👛 untuk **Kas Pribadi** (biru). Angka disingkat ("2,26 jt", "450 rb"). Perubahan uang muncul di chip yang benar. Chip Kas Pribadi muncul setelah Anton.
 - **Saat Kas Pribadi pertama muncul** (setelah Anton hari 3): popup "Sekarang ada dua kas" yang menjelaskan ikon pertama = Kas Kopdes, ikon kedua = Kas Pribadi.
-- **Saat pertama kali pinjam ke Mas Rendy:** chip ketiga **Utang** (merah muda, ikon rantai) muncul di HUD bersama popup "Sekarang kamu punya utang": "Utang: pinjaman yang harus dibayar dari Kas Pribadi. Angkanya di pojok kanan atas." / "Bayar sebelum jatuh tempo. Kalau tidak, penagih yang datang." Sesudahnya ikon rantai dipakai di tombol kartu (misal "+Rp 500rb [P] · Rp 750rb [U] hari 19", "lunas [U]").
+- **Saat pertama kali pinjam ke Mas Rendy:** chip ketiga **Utang** (merah muda, ikon rantai) muncul di HUD bersama popup "Sekarang kamu punya utang": "Utang: pinjaman yang harus dibayar dari Kas Pribadi. Angkanya di pojok kanan atas." / "Pastikan uangnya ada saat jatuh tempo. Kalau tidak, ada akibatnya." Sesudahnya ikon rantai dipakai di tombol kartu (misal "+Rp 500rb [P] · Rp 750rb [U] hari 19", "lunas [U]").
 - **Malam:** dipisah jadi **Buku Kas Kopdes** (penjualan, tagihan, sisa kas) dan **Kantong Pribadi** (gaji, kerja online, hadiah, palakan, isi kantong, target DP). "Sisihkan dikit" jadi baris pindah 🏪 → 👛 di antara keduanya.
 - **Popup keputusan:** setiap efek uang diberi ikon dompetnya.
 
