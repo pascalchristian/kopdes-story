@@ -183,7 +183,7 @@ Variasi yang lucu: Pak Ujang minta tambahan padahal tidak pernah kerja, dan Asep
 | **Bu Tejo vs Bu Yati** | Hari 7+ | Bu Tejo minta Bu Yati jangan dikasih banyak, lalu Bu Yati datang | Sesuai aturan → Bu Tejo ngomel di WA. Dikurangi → melanggar. Murni drama |
 | **Pak Ujang muncul** | Acak setelah ia gabung | Datang, foto di meja, pulang. Caption di WA: "Kerja keras hari ini 💪" | Tanpa pilihan, pengingat gajinya tetap ditagih |
 | **Timbangan rusak** | Pagi acak | Timbangan miring 0,5 kg | Beli baru → Kas −. Biarkan → semua beras kurang, berisiko ketahuan |
-| **Mantan manajer** | Hari 9–12 | Pak Hendra, kabur ke Malaysia lalu pulang karena rindu sambal | Ngobrol: bocoran "sisihkan dikit" dan lolos sidak, foreshadow ending kabur |
+| **Mantan manajer** | Hari 9–12 | Pak Hendra, kabur ke Malaysia lalu pulang karena rindu sambal | Ngobrol: bocoran "sisihkan dikit" dan lolos sidak, foreshadow ending kabur | *(dibuang 5 Des 2026)*
 | **Mbak Rini pinjam uang** | Hari 15+ | Butuh Rp 200 ribu untuk anaknya | Kasih → dia tidak akan mundur walau gaji telat. Tolak → diam-diam cari kerja lain |
 | **Tengkulak balas dendam** | Setelah 2× ditolak | Buka warung di seberang | Pembeli harian berkurang |
 | **Lomba kopdes terbaik** | Kabar hari 10, nilai hari 15 | Juri menyamar jadi pembeli biasa | Dilayani pas → Kepuasan dan Integritas naik besar. Salah → Pak Kades malu di depan Camat |
@@ -334,4 +334,4 @@ Epilog ironi: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir." Pinj
 
 Korupsi = sekali saja "sisihkan dikit", atau menerima sogokan.
 
-Belum diputuskan: batas rendah/tinggi, siapa yang menyelamatkan kalau dua-duanya tinggi, Pak Hendra (mantan manajer) jadi korban Anton atau tidak.
+Belum diputuskan: batas rendah/tinggi, siapa yang menyelamatkan kalau dua-duanya tinggi. (Pak Hendra dibuang.)
