@@ -29,7 +29,7 @@ Tidak ada teks tutorial. Setiap mekanik, aturan, pegawai, barang baru, atau opsi
 
 **Petugas kabupaten** adalah satu karakter dengan banyak peran: tutorial hari 1, mengumumkan aturan baru dan kiriman barang, serta datang tiap 5 hari untuk review dan gajian. Tidak ada karakter "inspektur" terpisah.
 
-Contoh: petugas kabupaten datang di hari 7, "Pak, besok ada kiriman telur. Tolong dijual, yang retak jangan." Besoknya telur mulai dijual. **(rencana)**
+Contoh: petugas kabupaten datang di hari 7, "Pak, besok ada kiriman telur. Tolong dijual." Besoknya telur mulai dijual. **(rencana)**
 
 ### Yang belum dikenalkan tidak boleh kelihatan
 
@@ -108,7 +108,6 @@ Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Layani sesuai pe
 | 3 | Pak Kades | Beras maks 5 kg/orang | Batas jumlah, tunjuk aturan |
 | 5 | Petugas kabupaten | Wajib bayar kontan | Menolak kasbon dan gratis |
 | 6 | Petugas kabupaten | Minyak maks 2 L/orang | Dua batas sekaligus |
-| 8 | Petugas kabupaten | Telur retak dilarang dijual | Cek barang, bukan cuma jumlah |
 | 14 | Pak RT | Dilarang beli untuk dijual lagi | Membaca ucapan pembeli |
 | 17 | Petugas kabupaten | Lansia boleh beras 2× batas | Pengecualian aturan |
 | 20 | Camat (WA) | Satu orang sekali belanja per hari | Mengingat siapa yang sudah datang |
@@ -208,7 +207,7 @@ Waktu sabar berhenti saat popup Siapkan atau buku harian terbuka. Kalau waktunya
 
 ### Rak telur
 
-Rak baru untuk tiap pembeli: 10 telur, 1–2 di antaranya retak dengan label RETAK. Pembeli tidak pernah minta lebih dari jumlah telur utuh (maksimal 8). Strip popup menampilkan "Pesanan · dipilih · kurang".
+Telur pakai satu inventori seperti minyak dan beras. Rak 10 lubang hanya visual: menampilkan telur sebanyak stok (maksimal 10). Pemain mengetuk telur untuk memilih, lalu "Taruh n butir" mengurangi stok. Batal dari meja mengembalikan ke stok. Strip popup menampilkan "Pesanan · dipilih · kurang".
 
 ### Toko tutup lebih awal (dihapus)
 
@@ -342,9 +341,9 @@ Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris
 - Perluasan ke 30 hari dengan setoran mingguan dan petugas kabupaten hari 25.
 
 
-## Telur retak
+## Telur retak (hiasan)
 
-Telur retak hanya visual untuk minigame memilih telur. Stok hanya menghitung telur utuh; telur retak tidak mengurangi stok dan dibuang saat pembeli berikutnya datang. Telur retak hanya muncul kalau rak penuh (10 butir), jadi pembeli selalu bisa dapat sampai batas 8 butir.
+Telur retak bukan bagian gameplay dan bukan aturan. Tiap pembeli, 0–2 lubang rak diisi telur retak sebagai hiasan: tidak bisa diketuk, tidak dihitung stok, tidak ada penalti.
 
 
 ## Font angka
@@ -367,7 +366,6 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 | Kasih melebihi batas | −2 | +2 |
 | Tolak kasbon/gratis | +1 | −2 |
 | Kasih kasbon atau gratis | −3 | +3 |
-| Jual telur retak (setelah aturan) | −1 | −2 |
 | Jual ke tengkulak melebihi batas | −2 per barang | — |
 | Sisihkan dikit (per malam; pagi berikutnya muncul kartu "hati nurani" di layar Sebelum buka) | −3 | — |
 | Silaturahmi (malam) | +2 | +2 |

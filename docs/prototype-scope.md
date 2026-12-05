@@ -75,10 +75,9 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Malam:** baris gaji Pak Ujang muncul, dengan keterangan "tak pernah masuk".
 
 ### Hari 8
-- **Aturan baru:** telur retak dilarang dijual.
 - **Pagi:** kotak telur muncul di stok kiriman.
 - **Siang:**
-  1. **Petugas kabupaten** (tamu pertama): "Mulai hari ini kopdes jual telur. Yang retak jangan dijual." Baris Telur muncul dengan tombol Siapkan.
+  1. **Petugas kabupaten** (tamu pertama): "Mulai hari ini kopdes jual telur dari kabupaten. Harganya 2 ribu sebutir." Baris Telur muncul dengan tombol Siapkan.
   2. **Anton** (tamu kedua, kalau sudah kenal): "Tiap malam sisihin 50 ribu dari kas kopdes. Nggak ada yang ngitung." Membuka "Sisihkan dikit".
   3. **Kang Dedi** menyogok Rp 50rb: "Besok minyak 4 liter ya." Kalau diterima, catatan: "Kang Dedi kasih amplop Rp 50rb, minta minyak 4 L hari 9."
   4. **Pak Darto** (tamu): "Dik, kemarin ada orang kota nanya-nanya ke rumah saya. Mau borong beras katanya, bayar dobel. Hati-hati, nanti warga nggak kebagian." Aba-aba sebelum tengkulak datang di hari 9.
@@ -108,7 +107,6 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 | 3 | Wajib bayar kontan |
 | 4–5 | + Beras maks 5 kg/orang |
 | 6–7 | + Minyak maks 2 L/orang |
-| 8–10 | + Telur retak dilarang dijual |
 
 Angka batas tidak berubah setelah diumumkan.
 
@@ -133,7 +131,7 @@ Angka batas tidak berubah setelah diumumkan.
 | Kas Pribadi di HUD dan Kantong Pribadi di malam | Hari 5 (gaji pertama) |
 | Target DP Anton | Hari 5 |
 | Kerja online, silaturahmi | Malam hari 6 |
-| Telur (stok, baris siang, aturan retak) | Hari 8 |
+| Telur (stok, baris siang) | Hari 8 |
 | Sisihkan dikit | Malam hari 8 |
 
 ## Catatan UI

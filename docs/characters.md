@@ -29,7 +29,7 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
 - **Sifat:** birokrat datar, bawa map, sesekali curhat soal anggaran.
 - **Mekanik:**
   - Tutorial kontrak di hari 1 (tamu pertama): aturan, gajian tiap 5 hari, setoran tiap 7 hari, evaluasi hari 30
-  - Mengumumkan aturan baru sehari sebelumnya (wajib kontan, batas minyak, telur retak, dan seterusnya)
+  - Mengumumkan aturan baru sehari sebelumnya (wajib kontan, batas minyak, dan seterusnya)
   - Mengabarkan kiriman barang baru (telur) dan kiriman yang dipotong
   - Datang tiap 5 hari (hari 5, 10, 15, 20, 25) untuk **review dan gajian**: cek pelanggaran, listrik/kebersihan, dan gaji pegawai; bonus, gaji pokok, atau potongan (tanpa amplop)
   - Hari 25: gaji telat ("SP2D belum turun"), dirapel ke evaluasi hari 30

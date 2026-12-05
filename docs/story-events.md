@@ -29,7 +29,7 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | 6 | Pak Kades: "Malam ini main ke rumah dong, Dik." | Opsi malam: silaturahmi |
 | 6 | Ormas minta beras gratis "buat posko" | Ormas: penolakan dihitung, akibatnya makin berat |
 | 6 | Pak Kades: "Besok setoran perdana ya. Siapin kasnya." | Popup setoran |
-| 7 | Petugas kabupaten: "Besok ada kiriman telur. Tolong dijual, yang retak jangan." | Telur mulai dijual, aturan telur retak |
+| 7 | Petugas kabupaten: "Besok ada kiriman telur. Tolong dijual." | Telur mulai dijual |
 | 9 | Petugas kabupaten: "Kiriman minyak minggu ini dipotong, cuma 8 liter." | Stok terbatas |
 | 10 | Asep: "Besok saya izin TikTok live ya, Pak." | Twist harian pertama |
 | 12 | Pak Darto: "Ada orang kota nanya-nanya borong beras, Dik." | Tengkulak (Haji Asim) |
@@ -198,7 +198,7 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 5 | Bayar kontan | 💰 Gaji (petugas kabupaten sekalian kabari minyak dibatasi besok). Bu Darto ambil. Pembeli minta kasbon pertama yang harus ditolak. → Mas Gilang: kerja online | — |
 | 6 | Minyak maks | Mbah Inah sakit. Ormas minta beras. → Pak Kades: silaturahmi, setoran besok | — |
 | 7 | | 🏛️ Setoran 1. Pak Ujang gabung. → telur | — |
-| 8 | Telur retak | Telur mulai dijual. Anton (tamu kedua): sisihkan dikit. Kang Dedi menyogok | — |
+| 8 | Telur | Telur mulai dijual. Anton (tamu kedua): sisihkan dikit. Kang Dedi menyogok | — |
 | 9 | | Kang Dedi menagih janji. Tengkulak. Cucu Mbah Inah. Mbak Rini minta tambahan | — |
 | 10 | | 💰 Gaji. Asep gabung. Penipu "sudah dibayar". → Asep izin live | — |
 | 11 | | Tunjuk aturan mulai wajib di beberapa pembeli. Ormas minta uang Rp 50 rb | Asep live |
