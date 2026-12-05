@@ -279,7 +279,6 @@ _Kalau Asep sudah mundur: Bu Tejo "Kopdes sekarang ada yang ngerekam ya?" / Pak 
 **Kartu pagi (mulai hari 11, setiap hari)**
 
 - Asep hadir: "Asep live hari ini. Setiap pelanggaran, Integritas berkurang 2× lipat."
-- Asep telat: "Asep telat. Begitu dia datang, live mulai. Setiap pelanggaran, Integritas berkurang 2× lipat."
 - Asep bolos: "Asep tidak datang. Status WA-nya: "kerja tapi gak dibayar 🙃". Hari ini tidak ada live."
 
 **Siang**
@@ -407,4 +406,4 @@ Muncul kalau warga biasa minta dengan alasan utang lalu dikasih (hari mana pun).
 - Kebersihan nunggak: "Uang kebersihan belum dibayar: sampah menumpuk di depan toko. Kepuasan −3."
 - Pak Ujang tidak digaji: "Pak Ujang mengirim pesan suara 4 menit ke Om Kades soal gajinya. Kepuasan −4."
 - Pegawai mundur (3× tidak digaji): "[Nama] mengundurkan diri. \"Maaf Pak, saya juga butuh makan.\"" · Asep: "Asep bikin video \"Kerja di Kopdes Gak Digaji\". 40 ribu views. Integritas −10."
-- Status pegawai: "Hadir, pegang [barang]." · "Telat. \"Lagi di jalan, Pak.\" Baru datang setelah dua pembeli." · "Bolos seharian. Gaji belum dibayar dua kali." · Pak Ujang: "Tidak datang. Online di grup WA." (hari 5: "Hadir. Duduk di pojok, main HP, lalu pulang jam 10.")
+- Status pegawai: "Hadir, pegang [barang]." · "Bolos seharian. Gaji semalam belum dibayar." (1×) · "Bolos lagi. Gaji belum dibayar dua kali." (2×) · Pak Ujang: "Tidak datang. Online di grup WA." (hari 5: "Hadir. Duduk di pojok, main HP, lalu pulang jam 10.")

@@ -117,7 +117,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Malam:** baris gaji Asep ("besok live dari kopdes").
 
 ### Hari 11 — Asep live
-- **Asep live permanen mulai hari 11**, setiap hari selama Asep ada di toko (digaji tadi malam; kalau telat, live mulai setelah dia datang). Selama live, **setiap pelanggaran di meja Integritas ×2** (−2 jadi −4). Kepuasan tidak berubah. Sisihkan dikit dan amplop tidak ikut dikali.
+- **Asep live permanen mulai hari 11**, setiap hari selama Asep ada di toko (digaji tadi malam). Selama live, **setiap pelanggaran di meja Integritas ×2** (−2 jadi −4). Kepuasan tidak berubah. Sisihkan dikit dan amplop tidak ikut dikali.
 - Kalau Asep tidak digaji, tidak ada live. Ini sengaja: pemain boleh tidak menggaji Asep, dengan harga telur disiapkan sendiri, malam capek, dan video viral kalau dia mundur.
 - Tanda di layar siang: label **🔴 LIVE** (diam, tanpa kedip) di kanan bawah toko. Gelembung angka Integritas menunjukkan −4.
 - **Ormas kunjungan 2:** minta gratis beras 3 kg dan minyak 1 L (kalimatnya menyebut kamera kalau Asep live). Dikasih saat live → Integritas −4. Ditolak → penolakan ormas dihitung seperti biasa (penolakan ke-2 → besok dipalak Rp 150rb). Kalau Asep live, besok Asep mengomentari kejadiannya di grup WA.
@@ -162,7 +162,7 @@ Angka batas tidak berubah setelah diumumkan.
 
 ## Aturan umum hari 1–10
 - **Capek:** setelah kerja online atau silaturahmi, malam berikutnya hanya bisa tidur. Begitu juga kalau pegawai bolos dan barangnya disiapkan sendiri seharian.
-- **Pegawai tidak digaji:** 1× telat masuk, 2× bolos, 3× mundur.
+- **Pegawai tidak digaji:** 1× bolos, 2× bolos, 3× mundur. Pak Ujang tidak pernah masuk dan tidak pernah mundur (kalau tidak digaji, dia mengadu ke Om Kades, Kepuasan −4).
 - **Minta tambahan tidak dibayar:** bolos sehari, lalu normal.
 - **Ormas:** penolakan ke-1 hanya ancaman.
 
@@ -206,7 +206,7 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Hari 2, Pak Kades mengenalkan Mbak Rini dan menyebut daftar pegawai di buku harian: tab **Pegawai** muncul.
 - Hari 2, Bu Sumi kasbon dan membuka tab **Catatan**. Bu Sumi: "Pak, ngutang beras 3 kilo dulu ya. Hari 4 saya bayar, pas suami gajian. Catat aja di buku Bapak." Setelah dikasih: "Nah, udah kecatat tuh di buku kuning. Hari 4 saya lunasin, Pak." Pembeli berikutnya datang otomatis.
 - Hari 3, petugas menambah aturan wajib kontan di tab **Aturan** (tab ini sudah ada sejak hari 1). Papan aturan di layar pagi muncul mulai hari 2.
-- Setiap ada aturan baru (hari 3, 4, 6, 8), tombol kuning dapat titik merah dan tab Aturan diberi tanda sampai dibuka. Begitu juga tab Pegawai kalau ada pegawai telat atau bolos hari itu.
+- Setiap ada aturan baru (hari 3, 4, 6, 8), tombol kuning dapat titik merah dan tab Aturan diberi tanda sampai dibuka. Begitu juga tab Pegawai kalau ada pegawai bolos hari itu.
 - Catatan berisi kejadian penting, bukan cuma utang: janji bayar DP ke Anton di hari 14, ancaman ormas, janji Pak Bondan, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
 - Kasbon = minta gratis dengan alasan. Mulai hari 3, memberi = melanggar, menolak = taat aturan (lihat penilaian dua dimensi di design.md). Kasbon warga biasa tidak dicatat dan tidak pernah dibayar; petugas Agrinanas bilang begitu di hari 3. Hanya Bu Sumi (event cerita) yang dicatat dan kembali membayar di hari 4 dengan bonus Kepuasan +3.
 - Barang kurang: pembeli tetap bayar sesuai yang didapat, Kepuasan tetap turun.
@@ -238,7 +238,7 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 
 ## Tab Pegawai
 
-Urutan pegawai di semua layar (pagi, buku harian, malam) mengikuti tanggal masuk: Mbak Rini, Teh Imas, Pak Ujang, Asep. Format sederhana: nama pegawai di kiri, status hari ini di kanan: **Hadir**, **Telat** (gaji belum dibayar 1×; jadi Hadir setelah dia datang), **Tidak masuk** (gaji belum dibayar 2×, Mbak Rini saat tambahan seragam tidak dibayar, Pak Ujang selalu), atau **Mundur** (gaji belum dibayar 3×, tetap tampil di daftar).
+Urutan pegawai di semua layar (pagi, buku harian, malam) mengikuti tanggal masuk: Mbak Rini, Teh Imas, Pak Ujang, Asep. Format sederhana: nama pegawai di kiri, status hari ini di kanan: **Hadir**, **Tidak masuk** (gaji belum dibayar 1× atau 2×, izin, Mbak Rini saat tambahan seragam tidak dibayar, Pak Ujang selalu), atau **Mundur** (gaji belum dibayar 3×, tetap tampil di daftar).
 - Pengunjung di layar siang bergerak idle: turun sedikit lalu kembali (bukan naik, supaya badan bawah tidak terlihat terpotong). Mati kalau HP disetel kurangi gerakan.
 
 ## Stok habis
