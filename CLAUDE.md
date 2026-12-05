@@ -85,7 +85,7 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
 - Istilah: "meja" (bukan counter). Stempel tanpa alasan di stempelnya; angka detail di gelembung.
 - Dialog jangan membocorkan mekanik atau rumus (misalnya jangan bilang kiriman dihitung dari pembeli).
 - Telur retak boleh disebut sebagai flavour, tanpa efek gameplay.
-- Pak Bondan (juragan katering) = penyogok hari 8–9, lalu datang lagi acak hari 10–27 (20%/hari, 35% mulai hari 15, `G.bondanR`, `S.bdOffer`; terima = Integritas −2, −4 kalau live; tolak = +1; kalau terima, besok pasti datang via `S.bondanRet`, item buy `promise`). Satu-satunya penyogok. Kang Dedi = pembeli acak biasa.
+- Pak Bondan (juragan katering) = penyogok hari 8–9, lalu datang lagi acak hari 10–27 (25%/hari, 50% mulai hari 15, amplop selalu Rp 50rb, `G.bondanR`, `S.bdOffer`; terima = Integritas −2, −4 kalau live; tolak = +1; kalau terima, besok pasti datang via `S.bondanRet`, item buy `promise`). Satu-satunya penyogok. Kang Dedi = pembeli acak biasa.
 
 ## Keputusan terbuka
 

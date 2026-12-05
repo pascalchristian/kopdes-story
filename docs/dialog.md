@@ -726,7 +726,7 @@ Sekarang: kalimat statistik (melanggar, ditolak, kurang, dibatasi) + satu dari *
 
 ## Pak Bondan datang lagi (hari 10–27, acak)
 
-Peluang 20% per hari (hari 10–14) dan 35% per hari (hari 15–27), maksimal sekali sehari. Tidak menawarkan amplop baru di hari ia menagih janji. Di hari Bondan datang tidak ada bayar duluan. `{b}` = barang ("minyak 4 liter" / "beras 8 kilo"). Amplop Rp 50rb atau Rp 100rb.
+Peluang 25% per hari (hari 10–14) dan 50% per hari (hari 15–27), maksimal sekali sehari. Tidak menawarkan amplop baru di hari ia menagih janji. Di hari Bondan datang tidak ada bayar duluan. `{b}` = barang ("minyak 4 liter" / "beras 8 kilo"). Amplop selalu Rp 50rb.
 
 **Sapaan** (kalau terakhir kali ditolak, didahului: "Pak, kemarin Bapak nolak. Saya anggap kita belum jodoh."). Satu pasang dipilih acak:
 - "Pak Manajer! Anak saya mau sunatan." / "Sunatan yang kedua, Pak. Yang pertama kurang rapi. Besok {b} ya."
@@ -740,8 +740,8 @@ Peluang 20% per hari (hari 10–14) dan 35% per hari (hari 15–27), maksimal se
 - "Pak, ayam saya bertelur kotak. Mau saya rayakan." / "Besok {b} ya. Telurnya buat Bapak, kalau sudah bulat."
 - "Pak, ini amplop. Isinya bukan uang kok." / "Bercanda, Pak. Isinya uang. Besok {b} ya."
 
-_Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp {amt}. Batas {barang} sekarang {batas} per orang per hari.
-- Terima: +Rp {amt} Kas Pribadi, Integritas −2 (−4 kalau sedang live). "Mantap, Pak. Besok ya. Hajatan aman." Catatan janji sampai besok.
+_Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas {barang} sekarang {batas} per orang per hari.
+- Terima: +Rp 50rb Kas Pribadi, Integritas −2 (−4 kalau sedang live). "Mantap, Pak. Besok ya. Hajatan aman." Catatan janji sampai besok.
 - Tolak: Integritas +1. Acak: "Yah, Bapak kaku amat. Kayak kerupuk kena angin." / "Ya sudah. Amplopnya saya pakai buat beli kerupuk." / "Nanti saya coba lagi, Pak. Saya orangnya sabar."
 
 **Besoknya** (pasti datang kalau amplop diterima):
