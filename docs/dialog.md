@@ -550,9 +550,9 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
   - "Anak-anak sekarang belajar di teras. Warga urunan buat benerin."
   - "Seikhlasnya, Dik. Tapi kalau bisa yang besar, biar langsung jadi."
   - _Kartu: Urunan atap sekolah_ — Pak RT menyodorkan buku urunan bergaris.
-    - **Rp 1jt** [P] · Kepuasan +50 → "Masya Allah, Dik. Atapnya bisa langsung jadi minggu ini."
-    - **Rp 500rb** [P] · Kepuasan +20 → "Alhamdulillah, Dik. Separuh atap beres."
-    - **Rp 150rb** [P] · Kepuasan +5 → "Makasih, Dik. Lumayan buat beli seng."
+    - **Sumbang Rp 1jt** (keterangan: "Kepuasan +50"; semua tombol sumbang hijau) → "Masya Allah, Dik. Atapnya bisa langsung jadi minggu ini."
+    - **Sumbang Rp 500rb** (Kepuasan +20) → "Alhamdulillah, Dik. Separuh atap beres."
+    - **Sumbang Rp 150rb** (Kepuasan +5) → "Makasih, Dik. Lumayan buat beli seng."
     - **Belum bisa** → "Nggak apa-apa, Dik. Lain kali."
 
 ### Hari 24
