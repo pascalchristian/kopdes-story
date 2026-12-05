@@ -47,6 +47,10 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 .wab{padding:8px;display:flex;flex-direction:column;gap:6px}
 .msg{background:#fff;border-radius:8px;padding:4px 9px;max-width:88%;font-size:15px;box-shadow:0 1px 0 rgba(0,0,0,.12)}
 .msg i{display:block;font-style:normal;font-weight:800;font-size:13px}
+/* pesan WA muncul satu per satu, jatuh dari atas lalu memantul */
+.wab .msg{animation:waIn .5s cubic-bezier(.34,1.6,.64,1) both;animation-delay:calc(var(--i,0)*.45s + .2s)}
+@keyframes waIn{from{opacity:0;transform:translateY(-14px)}60%{opacity:1}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.wab .msg{animation:none}}
 .msg.sys{align-self:center;background:#fdf3c4;font-size:13px;text-align:center;max-width:100%}
 .msg.dm{background:#dcf8c6;align-self:flex-end}
 /* scene */
@@ -636,7 +640,7 @@ function pagePagi(){const d=S.day;let body,btn='Lanjut';const dx=document.getEle
  if(S.mp===0){const wa=(typeof WA[d]==='function'?WA[d]():WA[d]||[]).concat(S.waToday||[]).concat(S.kep<20?[['Pak Kades','Dik, warga banyak yang ngeluh nih. Kepuasan warga dijaga ya.']]:[]),ro=ruleObjs(d),prev=rules(d-1),isN=x=>d>1&&!prev.includes(x.t),nw=ro.filter(isN),old=ro.filter(x=>!isN(x)),fold=ro.length>4&&nw.length>0&&old.length>0;
   const li=x=>`<li>${esc(x.t)}${isN(x)?'<em>BARU</em>':''}</li>`;
   body=`<h1>Pagi, hari ${d}</h1><div class="wa"><div class="wah"><span>Warga Sukamundur</span><small>87 anggota</small></div><div class="wab" id="wab">
-${wa.map(([w,t])=>w==='sys'?`<div class="msg sys">${esc(t)}</div>`:`<div class="msg"><i style="color:${w.includes('Kades')?'#c0392b':w.includes('Ujang')?'#7a3b8f':'#2f6db3'}">${esc(w)}</i>${kw(esc(t))}</div>`).join('')}</div></div>
+${wa.map(([w,t],i)=>w==='sys'?`<div class="msg sys" style="--i:${i}">${esc(t)}</div>`:`<div class="msg" style="--i:${i}"><i style="color:${w.includes('Kades')?'#c0392b':w.includes('Ujang')?'#7a3b8f':'#2f6db3'}">${esc(w)}</i>${kw(esc(t))}</div>`).join('')}</div></div>
 ${d>=2?`<div class="card chalk"><h3>Aturan dari Agrinanas · hari ${d}</h3><ul>${(fold?nw:ro).map(li).join('')}</ul>${fold?`<ul id="oldl" hidden>${old.map(li).join('')}</ul><div class="old"><span>+${old.length} aturan lama masih berlaku</span><button class="oldb" id="oldb">Lihat ▾</button></div>`:''}</div>`:''}`}
  else{btn='Buka toko';const Q=S.queue,n=Q.length,r=RULES[d]||{};
   const tile=k=>{const on=k!=='telur'||d>=8,q=S.stock[k];

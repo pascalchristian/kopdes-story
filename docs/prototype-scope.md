@@ -243,6 +243,10 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 Urutan pegawai di semua layar (pagi, buku harian, malam) mengikuti tanggal masuk: Mbak Rini, Teh Imas, Pak Ujang, Asep. Format sederhana: nama pegawai di kiri, status hari ini di kanan: **Hadir**, **Tidak masuk** (gaji belum dibayar 1× atau 2×, izin, Mbak Rini saat tambahan seragam tidak dibayar, Pak Ujang selalu), atau **Mundur** (gaji belum dibayar 3×, tetap tampil di daftar).
 - Pengunjung di layar siang bergerak idle: turun sedikit lalu kembali (bukan naik, supaya badan bawah tidak terlihat terpotong). Mati kalau HP disetel kurangi gerakan.
 
+## Animasi grup WA
+
+Pesan di grup WA pagi muncul satu per satu dari atas ke bawah (jeda sekitar 0,45 detik), tiap pesan jatuh sedikit lalu memantul ke posisinya. Mati kalau HP disetel kurangi gerakan.
+
 ## Stok habis
 
 Kalau stok satu barang habis, baris barang di layar siang menampilkan label merah **STOK HABIS** dan latar barisnya kemerahan. Di popup Siapkan, angka stok juga diganti label merah yang sama (telur: "gudang habis").
