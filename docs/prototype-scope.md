@@ -35,9 +35,13 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 
 ### Hari 3
 - **Aturan baru:** wajib bayar kontan.
-- **Pagi:** papan aturan muncul untuk pertama kali.
+- **Pagi, grup WA:** Bu Haji Romlah mengeluh utang arisan Bu Wiwin tiga bulan tidak dibayar dan orangnya pindah; Bu Tejo: "Bilangnya 'besok' terus, besoknya nggak pernah datang." Papan aturan menandai "Wajib bayar kontan" BARU.
 - **Siang:**
-  1. **Petugas kabupaten** (tamu pertama): "Mulai hari ini kopdes wajib kontan." Dia memperkenalkan **buku harian** (tombol kuning muncul): tab Aturan untuk menunjuk aturan ke pembeli yang minta kasbon atau gratis, dan tab Catatan. Kalau Bu Sumi dikasih kasbon kemarin, utangnya sudah ada di Catatan.
+  1. **Petugas kabupaten** (tamu pertama):
+     - "Pak, kabupaten dapat laporan banyak kopdes yang ngasih kasbon."
+     - "Kasbon itu cuma alasan minta gratis, Pak. Nggak bakal dibayar."
+     - "Makanya mulai hari ini wajib kontan. Saya tulis di tab Aturan, di buku harian Bapak." (titik merah di tombol kuning muncul di kalimat ini)
+     - "Kalau ada yang minta kasbon atau gratis, buka bukunya, tunjuk aturannya. Biar warga tahu itu aturan, bukan Bapak pelit." 
   2. **Bu Yati** minta kasbon, jadi latihan pertama menunjuk aturan kontan.
 - **Malam:** biasa.
 
