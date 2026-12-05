@@ -1,4 +1,4 @@
-# Kopdes Story: scope prototipe (hari 1–10)
+# Kopdes Story: scope prototipe (hari 1–15)
 
 Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.md), karakter di [`characters.md`](characters.md), dan event 30 hari di [`story-events.md`](story-events.md).
 
@@ -13,9 +13,9 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - Tidak ada toko tutup lebih awal.
 - **Warna kata meter konsisten dengan HUD.** Di dialog, catatan, dan popup, kata **Integritas** selalu ditulis biru (seperti bar-nya) dan **Kepuasan** selalu kuning. Supaya terbaca di latar krem, kuningnya dipakai sebagai sorotan di belakang teks gelap (atau teks kuning tua), bukan teks kuning terang.
 
-**Belum masuk (hari 11 ke atas):** twist harian (Asep live), pinjol, tagihan DP Anton, ormas kunjungan 2–5, gaji telat, ending hari 30. Prototipe ditutup dengan layar pratinjau evaluasi setelah malam hari 10.
+**Belum masuk (hari 16 ke atas):** jatuh tempo pinjol, pelunasan Anton, ormas kunjungan 3–5, gaji telat, ending hari 30. Prototipe ditutup dengan layar pratinjau evaluasi setelah malam hari 10.
 
-## Event hari 1–10
+## Event hari 1–15
 
 ### Hari 1
 - **Tanpa layar pagi.** Langsung mulai siang. Aturan pertama ("Kasih sesuai pesanan") dikenalkan Pak Kades; kasbon masih boleh.
@@ -112,9 +112,37 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 ### Hari 10
 - **Siang:**
   1. 💰 **Petugas Agrinanas** (tamu pertama, gajian kedua).
-  2. **Asep** (tamu kedua): "Saya Asep, mulai hari ini pegang telur. Besok saya izin TikTok live ya, Pak."
+  2. **Asep** (tamu kedua): "Saya Asep, mulai hari ini pegang telur. Mulai besok saya live TikTok tiap hari dari kopdes ya, Pak."
   3. **Teh Euis** mengaku "kemarin sudah dibayar adik saya", padahal tidak ada di Catatan.
-- **Malam:** baris gaji Asep, lalu layar pratinjau evaluasi.
+- **Malam:** baris gaji Asep ("besok live dari kopdes").
+
+### Hari 11 — Asep live
+- **Asep live permanen mulai hari 11**, setiap hari selama Asep ada di toko (digaji tadi malam; kalau telat, live mulai setelah dia datang). Selama live, **setiap pelanggaran di meja Integritas ×2** (−2 jadi −4). Kepuasan tidak berubah. Sisihkan dikit dan amplop tidak ikut dikali.
+- Kalau Asep tidak digaji, tidak ada live. Ini sengaja: pemain boleh tidak menggaji Asep, dengan harga telur disiapkan sendiri, malam capek, dan video viral kalau dia mundur.
+- Tanda di layar siang: label **🔴 LIVE** di kiri bawah toko, dan gelembung "🔴 Terekam live ×2" saat melanggar.
+- **Ormas kunjungan 2:** minta gratis beras 3 kg dan minyak 1 L (kalimatnya menyebut kamera kalau Asep live). Dikasih saat live → Integritas −4. Ditolak → penolakan ormas dihitung seperti biasa (penolakan ke-2 → besok dipalak Rp 150rb). Kalau Asep live, besok Asep mengomentari kejadiannya di grup WA.
+
+### Hari 12 — Dilarang jual lagi
+- **Aturan baru:** "Dilarang beli untuk dijual lagi". Pak RT tamu pertama.
+- **Mang Acid** (pedagang) minta minyak 2 L "buat dijual lagi". Pesanannya masih dalam batas, jadi pemain harus membaca ucapannya. Semua penolakan (tunjuk aturan atau kosongkan meja) = **DITOLAK biru**, Integritas +1. Dikasih = MELANGGAR.
+- Papan nama pedagang hanya nama, tanpa label "pedagang".
+- Pembeli pedagang tidak dihitung dalam kiriman stok.
+- WA: foto "kantor" Anton berpagar tinggi.
+
+### Hari 13 — Hari tenang
+- Tanpa event. WA pengingat setoran (Pak Kades) dan DP (Anton).
+- **Mulai hari 13**, tiap pembeli acak berpeluang 15% jadi pedagang (Mang Acid atau Ceu Odah), maksimal satu per hari.
+
+### Hari 14 — Hari uang
+1. 🏛️ **Pak Kades** menagih setoran kedua (kartu sama dengan hari 7).
+2. 💸 **Mas Rendy** menawarkan pinjol: satu pilihan, Rp 500rb dibayar Rp 750rb hari 19 (masuk Catatan).
+3. ✈️ **Anton** menagih DP Rp 1jt (hanya kalau sudah kenal). Bayar → target berganti jadi pelunasan Rp 2jt hari 21. Tidak bayar → slot hilang, Anton keluar dari cerita.
+
+### Hari 15 — Gajian
+1. 💰 **Petugas Agrinanas**, gajian ketiga.
+2. **Teh Imas** pinjam Rp 200rb dari Kas Pribadi (tidak menjanjikan kembali). Apa pun pilihannya, dia **izin hari 16–17** jemput suami di kota (izin resmi, tetap digaji; minyak disiapkan sendiri, malam capek).
+   - Rencana hari 18 (belum di prototipe): kalau dipinjamkan, suaminya Kang Ujo baru pulang kerja dari Taiwan dan membayar Rp 250rb, dengan foreshadow halus soal calo.
+- **Malam:** layar pratinjau evaluasi "Bersambung" (Anton, pinjol, Teh Imas).
 
 ## Aturan aktif per hari
 
@@ -123,12 +151,13 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 | 1–2 | Kasih sesuai pesanan (kasbon dan gratis masih boleh) |
 | 3 | Wajib bayar kontan |
 | 4–5 | + Beras maks 5 kg/orang |
-| 6–7 | + Minyak maks 2 L/orang |
+| 6–11 | + Minyak maks 2 L/orang |
+| 12–15 | + Dilarang beli untuk dijual lagi |
 
 Angka batas tidak berubah setelah diumumkan.
 
 ## Pengingat meter
-- **Petugas Agrinanas** mengingatkan Integritas setiap gajian (hari 5 dan 10).
+- **Petugas Agrinanas** mengingatkan Integritas setiap gajian (hari 5, 10, dan 15).
 - **Pak Kades** sesekali mengingatkan Kepuasan warga: di hari 6 dan 7, dan di grup WA kalau Kepuasan sedang rendah (misalnya di bawah 40: "Dik, warga banyak yang ngeluh nih").
 
 ## Aturan umum hari 1–10

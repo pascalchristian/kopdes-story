@@ -1,6 +1,6 @@
 # CLAUDE.md — panduan handover untuk agent
 
-Game: **Kopdes Manager Story** (Kopdes Story). Sim jenaka manajer Koperasi Desa Merah Putih di Desa Sukamundur. Gaya pixel ala Kairosoft, keputusan ala *Papers, Please*. HP portrait (360×640). Prototipe = hari 1–10.
+Game: **Kopdes Manager Story** (Kopdes Story). Sim jenaka manajer Koperasi Desa Merah Putih di Desa Sukamundur. Gaya pixel ala Kairosoft, keputusan ala *Papers, Please*. HP portrait (360×640). Prototipe = hari 1–15.
 
 Pemilik proyek: Pascal. **Selalu balas dalam Bahasa Indonesia.**
 
@@ -38,8 +38,8 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
 | --- | --- |
 | `index.html` | Prototipe satu file (vanilla JS, ~920 baris). Tidak butuh build |
 | `docs/design.md` | Desain dan angka balancing yang diterapkan |
-| `docs/prototype-scope.md` | Scope dan event hari 1–10 |
-| `docs/dialog.md` | **Semua dialog story event hari 1–10** (sumber review dialog) |
+| `docs/prototype-scope.md` | Scope dan event hari 1–15 |
+| `docs/dialog.md` | **Semua dialog story event hari 1–15** (sumber review dialog) |
 | `docs/story-events.md` | Rencana 30 hari, alur Anton → Myanmar, klimaks hari 21–30 |
 | `docs/characters.md` | Karakter |
 | `docs/feedback.md` | Tampungan feedback, hasil playtest, simulasi, backlog |
@@ -61,8 +61,10 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
   - Akibat cerita (ormas, WA tengkulak −4, Mbah Inah −8, Pak Bondan ingkar janji) tetap terpisah.
 - **Kasbon = minta gratis.** Hanya Bu Sumi (cerita) yang dicatat dan membayar (hari 4, Kepuasan +3). Warga biasa keceplosan tidak akan bayar (`KB_SAY`, `KB_ALL`).
 - **Stok:** satu inventori per barang. Kiriman: hari 1–2 semua permintaan ×1,25+1; hari 3–5 pembeli bayar ×1,25+1; hari 6+ (minyak langka) ×1,1+1. Ormas/tengkulak tidak dihitung. Rak telur hanya visual; telur retak = hiasan berlabel RETAK, tidak bisa diketuk.
-- **Aturan** (`RULES`, `ruleObjs`): "Kasih sesuai pesanan" (hari 1+), "Wajib bayar kontan" (hari 3+), beras maks 5 kg (hari 4+), minyak maks 2 L (hari 6+). Tab Aturan di buku harian sejak hari 1.
-- **Ending prototipe** setelah malam hari 10: Teladan (I≥75 & K≥75, setoran lancar), Aman (≥45), Waspada (mutasi ke Papua). Game over kalau Integritas atau Kepuasan 0.
+- **Aturan** (`RULES`, `ruleObjs`): "Kasih sesuai pesanan" (hari 1+), "Wajib bayar kontan" (hari 3+), beras maks 5 kg (hari 4+), minyak maks 2 L (hari 6+), "Dilarang beli untuk dijual lagi" (hari 12+, pembeli `resell`, pedagang Mang Acid/Ceu Odah). Tab Aturan di buku harian sejak hari 1.
+- **Asep live** (`liveNow()`, hari 11+ selama Asep hadir): pelanggaran di meja Integritas ×2.
+- **Hari 14–15:** pinjol Mas Rendy (`flags.pinjol`), DP Anton (`flags.dp` / `flags.antonGone`), Teh Imas pinjam (`flags.imasLoan`, izin 16–17 lewat `flags.imasIzin`).
+- **Ending prototipe** setelah malam hari 15 (`LAST`): Teladan (I≥75 & K≥75, setoran lancar), Aman (≥45), Waspada (mutasi ke Papua). Game over kalau Integritas atau Kepuasan 0.
 
 ## Konvensi konten
 
