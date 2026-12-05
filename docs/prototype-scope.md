@@ -119,7 +119,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 ### Hari 11 — Asep live
 - **Asep live permanen mulai hari 11**, setiap hari selama Asep ada di toko (digaji tadi malam; kalau telat, live mulai setelah dia datang). Selama live, **setiap pelanggaran di meja Integritas ×2** (−2 jadi −4). Kepuasan tidak berubah. Sisihkan dikit dan amplop tidak ikut dikali.
 - Kalau Asep tidak digaji, tidak ada live. Ini sengaja: pemain boleh tidak menggaji Asep, dengan harga telur disiapkan sendiri, malam capek, dan video viral kalau dia mundur.
-- Tanda di layar siang: label **🔴 LIVE** di kiri bawah toko, dan gelembung "🔴 Terekam live ×2" saat melanggar.
+- Tanda di layar siang: label **🔴 LIVE** (diam, tanpa kedip) di kanan bawah toko. Gelembung angka Integritas menunjukkan −4.
 - **Ormas kunjungan 2:** minta gratis beras 3 kg dan minyak 1 L (kalimatnya menyebut kamera kalau Asep live). Dikasih saat live → Integritas −4. Ditolak → penolakan ormas dihitung seperti biasa (penolakan ke-2 → besok dipalak Rp 150rb). Kalau Asep live, besok Asep mengomentari kejadiannya di grup WA.
 
 ### Hari 12 — Dilarang jual lagi

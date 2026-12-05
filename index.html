@@ -127,9 +127,7 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 .koran h2{font:700 24px/1.1 Georgia,serif;margin:8px 0 4px}
 .note{font-size:12px;color:#6a5845}
 @media (prefers-reduced-motion:reduce){#cust.in{animation:none}.fill{transition:none}}
-#live{position:absolute;left:6px;bottom:6px;z-index:4;background:#d6262f;color:#fff;font:800 12px "Baloo 2",sans-serif;padding:1px 7px;border-radius:4px;box-shadow:0 0 0 2px var(--ink);animation:liveb 1.2s steps(2) infinite}
-@keyframes liveb{50%{opacity:.55}}
-@media (prefers-reduced-motion:reduce){#live{animation:none}}
+#live{position:absolute;right:6px;bottom:6px;z-index:4;background:#d6262f;color:#fff;font:800 12px "Baloo 2",sans-serif;padding:1px 7px;border-radius:4px;box-shadow:0 0 0 2px var(--ink)}
 
 #rules{overflow:hidden!important;display:block!important;padding:4px 0!important}
 #rules .mq{display:inline-flex;gap:22px;white-space:nowrap;animation:mq 20s linear infinite;padding-left:10px}
@@ -637,7 +635,7 @@ function pagePagi(){const d=S.day;let body,btn='Lanjut';const dx=document.getEle
  if(S.mp===0){const wa=(typeof WA[d]==='function'?WA[d]():WA[d]||[]).concat(S.waToday||[]).concat(S.kep<20?[['Pak Kades','Dik, warga banyak yang ngeluh nih. Kepuasan warga dijaga ya.']]:[]),ro=ruleObjs(d),prev=rules(d-1),isN=x=>d>1&&!prev.includes(x.t),nw=ro.filter(isN),old=ro.filter(x=>!isN(x)),fold=ro.length>4&&nw.length>0&&old.length>0;
   const li=x=>`<li>${esc(x.t)}${isN(x)?'<em>BARU</em>':''}</li>`;
   body=`<h1>Pagi, hari ${d}</h1><div class="wa"><div class="wah"><span>Warga Sukamundur</span><small>87 anggota</small></div><div class="wab" id="wab">
-${wa.map(([w,t])=>w==='sys'?`<div class="msg sys">${esc(t)}</div>`:`<div class="msg ${w.includes('pribadi')?'dm':''}"><i style="color:${w.includes('Kades')?'#c0392b':w.includes('Ujang')?'#7a3b8f':'#2f6db3'}">${esc(w)}</i>${kw(esc(t))}</div>`).join('')}</div></div>
+${wa.map(([w,t])=>w==='sys'?`<div class="msg sys">${esc(t)}</div>`:`<div class="msg"><i style="color:${w.includes('Kades')?'#c0392b':w.includes('Ujang')?'#7a3b8f':'#2f6db3'}">${esc(w)}</i>${kw(esc(t))}</div>`).join('')}</div></div>
 ${d>=2?`<div class="card chalk"><h3>Aturan dari Agrinanas · hari ${d}</h3><ul>${(fold?nw:ro).map(li).join('')}</ul>${fold?`<ul id="oldl" hidden>${old.map(li).join('')}</ul><div class="old"><span>+${old.length} aturan lama masih berlaku</span><button class="oldb" id="oldb">Lihat ▾</button></div>`:''}</div>`:''}`}
  else{btn='Buka toko';const Q=S.queue,n=Q.length,r=RULES[d]||{};
   const tile=k=>{const on=k!=='telur'||d>=8,q=S.stock[k];
@@ -800,8 +798,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id]||{},msg=[];let di=0,dk=
   if(c.story==='inah'&&!gave)S.later.push({day:S.day+1,t:'Pak RT di grup WA: "Mohon doanya, Mbah Inah dibawa ambulans ke puskesmas tadi malam." Kepuasan −8.',dk:-8});
   if(c.story==='sumi'&&gave){addNote({id:'sumi',type:'utang',t:'Bu Sumi utang beras 3 kg, janji bayar hari 4',day:S.day});q='Nah, udah kecatat tuh di buku kuning. Hari 4 saya lunasin, Pak.'}}
  if(c.promise){S.notes=S.notes.filter(n=>n.id!=='bondan');if(!over){dk-=4;q='Lho, kemarin udah terima amplop!';S.later.push({day:S.day+1,t:'Pak Bondan di grup WA: "Manajer kopdes terima amplop tapi ingkar janji." Kepuasan −3.',dk:-3})}}
- setMood(!gave||!full||(c.promise&&!over)?'angry':'happy');chg(di,dk);if(live)liveFx();log(msg,q);finish(stamp)}
-function liveFx(){const sc=$('#scene');if(!sc)return;const e=document.createElement('div');e.className='fxb dn';e.innerHTML='<b>🔴 Terekam live ×2</b>';e.style.left='6px';e.style.top='30px';sc.appendChild(e);setTimeout(()=>e.remove(),2300)}
+ setMood(!gave||!full||(c.promise&&!over)?'angry':'happy');chg(di,dk);log(msg,q);finish(stamp)}
 const G={
 sumi4:{who:'busumi',nm:'Bu Sumi',lines:['Pak, ini bayar beras yang kemarin.','Lebihnya buat jajan pegawai ya. Makasih sudah dibantu, Pak.'],end:()=>{const v=3*PRICE.beras+20000;S.kas+=v;S.income+=v;bump(0,0,v);chg(0,3);S.notes=S.notes.filter(n=>n.id!=='sumi')}},
 
@@ -946,6 +943,7 @@ function ending(){const nomacet=!S.flags.kurangSetor,i=S.integ,k=S.kep,cat=nomac
  const epi=[];if(S.flags.anton)epi.push(S.flags.dp?`Anton menagih pelunasan ${rp(LUNAS)} hari 21.`:'Slot Anton sudah diberikan ke orang lain.');if(S.flags.pinjol)epi.push(`Mas Rendy menagih ${rp(PINJOL_BAYAR)} hari 19.`);if(S.flags.imasIzin)epi.push('Teh Imas izin hari 16–17.'+(S.flags.imasLoan?` Uang ${rp(PINJAM_IMAS)} belum jelas kapan kembali.`:''));epi.push('Versi lengkap lanjut sampai evaluasi hari 30.');
  endScreen({...E0,epi,epiL:'Bersambung'})}
 function dbg(){const p=$('#dbg');const B=[['Skip hari',()=>{clearInterval(timer);$('#modal').classList.remove('on');S.paused=false;S.pouring=S.draining=false;if(S.phase==='end')return;S.day++;if(S.day>LAST){ending();return}startDay()}],
+ ['Ke hari 11',()=>{/* debug: state seolah hari 1-10 sudah dimainkan jujur */clearInterval(timer);$('#modal').classList.remove('on');const dx=$('#dec');if(dx)dx.remove();S=defaultState();Object.assign(S,{day:11,kas:600000,pribadi:950000,pOn:true,integ:60,kep:60,kerjaOn:true,silatOn:true,sisOn:true,bookOn:1,pegOn:1});S.flags={anton:1,catSeen:1,riniIzin:10};S.notes=[{id:'anton',type:'info',t:`Hari 14: bayar DP ${rp(DP)} ke Anton`,day:5,until:14}];$('#hud').style.display='';startDay()}],
  ['Kopdes +100rb',()=>{S.kas+=100000;hud()}],['Kopdes −100rb',()=>{S.kas-=100000;hud()}],['Pribadi +100rb',()=>{S.pOn=true;S.pribadi+=100000;hud()}],
  ['Integritas +10',()=>chg(10,0)],['Integritas −10',()=>chg(-10,0)],['Kepuasan +10',()=>chg(0,10)],['Kepuasan −10',()=>chg(0,-10)]];
  p.innerHTML='';B.forEach(([l,f])=>{const b=document.createElement('button');b.textContent=l;b.style.cssText='min-height:36px;font-size:13px;padding:2px 4px';b.onclick=f;p.appendChild(b)})}

@@ -247,3 +247,7 @@ Yang ikut terdampak saat implementasi:
 - Label "Telat" di layar pagi, tab Pegawai, dan dokumen (`prototype-scope.md` bagian Tab Pegawai, `design.md`).
 - Asep live (hari 11+): kamera hanya ada kalau Asep hadir. Asep bolos sejak 1× tidak digaji, jadi tidak ada kasus "live setelah telat".
 - Pegawai bolos sudah mengunci opsi malam. Mulai sekarang ini terjadi sejak 1× tidak digaji, jadi tidak menggaji pegawai jauh lebih terasa.
+
+## Debug: lompat ke hari 11 (5 Des 2026) ✅
+
+Tombol debug **"Ke hari 11"** membuat state seolah hari 1–10 sudah dimainkan dengan jujur: Kas Kopdes Rp 600rb, Kas Pribadi Rp 950rb (dompet sudah tampil), Integritas dan Kepuasan 60, sudah kenal Anton (catatan DP hari 14), kerja online, silaturahmi, dan sisihkan dikit sudah terbuka, buku harian dan tab Pegawai aktif, semua pegawai digaji.
