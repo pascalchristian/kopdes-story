@@ -589,13 +589,13 @@ function liveNow(){return S.day>=11&&joined('asep')&&S.att.asep==='hadir'}
 function liveBadge(){const sc=$('#scene');if(!sc)return;let b=$('#live');if(liveNow()){if(!b){b=document.createElement('div');b.id='live';b.textContent='🔴 LIVE';sc.appendChild(b)}}else if(b)b.remove()}
 
 /* ---------- pagi ---------- */
-const LATERK={palak:()=>addP(-150000,'Dipalak di jembatan'),ormasOver:()=>gameOver('ormas')};
+const LATERK={palak:()=>addP(-150000,'Dipalak di jembatan'),ormasOver:()=>gameOver('ormas'),viral:()=>{S.flags.ormasViral=1}};
 /* ormas kunjungan 2-4 (hari 11, 19, 27) dihitung. Tolak: 1 diancam, 2 dipalak, 3 game over pagi berikutnya (kecuali Asep live di ketiga penolakan) */
 function ormasCount(gave){if(gave){S.ormasYes=(S.ormasYes||0)+1;return}
  S.ormasNo=(S.ormasNo||0)+1;if(liveNow())S.ormasLive=(S.ormasLive||0)+1;const n=S.ormasNo,nx=S.day+1;
  if(n===1)S.later.push({day:nx,t:'Semalam ada motor berhenti lama di depan rumahmu. Lalu pergi.'});
  if(n===2)S.later.push({day:nx,t:'Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150rb.',k:'palak'});
- if(n>=3)S.later.push(S.ormasLive>=3?{day:nx,t:'Ormas yang malak kopdes ditangkap setelah video live Asep viral.',fn:()=>{S.flags.ormasViral=1}}:{day:nx,k:'ormasOver'})}
+ if(n>=3)S.later.push(S.ormasLive>=3?{day:nx,t:'Ormas yang malak kopdes ditangkap setelah video live Asep viral.',k:'viral'}:{day:nx,k:'ormasOver'})}
 const SAVEK='kopdesSave',SAVE_VER=1,SAVE_KEYS=['day','kas','pribadi','pOn','integ','kep','staff','listrikDebt','bersihDebt','silat','flags','notes','later','pLog','pLogNext','violPay','tiredNext','kerjaOn','silatOn','sisOn','hpGone','viol','skim','gratis','carry','tengPen','moved','ormasNo','ormasYes','ormasLive','bookOn','pegOn','bookNew','ruleNew','catNew','pp','selisih','diaryUsed','gajiTahan'];
 /* debug: snapshot awal tiap hari, untuk tombol Mundur 1 hari */let DBG_HIST={};
 function saveGame(){try{const s={};SAVE_KEYS.forEach(k=>{if(S[k]!==undefined)s[k]=S[k]});DBG_HIST[S.day]=JSON.stringify(s);localStorage.setItem(SAVEK,JSON.stringify({v:SAVE_VER,s}));localStorage.removeItem('kopdesSave1')}catch(e){}}
@@ -654,7 +654,7 @@ const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
 8:[[0,{type:'guest',g:'kab8'}],[1,{type:'guest',g:'anton8'}],[3,{type:'guest',g:'sogok8'}],[5,{type:'guest',g:'darto8'}]],
 9:[[1,{type:'buy',id:'bondan',order:[{k:'minyak',q:4}],promise:true,line0:'Pak, minyak 4 liter ya. Kayak janji kemarin.',if:()=>S.flags.sogok}],[2,{type:'tengkulak',pat:45}],[4,{type:'guest',g:'inah9',if:()=>S.flags.inah==='gave'}],[0,{type:'guest',g:'rini9',if:()=>!S.staff.rini.gone}]],
 10:[[0,{type:'guest',g:'insp'}],[1,{type:'guest',g:'asep10'}],[3,{type:'free',id:'euis',order:[{k:'beras',q:3}],claim:'fake',line0:'Beras 3 kilo, A. Kemarin sudah dibayar adik saya.',refusedLine:'Eh... salah kopdes kali ya.'}]],
-11:[[3,{type:'pungli',order:[{k:'beras',q:3},{k:'minyak',q:1}],visit:2,lineFn:()=>liveNow()?'Eh, itu direkam? ...Udah, nggak apa-apa. Beras 3 kilo sama minyak seliter, buat posko.':'Permisi, Pak. Kami dari ormas lagi. Posko butuh beras 3 kilo sama minyak seliter.',pat:30}]],
+11:[[3,{type:'pungli',order:[{k:'beras',q:3},{k:'minyak',q:1}],visit:2,if:()=>!S.flags.ormasDbg,lineFn:()=>liveNow()?'Eh, itu direkam? ...Udah, nggak apa-apa. Beras 3 kilo sama minyak seliter, buat posko.':'Permisi, Pak. Kami dari ormas lagi. Posko butuh beras 3 kilo sama minyak seliter.',pat:30}]],
 12:[[0,{type:'guest',g:'rt12'}],[2,{type:'buy',id:'acid',resell:1,order:[{k:'minyak',q:2}],line0:'Minyak 2 liter, Pak. Buat dijual lagi di warung, lumayan untung goceng.'}]],
 13:[[0,{type:'tengkulak',pat:45,mid:1,lines:['Ketemu lagi, Pak. Tawaran saya masih sama, dobel.','Dengar-dengar besok ada setoran ya, Pak? Uang dobel lumayan lho.']}]],
 14:[[0,{type:'guest',g:'setoran14'}],[1,{type:'guest',g:'rendy14'}],[2,{type:'guest',g:'anton14',if:()=>S.flags.anton}]],
@@ -662,7 +662,7 @@ const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
 16:[[0,{type:'guest',g:'kades16'}],[1,{type:'buy',id:'tejo',order:[{k:'minyak',q:2}],noteAdd:{id:'tejo16',type:'minta',target:'yati',k:'beras',q:2,t:'Bu Tejo minta beras Bu Yati dibatasi 2 kg'},line0:'Pak, Bu Yati nanti kasih beras 2 kilo aja ya. Dia suka nimbun, nanti kita nggak kebagian.'}],[3,{type:'buy',id:'yati',order:[{k:'beras',q:5}],flagFull:'yati16',line0:'Beras 5 kilo, Pak. Tadi Bu Tejo ngomong apa? Saya denger lho.',say:{full:'Makasih, Pak. Tuh kan, sesuai aturan.',short:'Pasti gara-gara Bu Tejo ya, Pak?',limited:'Pasti gara-gara Bu Tejo ya, Pak?'}}]],
 17:[],
 18:[[0,{type:'guest',g:'kab18'}],[1,{type:'guest',g:'ujo18',if:()=>S.flags.imasLoan}],[1,{type:'guest',g:'imas18',if:()=>!S.flags.imasLoan&&S.flags.imasIzin&&!S.staff.imas.gone}],[2,{type:'buy',id:'tejo',order:[{k:'minyak',q:3}],line0:'Minyak 3 liter, Pak. Saya juga udah nenek-nenek kok.',say:{limited:'Ih, saya kan punya cucu tiga!'}}],[4,{type:'buy',id:'karto',order:[{k:'minyak',q:3}],line0:'Le, minyak 3 liter. Kata petugas, mbah sekarang boleh.',say:{short:'Lho, katanya lansia boleh, Le?',full:'Wis, apik. Petugasnya bener.'}}]],
-19:[[0,{type:'guest',g:'rendy19',if:()=>S.flags.utang>0}],[3,{type:'pungli',visit:3,order:[{k:'minyak',q:4}],lineFn:()=>liveNow()?'Itu masih ngerekam? ...Ya udah. Minyak 4 liter, buat syukuran posko.':'Pak, posko mau syukuran. Minyak 4 liter ya, buat goreng-goreng.',pat:30}]],
+19:[[0,{type:'guest',g:'rendy19',if:()=>S.flags.utang>0}],[3,{type:'pungli',visit:3,if:()=>!S.flags.ormasDbg,order:[{k:'minyak',q:4}],lineFn:()=>liveNow()?'Itu masih ngerekam? ...Ya udah. Minyak 4 liter, buat syukuran posko.':'Pak, posko mau syukuran. Minyak 4 liter ya, buat goreng-goreng.',pat:30}]],
 20:[[0,{type:'guest',g:'insp'}],[0,{type:'tengkulak',pat:45,mid:1,lines:['Aturan baru ya, Pak? Ah, siapa yang tahu. Saya bayar dobel.','Besok setoran lagi kan, Pak? Uang dobel lumayan lho.']}]],
 21:[[0,{type:'guest',g:'setoran21'}],[1,{type:'guest',g:'rendy21'}],[2,{type:'guest',g:'anton21',if:()=>S.flags.dp&&!S.flags.antonGone}]],
 22:[[1,{type:'guest',g:'ujang22'}]],
@@ -670,7 +670,7 @@ const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
 24:[[1,{type:'guest',g:'anton24',if:()=>S.flags.lunas}]],
 25:[[0,{type:'guest',g:'insp'}]],
 26:[[1,{type:'guest',g:'rendy26'}]],
-27:[[0,{type:'guest',g:'ormas27'}],[1,{type:'tengkulak',pat:45,lines:['Aturan baru ya, Pak? Ah, siapa yang tahu. Saya bayar dobel.','Besok setoran lagi kan, Pak? Uang dobel lumayan lho.']}]],
+27:[[0,{type:'guest',g:'ormas27',if:()=>!S.flags.ormasDbg}],[1,{type:'tengkulak',pat:45,lines:['Aturan baru ya, Pak? Ah, siapa yang tahu. Saya bayar dobel.','Besok setoran lagi kan, Pak? Uang dobel lumayan lho.']}]],
 28:[[0,{type:'guest',g:'rendy28',if:()=>S.flags.utang>0}],[1,{type:'guest',g:'setoran28'}]]};
 /* pedagang acak mulai hari 13: tiap pembeli acak 15%, maksimal satu per hari */
 /* bayar duluan acak (hari 6+): pembeli bayar hari ini, besok datang sendiri mengambil. Penipu acak mulai hari 11 */
@@ -1110,15 +1110,20 @@ function dbg(){const p=$('#dbg');const B=[['Skip hari',()=>{clearInterval(timer)
  ['Ke hari 11',()=>{/* debug: state seolah hari 1-10 sudah dimainkan jujur */clearInterval(timer);$('#modal').classList.remove('on');const dx=$('#dec');if(dx)dx.remove();S=defaultState();Object.assign(S,{day:11,kas:600000,pribadi:950000,pOn:true,integ:60,kep:60,kerjaOn:true,silatOn:true,sisOn:true,bookOn:1,pegOn:1});S.flags={anton:1,catSeen:1,riniIzin:10};S.notes=[{id:'anton',type:'info',t:`Hari 14: bayar DP ${rp(DP)} ke Anton`,day:5,until:14},{id:'ormas',type:'info',t:'Ormas bilang: "Hati-hati di jalan pulang, Pak."',day:6,until:12}];$('#hud').style.display='';DBG_HIST={};startDay()}],
  ['Ke hari 16',()=>dbgJump(16,{kas:700000,pribadi:900000},{dp:1,pinjol:1,utang:PINJOL_BAYAR,due:19,imasLoan:1,imasIzin:1},[{id:'anton',type:'info',t:`Hari 21: lunasi ${rp(LUNAS)} ke Anton`,day:14,until:21},{id:'pinjol',type:'info',t:`Pinjol ${rp(PINJOL_BAYAR)}, jatuh tempo hari 19`,day:14,until:19},{id:'imas',type:'info',t:`Teh Imas pinjam ${rp(PINJAM_IMAS)}. Izin hari 16–17, jemput suami di kota.`,day:15,until:17}])],
  ['Ke hari 21',()=>dbgJump(21,{kas:800000,pribadi:2300000},{dp:1,imasIzin:1},[{id:'anton',type:'info',t:`Hari 21: lunasi ${rp(LUNAS)} ke Anton`,day:14,until:21}])],
- ['Ormas tolak 3/3, viral (hari 28)',()=>dbgJump(28,{kas:700000,pribadi:900000,ormasNo:3,ormasLive:3,later:[{day:28,t:'Ormas yang malak kopdes ditangkap setelah video live Asep viral.',fn:()=>{S.flags.ormasViral=1}}]},{},[])],
- ['Ormas tolak 3/3, game over (hari 28)',()=>dbgJump(28,{ormasNo:3,ormasLive:1,later:[{day:28,k:'ormasOver'}]},{},[])],
- ['Ormas bayar 3/3, beking (hari 28)',()=>dbgJump(28,{kas:400000,pribadi:200000,selisih:300000,ormasYes:3},{pinjol:1,utang:1500000,due:28},[{id:'pinjol',type:'info',t:`Pinjol ${rp(1500000)}, jatuh tempo hari 28`,day:26,until:28}])],
+ [`Ormas tolak 3/3, viral${S&&S.flags.ormasDbg==='viral'?' ✓':''}`,()=>dbgOrmas('viral')],
+ [`Ormas tolak 3/3, game over${S&&S.flags.ormasDbg==='over'?' ✓':''}`,()=>dbgOrmas('over')],
+ [`Ormas bayar 3/3, beking${S&&S.flags.ormasDbg==='yes'?' ✓':''}`,()=>dbgOrmas('yes')],
  ['Ke hari 26',()=>dbgJump(26,{kas:900000,pribadi:1200000,selisih:150000,gajiTahan:400000},{dp:1,lunas:1,imasIzin:1},[{id:'antonfee',type:'info',t:`Transfer ${rp(ANTON_FEE)} ke Anton, paling lambat malam 26`,day:24,until:26},{id:'selisih',type:'info',t:`Selisih kas: ${rp(150000)}. Evaluasi hari 30.`,day:25,until:30}])],
  ['Mundur 1 hari',()=>{if(!S||S.day<=1)return;clearInterval(timer);$('#modal').classList.remove('on');const dx=$('#dec');if(dx)dx.remove();closeSheet();const d=S.day-1,h=DBG_HIST[d];if(h)S={...defaultState(),...JSON.parse(h),queue:[],counter:[]};else{S.day=d;S.over=false}S.paused=false;$('#hud').style.display='';startDay()}],
  ['Kopdes +100rb',()=>{S.kas+=100000;hud()}],['Kopdes −100rb',()=>{S.kas-=100000;hud()}],['Pribadi +100rb',()=>{S.pOn=true;S.pribadi+=100000;hud()}],
  ['Pinjol +250rb',()=>dbgPinjol(250000)],[`Pinjol −250rb (utang ${kasS((S&&S.flags.utang)||0)})`,()=>dbgPinjol(-250000)],
  ['Integritas +10',()=>chg(10,0)],['Integritas −10',()=>chg(-10,0)],['Kepuasan +10',()=>chg(0,10)],['Kepuasan −10',()=>chg(0,-10)]];
  p.innerHTML='';B.forEach(([l,f])=>{const b=document.createElement('button');b.textContent=l;b.style.cssText='min-height:36px;font-size:13px;padding:2px 4px';b.onclick=f;p.appendChild(b)})}
+/* debug: status ormas 3/3 tanpa pindah hari. Kunjungan ormas tersisa dilewati, hasil muncul pagi hari 28 */
+function dbgOrmas(m){const f=S.flags;f.ormasDbg=m;S.later=S.later.filter(x=>!x.ormas);
+ if(m==='yes'){S.ormasYes=3;S.ormasNo=0;S.ormasLive=0}
+ else{S.ormasYes=0;S.ormasNo=3;S.ormasLive=m==='viral'?3:0;if(S.day<28)S.later.push(m==='viral'?{day:28,ormas:1,t:'Ormas yang malak kopdes ditangkap setelah video live Asep viral.',k:'viral'}:{day:28,ormas:1,k:'ormasOver'})}
+ dbg()}
 /* debug: ubah utang pinjol; jatuh tempo ikut kunjungan Mas Rendy berikutnya */
 function dbgPinjol(v){const f=S.flags,u=Math.max(0,(f.utang||0)+v);if(!u){pinjolLunas();dbg();return}
  f.pinjol=1;f.utang=u;if(!f.due||f.due<S.day)f.due=[19,21,26,28].find(x=>x>=S.day)||28;pinjolNote();if(S.phase==='pagi')pagePagi();dbg()}
