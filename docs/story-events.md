@@ -284,7 +284,13 @@ Empat kunjungan. Ormas tanpa nama pemimpin.
 
 **Menolak 3 dari 3 dan Asep live di ketiga hari itu (11, 19, 27)** → tidak game over. Asep harus selalu hadir (tidak pernah bolos di hari-hari itu, belum mundur). Hari 28 pagi: grup WA dan kartu pagi mengabarkan ormas ditangkap karena video live viral.
 
-Perlu diubah di prototipe saat implementasi: penolakan hari 6 sekarang masih dihitung (`ormasNo`) dan memberi ancaman di catatan.
+**Detail yang sudah diputuskan:**
+- Game over penolakan ke-3: pagi hari 28 langsung pindah ke layar ending (dihadang di jembatan). Pemain yang berangkat dengan Anton malam 27 lolos.
+- Uang hari 27: **Rp 300rb**, lewat kartu keputusan (bukan meja). Dialog: "Nggak usah dicatat, Pak. Bilang aja uangnya hilang." Pilihan Kasih: −Rp 300rb [K] · Selisih kas +Rp 300rb · Integritas −2. Setelah dikasih, catatan selisih langsung diperbarui ("termasuk uang ormas Rp 300rb").
+- Pemain tanpa utang pinjol yang memberi 3/3 tidak mendapat manfaat beking (wajar).
+- Hari 6: ancaman kecil tetap diucapkan ("Hati-hati di jalan pulang, Pak") tapi **tanpa catatan** di buku harian.
+
+Perlu diubah di prototipe saat implementasi: penolakan hari 6 sekarang masih dihitung (`ormasNo`) dan memberi catatan ancaman.
 
 ## Rencana: Anton → Myanmar dan klimaks hari 21–30 (ditampung 5 Des 2026)
 
