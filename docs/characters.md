@@ -84,7 +84,7 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
 - **Sifat:** sopan di awal, makin mengancam tiap ditolak.
 - **Mekanik:**
   - 5 kunjungan (hari 6, 11, 17, 23, 27), tiap kali minta barang **atau** uang
-  - Penolakan menumpuk: diancam, dipalak Rp 150 ribu dari Kas Pribadi, HP diambil (kerja online terkunci), lalu digebukin (game over)
+  - Rencana baru (lihat story-events.md, Rencana ormas): kunjungan 1 intro; penolakan kunjungan 2–4 → dipalak Rp 150rb, dipalak Rp 150rb lagi, lalu digebukin (game over)
 - **Ciri bicara:** "Buat posko, Pak.", "Hati-hati di jalan pulang, Pak."
 
 ### Haji Asim (tengkulak)

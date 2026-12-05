@@ -265,7 +265,13 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 
 **Jadwal Mas Rendy:** 14 (tawaran) → 19 (tagih) → 21 (tagih/tawar) → 26 (tagih/tawar, termasuk gali lubang) → 28 (tagihan terakhir). Tidak pernah dua hari berturut-turut.
 
-Masih terbuka: hari 23, Pak Hendra, game over hari 28. Ormas: lihat bagian Rencana ormas.
+**Tagihan pinjol hari 28** (kartu keputusan Mas Rendy):
+1. **Bayar penuh sendiri** — dari Kas Pribadi (mati kalau tidak cukup).
+2. **Bayar pakai Kas Kopdes** — Kas Pribadi dipakai dulu sampai 0, sisanya dari Kas Kopdes; bagian dari Kas Kopdes menambah selisih kas. Mati kalau Kas Pribadi + Kas Kopdes tidak cukup.
+3. **Panggil beking ormas** — hanya muncul kalau memberi ke ormas di kunjungan 2–4 (3 dari 3). Debt collector mundur.
+4. **Tolak** → game over.
+
+Masih terbuka: hari 23, Pak Hendra. Ormas: lihat bagian Rencana ormas.
 
 ## Rencana ormas (disepakati 5 Des 2026, belum di prototipe)
 
@@ -278,7 +284,7 @@ Empat kunjungan. Ormas tanpa nama pemimpin.
 | 3 | 19 | Barang melebihi batas aturan | Dihitung |
 | 4 | 27 | **Uang dari Kas Kopdes** (uang keamanan terakhir). Kartu keputusan dan dialog harus jelas bahwa uang ini keluar tanpa catatan dan **menambah selisih kas** (catatan "Selisih kas" yang muncul hari 25 ikut bertambah) | Dihitung |
 
-**Penolakan (hanya kunjungan 2–4):** tolak ke-1 → dipalak Rp 150rb (Kas Pribadi), ke-2 → HP dirampas (kerja online terkunci), ke-3 → digebukin, game over.
+**Penolakan (hanya kunjungan 2–4):** tolak ke-1 → dipalak Rp 150rb (Kas Pribadi), ke-2 → dipalak Rp 150rb lagi, ke-3 → digebukin, game over. (HP dirampas dihapus.)
 
 **Memberi 3 dari 3:** ormas jadi beking. Hari 28 saat Mas Rendy menagih dan pemain tidak bisa bayar, ormas muncul dan debt collector mundur: tidak game over karena pinjol. (Uang hari 27 tetap menambah selisih kas.)
 
