@@ -267,3 +267,13 @@ Pesan pelunasan Anton hari 14 hilang dalam 1,5 detik, jadi pemain tidak tahu ada
 - Setoran kurang → dihitung satu kegagalan (bonus gaji turun satu tingkat). Kalimat: "Setoran ke Pak Kades kemarin kurang, Pak. Pusat nanya." Setoran penuh: "Setoran minggu ini lancar."
 - Flag `kurangSetor` tetap membatalkan Teladan; setoran kurang **tidak** masuk selisih kas.
 - Status: dicatat, belum diimplementasi (berlaku juga untuk prototipe hari 10 dan 15).
+
+## Tampungan 5 Des 2026: tengkulak dan aturan "Dilarang beli untuk dijual lagi"
+
+- Masalah: mulai hari 12 aturan dijual lagi berlaku, tapi Haji Asim (hari 13, 20, 27) masih diperlakukan seperti hari 9. Tunjuk aturan `jual` ke dia hanya memunculkan kalimat umum, dan jual dalam batas dicap PAS. Tidak konsisten dengan Mang Acid/Ceu Odah.
+- Keputusan (opsi A): mulai hari 12 tengkulak ikut aturan `jual`.
+  - Tunjuk "Dilarang beli untuk dijual lagi" → DITOLAK biru, Integritas +1, Haji Asim pergi ("Sayang sekali. Saya coba desa sebelah.").
+  - Jual berapa pun → MELANGGAR (Integritas −2, ×2 kalau Asep live). Hukuman WA Kepuasan −4 (≥3 unit) tetap.
+  - Hari 9 tidak berubah (hanya batas per orang).
+  - Kalimat datang hari 13+ bisa menyinggung aturan: "Aturan baru ya, Pak? Ah, siapa yang tahu. Saya bayar dobel."
+- Status: dicatat, belum diimplementasi (berdampak ke prototipe hari 13).
