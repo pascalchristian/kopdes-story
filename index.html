@@ -990,9 +990,9 @@ anton24:{who:'anton',nm:'Anton',lines:['Bro, update dikit. Ada biaya tambahan, t
 Object.assign(G,{
 rendy26:{who:'rendy',nm:'Mas Rendy',dyn:()=>S.flags.utang>0?{lines:[`Pak, jatuh tempo lagi. ${rp(S.flags.utang)}.`,'Lagi seret ya? Saya ngerti, gaji belum cair kan.']}:{lines:['Pak, denger-denger gaji belum cair ya? Rendy siap bantu.',`${rp(1000000)}, balikin ${rp(1500000)} hari 28. Cair 5 menit.`]},
  dec:{title:'Mas Rendy',text:()=>`${S.flags.utang>0?`Utang pinjol <b>${rp(S.flags.utang)}</b>. `:''}Kas Pribadi sekarang <b>${rp(S.pribadi)}</b>.`,
-  opts:()=>{const u=S.flags.utang,baru=['Pinjam '+rp(1000000)+(u>0?' lagi':''),`+${rp(1000000)} [P] · utang +${rp(1500000)}, hari 28`,'gold',false,()=>{addP(1000000,'Pinjol Mas Rendy');S.flags.pinjol=1;S.flags.utang=(u||0)+1500000;S.flags.due=28;pinjolNote();return 'Sip, sudah cair! Hari 28 saya mampir ya, Pak.'}];
+  opts:()=>{const u=S.flags.utang,baru=['Pinjam '+rp(1000000)+(u>0?' tambahan':''),`+${rp(1000000)} [P] · utang +${rp(1500000)}, hari 28`,'gold',false,()=>{addP(1000000,'Pinjol Mas Rendy');S.flags.pinjol=1;S.flags.utang=(u||0)+1500000;S.flags.due=28;pinjolNote();return 'Sip, sudah cair! Hari 28 saya mampir ya, Pak.'}];
    if(u>0){return [[`Bayar ${rp(u)}`,S.pribadi<u?'Kas Pribadi kurang':`−${rp(u)} [P]`,'ok',S.pribadi<u,()=>{addP(-u,'Bayar pinjol Mas Rendy');pinjolLunas();return 'Lunas, Pak! Rendy bangga sama Bapak.'}],
-    ['Minta mundur ke 28',`Utang tetap ${rp(u)} · teror tiap pagi`,'sec',false,()=>{S.flags.due=28;S.flags.teror=1;pinjolNote();return 'Boleh, Pak. Hari 28 ya. Itu yang terakhir lho.'}],
+    ['Minta mundur ke hari 28',`Utang tetap ${rp(u)} · teror tiap pagi`,'sec',false,()=>{S.flags.due=28;S.flags.teror=1;pinjolNote();return 'Boleh, Pak. Hari 28 ya. Itu yang terakhir lho.'}],
     baru]}
    return [baru,['Tolak','','sec',false,()=>'Oke, Pak. Kalau berubah pikiran, WA saya.']]}}},
 ormas27:{who:'ormas',nm:'Dua pria berjaket ormas',lines:[`Pak, kami minta uang keamanan, ${rp(ORMAS_UANG)}. Buat keamanan kopdes dan kita bersama.`,'Dari kas kopdes aja. Nggak usah dicatat, Pak. Bilang aja uangnya hilang.'],
