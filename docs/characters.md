@@ -55,8 +55,8 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
   - Hari 5: datang, membuka **Kas Pribadi**, minta **DP Rp 1jt hari 14**
   - Hari 8: mengajari **"sisihkan dikit"**
   - Hari 12: kirim foto "kantor" berpagar tinggi: "Fasilitas lengkap, Bro!"
-  - Hari 14: menagih DP, lalu minta **pelunasan Rp 2jt hari 21**
-  - Hari 21: setelah lunas baru bilang: "Bangkok dulu, terus jalan darat ke Myanmar. Kantornya di perbatasan, adem."
+  - Hari 14: menagih DP, lalu minta **pelunasan Rp 1,5jt hari 21**
+  - Hari 21: setelah lunas baru bilang: "Thailand dulu, terus jalan darat ke Myanmar. Kantornya di perbatasan, adem."
   - Hari 27–29: opsi malam **Berangkat sama Anton**
 - **Ciri bicara:** "Nasionalisme nggak bisa bayar cicilan. #KaburAjaDulu."
 
@@ -84,7 +84,7 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
 - **Sifat:** sopan di awal, makin mengancam tiap ditolak.
 - **Mekanik:**
   - 5 kunjungan (hari 6, 11, 17, 23, 27), tiap kali minta barang **atau** uang
-  - Penolakan menumpuk: diancam, dipalak Rp 150 ribu dari Kas Pribadi, HP diambil (kerja online terkunci), lalu digebukin (game over)
+  - Rencana baru (lihat story-events.md, Rencana ormas): kunjungan 1 intro; penolakan kunjungan 2–4 → diancam (flavour), dipalak Rp 150rb, lalu game over pagi hari 28 kecuali diselamatkan Asep viral
 - **Ciri bicara:** "Buat posko, Pak.", "Hati-hati di jalan pulang, Pak."
 
 ### Haji Asim (tengkulak)

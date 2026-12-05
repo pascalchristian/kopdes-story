@@ -100,7 +100,7 @@ Semua transaksi di meja dinilai dengan dua pertanyaan yang sama, termasuk kasbon
 
 - **Integritas (ada aturan dilanggar?):** melanggar −2 (sekali per kunjungan); tidak melanggar +1 (transaksi biasa, atau permintaan melanggar yang ditolak); permintaan sah yang tidak dikasih apa-apa 0.
 - **Pelanggaran:** lewat kuota, memberi lebih dari pesanan (aturan "Kasih sesuai pesanan" berlaku sejak hari 1), atau memberi tanpa bayar setelah wajib kontan (hari 3+). Sebelum hari 3 memberi gratis tidak melanggar.
-- **Kepuasan (sesuai permintaan?):** dapat semua +1 (termasuk yang lewat kuota atau gratis), dapat sebagian −1, tidak dapat apa-apa atau pergi karena kelamaan −2.
+- **Kepuasan (sesuai permintaan?):** dapat semua +1 (termasuk yang lewat kuota atau gratis), dapat sebagian −1 (kecuali dibatasi tepat sesuai aturan: 0), tidak dapat apa-apa atau pergi karena kelamaan −2 (DITOLAK biru, yaitu menolak minta gratis, tengkulak, pengepul, atau yang minta lewat batas: 0).
 - **Stempel (satu kata, angka di gelembung):** PAS hijau (beres), KURANG oranye (sebagian tanpa alasan aturan), DITOLAK merah (permintaan sah tidak dikasih), MELANGGAR merah, DIBATASI biru (bagian yang melanggar ditolak, sisanya dikasih), DITOLAK biru (permintaan melanggar ditolak semua). Kalau ada pelanggaran, MELANGGAR yang tampil.
 - **Amplop Pak Bondan** diterima: Integritas −2.
 - **Akibat cerita tetap:** ormas (ancaman, palak, HP), WA tengkulak (Kepuasan −4), Mbah Inah ditolak (Kepuasan −8 besoknya), Pak Bondan ingkar janji, cucu Mbah Inah, Bu Sumi bayar utang (Kepuasan +3).
@@ -243,7 +243,7 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas Agrinanas datang sebagai tamu keput
 | 7, 14, 21, 28 | Setoran mingguan ke Pak Kades |
 | 14 | Pinjol ditawarkan (sebelum Anton datang), lalu Anton menagih cicilan tiket 1: **Rp 1 juta** |
 | 19 | Jatuh tempo pinjol dari hari 14 |
-| 21 | Pinjol ditawarkan lagi, lalu Anton menagih cicilan tiket 2: **Rp 2 juta** |
+| 21 | Pinjol ditawarkan lagi, lalu Anton menagih cicilan tiket 2: **Rp 1,5 juta** |
 | 25 | **Gajian telat.** "SP2D belum turun, nanti dirapel." Dirapel ke hari 30 bersama evaluasi |
 | 26 | Jatuh tempo pinjol dari hari 21. Kalau tidak bisa bayar, diberi tambahan 2 hari |
 | 28 | Batas akhir pinjol. Tidak lunas → digebukin debt collector (game over), kecuali sudah kabur |
@@ -257,6 +257,7 @@ Petugas Agrinanas (gajian) menggantikan sidak acak. Kode sidak sudah dihapus dar
 
 - **HUD:** dua chip, ikon toko 🏪 untuk **Kas Kopdes** (kuning) dan ikon dompet 👛 untuk **Kas Pribadi** (biru). Angka disingkat ("2,26 jt", "450 rb"). Perubahan uang muncul di chip yang benar. Chip Kas Pribadi muncul setelah Anton.
 - **Saat Kas Pribadi pertama muncul** (setelah Anton hari 3): popup "Sekarang ada dua kas" yang menjelaskan ikon pertama = Kas Kopdes, ikon kedua = Kas Pribadi.
+- **Saat pertama kali pinjam ke Mas Rendy:** chip ketiga **Utang** (merah muda, ikon rantai) muncul di HUD bersama popup "Sekarang kamu punya utang": "Utang: pinjaman yang harus dibayar dari Kas Pribadi. Angkanya di pojok kanan atas." / "Bayar sebelum jatuh tempo. Kalau tidak, penagih yang datang." Sesudahnya ikon rantai dipakai di tombol kartu (misal "+Rp 500rb [P] · Rp 750rb [U] hari 19", "lunas [U]").
 - **Malam:** dipisah jadi **Buku Kas Kopdes** (penjualan, tagihan, sisa kas) dan **Kantong Pribadi** (gaji, kerja online, hadiah, palakan, isi kantong, target DP). "Sisihkan dikit" jadi baris pindah 🏪 → 👛 di antara keduanya.
 - **Popup keputusan:** setiap efek uang diberi ikon dompetnya.
 
@@ -325,8 +326,8 @@ Satir: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
 
 - Anton menawarkan kerja di **luar negeri**, gaji gede, tanpa menyebut negara.
   - Hari 5: "DP Rp 1jt aja, hari 14 gw jemput."
-  - Hari 14, setelah DP dibayar: "Lunasin Rp 2jt hari 21, buat tiket sama visa."
-  - Hari 21, setelah lunas: baru ketahuan tujuannya Myanmar ("Bangkok dulu, terus jalan darat. Kantornya di perbatasan.").
+  - Hari 14, setelah DP dibayar: "Lunasin Rp 1,5jt hari 21, buat tiket sama visa."
+  - Hari 21, setelah lunas: baru ketahuan tujuannya Myanmar ("Thailand dulu, terus jalan darat. Kantornya di perbatasan.").
 - Kalau DP atau pelunasan tidak dibayar, slotnya hilang.
 - Hari 25 petugas Agrinanas mengancam pidana untuk setoran kurang atau pembukuan tidak cocok, dan gaji tidak turun. Hari 26 tenang. Hari 27 ormas datang lagi, hari 28 debt collector pinjol.
 - Malam hari 27–29 muncul opsi **"Berangkat sama Anton"**. Pemain mungkin tetap berangkat karena takut ancaman pidana, atau kabur dari pinjol dan ormas (berangkat sebelum hari 28 menghindari game over digebukin).
@@ -372,7 +373,7 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 
 | Pilihan | Integritas | Kepuasan |
 | --- | --- | --- |
-| Transaksi di meja (pembeli, kasbon, ormas, tengkulak) | melanggar −2 / tidak +1 / tolak permintaan sah 0 | semua +1 / sebagian −1 / tidak dapat −2 |
+| Transaksi di meja (pembeli, kasbon, ormas, tengkulak) | melanggar −2 / tidak +1 / tolak permintaan sah 0 | semua +1 / sebagian −1 / dibatasi aturan 0 / DITOLAK biru 0 / tidak dapat −2 |
 | Terima amplop Pak Bondan | −2 | — |
 | Sisihkan dikit (per malam; pagi berikutnya muncul kartu "hati nurani" di layar Sebelum buka) | −3 | — |
 | Silaturahmi (malam) | +2 | +2 |

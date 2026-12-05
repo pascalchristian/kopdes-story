@@ -83,8 +83,8 @@ Anton datang **sebelum gaji pertama**, supaya Kas Pribadi langsung punya tujuan.
 | 5 | Mas Gilang mengenalkan kerja online |
 | 8 | Anton datang lagi (tamu kedua setelah petugas) dan mengajari "sisihkan dikit" Rp 50 rb per malam |
 | 12 | Anton kirim foto "kantor" berpagar tinggi: "Fasilitas lengkap, Bro!" |
-| 14 | Pinjol ditawarkan dulu, lalu **Anton menagih DP Rp 1 juta** (tamu keputusan). Bayar → "Sip. Lunasin **Rp 2 juta hari 21** ya, buat tiket sama visa." Target di "Sebelum buka" berganti ke pelunasan. Tidak bayar → slot hilang, jalur kabur tertutup |
-| 21 | Pinjol ditawarkan lagi, lalu **Anton menagih pelunasan Rp 2 juta**. Lunas → "Siap-siap, bro. Berangkat mulai **hari 27**." Tidak bayar → slot hilang |
+| 14 | Pinjol ditawarkan dulu, lalu **Anton menagih DP Rp 1 juta** (tamu keputusan). Bayar → "Sip. Lunasin **Rp 1,5 juta hari 21** ya, buat tiket sama visa." Target di "Sebelum buka" berganti ke pelunasan. Tidak bayar → slot hilang, jalur kabur tertutup |
+| 21 | Pinjol ditawarkan lagi, lalu **Anton menagih pelunasan Rp 1,5 juta**. Lunas → "Siap-siap, bro. Berangkat mulai **hari 27**." Tidak bayar → slot hilang |
 | 27–29 | Opsi malam **"Berangkat sama Anton"** tersedia. Memilihnya memicu ending kabur (Myanmar) |
 | 30 | Kalau tidak kabur, evaluasi biasa dengan baris "tiket masih di laci" |
 
@@ -183,7 +183,7 @@ Variasi yang lucu: Pak Ujang minta tambahan padahal tidak pernah kerja, dan Asep
 | **Bu Tejo vs Bu Yati** | Hari 7+ | Bu Tejo minta Bu Yati jangan dikasih banyak, lalu Bu Yati datang | Sesuai aturan → Bu Tejo ngomel di WA. Dikurangi → melanggar. Murni drama |
 | **Pak Ujang muncul** | Acak setelah ia gabung | Datang, foto di meja, pulang. Caption di WA: "Kerja keras hari ini 💪" | Tanpa pilihan, pengingat gajinya tetap ditagih |
 | **Timbangan rusak** | Pagi acak | Timbangan miring 0,5 kg | Beli baru → Kas −. Biarkan → semua beras kurang, berisiko ketahuan |
-| **Mantan manajer** | Hari 9–12 | Pak Hendra, kabur ke Malaysia lalu pulang karena rindu sambal | Ngobrol: bocoran "sisihkan dikit" dan lolos sidak, foreshadow ending kabur |
+| **Mantan manajer** | Hari 9–12 | Pak Hendra, kabur ke Malaysia lalu pulang karena rindu sambal | Ngobrol: bocoran "sisihkan dikit" dan lolos sidak, foreshadow ending kabur | *(dibuang 5 Des 2026)*
 | **Mbak Rini pinjam uang** | Hari 15+ | Butuh Rp 200 ribu untuk anaknya | Kasih → dia tidak akan mundur walau gaji telat. Tolak → diam-diam cari kerja lain |
 | **Tengkulak balas dendam** | Setelah 2× ditolak | Buka warung di seberang | Pembeli harian berkurang |
 | **Lomba kopdes terbaik** | Kabar hari 10, nilai hari 15 | Juri menyamar jadi pembeli biasa | Dilayani pas → Kepuasan dan Integritas naik besar. Salah → Pak Kades malu di depan Camat |
@@ -203,7 +203,7 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 6 | Minyak maks | Mbah Inah sakit. Ormas minta beras. → Pak Kades: silaturahmi, setoran besok | — |
 | 7 | | 🏛️ Setoran 1. Pak Ujang gabung. → telur | — |
 | 8 | Telur | Telur mulai dijual. Anton (tamu kedua): sisihkan dikit. Pak Bondan menyogok | — |
-| 9 | | Pak Bondan menagih janji. Tengkulak. Cucu Mbah Inah. Mbak Rini pamit izin ambil rapor | — |
+| 9 | | Pak Bondan menagih janji (hari 10–27 ia bisa datang lagi acak dengan amplop baru). Tengkulak. Cucu Mbah Inah. Mbak Rini pamit izin ambil rapor | — |
 | 10 | | 💰 Gaji. Asep gabung. Penipu "sudah dibayar". → Asep izin live | — |
 | 11 | | Tunjuk aturan mulai wajib di beberapa pembeli. Ormas minta uang Rp 50 rb | Asep live |
 | 12 | | Anton kirim foto apartemen. → ronda | — |
@@ -227,6 +227,106 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 30 | | Tanpa tamu, langsung evaluasi: Teladan, OK, atau dimutasi ke Papua. Gaji hari 25 dirapel | — |
 
 
+**Setoran mingguan naik:** hari 7 Rp 650rb, 14 Rp 700rb, 21 Rp 750rb, 28 Rp 800rb.
+
+## Rencana hari 16–20 (disepakati 5 Des 2026, sudah di prototipe)
+
+| Hari | Event |
+| --- | --- |
+| 16 | Pak Kades tamu pertama: kiriman stok dari Agrinanas makin sedikit mulai sekarang (tanpa menyebut rumus). **Mekanik: kiriman hari 16+ = permintaan pembeli bayar +1** (sebelumnya ×1,1+1). Teh Imas izin (hari 1/2), pemain tuang minyak sendiri. Bu Tejo minta Bu Yati jangan dikasih banyak, lalu Bu Yati datang beli beras (dalam batas). Latar konfliknya: stok makin tipis. |
+| 17 | WA pagi: Bu Tejo dan Bu Yati berantem soal kemarin (dilayani atau tidak), Pak RT menengahi "permintaan warga bukan aturan". Teh Imas izin (hari 2/2). Tanpa tamu cerita. |
+| 18 | Petugas Agrinanas tamu pertama: mulai hari ini **lansia boleh minyak maks 3 L** (papan dan tab Aturan; tab Catatan memuat daftar lansia: Mbah Wati, Mbah Karto, Mbah Inah). Bu Tejo minta 3 L (bukan lansia), Mbah Karto minta 3 L. Kalau Teh Imas dipinjami: **Kang Ujo** datang, bayar Rp 250rb ke Kas Pribadi, foreshadow calo. Kalau tidak: Teh Imas datang sendiri, nada datar. |
+| 19 | Hanya kalau ambil pinjol: Mas Rendy menagih Rp 750rb. Bayar → lunas. Tidak cukup → mundur ke hari 21, teror WA tiap pagi. Tidak ambil pinjol → Mas Rendy tidak datang. Ormas kunjungan ke-3: minta barang melebihi batas aturan (alasan belum ditentukan). Lihat Rencana ormas. |
+| 20 | Petugas Agrinanas gajian seperti biasa (tanpa mengingatkan setoran/Anton). Tengkulak datang (sehari sebelum setoran 21). WA pagi dari Anton (pribadi) soal pelunasan besok. |
+
+Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA pinjol (usulan Kepuasan −2 per pagi); alasan ormas hari 19; dialog per hari.
+
+## Rencana hari 21–29 (5 Des 2026, sudah di prototipe)
+
+| Hari | Event |
+| --- | --- |
+| 21 | 🏛️ Setoran 3. 💸 Mas Rendy datang **sebelum** Anton (kesempatan pinjam). ✈️ Anton menagih pelunasan Rp 1,5jt. Setelah lunas cuma bilang: "Tiket pesawat ke Thailand udah gw pegang, Bro." (pemain mengira Thailand). Tidak bayar → DP hangus, Anton batal. 💸 Mas Rendy menagih sisa utang hari 14 (kalau ada) dan/atau menawarkan pinjaman baru, jatuh tempo hari 26. |
+| 22 | Pak Ujang datang ke meja pertama kali, minta **naik gaji Rp 30rb → Rp 40rb per malam** ("Om Kades bilang karyawan teladan pantas naik gaji"), ancam resign ("Kopdes ini bisa lumpuh tanpa saya"). Kartu keputusan: **Naikkan gaji** (baris gaji malam jadi Rp 40rb seterusnya) / **Tetap Rp 30rb**. Ditolak (ancaman kosong) → WA pagi 23: Ujang "Dengan berat hati saya mengundurkan diri… 🙏", Pak RT "Lho, emang pernah kerja?", Ujang "Om Kades bilang saya nggak boleh resign. Saya balik ya, Pak." Gaji tetap Rp 30rb. Dinaikkan → WA Ujang "Terima kasih Pak Manajer! Semangat kerja saya naik 33%.", Pak RT "Kerjanya kapan?". Efek tidak menggaji tetap sama (Kepuasan −4 per malam, gagal kriteria pegawai di evaluasi petugas). WA Anton: foto tiket Jakarta–Thailand. |
+| 23 | Pak RT: atap sekolah bocor, warga urunan. Sumbangan dari Kas Pribadi: **Rp 1jt → Kepuasan +50** (flag ending: "berkat manajer kopdes anak-anak bisa sekolah lagi"); **Rp 500rb → +20**; **Rp 150rb → +5**; **Rp 0 → tanpa efek**. Pemain mengira Kas Pribadi sudah tidak dibutuhkan (Anton lunas), lalu hari 24 Anton minta Rp 1jt lagi. |
+| 24 | ✈️ Anton datang: butuh tambahan Rp 1jt untuk transportasi darat dari Thailand ke Myanmar ("kantornya di perbatasan, adem"), paling lambat hari 26. **Pertama kali Myanmar disebut.** Malam 24–26: tombol "Transfer ke Anton (−Rp 1jt)". |
+| 25 | 💰 Petugas Agrinanas: gaji manajer tidak cair (dirapel hari 30), peringatan evaluasi hari 30 memeriksa pembukuan. Kalau ada selisih, catatan "Selisih kas: Rp X". Malam 25: tombol "Tutup selisih" muncul pertama kali. |
+| 26 | 💸 Mas Rendy: bayar utang hari 21 / minta mundur ke 28 (teror) / pinjaman baru Rp 1jt dibayar Rp 1,5jt hari 28. (Gali lubang hanya hari 21.) Malam 26: kesempatan terakhir transfer ke Anton; tidak transfer → besok WA "DP hangus, Bro", opsi berangkat tidak muncul. |
+| 27 | Ormas kunjungan ke-4 lebih dulu (minta Rp 300rb Kas Kopdes), **baru** 🚚 tengkulak (Haji Asim, sehari sebelum setoran 4). Urutan ini supaya pemain yang memberi ormas bisa memilih menambal Kas Kopdes dengan menjual ke tengkulak. |
+| 27–29 | Opsi malam "Berangkat sama Anton" (hanya kalau sudah transfer). |
+| 28 | 🏛️ Setoran 4. 💸 Mas Rendy menagih semua sisa utang. Opsi: bayar sendiri / bayar pakai Kas Kopdes / beking ormas / tolak → game over (lihat Tagihan pinjol hari 28). |
+| 29 | Siang: perpisahan warga, kalimat pembeli mencerminkan Kepuasan (tinggi: "Pak Manajer jangan ke mana-mana ya"; rendah: "Katanya mau dievaluasi ya? Syukurin"). WA Anton: "Besok subuh jemputan dateng, Bro. Ini kesempatan terakhir." WA petugas Agrinanas: "Besok evaluasi jam 9. Siapkan buku kas." Malam 29: kesempatan terakhir berangkat dan tutup selisih. |
+
+**Tombol layar malam**
+
+| Malam | Transfer ke Anton | Tutup selisih | Berangkat |
+| --- | --- | --- | --- |
+| 24 | ✅ | — | — |
+| 25 | ✅ | ✅ | — |
+| 26 | ✅ (terakhir) | ✅ | — |
+| 27–29 | — | ✅ | ✅ kalau sudah transfer |
+
+**Tutup selisih (versi sederhana):** satu angka "Selisih kas" = uang yang keluar dari Kas Kopdes tanpa catatan: sisihkan (+Rp 50rb), uang ormas hari 27 (+Rp 300rb), bagian Kas Kopdes saat bayar pinjol hari 28. **Setoran kurang tidak masuk selisih kas**; itu hanya flag (`kurangSetor`) yang membatalkan Teladan. Hari 25 muncul catatan kalau selisih > 0. Malam 25–29 tombol memindahkan seluruh selisih dari Kas Pribadi ke Kas Kopdes sekaligus (tidak bisa dicicil, Integritas tidak naik). Evaluasi hari 30: selisih 0 → pembukuan cocok; masih ada → mutasi ke Papua. Sogokan tidak tercatat di pembukuan, jadi tidak masuk selisih kas (efeknya hanya Integritas).
+
+**Jadwal Mas Rendy:** 14 (tawaran) → 19 (tagih) → 21 (tagih/tawar) → 26 (tagih/tawar, termasuk gali lubang) → 28 (tagihan terakhir). Tidak pernah dua hari berturut-turut.
+
+**Tagihan pinjol hari 28** (kartu keputusan Mas Rendy):
+1. **Bayar penuh sendiri** — dari Kas Pribadi (mati kalau tidak cukup).
+2. **Bayar pakai Kas Kopdes** — Kas Pribadi dipakai dulu sampai 0, sisanya dari Kas Kopdes; bagian dari Kas Kopdes menambah selisih kas. Mati kalau Kas Pribadi + Kas Kopdes tidak cukup.
+3. **Panggil beking ormas** — selalu tampil; aktif hanya kalau memberi ke ormas di kunjungan 2–4 (3 dari 3). Kalau tidak memenuhi: abu-abu dengan keterangan "Kurang akrab dengan ormas". Kalau aktif, tombol tanpa keterangan (biar kejutan). Debt collector mundur.
+4. **Tolak** → game over (teks game over umum, sama dengan game over lain).
+
+Urutan hari 28: Mas Rendy dulu, baru setoran 4 (opsi 2 bisa membuat setoran kurang). Tombol opsi 2 menyebut angkanya (−Kas Pribadi, −Kas Kopdes, Selisih kas +X).
+
+Dibuang: Pak Hendra (mantan manajer) dan twist Pak Kades nongkrong. Ormas: lihat bagian Rencana ormas.
+
+## Rencana ormas (disepakati 5 Des 2026, sudah di prototipe)
+
+Empat kunjungan. Ormas tanpa nama pemimpin.
+
+| Kunjungan | Hari | Minta | Konsekuensi |
+| --- | --- | --- | --- |
+| 1 (intro) | 6 | Beras 2 kg "buat posko" | Hanya penilaian biasa di meja. Memberi atau menolak **tidak dihitung** |
+| 2 | 11 | Beras + minyak (sadar direkam Asep) | Dihitung |
+| 3 | 19 | Barang melebihi batas aturan | Dihitung |
+| 4 | 27 | **Uang dari Kas Kopdes** (uang keamanan terakhir). Kartu keputusan dan dialog harus jelas bahwa uang ini keluar tanpa catatan dan **menambah selisih kas** (catatan "Selisih kas" yang muncul hari 25 ikut bertambah) | Dihitung |
+
+**Penolakan (hanya kunjungan 2–4):** tolak ke-1 → diancam (flavour text di kartu pagi besoknya, tanpa efek), ke-2 → dipalak Rp 150rb (Kas Pribadi), ke-3 → game over di pagi hari 28, kecuali diselamatkan Asep viral. (HP dirampas dihapus.)
+
+**Memberi 3 dari 3:** ormas jadi beking. Hari 28 saat Mas Rendy menagih dan pemain tidak bisa bayar, ormas muncul dan debt collector mundur: tidak game over karena pinjol. (Uang hari 27 tetap menambah selisih kas.)
+
+**Menolak 3 dari 3 dan Asep live di ketiga hari itu (11, 19, 27)** → tidak game over. Asep harus selalu hadir (tidak pernah bolos di hari-hari itu, belum mundur). Hari 28 pagi: grup WA dan kartu pagi mengabarkan ormas ditangkap karena video live viral.
+
+**Detail yang sudah diputuskan:**
+- Game over penolakan ke-3: pagi hari 28 langsung pindah ke layar ending (dihadang di jembatan). Pemain yang berangkat dengan Anton malam 27 lolos.
+- Uang hari 27: **Rp 300rb**, lewat kartu keputusan (bukan meja). Dialog: "Nggak usah dicatat, Pak. Bilang aja uangnya hilang." Pilihan Kasih: −Rp 300rb [K] · Selisih kas +Rp 300rb · Integritas −2. Setelah dikasih, catatan selisih langsung diperbarui ("termasuk uang ormas Rp 300rb").
+- Pemain tanpa utang pinjol yang memberi 3/3 tidak mendapat manfaat beking (wajar).
+- Hari 6: ancaman kecil tetap diucapkan ("Hati-hati di jalan pulang, Pak") tapi **tanpa catatan** di buku harian.
+
+Perlu diubah di prototipe saat implementasi: penolakan hari 6 sekarang masih dihitung (`ormasNo`) dan memberi catatan ancaman.
+
+## Rencana ending versi 30 hari (disepakati 5 Des 2026)
+
+- **Hari 30:** tanpa tamu, langsung layar ending (rapel gaji, evaluasi).
+- **Berangkat dengan Anton:** layar ending langsung muncul setelah memilih berangkat (malam 27–29); hari sisanya dilewati.
+
+**Bertahan** (dicek dari atas):
+
+| Kondisi | Ending |
+| --- | --- |
+| Selisih kas masih ada | Mutasi ke Papua |
+| Integritas ≥ 75, Kepuasan ≥ 75, dan setoran tidak pernah kurang | Teladan |
+| Lainnya (default) | Aman |
+
+**Berangkat** (dicek dari atas; cut off sama dengan Teladan, tidak ada batas "rendah"):
+
+| Kondisi | Ending |
+| --- | --- |
+| Kepuasan ≥ 75 (termasuk kalau Integritas juga ≥ 75) | Diselamatkan warga |
+| Integritas ≥ 75 | Diselamatkan KBRI |
+| Lainnya (default) | Terdampar, disekap jadi admin penipuan online |
+
+Epilog: sumbangan Rp 1jt hari 23 → "berkat manajer kopdes anak-anak bisa sekolah lagi"; tidak ikut Anton → berita TV WNI disekap di Myanmar, Anton perekrut; berangkat → ironi "evaluasi hari 30 cuma isi formulir", rapel gaji hilang.
+
 ## Rencana: Anton → Myanmar dan klimaks hari 21–30 (ditampung 5 Des 2026)
 
 Pesan satirnya: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
@@ -235,8 +335,9 @@ Pesan satirnya: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
 | --- | --- |
 | 5 | Anton menawarkan kerja di **luar negeri**, gaji gede, tanpa menyebut negara. DP Rp 1jt hari 14. "Nasionalisme nggak bisa bayar cicilan. #KaburAjaDulu." |
 | 8 | Anton mengajari "sisihkan dikit". "Hari 14, Bro. Bawa duitnya aja, sisanya gw yang urus." (paspor tidak disebut) |
-| 14 | DP dibayar → "Lunasin Rp 2jt hari 21, buat tiket sama visa." |
-| 21 | Setelah lunas baru ketahuan: "Bangkok dulu, terus jalan darat ke Myanmar. Kantornya di perbatasan, adem." |
+| 14 | DP dibayar → "Lunasin Rp 1,5jt hari 21, buat tiket sama visa." |
+| 21 | Setelah lunas: "Tiket pesawat ke Thailand udah gw pegang." (pemain mengira Thailand) |
+| 24 | Anton minta tambahan Rp 1jt untuk jalan darat ke Myanmar. Myanmar baru terungkap di sini. |
 | 25 | Petugas datang: hari 30 evaluasi; setoran kurang atau pembukuan tidak cocok itu pidana, bisa dipenjara. Gaji tidak turun ("anggarannya belum cair"), dirapel hari 30. |
 | 26 | Hari tenang (jeda sebelum klimaks). |
 | 27 | Ormas datang lagi. Opsi malam "Berangkat sama Anton" terbuka (27–29). |
@@ -259,4 +360,4 @@ Epilog ironi: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir." Pinj
 
 Korupsi = sekali saja "sisihkan dikit", atau menerima sogokan.
 
-Belum diputuskan: batas rendah/tinggi, siapa yang menyelamatkan kalau dua-duanya tinggi, Pak Hendra (mantan manajer) jadi korban Anton atau tidak.
+Sudah diputuskan: lihat Rencana ending versi 30 hari di atas. (Pak Hendra dibuang.)

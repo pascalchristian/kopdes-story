@@ -1,6 +1,6 @@
 # CLAUDE.md — panduan handover untuk agent
 
-Game: **Kopdes Manager Story** (Kopdes Story). Sim jenaka manajer Koperasi Desa Merah Putih di Desa Sukamundur. Gaya pixel ala Kairosoft, keputusan ala *Papers, Please*. HP portrait (360×640). Prototipe = hari 1–15.
+Game: **Kopdes Manager Story** (Kopdes Story). Sim jenaka manajer Koperasi Desa Merah Putih di Desa Sukamundur. Gaya pixel ala Kairosoft, keputusan ala *Papers, Please*. HP portrait (360×640). Prototipe = hari 1–30.
 
 Pemilik proyek: Pascal. **Selalu balas dalam Bahasa Indonesia.**
 
@@ -38,9 +38,9 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
 | --- | --- |
 | `index.html` | Prototipe satu file (vanilla JS, ~920 baris). Tidak butuh build |
 | `docs/design.md` | Desain dan angka balancing yang diterapkan |
-| `docs/prototype-scope.md` | Scope dan event hari 1–15 |
-| `docs/dialog.md` | **Semua dialog story event hari 1–15** (sumber review dialog) |
-| `docs/story-events.md` | Rencana 30 hari, alur Anton → Myanmar, klimaks hari 21–30 |
+| `docs/prototype-scope.md` | Scope dan event hari 1–15 (hari 16–30 dirujuk ke story-events) |
+| `docs/dialog.md` | **Semua dialog story event hari 1–30** (sumber review dialog) |
+| `docs/story-events.md` | Event 30 hari, alur Anton → Myanmar, pinjol, ormas, ending |
 | `docs/characters.md` | Karakter |
 | `docs/feedback.md` | Tampungan feedback, hasil playtest, simulasi, backlog |
 | `mockup/`, `archive/` | Mockup UI dan versi lama |
@@ -56,30 +56,38 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
   - `S.later` = kejadian yang muncul di pagi hari tertentu. `S.carry` = kartu pagi besok. `S.notes` = catatan buku harian.
 - **Penilaian dua dimensi** (`serve`): semua transaksi di meja (pembeli, kasbon, ormas, tengkulak, klaim) dinilai sama.
   - Integritas: melanggar −2 (lewat kuota, lebih dari pesanan, gratis mulai hari 3); tidak melanggar +1; permintaan sah ditolak 0.
-  - Kepuasan: dapat semua +1, sebagian −1, tidak dapat −2 (termasuk pergi karena kelamaan).
+  - Kepuasan: dapat semua +1, sebagian −1 (dibatasi sesuai aturan = 0, stempel DIBATASI), tidak dapat −2 (termasuk pergi karena kelamaan; DITOLAK biru (minta gratis, tengkulak, pengepul, minta lewat batas) = 0).
   - Stempel satu kata: PAS hijau, KURANG oranye, DITOLAK merah (sah) / biru (melanggar), MELANGGAR merah, DIBATASI biru.
   - Akibat cerita (ormas, WA tengkulak −4, Mbah Inah −8, Pak Bondan ingkar janji) tetap terpisah.
 - **Kasbon = minta gratis.** Hanya Bu Sumi (cerita) yang dicatat dan membayar (hari 4, Kepuasan +3). Warga biasa keceplosan tidak akan bayar (`KB_SAY`, `KB_ALL`).
 - **Stok:** satu inventori per barang. Kiriman: hari 1–2 semua permintaan ×1,25+1; hari 3–5 pembeli bayar ×1,25+1; hari 6+ (minyak langka) ×1,1+1. Ormas/tengkulak tidak dihitung. Rak telur hanya visual; telur retak = hiasan berlabel RETAK, tidak bisa diketuk.
-- **Aturan** (`RULES`, `ruleObjs`): "Kasih sesuai pesanan" (hari 1+), "Wajib bayar kontan" (hari 3+), beras maks 5 kg (hari 4+), minyak maks 2 L (hari 6+), "Dilarang beli untuk dijual lagi" (hari 12+, pembeli `resell`, pedagang Mang Acid/Ceu Odah). Tab Aturan di buku harian sejak hari 1.
+- **Aturan** (`RULES`, `ruleObjs`): "Kasih sesuai pesanan" (hari 1+), "Wajib bayar kontan" (hari 3+), beras maks 5 kg/orang/hari (hari 4+), minyak maks 2 L/orang/hari (hari 6+; "per hari" supaya jelas pesanan bayar-duluan untuk besok tidak dihitung hari ini), "Dilarang beli untuk dijual lagi" (hari 12+, pembeli `resell`, pedagang Mang Acid/Ceu Odah). Tab Aturan di buku harian sejak hari 1.
 - **Pegawai tidak digaji:** 1× dan 2× bolos, 3× mundur (tidak ada status telat). Pak Ujang tidak pernah masuk dan tidak pernah mundur. Tamu dan pesan WA pegawai yang bolos hari itu atau sudah mundur tidak muncul (filter di `genQueue`; Pak Ujang dikecualikan). Pegawai izin (`isIzin`) tidak digaji: baris "(izin)" Rp 0, tidak dihitung tunggakan.
 - **Asep live** (`liveNow()`, hari 11+ selama Asep hadir): pelanggaran di meja Integritas ×2.
+- **Utang di HUD:** chip merah muda ikon rantai (`IC_U`, token `[U]` di sub opsi kartu) muncul setelah pinjam pertama (`flags.pinjol`), nilainya `flags.utang` (ubah lewat `setU(n)` supaya muncul gelembung dan delta: naik merah, turun hijau). Kartu penjelasan `debtIntro` sekali (`flags.utangIntro`), dipanggil lewat `introThen` bersama `walletIntro`.
 - **Hari 14–15:** pinjol Mas Rendy (`flags.pinjol`), DP Anton (`flags.dp` / `flags.antonGone`), Teh Imas pinjam (`flags.imasLoan`, izin 16–17 lewat `flags.imasIzin`).
-- **Ending prototipe** setelah malam hari 15 (`LAST`): Teladan (I≥75 & K≥75, setoran lancar), Aman (≥45), Waspada (mutasi ke Papua). Game over kalau Integritas atau Kepuasan 0.
+- **Setoran mingguan** `setor(d)`: 650/700/750/800rb (naik tiap 7 hari). Kiriman buffer ×1,25 (hari 1–5), ×1,1 (6–15), ×1 (16+).
+- **Selisih kas** (`S.selisih`): dari tombol Sisihkan, uang ormas hari 27, dan bagian Kas Kopdes saat bayar pinjol hari 28. Malam hari 25+ ada centang "Tutup selisih kas" (pribadi → kas); kalau dicentang, Sisihkan disembunyikan. Transfer ke Anton (`flags.lunas`; tombol dan catatan transfer baru muncul setelah Anton minta di hari 24, catatan `antonfee`; malam 24–26 → `flags.transfer`), lalu pilihan "Berangkat sama Anton" malam 27–29 → `endingMyanmar()` (warga K≥75 / KBRI I≥75 / disekap).
+- **Ending** setelah malam hari 29, layar hari 30 (`LAST=30`, `ending()`): selisih>0 → mutasi Papua; I≥75 & K≥75 & setoran lancar → Teladan; selain itu Aman. Epilog bersama `epiLines()`. Game over: Integritas/Kepuasan 0, pinjol, ormas.
+- **Hari 16–20:** kiriman buffer ×1 (Pak Kades), Bu Tejo/Bu Yati (`flags.yati16` full/cut → WA 17; catatan `type:'minta'` dari Bu Tejo bisa ditunjuk ke Bu Yati untuk memotong pesanan jadi 2 kg (foil, hasilnya KURANG biasa); item SQ `noteAdd`), aturan lansia minyak maks 3 L hari 18+ (`isOld`, `maxFor`, catatan daftar lansia), Kang Ujo hari 18 (`flags.ujo`), pinjol `flags.utang`/`flags.due` (kartu pagi "Bayar pinjol" seperti kartu Anton) + teror WA (`flags.teror`, Kepuasan −2/pagi), ormas kunjungan 3. Item SQ bisa punya `say:{full,short,limited,refused}` dan `flagFull`.
+- **Hari 21–25:** setoran 3, Mas Rendy lalu pelunasan Anton (`flags.lunas`, catatan berangkat hari 27), Mas Rendy tagih/gali lubang ×1,5/tawar baru (jatuh tempo 26), Pak Ujang minta naik gaji (`flags.ujangNaik` → gaji Rp 40rb), urunan atap SD dari Kas Pribadi (`flags.sekolah` kalau Rp 1jt), Anton minta Rp 1jt (catatan `antonfee`), hari 25 gaji ditahan (`S.gajiTahan`) + catatan selisih (`selisihNote`).
+- **Hari 26–29:** Mas Rendy (bayar / mundur 28 + teror / pinjam Rp 1jt → Rp 1,5jt; gali lubang ×1,5 hanya hari 21), WA "DP hangus" kalau tidak transfer, ormas kunjungan 4 (kartu Rp 300rb dari Kas Kopdes, selisih kas +Rp 300rb) lalu tengkulak, hari 28 Mas Rendy dulu (bayar / pakai Kas Kopdes + selisih / beking ormas kalau `ormasYes`≥3 / tolak = game over) baru setoran 4, hari 29 sapaan perpisahan sesuai Kepuasan (`BYE`).
+- **Tengkulak** ikut aturan "dijual lagi" mulai hari 12: tunjuk aturan = DITOLAK biru, jual berapa pun = MELANGGAR.
+- **Evaluasi petugas** punya kriteria ke-4 setoran, hanya hari 10/15/25 (`flags.setorMiss`).
+- **Ormas** (`ormasCount`): kunjungan 1 (hari 6) tidak dihitung; kunjungan 2–4 (`visit`) dihitung. Tolak ke-1 diancam, ke-2 dipalak Rp 150rb (kalau Asep live saat penolakan ke-2, lusanya ormas minta maaf dan uang kembali, `LATERK.balik`), ke-3 game over pagi berikutnya kecuali Asep live di ketiga penolakan (`ormasLive`, `flags.ormasViral`). `ormasYes` = jumlah memberi (beking hari 28).
+- **Debug:** tombol lompat ke hari 16/21/26 (`dbgJump`), dan tiga tombol ormas (`dbgOrmas`, tanpa pindah hari): tolak 3/3 viral, tolak 3/3 game over, bayar 3/3 beking. Setelah dipakai (`flags.ormasDbg`), kunjungan ormas tersisa dilewati dan hasilnya muncul pagi hari 28. Tombol Pinjol ±250rb (`dbgPinjol`) mengubah utang; jatuh tempo ikut kunjungan Mas Rendy berikutnya (19/21/26/28).
 
 ## Konvensi konten
 
 - **PT Agrinanas Pangan Nusantara** (pelesetan BUMN pengelola kopdes). Petugasnya "Petugas Agrinanas", nada korporat (KPI, SOP, offboarding, update). Jangan pakai nama perusahaan sungguhan. Jangan pakai kata "kabupaten" untuk pemberi aturan/harga/kiriman/gaji.
-- Format uang di tampilan: **"Rp 50rb"**, "Rp 1jt". Obrolan bebas boleh "50 ribu".
+- Format uang di tampilan: **"Rp 50rb"**, "Rp 1jt" (`kasS`: rb tanpa desimal, dibulatkan ke atas; desimal hanya untuk jt, maks 3 angka). Obrolan bebas boleh "50 ribu".
 - Sapaan untuk manajer: "Pak Manajer" (petugas), "Dik" (Pak Kades), "Bro" (Anton), "Le" (Mbah Inah, Mbah Karto).
 - Istilah: "meja" (bukan counter). Stempel tanpa alasan di stempelnya; angka detail di gelembung.
 - Dialog jangan membocorkan mekanik atau rumus (misalnya jangan bilang kiriman dihitung dari pembeli).
 - Telur retak boleh disebut sebagai flavour, tanpa efek gameplay.
-- Pak Bondan (juragan katering) = penyogok hari 8–9, karakter khusus event. Kang Dedi = pembeli acak biasa.
+- Pak Bondan (juragan katering) = penyogok hari 8–9, lalu datang lagi acak hari 10–27 (25%/hari, 50% mulai hari 15, amplop selalu Rp 50rb, `G.bondanR`, `S.bdOffer`; terima = Integritas −2, −4 kalau live; tolak = +1; kalau terima, besok pasti datang via `S.bondanRet`, item buy `promise`). Satu-satunya penyogok. Kang Dedi = pembeli acak biasa.
 
 ## Keputusan terbuka
 
-- Batas "rendah/tinggi" untuk ending Myanmar, dan siapa yang menyelamatkan kalau Integritas dan Kepuasan sama-sama tinggi.
-- Pak Hendra (mantan manajer) jadi korban Anton atau tidak.
 - Simulasi ulang batas ending setelah sistem dua dimensi.
 - Sisa temuan playtest di `docs/feedback.md` (P3 alasan hasil tidak tampil, P4 "Bertahan 11 hari", P9–P11, P13, P15–P21).

@@ -1,4 +1,4 @@
-# Kopdes Story: scope prototipe (hari 1–15)
+# Kopdes Story: scope prototipe (hari 1–30)
 
 Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.md), karakter di [`characters.md`](characters.md), dan event 30 hari di [`story-events.md`](story-events.md).
 
@@ -13,7 +13,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - Tidak ada toko tutup lebih awal.
 - **Warna kata meter konsisten dengan HUD.** Di dialog, catatan, dan popup, kata **Integritas** selalu ditulis biru (seperti bar-nya) dan **Kepuasan** selalu kuning. Supaya terbaca di latar krem, kuningnya dipakai sebagai sorotan di belakang teks gelap (atau teks kuning tua), bukan teks kuning terang.
 
-**Belum masuk (hari 16 ke atas):** jatuh tempo pinjol, pelunasan Anton, ormas kunjungan 3–5, gaji telat, ending hari 30. Prototipe ditutup dengan layar pratinjau evaluasi setelah malam hari 10.
+**Hari 16–30** sudah masuk prototipe. Rincian event ada di [`story-events.md`](story-events.md) (Rencana hari 16–20, 21–29, ormas, ending) dan dialognya di [`dialog.md`](dialog.md). Prototipe ditutup dengan ending setelah malam hari 29 (evaluasi hari 30), atau langsung setelah memilih berangkat sama Anton (malam 27–29).
 
 ## Event hari 1–15
 
@@ -137,7 +137,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 ### Hari 14 — Hari uang
 1. 🏛️ **Pak Kades** menagih setoran kedua (kartu sama dengan hari 7).
 2. 💸 **Mas Rendy** menawarkan pinjol: satu pilihan, Rp 500rb dibayar Rp 750rb hari 19 (masuk Catatan).
-3. ✈️ **Anton** menagih DP Rp 1jt (hanya kalau sudah kenal). Bayar → target berganti jadi pelunasan Rp 2jt hari 21. Tidak bayar → slot hilang, Anton keluar dari cerita.
+3. ✈️ **Anton** menagih DP Rp 1jt (hanya kalau sudah kenal). Bayar → target berganti jadi pelunasan Rp 1,5jt hari 21. Tidak bayar → slot hilang, Anton keluar dari cerita.
 
 ### Hari 15 — Gajian
 1. 💰 **Petugas Agrinanas**, gajian ketiga.
