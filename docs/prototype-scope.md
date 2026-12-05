@@ -90,7 +90,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 ### Hari 9
 - **Pagi, grup WA:** Pak Darto: "Ada orang kota nanya-nanya mau borong beras."
 - **Siang:**
-  - **Pak Bondan** minta minyak 4 L, padahal batasnya 2 L (hanya kalau sogokannya diterima). Dikasih → pelanggaran. Ditolak → dia ngomel dan hari 10 mengadu di grup WA.
+  - **Pak Bondan** minta minyak 4 L, padahal batasnya 2 L (hanya kalau sogokannya diterima). Dikasih → pelanggaran. Ditolak → dia ngomel dan hari 10 mengadu di grup WA. Setelah dia datang (dikasih, ditolak, atau pergi), catatan janjinya hilang dari buku harian.
   - **Haji Asim** (tengkulak) mau beli apa saja dengan harga dua kali lipat.
   - **Cucu Mbah Inah** membawa amplop Rp 100rb, kalau Mbah Inah dulu ditolong.
   - **Mbak Rini** minta tambahan Rp 30rb untuk seragam SD anaknya.
