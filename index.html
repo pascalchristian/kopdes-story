@@ -590,12 +590,12 @@ function liveNow(){return S.day>=11&&joined('asep')&&S.att.asep==='hadir'}
 function liveBadge(){const sc=$('#scene');if(!sc)return;let b=$('#live');if(liveNow()){if(!b){b=document.createElement('div');b.id='live';b.textContent='🔴 LIVE';sc.appendChild(b)}}else if(b)b.remove()}
 
 /* ---------- pagi ---------- */
-const LATERK={palak:()=>addP(-150000,'Dipalak di jembatan'),ormasOver:()=>gameOver('ormas'),viral:()=>{S.flags.ormasViral=1}};
+const LATERK={palak:()=>addP(-150000,'Dipalak di jembatan'),balik:()=>addP(150000,'Uang palak dikembalikan ormas'),ormasOver:()=>gameOver('ormas'),viral:()=>{S.flags.ormasViral=1}};
 /* ormas kunjungan 2-4 (hari 11, 19, 27) dihitung. Tolak: 1 diancam, 2 dipalak, 3 game over pagi berikutnya (kecuali Asep live di ketiga penolakan) */
 function ormasCount(gave){if(gave){S.ormasYes=(S.ormasYes||0)+1;return}
  S.ormasNo=(S.ormasNo||0)+1;if(liveNow())S.ormasLive=(S.ormasLive||0)+1;const n=S.ormasNo,nx=S.day+1;
  if(n===1)S.later.push({day:nx,t:'Semalam ada motor berhenti lama di depan rumahmu. Lalu pergi.'});
- if(n===2)S.later.push({day:nx,t:'Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150rb.',k:'palak'});
+ if(n===2){S.later.push({day:nx,t:'Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150rb.',k:'palak'});if(liveNow())S.later.push({day:nx+1,t:'Video live Asep soal ormas viral. Pagi ini orang ormas datang ke rumah, minta maaf, dan mengembalikan Rp 150rb.',k:'balik'})}
  if(n>=3)S.later.push(S.ormasLive>=3?{day:nx,t:'Ormas yang malak kopdes ditangkap setelah video live Asep viral.',k:'viral'}:{day:nx,k:'ormasOver'})}
 const SAVEK='kopdesSave',SAVE_VER=1,SAVE_KEYS=['day','kas','pribadi','pOn','integ','kep','staff','listrikDebt','bersihDebt','silat','flags','notes','later','pLog','pLogNext','violPay','tiredNext','kerjaOn','silatOn','sisOn','hpGone','viol','skim','gratis','carry','tengPen','moved','ormasNo','ormasYes','ormasLive','bookOn','pegOn','bookNew','ruleNew','catNew','pp','selisih','diaryUsed','gajiTahan','bondanRet'];
 /* debug: snapshot awal tiap hari, untuk tombol Mundur 1 hari */let DBG_HIST={};
