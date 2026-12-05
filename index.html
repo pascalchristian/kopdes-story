@@ -561,7 +561,7 @@ function addNote(n){S.notes.push(n);S.flags.catSeen=1;S.bookNew=1;S.catNew=1;boo
 function bookBadge(){const b=document.getElementById('rb');if(b){b.classList.toggle('hasnew',!!S.bookNew);b.style.display=S.bookOn?'':'none'}}
 function pointNote(id){S.flags.catSeen=1;const c=cur();if(!c||S.lock)return;const say=t=>{const d=$('#dtext');if(d)d.innerHTML=`<span class="react">“${esc(t)}”</span>`};
  const n=S.notes.find(x=>x.id===id);
- /* permintaan warga (hari 16): bisa dipakai membatasi, tapi bukan aturan, jadi pelanggaran */
+ /* permintaan warga (hari 16): foil, bisa dipakai membatasi, hasilnya KURANG biasa */
  if(n&&n.type==='minta'){const o=c.order&&c.order.find(x=>x.k===n.k);if(c.id!==n.target||!o){say('Itu bukan saya, Pak.');return}if(c.noteCut)return;
   o.orig=o.orig||o.q;o.q=Math.min(o.q,n.q);c.noteCut=true;const it=S.counter.find(x=>x.k===n.k&&x.staff);if(it&&it.q>o.q){S.stock[n.k]+=it.q-o.q;it.q=o.q}
   setMood('angry');say(`Lho, kok dibatasi? Itu aturan dari mana, ${CAST[c.id].call}?`);drawOrder(c);renderCounter();renderCrew();return}
@@ -848,7 +848,6 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id]||{},msg=[];let di=0,dk=
  else for(const k in g)if(!ord.some(o=>o.k===k)){viol=true;extra=true}
  if(gave&&freeBad)viol=true;
  if(c.type==='tengkulak'&&r.jual&&gave)viol=true;
- if(c.noteCut&&gave)viol=true;
  if(c.resell)ask=true;if(c.resell&&gave)viol=true;
  di=viol?-2:(gave||ask)?1:0;dk=!gave?-2:full?1:-1;const live=viol&&liveNow();if(live){di*=2;S.dayLive=1}
  const stamp=c.type==='tengkulak'&&gave&&!viol?['ok','PAS']:viol?['bad','MELANGGAR']:!gave?[ask?'blue':'bad','DITOLAK']:!full?(ask&&capped?['blue','DIBATASI']:['orange','KURANG']):['ok','PAS'];
