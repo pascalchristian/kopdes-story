@@ -766,7 +766,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id]||{},msg=[];let di=0,dk=
    q=n===1?'Oke. Hati-hati di jalan pulang, Pak.':'Bapak ini nggak kapok ya.'}}
  if(c.story){S.flags[c.story]=gave?'gave':'refused';
   if(c.story==='inah'&&!gave)S.later.push({day:S.day+1,t:'Pak RT di grup WA: "Mohon doanya, Mbah Inah dibawa ambulans ke puskesmas tadi malam." Kepuasan −8.',dk:-8});
-  if(c.story==='sumi'&&gave){addNote({id:'sumi',type:'utang',t:'Bu Sumi utang beras 3 kg, janji bayar hari 4',day:S.day});S.hold=1;q='Dicatat di buku harian ya, Pak, tab Catatan. Biar nggak lupa saya utang.'}}
+  if(c.story==='sumi'&&gave){addNote({id:'sumi',type:'utang',t:'Bu Sumi utang beras 3 kg, janji bayar hari 4',day:S.day});q='Dicatat di buku harian ya, Pak, tab Catatan. Biar nggak lupa saya utang.'}}
  if(c.promise&&!over){dk-=4;q='Lho, kemarin udah terima amplop!';S.later.push({day:S.day+1,t:'Kang Dedi di grup WA: "Manajer kopdes terima amplop tapi ingkar janji." Kepuasan −3.',dk:-3});S.notes=S.notes.filter(n=>n.id!=='dedi')}
  setMood(!gave||!full||(c.promise&&!over)?'angry':'happy');chg(di,dk);log(msg,q);finish(stamp)}
 const G={
