@@ -229,7 +229,7 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 
 **Setoran mingguan naik:** hari 7 Rp 650rb, 14 Rp 700rb, 21 Rp 750rb, 28 Rp 800rb.
 
-## Rencana hari 16–20 (disepakati 5 Des 2026, belum di prototipe)
+## Rencana hari 16–20 (disepakati 5 Des 2026, sudah di prototipe)
 
 | Hari | Event |
 | --- | --- |
@@ -279,7 +279,7 @@ Urutan hari 28: Mas Rendy dulu, baru setoran 4 (opsi 2 bisa membuat setoran kura
 
 Dibuang: Pak Hendra (mantan manajer) dan twist Pak Kades nongkrong. Ormas: lihat bagian Rencana ormas.
 
-## Rencana ormas (disepakati 5 Des 2026, belum di prototipe)
+## Rencana ormas (disepakati 5 Des 2026; hitungan penolakan sudah di prototipe, kunjungan 4 hari 27 belum)
 
 Empat kunjungan. Ormas tanpa nama pemimpin.
 

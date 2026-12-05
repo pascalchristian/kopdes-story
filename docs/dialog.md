@@ -383,7 +383,7 @@ Kalimat setelah dilayani dan akibatnya sama dengan hari 9.
 - "Mas Rendy menagih Rp 750rb hari 19." (kalau meminjam)
 - "Teh Imas izin hari 16–17." + "Uang Rp 200rb belum jelas kapan kembali." (kalau dipinjamkan)
 
-## Draft hari 16–30 (belum di prototipe, untuk review)
+## Hari 16–30 (hari 16–20 sudah di prototipe; 21–30 masih draft)
 
 _Setoran naik tiap minggu: hari 7 Rp 650rb, hari 14 Rp 700rb, hari 21 Rp 750rb, hari 28 Rp 800rb (berdampak juga ke dialog hari 13–14 di prototipe)._
 
@@ -395,7 +395,7 @@ _Semua kalimat ≤130 karakter. `[P]` = Kas Pribadi, `[K]` = Kas Kopdes._
 - **Teh Imas:** Pak, hari ini sama besok saya izin ya. Jemput suami di kota 🙏
 - **Bu Tejo:** Kok stok kopdes sekarang cepet habis sih?
 
-**Kartu pagi:** "Teh Imas izin. Minyak dituang sendiri hari ini."
+_Teh Imas izin tampil di daftar pegawai pagi (tanpa kartu terpisah)._
 
 **Siang**
 1. **Pak Kades** (tamu pertama)
@@ -430,15 +430,15 @@ _(kalau Bu Yati dikurangi)_
    - _Aturan baru di papan: "Lansia: minyak maks 4 L". Catatan: "Lansia (minyak maks 4 L): Mbah Wati, Mbah Karto, Mbah Inah"_
 2. **Bu Tejo** (pembeli cerita, minyak 4: bukan lansia)
    - "Minyak 4 liter, Pak. Saya juga udah nenek-nenek kok."
-   - _Dibatasi 2 L (tunjuk aturan minyak): "Ih, saya kan punya cucu tiga!"_
-3. **Lansia acak** (Mbah Wati / Mbah Karto, minyak 3–4)
+   - _Dibatasi 2 L (tunjuk aturan minyak atau aturan lansia): "Ih, saya kan punya cucu tiga!"_
+3. **Mbah Karto** (pembeli cerita, minyak 4). Mulai hari 17 lansia acak (Mbah Wati / Mbah Karto) separuhnya beli minyak 3–4 L
    - Mbah Karto: "Le, minyak 4 liter. Kata petugas, mbah sekarang boleh."
    - Mbah Wati: "Nak, minyak 3 liter ya. Mbah kan lansia."
-   - _Dibatasi 2 L padahal boleh → DITOLAK merah/KURANG: "Lho, katanya lansia boleh, Le?"_
+   - _Dikasih kurang dari 4 → KURANG: "Lho, katanya lansia boleh, Le?" Menunjuk aturan minyak ke lansia juga dijawab kalimat ini (pesanan tidak dipotong). Dikasih penuh: "Wis, apik. Petugasnya bener."_
 
 ### Hari 18
 
-**Grup WA pagi**
+**Grup WA pagi** (kalau Teh Imas sudah mundur: Bu Tejo "Hari ini kopdes buka kan? Kemarin saya lewat sepi.")
 - **Teh Imas:** Pak, hari ini saya masuk lagi. _(kalau dipinjami: + "Suami saya nanti mampir ke kopdes ya 🙏")_
 
 **Siang**
@@ -453,8 +453,10 @@ _(kalau Bu Yati dikurangi)_
 
 ### Hari 19
 
-**Grup WA pagi** (kalau pinjam di hari 14)
-- **Mas Rendy (pribadi):** Selamat pagi Pak Manajer, hari ini jatuh tempo ya 😊🙏
+**Grup WA pagi**
+- **Mas Rendy (pribadi):** Selamat pagi Pak Manajer, hari ini jatuh tempo ya 😊🙏 _(kalau masih utang)_
+- **Bu Tejo:** Ada yang lihat orang berjaket hitam keliling desa?
+- **Pak RT:** Itu ormas, Bu. Jangan dipancing.
 
 **Siang**
 1. **Mas Rendy** (kalau pinjam di hari 14)

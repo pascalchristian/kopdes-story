@@ -68,6 +68,8 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
 - **Setoran mingguan** `setor(d)`: 650/700/750/800rb (naik tiap 7 hari). Kiriman buffer ×1,25 (hari 1–5), ×1,1 (6–15), ×1 (16+).
 - **Selisih kas** (`S.selisih`): dari tombol Sisihkan (dan nanti ormas/pinjol pakai kas). Malam hari 25+ ada centang "Tutup selisih kas" (pribadi → kas). Transfer ke Anton (`flags.lunas`, malam 24–26 → `flags.transfer`), lalu pilihan "Berangkat sama Anton" malam 27–29 → `endingMyanmar()` (warga K≥75 / KBRI I≥75 / disekap).
 - **Ending** setelah malam hari 30 (`LAST=30`, `ending()`): selisih>0 → mutasi Papua; I≥75 & K≥75 & setoran lancar → Teladan; selain itu Aman. Epilog bersama `epiLines()`. Game over: Integritas/Kepuasan 0, pinjol, ormas.
+- **Hari 16–20:** kiriman buffer ×1 (Pak Kades), Bu Tejo/Bu Yati (`flags.yati16` full/cut → WA 17), aturan lansia minyak maks 4 L hari 17+ (`isOld`, `maxFor`, catatan daftar lansia), Kang Ujo hari 18 (`flags.ujo`), pinjol `flags.utang`/`flags.due` + teror WA (`flags.teror`, Kepuasan −2/pagi), ormas kunjungan 3. Item SQ bisa punya `say:{full,short,limited,refused}` dan `flagFull`.
+- **Ormas** (`ormasCount`): kunjungan 1 (hari 6) tidak dihitung; kunjungan 2–4 (`visit`) dihitung. Tolak ke-1 diancam, ke-2 dipalak Rp 150rb, ke-3 game over pagi berikutnya kecuali Asep live di ketiga penolakan (`ormasLive`, `flags.ormasViral`). `ormasYes` = jumlah memberi (beking hari 28).
 - **Debug:** tombol lompat ke hari 16/21/26 (`dbgJump`).
 
 ## Konvensi konten
