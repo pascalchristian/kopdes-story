@@ -450,6 +450,7 @@ _Tidak ada tamu cerita. Teh Imas masih izin._
   - "Punten, Pak. Saya Ujo, suaminya Imas. Baru pulang kerja dari Taiwan."
   - "Makasih sudah nolong istri saya. Ini Rp 250rb, lebihnya tanda terima kasih." _(+Rp 250rb [P])_
   - "Untung saya lewat jalur resmi, Pak. Teman saya hampir ketipu calo, katanya kerja kantoran."
+  - "Hati-hati, Pak, kalau ada yang nawarin kerja di luar negeri. Banyak penipuan."
 - **Teh Imas** (tamu, kalau tidak dipinjami)
   - "Pagi, Pak."
   - "Suami saya sudah pulang."
