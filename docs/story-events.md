@@ -234,10 +234,10 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 16 | Pak Kades tamu pertama: kiriman stok dari Agrinanas makin sedikit mulai sekarang (tanpa menyebut rumus). **Mekanik: kiriman hari 16+ = permintaan pembeli bayar +1** (sebelumnya ×1,1+1). Teh Imas izin (hari 1/2), pemain tuang minyak sendiri. Bu Tejo minta Bu Yati jangan dikasih banyak, lalu Bu Yati datang beli beras (dalam batas). Latar konfliknya: stok makin tipis. |
 | 17 | WA pagi: Bu Tejo dan Bu Yati berantem soal kemarin (dilayani atau tidak), Pak RT menengahi "permintaan warga bukan aturan". Petugas Agrinanas tamu pertama: mulai hari ini **lansia boleh minyak maks 4 L**. Aturan muncul di papan dan tab Aturan. Tab Catatan memuat daftar lansia (Mbah Wati, Mbah Karto, Mbah Inah) supaya pemain tidak menebak. Teh Imas izin (hari 2/2). |
 | 18 | Kalau Teh Imas dipinjami: **Kang Ujo** datang sendiri, memperkenalkan diri sebagai suami Teh Imas, bayar Rp 250rb ke Kas Pribadi, foreshadow calo. Kalau tidak dipinjami: Teh Imas datang sendiri, nada datar. Tanpa twist hujan. |
-| 19 | Hanya kalau ambil pinjol: Mas Rendy menagih Rp 750rb. Bayar → lunas. Tidak cukup → mundur ke hari 21, teror WA tiap pagi. Tidak ambil pinjol → Mas Rendy tidak datang. Ormas datang minta barang (alasan belum ditentukan; penolakan dihitung seperti biasa, tolak ke-3 = HP dirampas). |
+| 19 | Hanya kalau ambil pinjol: Mas Rendy menagih Rp 750rb. Bayar → lunas. Tidak cukup → mundur ke hari 21, teror WA tiap pagi. Tidak ambil pinjol → Mas Rendy tidak datang. Ormas kunjungan ke-3: minta barang melebihi batas aturan (alasan belum ditentukan). Lihat Rencana ormas. |
 | 20 | Petugas Agrinanas gajian seperti biasa (tanpa mengingatkan setoran/Anton). Tengkulak datang (sehari sebelum setoran 21). WA pagi dari Anton (pribadi) soal pelunasan besok. |
 
-Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA pinjol (usulan Kepuasan −2 per pagi); dialog per hari.
+Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA pinjol (usulan Kepuasan −2 per pagi); alasan ormas hari 19; dialog per hari.
 
 ## Rencana hari 21–28 (draft 5 Des 2026, belum di prototipe)
 
@@ -251,7 +251,7 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 | 26 | 💸 Mas Rendy: bayar utang hari 21 / minta mundur ke 28 / bayar pakai pinjaman baru / pinjaman baru Rp 1jt dibayar Rp 1,5jt hari 28. Malam 26: kesempatan terakhir transfer ke Anton; tidak transfer → besok WA "DP hangus, Bro", opsi berangkat tidak muncul. |
 | 27 | Ormas kunjungan ke-4 lebih dulu (minta Rp 300rb Kas Kopdes), **baru** 🚚 tengkulak (Haji Asim, sehari sebelum setoran 4). Urutan ini supaya pemain yang memberi ormas bisa memilih menambal Kas Kopdes dengan menjual ke tengkulak. |
 | 27–29 | Opsi malam "Berangkat sama Anton" (hanya kalau sudah transfer). |
-| 28 | 🏛️ Setoran 4. 💸 Mas Rendy menagih semua sisa utang. Tidak bisa bayar → game over, kecuali sudah berangkat malam 27 (keputusan final masih terbuka). |
+| 28 | 🏛️ Setoran 4. 💸 Mas Rendy menagih semua sisa utang. Opsi: bayar sendiri / bayar pakai Kas Kopdes / beking ormas / tolak → game over (lihat Tagihan pinjol hari 28). |
 | 29 | Siang: perpisahan warga, kalimat pembeli mencerminkan Kepuasan (tinggi: "Pak Manajer jangan ke mana-mana ya"; rendah: "Katanya mau dievaluasi ya? Syukurin"). WA Anton: "Besok subuh jemputan dateng, Bro. Ini kesempatan terakhir." WA petugas Agrinanas: "Besok evaluasi jam 9. Siapkan buku kas." Malam 29: kesempatan terakhir berangkat dan tutup selisih. |
 
 **Tombol layar malam**
@@ -263,7 +263,7 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 | 26 | ✅ (terakhir) | ✅ | — |
 | 27–29 | — | ✅ | ✅ kalau sudah transfer |
 
-**Tutup selisih (versi sederhana):** satu angka "Selisih kas" = uang yang keluar dari Kas Kopdes tanpa catatan: sisihkan (+Rp 50rb), uang ormas hari 27 (+Rp 300rb), bagian Kas Kopdes saat bayar pinjol hari 28. **Setoran kurang tidak masuk selisih kas**; itu hanya flag (`kurangSetor`) yang membatalkan Teladan. Hari 25 muncul catatan kalau selisih > 0. Malam 25–29 tombol memindahkan seluruh selisih dari Kas Pribadi ke Kas Kopdes sekaligus (tidak bisa dicicil, Integritas tidak naik). Evaluasi hari 30: selisih 0 → pembukuan cocok; masih ada → mutasi ke Papua. Sogokan tidak tercatat di pembukuan, jadi tidak bisa ditutup, tapi tetap dihitung "pernah korupsi" untuk ending Myanmar.
+**Tutup selisih (versi sederhana):** satu angka "Selisih kas" = uang yang keluar dari Kas Kopdes tanpa catatan: sisihkan (+Rp 50rb), uang ormas hari 27 (+Rp 300rb), bagian Kas Kopdes saat bayar pinjol hari 28. **Setoran kurang tidak masuk selisih kas**; itu hanya flag (`kurangSetor`) yang membatalkan Teladan. Hari 25 muncul catatan kalau selisih > 0. Malam 25–29 tombol memindahkan seluruh selisih dari Kas Pribadi ke Kas Kopdes sekaligus (tidak bisa dicicil, Integritas tidak naik). Evaluasi hari 30: selisih 0 → pembukuan cocok; masih ada → mutasi ke Papua. Sogokan tidak tercatat di pembukuan, jadi tidak masuk selisih kas (efeknya hanya Integritas).
 
 **Jadwal Mas Rendy:** 14 (tawaran) → 19 (tagih) → 21 (tagih/tawar) → 26 (tagih/tawar, termasuk gali lubang) → 28 (tagihan terakhir). Tidak pernah dua hari berturut-turut.
 
