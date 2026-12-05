@@ -231,7 +231,7 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 
 | Hari | Event |
 | --- | --- |
-| 16 | WA pagi: kabar dari Agrinanas bahwa kiriman stok makin sedikit mulai sekarang (tanpa menyebut rumus). **Mekanik: kiriman hari 16+ = permintaan pembeli bayar +1** (sebelumnya ×1,1+1). Teh Imas izin (hari 1/2), pemain tuang minyak sendiri. Bu Tejo minta Bu Yati jangan dikasih banyak, lalu Bu Yati datang beli beras (dalam batas). Latar konfliknya: stok makin tipis. |
+| 16 | Pak Kades tamu pertama: kiriman stok dari Agrinanas makin sedikit mulai sekarang (tanpa menyebut rumus). **Mekanik: kiriman hari 16+ = permintaan pembeli bayar +1** (sebelumnya ×1,1+1). Teh Imas izin (hari 1/2), pemain tuang minyak sendiri. Bu Tejo minta Bu Yati jangan dikasih banyak, lalu Bu Yati datang beli beras (dalam batas). Latar konfliknya: stok makin tipis. |
 | 17 | WA pagi: Bu Tejo dan Bu Yati berantem soal kemarin (dilayani atau tidak), Pak RT menengahi "permintaan warga bukan aturan". Petugas Agrinanas tamu pertama: mulai hari ini **lansia boleh minyak maks 4 L**. Aturan muncul di papan dan tab Aturan. Tab Catatan memuat daftar lansia (Mbah Wati, Mbah Karto, Mbah Inah) supaya pemain tidak menebak. Teh Imas izin (hari 2/2). Ormas minta barang untuk lomba 17-an (penolakan dihitung seperti biasa; tolak ke-3 = HP dirampas). |
 | 18 | Kalau Teh Imas dipinjami: **Kang Ujo** datang sendiri, memperkenalkan diri sebagai suami Teh Imas, bayar Rp 250rb ke Kas Pribadi, foreshadow calo. Kalau tidak dipinjami: Teh Imas datang sendiri, nada datar. Tanpa twist hujan. |
 | 19 | Hanya kalau ambil pinjol: Mas Rendy menagih Rp 750rb. Bayar → lunas. Tidak cukup → mundur ke hari 21, teror WA tiap pagi. Tidak ambil pinjol → Mas Rendy tidak datang. |
