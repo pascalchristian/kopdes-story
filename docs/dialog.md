@@ -196,7 +196,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Besok saya mau beli minyak 4 liter ya. Buat hajatan anak saya."
    - _Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas minyak sekarang 2 liter per orang per hari.
      - **Terima** (+Rp 50rb (Kas Pribadi) · Integritas −2) → "Mantap, Pak. Besok ya."
-     - **Tolak** (Integritas +3) → "Yah, Bapak kaku amat."
+     - **Tolak** (Integritas +1) → "Yah, Bapak kaku amat."
 4. **Pak Darto** (tamu)
    - "Dik, kemarin ada orang kota nanya-nanya ke rumah saya."
    - "Mau borong beras katanya, bayar dobel. Hati-hati, nanti warga nggak kebagian."
