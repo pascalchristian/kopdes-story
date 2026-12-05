@@ -207,7 +207,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
 
 - **Pak Darto:** Ada orang kota nanya-nanya mau borong beras, Dik. Hati-hati.
 - **Pak Ujang:** [stiker jempol]
-- **Mbak Rini:** Pak Ujang hari ini masuk? _(hanya kalau Mbak Rini belum mundur)_
+- **Mbak Rini:** Pak Ujang hari ini masuk? _(hanya kalau Mbak Rini masih bekerja)_
 - **Pak Ujang:** lagi koordinasi
 
 **Siang**
@@ -267,13 +267,11 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
 
 ## Hari 11
 
-**Grup WA pagi** (kalau Asep masih bekerja)
+**Grup WA pagi** (hanya kalau Asep hadir; kalau Asep bolos atau mundur, grup WA tidak tampil)
 
 - **Asep:** Nanti jam 8 live dari Kopdes Sukamundur ya gaes! Jangan lupa follow 🙏
 - **Bu Tejo:** Live apa? Live jualan?
 - **Pak RT:** Bu, itu anak muda. Biarin.
-
-_Kalau Asep sudah mundur: Bu Tejo "Kopdes sekarang ada yang ngerekam ya?" / Pak RT "Bu, itu anak muda. Biarin."_
 
 **Kartu pagi (mulai hari 11, setiap hari)**
 

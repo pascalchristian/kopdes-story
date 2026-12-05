@@ -478,7 +478,7 @@ const WA={
 8:[['Bu Haji Romlah','Katanya kopdes mau jual telur? Buat kue pengajian.'],['Bu Tejo','Telurnya jangan yang retak ya Pak!']],
 9:()=>[['Pak Darto','Ada orang kota nanya-nanya mau borong beras, Dik. Hati-hati.'],['Pak Ujang','[stiker jempol]']].concat(S.staff.rini.gone?[]:[['Mbak Rini','Pak Ujang hari ini masuk?'],['Pak Ujang','lagi koordinasi']]),
 10:[['Bu Tejo','Katanya ada pegawai baru, anak muda.'],['Pak Kades','Petugas Agrinanas datang lagi hari ini.'],['Bu Tejo','Petugas apa sih? Petugas hati?'],['Pak RT','Bu...']],
-11:()=>joined('asep')?[['Asep','Nanti jam 8 live dari Kopdes Sukamundur ya gaes! Jangan lupa follow 🙏'],['Bu Tejo','Live apa? Live jualan?'],['Pak RT','Bu, itu anak muda. Biarin.']]:[['Bu Tejo','Kopdes sekarang ada yang ngerekam ya?'],['Pak RT','Bu, itu anak muda. Biarin.']],
+11:()=>liveNow()?[['Asep','Nanti jam 8 live dari Kopdes Sukamundur ya gaes! Jangan lupa follow 🙏'],['Bu Tejo','Live apa? Live jualan?'],['Pak RT','Bu, itu anak muda. Biarin.']]:[],
 12:()=>(S.flags.anton?[['Anton (pribadi)','[foto: gedung berpagar tinggi, ada kawat di atasnya]'],['Anton (pribadi)','Kantor gw, Bro! Pagernya tinggi, aman. Fasilitas lengkap!']]:[]).concat([['Bu Tejo','Kemarin ada pedagang borong minyak di kopdes, sekarang dijual di warungnya 25 ribu!'],['Pak RT','Nanti saya urus, Bu.']]),
 13:()=>[['Pak Kades',`Besok setoran kedua ya, Dik. ${rp(SETORAN)}.`],['Mas Gilang','Ada yang tau pinjol yang cepet cair? Buat temen.']].concat(S.flags.anton?[['Anton (pribadi)',`Besok ya, Bro. ${rp(DP)}. Jangan sampai telat.`]]:[]),
 14:[['Mas Gilang','Ada yang kenal Mas Rendy? Katanya konsultan keuangan.'],['Pak RT','Hati-hati, Lang.']],
@@ -619,7 +619,7 @@ const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
 const DAGANG=[{order:[{k:'beras',q:4}],line0:'Beras 4 kilo, Pak. Mau saya jual lagi di warung, harga pasar lagi naik.'},{order:[{k:'minyak',q:2}],line0:'Minyak 2 liter ya. Buat dijual lagi, tetangga pada nitip.'},{order:[{k:'telur',q:10}],line0:'Telur 10 butir, Pak. Buat dijual lagi, eceran sebutir 3 ribu.'}];
 function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['telur']:[]),used=(SQ[d]||[]).map(([,it])=>it.id).filter(Boolean),ids=shuf(Object.keys(CAST).filter(k=>!CAST[k].story&&!used.includes(k)&&!(S.moved||[]).includes(k)));
  const qty=k=>k==='minyak'?1+rnd(3):k==='beras'?1+rnd(6):3+rnd(6);
- /* tamu pegawai yang sudah mundur tidak muncul */const st=(SQ[d]||[]).filter(([,it])=>(!it.if||it.if())&&!(it.g&&G[it.g]&&STAFF[G[it.g].who]&&S.staff[G[it.g].who].gone)),nb=Math.max(0,Math.min(CUSTN[d],8-st.length));
+ /* tamu pegawai yang sudah mundur atau bolos hari itu tidak muncul */const st=(SQ[d]||[]).filter(([,it])=>(!it.if||it.if())&&!(it.g&&G[it.g]&&STAFF[G[it.g].who]&&G[it.g].who!=='ujang'&&(S.staff[G[it.g].who].gone||S.att[G[it.g].who]==='absen'))),nb=Math.max(0,Math.min(CUSTN[d],8-st.length));
  for(let i=0;i<nb;i++){const id=ids[i%ids.length];
   if(d>=4&&Math.random()<.2){const k=pick(items);q.push({type:'free',id,order:[{k,q:k==='telur'?5:1}],pat:30});continue}
   if(d>=13&&!q.some(x=>x.resell)&&Math.random()<.15){const t=pick(DAGANG);q.push({type:'buy',id:pick(['acid','odah']),resell:1,order:t.order.map(o=>({...o})),line0:t.line0,pat:Math.max(24,40-d)});continue}
@@ -635,8 +635,8 @@ const STORY_OLD={3:{k:'rini',t:'Pegawai baru: Mbak Rini',x:'Mbak Rini datang jam
 function pagePagi(){const d=S.day;let body,btn='Lanjut';const dx=document.getElementById('dec');if(dx){dx.remove();S.paused=false}
  if(S.mp===0){const wa=(typeof WA[d]==='function'?WA[d]():WA[d]||[]).concat(S.waToday||[]).concat(S.kep<20?[['Pak Kades','Dik, warga banyak yang ngeluh nih. Kepuasan warga dijaga ya.']]:[]),ro=ruleObjs(d),prev=rules(d-1),isN=x=>d>1&&!prev.includes(x.t),nw=ro.filter(isN),old=ro.filter(x=>!isN(x)),fold=ro.length>4&&nw.length>0&&old.length>0;
   const li=x=>`<li>${esc(x.t)}${isN(x)?'<em>BARU</em>':''}</li>`;
-  body=`<h1>Pagi, hari ${d}</h1><div class="wa"><div class="wah"><span>Warga Sukamundur</span><small>87 anggota</small></div><div class="wab" id="wab">
-${wa.map(([w,t])=>w==='sys'?`<div class="msg sys">${esc(t)}</div>`:`<div class="msg"><i style="color:${w.includes('Kades')?'#c0392b':w.includes('Ujang')?'#7a3b8f':'#2f6db3'}">${esc(w)}</i>${kw(esc(t))}</div>`).join('')}</div></div>
+  body=`<h1>Pagi, hari ${d}</h1>${wa.length?`<div class="wa"><div class="wah"><span>Warga Sukamundur</span><small>87 anggota</small></div><div class="wab" id="wab">
+${wa.map(([w,t])=>w==='sys'?`<div class="msg sys">${esc(t)}</div>`:`<div class="msg"><i style="color:${w.includes('Kades')?'#c0392b':w.includes('Ujang')?'#7a3b8f':'#2f6db3'}">${esc(w)}</i>${kw(esc(t))}</div>`).join('')}</div></div>`:''}
 ${d>=2?`<div class="card chalk"><h3>Aturan dari Agrinanas · hari ${d}</h3><ul>${(fold?nw:ro).map(li).join('')}</ul>${fold?`<ul id="oldl" hidden>${old.map(li).join('')}</ul><div class="old"><span>+${old.length} aturan lama masih berlaku</span><button class="oldb" id="oldb">Lihat ▾</button></div>`:''}</div>`:''}`}
  else{btn='Buka toko';const Q=S.queue,n=Q.length,r=RULES[d]||{};
   const tile=k=>{const on=k!=='telur'||d>=8,q=S.stock[k];
