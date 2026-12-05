@@ -191,3 +191,33 @@ Temuan: Integritas pemain jujur tetap tinggi (87–91), Kepuasan yang jadi penen
 ## Bersih-bersih kode (5 Des 2026)
 
 Dihapus karena tidak pernah terjadi di prototipe: sidak, ormas bawa massa (Kepuasan −8), kartu "Toko tutup lebih awal", flag `kasihOrmas`/`korup`/`tolakSetor`, 9 dialog tamu lama (anton3, dinas7, gilang5, kab4, kab5, kades4, rt1, rt3, sumi6), 6 fungsi kosong atau tak terpanggil, dan isian state yang hanya ditulis (asepLive, closeReason, daySkim, demoToday, kulakan, ovr, returned, taken). Pak Darto hari 8 (peringatan tengkulak) dipasang lagi sebagai tamu terakhir hari 8.
+
+## Bug dari playtest (5 Des 2026)
+
+Dua playtest oleh agent: satu bebas (boleh baca kode), satu ketat (hanya layar). Hasil analisis:
+
+Sudah diperbaiki:
+- ✅ P1. Stok telur naik turun: telur retak di rak ikut terhitung padahal sudah dikembalikan ke stok. Sekarang hitungan rak hanya telur utuh.
+- ✅ P2. Kotak ketiga di meja terpotong (menyembunyikan "(1 retak)"). Kalau lebih dari 2 kotak, meja jadi 2 baris dengan kotak kecil.
+- ✅ P5. Hint hari 7 "Sore nanti Pak Kades datang" → "Pak Kades datang hari ini".
+- ✅ P6. Catatan malam "DP Anton paling lambat hari 14" → "dibayar hari 14".
+- ✅ P7. Teks tengkulak "Koh Somad" → Haji Asim.
+- ✅ P8. "Sekitar n pembeli" dan label x/y sekarang sama-sama menghitung semua pengunjung selain tamu cerita.
+- ✅ P12. Saldo di HUD saat malam ikut berubah sesuai centang tagihan dan sisihkan.
+
+Belum:
+- P3. Alasan hasil layanan (`S.report`) tidak pernah ditampilkan, sumber banyak kebingungan.
+- P4. Ending menulis "Bertahan 11 hari".
+- P9. Kartu pegawai pagi tertutup tombol Buka toko kalau kartu banyak.
+- P10. Stempel OK menimpa "Meja kosong".
+- P11. Font pixel: C terbaca O, G terbaca B ("Oatatan", "Ouou", "Bilang").
+- P13. Bar Integritas/Kepuasan tanpa angka atau garis 45/75.
+- P14. ✓ di meja berarti "disiapkan pegawai", terbaca "sudah benar".
+- P15. Kartu "DP Anton: 660rb / 1jt" terbaca seperti gaji dipotong untuk DP.
+- P16. Petugas hanya cek tagihan hari itu, bukan 5 hari terakhir.
+- P17. Utang warga dihapus setelah gosip WA, pemain tidak menghubungkan.
+- P18. Tuang minyak 1 L/detik tanpa toleransi (2,95 dihitung kurang).
+- P19. "Ketuk → untuk lanjut" dikira ketuk layar.
+- P20. Sapaan pembeli tidak cocok dengan pesanan (Teh Euis "minyak" saat beli beras).
+- P21. "Kontrak 30 hari" di prototipe 10 hari.
+- Kritik desain: hari 4+ cuma ketuk panah, uang tidak menekan, Kepuasan pemain jujur tertahan, dialog acak berulang.
