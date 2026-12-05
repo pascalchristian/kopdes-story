@@ -1,6 +1,6 @@
 # CLAUDE.md — panduan handover untuk agent
 
-Game: **Kopdes Manager Story** (Kopdes Story). Sim jenaka manajer Koperasi Desa Merah Putih di Desa Sukamundur. Gaya pixel ala Kairosoft, keputusan ala *Papers, Please*. HP portrait (360×640). Prototipe = hari 1–15.
+Game: **Kopdes Manager Story** (Kopdes Story). Sim jenaka manajer Koperasi Desa Merah Putih di Desa Sukamundur. Gaya pixel ala Kairosoft, keputusan ala *Papers, Please*. HP portrait (360×640). Prototipe = hari 1–30 (sedang dibangun bertahap; hari 16–30 menyusul per tahap).
 
 Pemilik proyek: Pascal. **Selalu balas dalam Bahasa Indonesia.**
 
@@ -65,7 +65,10 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
 - **Pegawai tidak digaji:** 1× dan 2× bolos, 3× mundur (tidak ada status telat). Pak Ujang tidak pernah masuk dan tidak pernah mundur. Tamu dan pesan WA pegawai yang bolos hari itu atau sudah mundur tidak muncul (filter di `genQueue`; Pak Ujang dikecualikan). Pegawai izin (`isIzin`) tidak digaji: baris "(izin)" Rp 0, tidak dihitung tunggakan.
 - **Asep live** (`liveNow()`, hari 11+ selama Asep hadir): pelanggaran di meja Integritas ×2.
 - **Hari 14–15:** pinjol Mas Rendy (`flags.pinjol`), DP Anton (`flags.dp` / `flags.antonGone`), Teh Imas pinjam (`flags.imasLoan`, izin 16–17 lewat `flags.imasIzin`).
-- **Ending prototipe** setelah malam hari 15 (`LAST`): Teladan (I≥75 & K≥75, setoran lancar), Aman (≥45), Waspada (mutasi ke Papua). Game over kalau Integritas atau Kepuasan 0.
+- **Setoran mingguan** `setor(d)`: 650/700/750/800rb (naik tiap 7 hari). Kiriman buffer ×1,25 (hari 1–5), ×1,1 (6–15), ×1 (16+).
+- **Selisih kas** (`S.selisih`): dari tombol Sisihkan (dan nanti ormas/pinjol pakai kas). Malam hari 25+ ada centang "Tutup selisih kas" (pribadi → kas). Transfer ke Anton (`flags.lunas`, malam 24–26 → `flags.transfer`), lalu pilihan "Berangkat sama Anton" malam 27–29 → `endingMyanmar()` (warga K≥75 / KBRI I≥75 / disekap).
+- **Ending** setelah malam hari 30 (`LAST=30`, `ending()`): selisih>0 → mutasi Papua; I≥75 & K≥75 & setoran lancar → Teladan; selain itu Aman. Epilog bersama `epiLines()`. Game over: Integritas/Kepuasan 0, pinjol, ormas.
+- **Debug:** tombol lompat ke hari 16/21/26 (`dbgJump`).
 
 ## Konvensi konten
 
