@@ -70,7 +70,7 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 #ctr{flex:1;display:flex;gap:6px;overflow-x:auto;min-height:46px;align-items:center}
 .chip{flex:none;display:flex;align-items:center;gap:3px;background:var(--paper);border-radius:3px;padding:2px 7px 2px 3px;font-weight:800;font-size:14px;white-space:nowrap;box-shadow:0 0 0 2px var(--ink)}
 .chip svg{width:22px;height:22px}.chip small{color:var(--ok);font-weight:800}
-#ctr.many{flex-wrap:wrap;gap:3px 5px;align-content:center;overflow:hidden}#ctr.many .chip{font-size:12px;padding:0 5px 0 2px;line-height:1.35}#ctr.many .chip svg{width:16px;height:16px}
+#ctr.many{flex-wrap:wrap;gap:3px 5px;align-content:center;overflow:hidden}#ctr .chip{font-size:12px;padding:1px 6px 1px 3px;line-height:1.35}#ctr .chip svg{width:16px;height:16px}#ctr.many .chip{padding:0 5px 0 2px}
 .empty{color:#fbe2bf;font-size:13px;line-height:1.15}
 #next{background:var(--red);min-width:84px;font-size:19px}
 #log{background:var(--wood3);color:#fbe9cc;font-size:13.5px;line-height:1.25;padding:4px 10px;min-height:44px;border-bottom:3px solid var(--ink)}
@@ -664,7 +664,7 @@ function setMood(m){const c=cur();if(!c||!c.id||!CAST[c.id])return;$('#cust').in
 function backItem(it){S.stock[it.k]+=it.q}
 function qn(){return `<span>${S.qi+1}/${S.queue.length}</span>`}
 function renderCounter(){bookBadge();const el=$('#ctr');if(!el)return;
- el.classList.toggle('many',S.counter.length>2);el.innerHTML=S.counter.length?S.counter.map((it,i)=>`<span class="chip" data-i="${i}">${ICON[it.k]}${fq(it.k,it.q)} ${UNIT[it.k]}${it.staff?' <small>✓</small>':''}</span>`).join(''):'<span class="empty">Meja kosong</span>';
+ el.classList.toggle('many',S.counter.length>2);el.innerHTML=S.counter.length?S.counter.map((it,i)=>`<span class="chip" data-i="${i}">${ICON[it.k]}${fq(it.k,it.q)} ${UNIT[it.k]}</span>`).join(''):'<span class="empty">Meja kosong</span>';
  el.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{const it=S.counter.splice(+ch.dataset.i,1)[0];backItem(it);renderCounter();renderCrew();if(S.tab)renderStation()})}
 function renderTabs(){renderCrew()}
 function renderCrew(){const el=$('#crew');if(!el)return;const c=cur(),its=['minyak','beras'].concat(S.day>=8?['telur']:[]);

@@ -214,7 +214,7 @@ Belum:
 - P10. Stempel OK menimpa "Meja kosong".
 - P11. Font pixel: C terbaca O, G terbaca B ("Oatatan", "Ouou", "Bilang").
 - P13. Bar Integritas/Kepuasan tanpa angka atau garis 45/75.
-- P14. ✓ di meja berarti "disiapkan pegawai", terbaca "sudah benar".
+- ✅ P14. Centang ✓ di meja dihapus. Kotak barang di meja selalu pakai ukuran kecil (tidak berubah saat meja penuh).
 - P15. Kartu "DP Anton: 660rb / 1jt" terbaca seperti gaji dipotong untuk DP.
 - P16. Petugas hanya cek tagihan hari itu, bukan 5 hari terakhir.
 - P17. Utang warga dihapus setelah gosip WA, pemain tidak menghubungkan.
