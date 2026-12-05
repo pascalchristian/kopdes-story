@@ -234,7 +234,6 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 ## Pegawai sebagai tamu
 
 - Tamu cerita pegawai (Mbak Rini hari 9, Teh Imas hari 15) hanya datang kalau pegawai itu hadir hari itu. Kalau dia bolos atau sudah mundur, event-nya dilewati (tidak ada izin hari 10, tidak ada pinjaman dan izin hari 16–17). Pak Ujang dikecualikan.
-- Grup WA pagi tidak tampil kalau hari itu tidak ada pesan.
 
 - Kalau yang datang pegawai (Teh Imas hari 4, Mbak Rini pamit izin hari 9, Asep hari 10), papan nama dan meja menulis **pegawai**, bukan tamu ("Pegawai, tidak belanja").
 - Mbak Rini pamit izin ambil rapor (untuk hari 10) di hari 9 sebagai pengunjung pertama, sebelum pembeli.

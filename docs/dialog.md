@@ -267,11 +267,13 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
 
 ## Hari 11
 
-**Grup WA pagi** (hanya kalau Asep hadir; kalau Asep bolos atau mundur, grup WA tidak tampil)
+**Grup WA pagi** (kalau Asep hadir)
 
 - **Asep:** Nanti jam 8 live dari Kopdes Sukamundur ya gaes! Jangan lupa follow 🙏
 - **Bu Tejo:** Live apa? Live jualan?
 - **Pak RT:** Bu, itu anak muda. Biarin.
+
+_Kalau Asep bolos atau mundur (tanpa pesan Asep): **Bu Tejo:** "Kopdes sekarang ada yang ngerekam ya?" / **Pak RT:** "Bu, itu anak muda. Biarin."_
 
 **Kartu pagi (mulai hari 11, setiap hari)**
 
