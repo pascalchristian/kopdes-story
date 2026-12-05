@@ -327,7 +327,7 @@ Satir: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
 - Anton menawarkan kerja di **luar negeri**, gaji gede, tanpa menyebut negara.
   - Hari 5: "DP Rp 1jt aja, hari 14 gw jemput."
   - Hari 14, setelah DP dibayar: "Lunasin Rp 1,5jt hari 21, buat tiket sama visa."
-  - Hari 21, setelah lunas: baru ketahuan tujuannya Myanmar ("Bangkok dulu, terus jalan darat. Kantornya di perbatasan.").
+  - Hari 21, setelah lunas: baru ketahuan tujuannya Myanmar ("Thailand dulu, terus jalan darat. Kantornya di perbatasan.").
 - Kalau DP atau pelunasan tidak dibayar, slotnya hilang.
 - Hari 25 petugas Agrinanas mengancam pidana untuk setoran kurang atau pembukuan tidak cocok, dan gaji tidak turun. Hari 26 tenang. Hari 27 ormas datang lagi, hari 28 debt collector pinjol.
 - Malam hari 27–29 muncul opsi **"Berangkat sama Anton"**. Pemain mungkin tetap berangkat karena takut ancaman pidana, atau kabur dari pinjol dan ormas (berangkat sebelum hari 28 menghindari game over digebukin).

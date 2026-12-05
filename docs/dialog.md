@@ -519,13 +519,13 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
    - "Bro! Hari pelunasan. Rp 1,5jt, terus lu tinggal siap-siap."
    - "Tiket, visa, semua gw yang urus. Lu tinggal bawa badan."
    - _Kartu: Pelunasan Anton_
-     - **Bayar Rp 1,5jt** [P] → "Mantap! Tiket pesawat ke Bangkok udah gw pegang, Bro." / "Kita berangkat hari 27. Siap-siap ya." Catatan: "Anton: berangkat ke Bangkok hari 27"
+     - **Bayar Rp 1,5jt** [P] → "Mantap! Tiket pesawat ke Thailand udah gw pegang, Bro." / "Kita berangkat hari 27. Siap-siap ya." Catatan: "Anton: berangkat ke Thailand hari 27"
      - **Belum ada uang** → "Yah, Bro. DP lu hangus ya. Slotnya gw kasih orang lain."
 
 ### Hari 22
 
 **Grup WA pagi**
-- **Anton (pribadi):** [foto: tiket pesawat Jakarta–Bangkok] _(kalau lunas)_
+- **Anton (pribadi):** [foto: tiket pesawat Jakarta–Thailand] _(kalau lunas)_
 - **Anton (pribadi):** Lima hari lagi, Bro! 🛫
 - _Kalau tidak lunas:_ **Bu Tejo:** Cabe di pasar naik lagi. Kopdes jual cabe nggak, Pak? / **Mas Gilang:** Kopdes jual kuota nggak? Buat live.
 
@@ -564,7 +564,7 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 
 **Siang**
 - **Anton** (kalau lunas)
-  - "Bro, update dikit. Ada biaya tambahan, transport darat dari Bangkok ke Myanmar."
+  - "Bro, update dikit. Ada biaya tambahan, transport darat dari Thailand ke Myanmar."
   - "Kantornya di perbatasan, Bro. Adem, gaji dolar, makan ditanggung."
   - "Cuma Rp 1jt kok, Bro. Kecil lah dibanding gaji lu nanti."
   - "Sayang kan, Rp 2,5jt yang udah masuk hangus kalau ini nggak dibayar."
@@ -676,7 +676,7 @@ Sekarang: kalimat statistik (melanggar, ditolak, kurang, dibatasi) + satu dari *
 - 18: Kang Ujo datang → "Kang Ujo kelihatan lelah tapi lega. Aku kepikiran soal calo yang dia ceritakan." / tidak → "Teh Imas diam seharian. Minyak dituang tanpa bicara."
 - 19: punya pinjol → "Aku hitung uang dua kali. Hasilnya tetap kurang." / tidak → "Ormas datang lagi. Aku mulai hafal jaket mereka."
 - 20: "Gaji masuk. Besok semuanya keluar lagi."
-- 21: lunas Anton → "Tiket ke Bangkok. Aku belum pernah naik pesawat." / tidak → "Setoran ketiga lewat. Tinggal satu lagi."
+- 21: lunas Anton → "Tiket ke Thailand. Aku belum pernah naik pesawat." / tidak → "Setoran ketiga lewat. Tinggal satu lagi."
 - 22: "Pak Ujang datang ke kopdes untuk pertama kali. Aku hampir tidak mengenalinya."
 - 23: "Atap sekolah. Aku jadi ingat SD-ku dulu, atapnya juga bocor."
 - 24: ikut Anton → "Myanmar. Aku buka peta di HP. Perbatasannya jauh dari mana-mana." / tidak → "Hari tenang. Terlalu tenang."

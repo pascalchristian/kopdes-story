@@ -56,7 +56,7 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
   - Hari 8: mengajari **"sisihkan dikit"**
   - Hari 12: kirim foto "kantor" berpagar tinggi: "Fasilitas lengkap, Bro!"
   - Hari 14: menagih DP, lalu minta **pelunasan Rp 1,5jt hari 21**
-  - Hari 21: setelah lunas baru bilang: "Bangkok dulu, terus jalan darat ke Myanmar. Kantornya di perbatasan, adem."
+  - Hari 21: setelah lunas baru bilang: "Thailand dulu, terus jalan darat ke Myanmar. Kantornya di perbatasan, adem."
   - Hari 27–29: opsi malam **Berangkat sama Anton**
 - **Ciri bicara:** "Nasionalisme nggak bisa bayar cicilan. #KaburAjaDulu."
 
