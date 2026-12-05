@@ -100,7 +100,7 @@ Semua transaksi di meja dinilai dengan dua pertanyaan yang sama, termasuk kasbon
 
 - **Integritas (ada aturan dilanggar?):** melanggar −2 (sekali per kunjungan); tidak melanggar +1 (transaksi biasa, atau permintaan melanggar yang ditolak); permintaan sah yang tidak dikasih apa-apa 0.
 - **Pelanggaran:** lewat kuota, memberi lebih dari pesanan (aturan "Kasih sesuai pesanan" berlaku sejak hari 1), atau memberi tanpa bayar setelah wajib kontan (hari 3+). Sebelum hari 3 memberi gratis tidak melanggar.
-- **Kepuasan (sesuai permintaan?):** dapat semua +1 (termasuk yang lewat kuota atau gratis), dapat sebagian −1 (kecuali dibatasi tepat sesuai aturan: 0), tidak dapat apa-apa atau pergi karena kelamaan −2.
+- **Kepuasan (sesuai permintaan?):** dapat semua +1 (termasuk yang lewat kuota atau gratis), dapat sebagian −1 (kecuali dibatasi tepat sesuai aturan: 0), tidak dapat apa-apa atau pergi karena kelamaan −2 (menolak minta gratis, tengkulak, atau pengepul cukup −1).
 - **Stempel (satu kata, angka di gelembung):** PAS hijau (beres), KURANG oranye (sebagian tanpa alasan aturan), DITOLAK merah (permintaan sah tidak dikasih), MELANGGAR merah, DIBATASI biru (bagian yang melanggar ditolak, sisanya dikasih), DITOLAK biru (permintaan melanggar ditolak semua). Kalau ada pelanggaran, MELANGGAR yang tampil.
 - **Amplop Pak Bondan** diterima: Integritas −2.
 - **Akibat cerita tetap:** ormas (ancaman, palak, HP), WA tengkulak (Kepuasan −4), Mbah Inah ditolak (Kepuasan −8 besoknya), Pak Bondan ingkar janji, cucu Mbah Inah, Bu Sumi bayar utang (Kepuasan +3).
@@ -372,7 +372,7 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 
 | Pilihan | Integritas | Kepuasan |
 | --- | --- | --- |
-| Transaksi di meja (pembeli, kasbon, ormas, tengkulak) | melanggar −2 / tidak +1 / tolak permintaan sah 0 | semua +1 / sebagian −1 / dibatasi aturan 0 / tidak dapat −2 |
+| Transaksi di meja (pembeli, kasbon, ormas, tengkulak) | melanggar −2 / tidak +1 / tolak permintaan sah 0 | semua +1 / sebagian −1 / dibatasi aturan 0 / tolak gratis, tengkulak, pengepul −1 / tidak dapat −2 |
 | Terima amplop Pak Bondan | −2 | — |
 | Sisihkan dikit (per malam; pagi berikutnya muncul kartu "hati nurani" di layar Sebelum buka) | −3 | — |
 | Silaturahmi (malam) | +2 | +2 |

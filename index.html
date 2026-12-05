@@ -867,7 +867,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id]||{},msg=[];let di=0,dk=
  if(gave&&freeBad)viol=true;
  if(c.type==='tengkulak'&&r.jual&&gave)viol=true;
  if(c.resell)ask=true;if(c.resell&&gave)viol=true;
- di=viol?-2:(gave||ask)?1:0;dk=!gave?-2:full?1:(ask&&capped&&!viol)?0:-1;const live=viol&&liveNow();if(live){di*=2;S.dayLive=1}
+ di=viol?-2:(gave||ask)?1:0;dk=!gave?((freeBad||c.type==='tengkulak'||c.resell)?-1:-2):full?1:(ask&&capped&&!viol)?0:-1;const live=viol&&liveNow();if(live){di*=2;S.dayLive=1}
  const stamp=c.type==='tengkulak'&&gave&&!viol?['ok','PAS']:viol?['bad','MELANGGAR']:!gave?[ask?'blue':'bad','DITOLAK']:!full?(ask&&capped?['blue','DIBATASI']:['orange','KURANG']):['ok','PAS'];
  if(viol){S.viol++;S.dayViol++;if(!paid)S.gratis++}else if(full)S.okCount++;
  /* uang */
