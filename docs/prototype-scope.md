@@ -27,7 +27,13 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
      - "Kabupaten menilai Integritas Bapak, bar biru di atas. Patuh aturan, naik. Kalau habis, Bapak dipecat. Nggak ada remedial loncat api."
      - "Angka di kanan atas itu kas kopdes, modalnya 100 ribu. Tiap 7 hari setor 650 ribu ke Pak Kades."
      - "Gaji Bapak saya antar tiap 5 hari. Semangat, Pak! Manajer sebelumnya cuma tahan dua minggu." 
-  2. **Pak Kades** (tamu kedua): cara kerja toko (tombol Siapkan, meja, tombol panah merah), kiriman stok tiap pagi, dan arti **Kepuasan**.
+  2. **Pak Kades** (tamu kedua), politisi desa yang memikirkan citra, 6 kalimat:
+     - "Dik! Akhirnya ada manajer. Selamat datang di kopdes kebanggaan Sukamundur. Nanti foto bareng ya, buat baliho."
+     - "Gampang kok. Pembeli minta apa, tekan Siapkan, barangnya ada di meja. Serahkan pakai panah merah."
+     - "Salah ambil? Tekan barangnya di meja, balik lagi ke stok."
+     - "Tombol kuning itu buku harian. Isinya aturan sama harga. Aturan pertama: kasih sesuai pesanan. Barang subsidi, jangan dilebihin." (tombol kuning muncul di kalimat ini)
+     - "Bar kuning di atas itu Kepuasan warga. Jaga ya, Dik. Kalau warga demo, yang masuk berita saya, bukan Adik."
+     - "Ingat, Dik, kopdes ini program unggulan saya. Kalau berhasil, itu karena saya. Kalau gagal, itu karena Adik." 
   3. Sekitar 4 pembeli, cuma minyak dan beras.
 - **Malam:** catatan harian, buku kas, listrik, kebersihan. Kegiatan malam hanya tidur.
 
