@@ -589,7 +589,7 @@ _(kalau Bu Yati dikurangi)_
     - **Bayar Rp X** [P] → "Lunas, Pak! Rendy bangga sama Bapak."
     - **Minta mundur ke 28** (keterangan: "Utang tetap Rp X · teror tiap pagi") → "Boleh, Pak. Hari 28 ya. Itu yang terakhir lho."
     - _(Tutup pakai pinjaman baru hanya ada di hari 21, supaya tidak dobel dengan mundur.)_
-    - **Pinjam Rp 1jt** (+Rp 1jt [P], utang +Rp 1,5jt, jatuh tempo 28) → "Sip, sudah cair! Hari 28 saya mampir ya, Pak."
+    - **Pinjam Rp 1jt lagi** (+Rp 1jt [P], utang +Rp 1,5jt, jatuh tempo 28) → "Sip, sudah cair! Hari 28 saya mampir ya, Pak."
   - Tidak berutang: "Pak, denger-denger gaji belum cair ya? Rendy siap bantu." / "Rp 1jt, balikin Rp 1,5jt hari 28. Cair 5 menit."
     - **Pinjam Rp 1jt** / **Tolak** → "Oke, Pak. Kalau berubah pikiran, WA saya."
 
@@ -629,7 +629,7 @@ _(kalau Bu Yati dikurangi)_
    - "Tim lapangan saya sudah di depan, Pak. Mereka nggak sesabar saya."
    - _Kartu: Tagihan terakhir_
      - **Bayar penuh** [P] → "Lunas! Senang berbisnis, Pak."
-     - **Bayar pakai Kas Kopdes** (−Rp a [P], −Rp b [K] · Selisih kas +Rp b) → "Lunas! Asal duitnya ada, Pak."
+     - **Bayar pakai Kas Kopdes** (−Rp a [P], −Rp b [K] · Selisih kas +Rp b) → "Lunas! Asal duitnya ada, Pak." _(disembunyikan kalau Kas Pribadi cukup)_
      - **Panggil beking ormas** (abu-abu: "Kurang akrab dengan ormas") → "Dua pria berjaket ormas berdiri di belakangmu." / ""Ini wilayah kami. Manajer ini orang kami."" / "Tim penagih Mas Rendy pergi tanpa bicara."
      - **Tolak** → "Oke. Tim lapangan, silakan masuk." lalu game over
 2. **Pak Kades** (setoran keempat)
