@@ -681,11 +681,16 @@ const PP_FAKE=['{b}, {s}. Kemarin sudah saya bayar kok.','Ambil titipan, {s}. {b
 const isFem=ch=>['bun','hijab','long'].includes(ch.L.hair);
 function ppItem(items){const k=pick(items);return{k,q:k==='beras'?2+rnd(4):k==='minyak'?1+rnd(2):10}}
 /* Pak Bondan berulang (hari 10+): nyogok hari ini, pasti kembali besok */
-const BD_OFFER=[['Pak Manajer! Ketemu lagi. Anak saya yang kedua mau sunatan.','Besok {b} ya. Amplopnya isinya doa, sama sedikit uang.'],
+const BD_OFFER=[['Pak Manajer! Anak saya mau sunatan.','Sunatan yang kedua, Pak. Yang pertama kurang rapi. Besok {b} ya.'],
  ['Pak, katering saya dapat orderan nikahan. Tamunya 500, kursinya 50.','Besok {b}. Ini buat beli kopi, Pak. Kopi yang mahal.'],
  ['Pak, kambing saya ulang tahun. Mau syukuran kecil-kecilan.','Besok {b} ya. Kambingnya titip salam.'],
  ['Pak, ini bukan sogokan ya. Ini uang terima kasih di muka.','Besok {b}. Bedanya? Ini nggak pakai kuitansi.'],
- ['Pak, istri saya bilang jangan nyogok lagi.','Jadi amplop ini dari saya pribadi. Besok {b} ya, Pak.']];
+ ['Pak, istri saya bilang jangan nyogok lagi.','Jadi amplop ini dari saya pribadi. Besok {b} ya, Pak.'],
+ ['Pak, saya mau nikah lagi. Sama istri yang sama.','Katanya foto nikahan yang dulu burem. Besok {b} ya.'],
+ ['Pak, mertua saya mau syukuran.','Syukuran saya akhirnya diakui jadi menantu. Besok {b} ya.'],
+ ['Pak, saya mau syukuran. Utang saya lunas.','Lunasnya pakai utang baru sih. Besok {b} ya.'],
+ ['Pak, ayam saya bertelur kotak. Mau saya rayakan.','Besok {b} ya. Telurnya buat Bapak, kalau sudah bulat.'],
+ ['Pak, ini amplop. Isinya bukan uang kok.','Bercanda, Pak. Isinya uang. Besok {b} ya.']];
 const BD_BACK=['Pak, yang kemarin. {b}, sesuai janji.','Pak Manajer! {b}, yang sudah lunas pakai amplop.','Sesuai kesepakatan kita, Pak. {b}. Kesepakatan tidak tertulis.'];
 const BD_OK=['Mantap! Hajatan aman, Pak.','Bapak memang mitra terbaik.','Nanti saya kirim nasi kotak, Pak. Lauknya ayam.'];
 const BD_NO=['Yah, Bapak kaku amat. Kayak kerupuk kena angin.','Ya sudah. Amplopnya saya pakai buat beli kerupuk.','Nanti saya coba lagi, Pak. Saya orangnya sabar.'];
@@ -703,9 +708,9 @@ function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['te
  /* Pak Bondan: kembali menagih janji, atau nyogok lagi (15%, hari 10-27). Menggantikan satu pembeli acak */
  let bd=false;const bdIns=c=>{if(q.length>=8){const i=q.map(x=>x.type==='buy'&&!x.line0&&!x.resell&&!x.claim).lastIndexOf(true);if(i>=0)q.splice(i,1)}q.splice(1+rnd(Math.max(1,Math.ceil(q.length/2))),0,c)};
  if(S.bondanRet&&S.bondanRet.day===d){const r=S.bondanRet;bd=true;bdIns({type:'buy',id:'bondan',order:[{k:r.k,q:r.q}],promise:true,pat:36,line0:fill(pick(BD_BACK),brg(r.k,r.q),'Pak'),say:{full:pick(BD_OK)}})}
- else if(d>=10&&d<=27&&!pp&&Math.random()<.15){bd=true;bdIns({type:'guest',g:'bondanR'})}
+ else if(d>=10&&d<=27&&!pp&&Math.random()<.25){bd=true;bdIns({type:'guest',g:'bondanR'})}
  /* bayar duluan: satu pembeli acak, paling banyak satu per hari, tidak di hari terakhir */
- if(!bd&&d>=6&&d<LAST-1&&Math.random()<.2){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&x.order.length<=2&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),pl=fill(pick(PP_PAY),brg(p.k,p.q),ch.call);c.prepay={...p,nid:'pp'+d};c.line0=pl}}
+ if(!bd&&d>=6&&d<LAST-1&&Math.random()<.35){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&x.order.length<=2&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),pl=fill(pick(PP_PAY),brg(p.k,p.q),ch.call);c.prepay={...p,nid:'pp'+d};c.line0=pl}}
  /* penipu acak */
  if(d>=11&&Math.random()<.1){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&!x.prepay&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),b=brg(p.k,p.q);Object.assign(c,{type:'free',claim:'fake',order:[p],pat:30,line0:fill(isFem(ch)&&Math.random()<.4?PP_FAKE_F:pick(PP_FAKE),b,ch.call),refusedLine:pick(['Oh... masa sih? Ya udah deh.','Kok nggak ada ya? Lain kali aja.']),gaveLine:`Makasih, ${ch.call}. Hehe.`})}}
  /* pengambil titipan kemarin: pasti datang, di paruh awal antrean */
