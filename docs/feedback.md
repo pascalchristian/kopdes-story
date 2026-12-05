@@ -276,4 +276,4 @@ Pesan pelunasan Anton hari 14 hilang dalam 1,5 detik, jadi pemain tidak tahu ada
   - Jual berapa pun → MELANGGAR (Integritas −2, ×2 kalau Asep live). Hukuman WA Kepuasan −4 (≥3 unit) tetap.
   - Hari 9 tidak berubah (hanya batas per orang).
   - Kalimat datang hari 13+ bisa menyinggung aturan: "Aturan baru ya, Pak? Ah, siapa yang tahu. Saya bayar dobel."
-- Status: dicatat, belum diimplementasi (berdampak ke prototipe hari 13).
+- Status: sudah diimplementasi (hari 13, 20, 27).

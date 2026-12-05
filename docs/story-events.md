@@ -241,7 +241,7 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 
 Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA pinjol (usulan Kepuasan −2 per pagi); alasan ormas hari 19; dialog per hari.
 
-## Rencana hari 21–28 (draft 5 Des 2026; hari 21–25 sudah di prototipe)
+## Rencana hari 21–29 (5 Des 2026, sudah di prototipe)
 
 | Hari | Event |
 | --- | --- |
@@ -279,7 +279,7 @@ Urutan hari 28: Mas Rendy dulu, baru setoran 4 (opsi 2 bisa membuat setoran kura
 
 Dibuang: Pak Hendra (mantan manajer) dan twist Pak Kades nongkrong. Ormas: lihat bagian Rencana ormas.
 
-## Rencana ormas (disepakati 5 Des 2026; hitungan penolakan sudah di prototipe, kunjungan 4 hari 27 belum)
+## Rencana ormas (disepakati 5 Des 2026, sudah di prototipe)
 
 Empat kunjungan. Ormas tanpa nama pemimpin.
 

@@ -1,4 +1,4 @@
-# Dialog story event — Kopdes Manager Story (prototipe hari 1–15)
+# Dialog story event — Kopdes Manager Story (prototipe hari 1–30)
 
 Semua dialog cerita per hari, diambil langsung dari prototipe. Urutan di tiap hari sesuai urutan kedatangan. Pembeli acak dan kalimat sapaan acak tidak dimasukkan, kecuali kalimat kasbon.
 
@@ -383,7 +383,7 @@ Kalimat setelah dilayani dan akibatnya sama dengan hari 9.
 - "Mas Rendy menagih Rp 750rb hari 19." (kalau meminjam)
 - "Teh Imas izin hari 16–17." + "Uang Rp 200rb belum jelas kapan kembali." (kalau dipinjamkan)
 
-## Hari 16–30 (hari 16–25 sudah di prototipe; 26–30 masih draft)
+## Hari 16–30 (sudah di prototipe)
 
 _Setoran naik tiap minggu: hari 7 Rp 650rb, hari 14 Rp 700rb, hari 21 Rp 750rb, hari 28 Rp 800rb (berdampak juga ke dialog hari 13–14 di prototipe)._
 
@@ -586,9 +586,12 @@ _(kalau Bu Yati dikurangi)_
 **Siang**
 - **Mas Rendy**
   - Berutang: "Pak, jatuh tempo lagi. Rp X." / "Lagi seret ya? Saya ngerti, gaji belum cair kan."
-    - **Bayar Rp X** [P] / **Minta mundur ke 28** / **Tutup pakai pinjaman baru** (utang + Rp 1jt, ×1,5, jatuh tempo 28)
+    - **Bayar Rp X** [P] → "Lunas, Pak! Rendy bangga sama Bapak."
+    - **Minta mundur ke 28** (teror tiap pagi sampai lunas) → "Boleh, Pak. Hari 28 ya. Itu yang terakhir lho."
+    - **Tutup pakai pinjaman baru** (utang ×1,5, dibulatkan ke Rp 25rb, jatuh tempo 28) → "Beres, Pak! Utang baru hari 28. Gampang kan?"
+    - **Pinjam Rp 1jt** (+Rp 1jt [P], utang +Rp 1,5jt, jatuh tempo 28) → "Sip, sudah cair! Hari 28 saya mampir ya, Pak."
   - Tidak berutang: "Pak, denger-denger gaji belum cair ya? Rendy siap bantu." / "Rp 1jt, balikin Rp 1,5jt hari 28. Cair 5 menit."
-    - **Pinjam Rp 1jt** / **Tolak**
+    - **Pinjam Rp 1jt** / **Tolak** → "Oke, Pak. Kalau berubah pikiran, WA saya."
 
 **Malam 26 tidak transfer → WA pagi 27:** **Anton (pribadi):** Yah, Bro. DP lu hangus. Gw berangkat sama yang lain.
 
@@ -628,10 +631,10 @@ _(kalau Bu Yati dikurangi)_
      - **Bayar penuh** [P] → "Lunas! Senang berbisnis, Pak."
      - **Bayar pakai Kas Kopdes** (−Rp a [P], −Rp b [K] · Selisih kas +Rp b) → "Lunas! Asal duitnya ada, Pak."
      - **Panggil beking ormas** (abu-abu: "Kurang akrab dengan ormas") → "Dua pria berjaket ormas berdiri di belakangmu." / ""Ini wilayah kami. Manajer ini orang kami."" / "Tim penagih Mas Rendy pergi tanpa bicara."
-     - **Tolak** → game over
+     - **Tolak** → "Oke. Tim lapangan, silakan masuk." lalu game over
 2. **Pak Kades** (setoran keempat)
    - "Setoran terakhir sebelum evaluasi, Dik. Rp 800rb."
-   - _Kartu: Setoran keempat_ (sama dengan hari 7)
+   - _Kartu: Setoran keempat_ (sama dengan hari 7; setor penuh dijawab "Mantap, Dik. Lusa evaluasi, semoga lancar.")
 
 ### Hari 29
 
