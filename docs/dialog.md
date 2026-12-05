@@ -356,7 +356,7 @@ Kalimat setelah dilayani dan akibatnya sama dengan hari 9.
    - "Bro! Hari H nih. DP Rp 1jt, slot lu udah gw tahan dari kemarin."
    - "Lu tinggal bayar, sisanya gw yang urus. Visa, tiket, kantor, semua."
    - _Kartu: DP Anton_ — Anton menyodorkan nomor rekening di HP-nya.
-     - **Bayar Rp 1jt** (mati kalau Kas Pribadi kurang) → tiga kalimat, diketuk satu per satu: "Sip, DP masuk! Slot lu aman, Bro." / "Tinggal pelunasan Rp 2jt hari 21. Buat tiket sama visa." / "Jangan telat ya. #KaburAjaDulu" Catatan: "Hari 21: lunasi Rp 2jt ke Anton" (titik merah di buku harian)
+     - **Bayar Rp 1jt** (mati kalau Kas Pribadi kurang) → tiga kalimat, diketuk satu per satu: "Sip, DP masuk! Slot lu aman, Bro." / "Tinggal pelunasan Rp 1,5jt hari 21. Buat tiket sama visa." / "Jangan telat ya. #KaburAjaDulu" Catatan: "Hari 21: lunasi Rp 1,5jt ke Anton" (titik merah di buku harian)
      - **Belum ada uang** → "Yah, Bro. Slotnya gw kasih orang lain ya. Jangan nyesel."
 
 ## Hari 15
@@ -379,7 +379,7 @@ Kalimat setelah dilayani dan akibatnya sama dengan hari 9.
 
 **Layar Bersambung (setelah malam hari 15)**
 
-- "Anton menagih pelunasan Rp 2jt hari 21." / "Slot Anton sudah diberikan ke orang lain."
+- "Anton menagih pelunasan Rp 1,5jt hari 21." / "Slot Anton sudah diberikan ke orang lain."
 - "Mas Rendy menagih Rp 750rb hari 19." (kalau meminjam)
 - "Teh Imas izin hari 16–17." + "Uang Rp 200rb belum jelas kapan kembali." (kalau dipinjamkan)
 
@@ -488,7 +488,7 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 
 **Grup WA pagi**
 - **Pak Kades:** Petugas Agrinanas datang hari ini, sekalian gajian 🙏
-- **Anton (pribadi):** Besok ya, Bro. Rp 2jt. Abis itu tinggal terbang ✈️ _(kalau DP dibayar)_
+- **Anton (pribadi):** Besok ya, Bro. Rp 1,5jt. Abis itu tinggal terbang ✈️ _(kalau DP dibayar)_
 
 **Siang**
 1. **Petugas Agrinanas** (gajian, kalimat sama dengan hari 10; setoran tidak dinilai)
@@ -514,10 +514,10 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
    - Tidak berutang: "Pak Manajer! Limit Bapak naik lho." / "Rp 500rb, balikin Rp 750rb hari 26. Cair 5 menit."
      - **Pinjam Rp 500rb** → "Sip, sudah cair! Hari 26 saya mampir ya, Pak." / **Tolak** → "Oke, Pak. Limitnya saya simpan ya."
 3. **Anton** (kalau DP dibayar)
-   - "Bro! Hari pelunasan. Rp 2jt, terus lu tinggal siap-siap."
+   - "Bro! Hari pelunasan. Rp 1,5jt, terus lu tinggal siap-siap."
    - "Tiket, visa, semua gw yang urus. Lu tinggal bawa badan."
    - _Kartu: Pelunasan Anton_
-     - **Bayar Rp 2jt** [P] → "Mantap! Tiket pesawat ke Bangkok udah gw pegang, Bro." / "Kita berangkat hari 27. Siap-siap ya." Catatan: "Anton: berangkat ke Bangkok hari 27"
+     - **Bayar Rp 1,5jt** [P] → "Mantap! Tiket pesawat ke Bangkok udah gw pegang, Bro." / "Kita berangkat hari 27. Siap-siap ya." Catatan: "Anton: berangkat ke Bangkok hari 27"
      - **Belum ada uang** → "Yah, Bro. DP lu hangus ya. Slotnya gw kasih orang lain."
 
 ### Hari 22

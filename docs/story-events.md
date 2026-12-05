@@ -83,8 +83,8 @@ Anton datang **sebelum gaji pertama**, supaya Kas Pribadi langsung punya tujuan.
 | 5 | Mas Gilang mengenalkan kerja online |
 | 8 | Anton datang lagi (tamu kedua setelah petugas) dan mengajari "sisihkan dikit" Rp 50 rb per malam |
 | 12 | Anton kirim foto "kantor" berpagar tinggi: "Fasilitas lengkap, Bro!" |
-| 14 | Pinjol ditawarkan dulu, lalu **Anton menagih DP Rp 1 juta** (tamu keputusan). Bayar → "Sip. Lunasin **Rp 2 juta hari 21** ya, buat tiket sama visa." Target di "Sebelum buka" berganti ke pelunasan. Tidak bayar → slot hilang, jalur kabur tertutup |
-| 21 | Pinjol ditawarkan lagi, lalu **Anton menagih pelunasan Rp 2 juta**. Lunas → "Siap-siap, bro. Berangkat mulai **hari 27**." Tidak bayar → slot hilang |
+| 14 | Pinjol ditawarkan dulu, lalu **Anton menagih DP Rp 1 juta** (tamu keputusan). Bayar → "Sip. Lunasin **Rp 1,5 juta hari 21** ya, buat tiket sama visa." Target di "Sebelum buka" berganti ke pelunasan. Tidak bayar → slot hilang, jalur kabur tertutup |
+| 21 | Pinjol ditawarkan lagi, lalu **Anton menagih pelunasan Rp 1,5 juta**. Lunas → "Siap-siap, bro. Berangkat mulai **hari 27**." Tidak bayar → slot hilang |
 | 27–29 | Opsi malam **"Berangkat sama Anton"** tersedia. Memilihnya memicu ending kabur (Myanmar) |
 | 30 | Kalau tidak kabur, evaluasi biasa dengan baris "tiket masih di laci" |
 
@@ -245,7 +245,7 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 
 | Hari | Event |
 | --- | --- |
-| 21 | 🏛️ Setoran 3. 💸 Mas Rendy datang **sebelum** Anton (kesempatan pinjam). ✈️ Anton menagih pelunasan Rp 2jt. Setelah lunas cuma bilang: "Tiket pesawat ke Bangkok udah gw pegang, Bro." (pemain mengira Thailand). Tidak bayar → DP hangus, Anton batal. 💸 Mas Rendy menagih sisa utang hari 14 (kalau ada) dan/atau menawarkan pinjaman baru, jatuh tempo hari 26. |
+| 21 | 🏛️ Setoran 3. 💸 Mas Rendy datang **sebelum** Anton (kesempatan pinjam). ✈️ Anton menagih pelunasan Rp 1,5jt. Setelah lunas cuma bilang: "Tiket pesawat ke Bangkok udah gw pegang, Bro." (pemain mengira Thailand). Tidak bayar → DP hangus, Anton batal. 💸 Mas Rendy menagih sisa utang hari 14 (kalau ada) dan/atau menawarkan pinjaman baru, jatuh tempo hari 26. |
 | 22 | Pak Ujang datang ke meja pertama kali, minta **naik gaji Rp 30rb → Rp 40rb per malam** ("Om Kades bilang karyawan teladan pantas naik gaji"), ancam resign ("Kopdes ini bisa lumpuh tanpa saya"). Kartu keputusan: **Naikkan gaji** (baris gaji malam jadi Rp 40rb seterusnya) / **Tetap Rp 30rb**. Ditolak (ancaman kosong) → WA pagi 23: Ujang "Dengan berat hati saya mengundurkan diri… 🙏", Pak RT "Lho, emang pernah kerja?", Ujang "Om Kades bilang saya nggak boleh resign. Saya balik ya, Pak." Gaji tetap Rp 30rb. Dinaikkan → WA Ujang "Terima kasih Pak Manajer! Semangat kerja saya naik 33%.", Pak RT "Kerjanya kapan?". Efek tidak menggaji tetap sama (Kepuasan −4 per malam, gagal kriteria pegawai di evaluasi petugas). WA Anton: foto tiket Jakarta–Bangkok. |
 | 23 | Pak RT: atap sekolah bocor, warga urunan. Sumbangan dari Kas Pribadi: **Rp 1jt → Kepuasan +50** (flag ending: "berkat manajer kopdes anak-anak bisa sekolah lagi"); **Rp 500rb → +20**; **Rp 150rb → +5**; **Rp 0 → tanpa efek**. Pemain mengira Kas Pribadi sudah tidak dibutuhkan (Anton lunas), lalu hari 24 Anton minta Rp 1jt lagi. |
 | 24 | ✈️ Anton datang: butuh tambahan Rp 1jt untuk transportasi darat dari Bangkok ke Myanmar ("kantornya di perbatasan, adem"), paling lambat hari 26. **Pertama kali Myanmar disebut.** Malam 24–26: tombol "Transfer ke Anton (−Rp 1jt)". |
@@ -335,7 +335,7 @@ Pesan satirnya: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
 | --- | --- |
 | 5 | Anton menawarkan kerja di **luar negeri**, gaji gede, tanpa menyebut negara. DP Rp 1jt hari 14. "Nasionalisme nggak bisa bayar cicilan. #KaburAjaDulu." |
 | 8 | Anton mengajari "sisihkan dikit". "Hari 14, Bro. Bawa duitnya aja, sisanya gw yang urus." (paspor tidak disebut) |
-| 14 | DP dibayar → "Lunasin Rp 2jt hari 21, buat tiket sama visa." |
+| 14 | DP dibayar → "Lunasin Rp 1,5jt hari 21, buat tiket sama visa." |
 | 21 | Setelah lunas: "Tiket pesawat ke Bangkok udah gw pegang." (pemain mengira Thailand) |
 | 24 | Anton minta tambahan Rp 1jt untuk jalan darat ke Myanmar. Myanmar baru terungkap di sini. |
 | 25 | Petugas datang: hari 30 evaluasi; setoran kurang atau pembukuan tidak cocok itu pidana, bisa dipenjara. Gaji tidak turun ("anggarannya belum cair"), dirapel hari 30. |

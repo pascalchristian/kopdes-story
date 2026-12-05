@@ -243,7 +243,7 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas Agrinanas datang sebagai tamu keput
 | 7, 14, 21, 28 | Setoran mingguan ke Pak Kades |
 | 14 | Pinjol ditawarkan (sebelum Anton datang), lalu Anton menagih cicilan tiket 1: **Rp 1 juta** |
 | 19 | Jatuh tempo pinjol dari hari 14 |
-| 21 | Pinjol ditawarkan lagi, lalu Anton menagih cicilan tiket 2: **Rp 2 juta** |
+| 21 | Pinjol ditawarkan lagi, lalu Anton menagih cicilan tiket 2: **Rp 1,5 juta** |
 | 25 | **Gajian telat.** "SP2D belum turun, nanti dirapel." Dirapel ke hari 30 bersama evaluasi |
 | 26 | Jatuh tempo pinjol dari hari 21. Kalau tidak bisa bayar, diberi tambahan 2 hari |
 | 28 | Batas akhir pinjol. Tidak lunas → digebukin debt collector (game over), kecuali sudah kabur |
@@ -325,7 +325,7 @@ Satir: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
 
 - Anton menawarkan kerja di **luar negeri**, gaji gede, tanpa menyebut negara.
   - Hari 5: "DP Rp 1jt aja, hari 14 gw jemput."
-  - Hari 14, setelah DP dibayar: "Lunasin Rp 2jt hari 21, buat tiket sama visa."
+  - Hari 14, setelah DP dibayar: "Lunasin Rp 1,5jt hari 21, buat tiket sama visa."
   - Hari 21, setelah lunas: baru ketahuan tujuannya Myanmar ("Bangkok dulu, terus jalan darat. Kantornya di perbatasan.").
 - Kalau DP atau pelunasan tidak dibayar, slotnya hilang.
 - Hari 25 petugas Agrinanas mengancam pidana untuk setoran kurang atau pembukuan tidak cocok, dan gaji tidak turun. Hari 26 tenang. Hari 27 ormas datang lagi, hari 28 debt collector pinjol.

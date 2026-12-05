@@ -137,7 +137,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 ### Hari 14 — Hari uang
 1. 🏛️ **Pak Kades** menagih setoran kedua (kartu sama dengan hari 7).
 2. 💸 **Mas Rendy** menawarkan pinjol: satu pilihan, Rp 500rb dibayar Rp 750rb hari 19 (masuk Catatan).
-3. ✈️ **Anton** menagih DP Rp 1jt (hanya kalau sudah kenal). Bayar → target berganti jadi pelunasan Rp 2jt hari 21. Tidak bayar → slot hilang, Anton keluar dari cerita.
+3. ✈️ **Anton** menagih DP Rp 1jt (hanya kalau sudah kenal). Bayar → target berganti jadi pelunasan Rp 1,5jt hari 21. Tidak bayar → slot hilang, Anton keluar dari cerita.
 
 ### Hari 15 — Gajian
 1. 💰 **Petugas Agrinanas**, gajian ketiga.
