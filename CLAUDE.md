@@ -80,7 +80,7 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
 ## Konvensi konten
 
 - **PT Agrinanas Pangan Nusantara** (pelesetan BUMN pengelola kopdes). Petugasnya "Petugas Agrinanas", nada korporat (KPI, SOP, offboarding, update). Jangan pakai nama perusahaan sungguhan. Jangan pakai kata "kabupaten" untuk pemberi aturan/harga/kiriman/gaji.
-- Format uang di tampilan: **"Rp 50rb"**, "Rp 1jt". Obrolan bebas boleh "50 ribu".
+- Format uang di tampilan: **"Rp 50rb"**, "Rp 1jt" (`kasS`: rb tanpa desimal, dibulatkan ke atas; desimal hanya untuk jt, maks 3 angka). Obrolan bebas boleh "50 ribu".
 - Sapaan untuk manajer: "Pak Manajer" (petugas), "Dik" (Pak Kades), "Bro" (Anton), "Le" (Mbah Inah, Mbah Karto).
 - Istilah: "meja" (bukan counter). Stempel tanpa alasan di stempelnya; angka detail di gelembung.
 - Dialog jangan membocorkan mekanik atau rumus (misalnya jangan bilang kiriman dihitung dari pembeli).
