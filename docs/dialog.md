@@ -424,7 +424,15 @@ _(kalau Bu Yati dikurangi)_
 - **Pak RT:** Ibu-ibu, aturannya dari Agrinanas. Permintaan warga bukan aturan.
 - **Pak RT:** Pak Manajer, ikut aturan aja ya. Jangan ikut omongan warga.
 
-**Siang**
+_Tidak ada tamu cerita. Teh Imas masih izin._
+
+### Hari 18
+
+**Grup WA pagi** (kalau Teh Imas sudah mundur: Bu Tejo "Hari ini kopdes buka kan? Kemarin saya lewat sepi.")
+- **Teh Imas:** Pak, hari ini saya masuk lagi. _(kalau dipinjami: + "Suami saya nanti mampir ke kopdes ya 🙏")_
+
+**Siang** (urutan antrean: Petugas Agrinanas, Kang Ujo / Teh Imas, Bu Tejo, Mbah Karto)
+
 1. **Petugas Agrinanas** (tamu pertama)
    - "Selamat pagi, Pak Manajer. Ada update SOP dalam rangka HUT RI."
    - "Mulai hari ini lansia boleh beli minyak maksimal 3 liter. Program apresiasi warga senior."
@@ -433,17 +441,11 @@ _(kalau Bu Yati dikurangi)_
 2. **Bu Tejo** (pembeli cerita, minyak 3: bukan lansia)
    - "Minyak 3 liter, Pak. Saya juga udah nenek-nenek kok."
    - _Dibatasi 2 L (tunjuk aturan minyak atau aturan lansia): "Ih, saya kan punya cucu tiga!"_
-3. **Mbah Karto** (pembeli cerita, minyak 3). Mulai hari 17 lansia acak (Mbah Wati / Mbah Karto) separuhnya beli minyak 3 L
+3. **Mbah Karto** (pembeli cerita, minyak 3). Mulai hari 18 lansia acak (Mbah Wati / Mbah Karto) separuhnya beli minyak 3 L
    - Mbah Karto: "Le, minyak 3 liter. Kata petugas, mbah sekarang boleh."
    - Mbah Wati: "Nak, minyak 3 liter ya. Mbah kan lansia."
    - _Dikasih kurang dari 3 → KURANG: "Lho, katanya lansia boleh, Le?" Menunjuk aturan minyak ke lansia juga dijawab kalimat ini (pesanan tidak dipotong). Dikasih penuh: "Wis, apik. Petugasnya bener."_
 
-### Hari 18
-
-**Grup WA pagi** (kalau Teh Imas sudah mundur: Bu Tejo "Hari ini kopdes buka kan? Kemarin saya lewat sepi.")
-- **Teh Imas:** Pak, hari ini saya masuk lagi. _(kalau dipinjami: + "Suami saya nanti mampir ke kopdes ya 🙏")_
-
-**Siang**
 - **Kang Ujo** (tamu, kalau Teh Imas dipinjami)
   - "Punten, Pak. Saya Ujo, suaminya Imas. Baru pulang kerja dari Taiwan."
   - "Makasih sudah nolong istri saya. Ini Rp 250rb, lebihnya tanda terima kasih." _(+Rp 250rb [P])_
@@ -475,6 +477,8 @@ _(kalau Bu Yati dikurangi)_
    - Tanpa live: "Pak, posko mau syukuran. Minyak 4 liter ya, buat goreng-goreng."
    - _Penolakan ke-1: "Oke. Hati-hati di jalan pulang, Pak." Ke-2: "Bapak ini nggak kapok ya."_
 
+_Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi selama masih berutang, seperti kartu Anton._
+
 **Kartu pagi setelah penolakan ormas**
 - Ke-1: "Semalam ada motor berhenti lama di depan rumahmu. Lalu pergi."
 - Ke-2: "Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150rb."
@@ -503,17 +507,17 @@ _(kalau Bu Yati dikurangi)_
    - "Minggu ketiga, Dik. Warga mulai hafal muka Adik."
    - "Setoran Rp 750rb ya."
    - _Kartu: Setoran ketiga_ (sama dengan hari 7)
-2. **Anton** (kalau DP dibayar)
+2. **Mas Rendy** (sebelum Anton, supaya bisa pinjam untuk pelunasan)
+   - Masih berutang: "Pak, yang kemarin belum lunas ya. Rp 750rb." / "Kalau belum ada, bisa ditutup pakai pinjaman baru. Praktis kan?"
+     - **Bayar** [P] → "Lunas, Pak! Nomor Bapak saya simpan di daftar VIP." / **Tutup pakai pinjaman baru** (utang ×1,5, mis. Rp 1,125jt, jatuh tempo hari 26, teror berhenti) → "Beres, Pak! Utang lama lunas, utang baru hari 26. Gampang kan?"
+   - Tidak berutang: "Pak Manajer! Limit Bapak naik lho." / "Rp 500rb, balikin Rp 750rb hari 26. Cair 5 menit."
+     - **Pinjam Rp 500rb** → "Sip, sudah cair! Hari 26 saya mampir ya, Pak." / **Tolak** → "Oke, Pak. Limitnya saya simpan ya."
+3. **Anton** (kalau DP dibayar)
    - "Bro! Hari pelunasan. Rp 2jt, terus lu tinggal siap-siap."
    - "Tiket, visa, semua gw yang urus. Lu tinggal bawa badan."
    - _Kartu: Pelunasan Anton_
      - **Bayar Rp 2jt** [P] → "Mantap! Tiket pesawat ke Bangkok udah gw pegang, Bro." / "Kita berangkat hari 27. Siap-siap ya." Catatan: "Anton: berangkat ke Bangkok hari 27"
      - **Belum ada uang** → "Yah, Bro. DP lu hangus ya. Slotnya gw kasih orang lain."
-3. **Mas Rendy**
-   - Masih berutang: "Pak, yang kemarin belum lunas ya. Rp 750rb." / "Kalau belum ada, bisa ditutup pakai pinjaman baru. Praktis kan?"
-     - **Bayar** [P] → "Lunas, Pak! Nomor Bapak saya simpan di daftar VIP." / **Tutup pakai pinjaman baru** (utang ×1,5, mis. Rp 1,125jt, jatuh tempo hari 26, teror berhenti) → "Beres, Pak! Utang lama lunas, utang baru hari 26. Gampang kan?"
-   - Tidak berutang: "Pak Manajer! Limit Bapak naik lho." / "Rp 500rb, balikin Rp 750rb hari 26. Cair 5 menit."
-     - **Pinjam Rp 500rb** → "Sip, sudah cair! Hari 26 saya mampir ya, Pak." / **Tolak** → "Oke, Pak. Limitnya saya simpan ya."
 
 ### Hari 22
 
