@@ -143,7 +143,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
    - "Permisi, Pak. Kami dari ormas keamanan. Minta beras 2 kilo buat posko, ya."
    - Dikasih: "Nah, gitu dong. Aman, Pak."
    - Ditolak ke-1: "Oke. Hati-hati di jalan pulang, Pak." Catatan: "Ormas bilang: \"Hati-hati di jalan pulang, Pak.\""
-   - Ditolak ke-2 dan seterusnya: "Bapak ini nggak kapok ya." Besoknya: "Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150.000." Ke-3: "Semalam HP-mu dirampas orang berjaket ormas. Kerja online tidak bisa lagi."
+   - Ditolak ke-2 dan seterusnya: "Bapak ini nggak kapok ya." Besoknya: "Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150rb." Ke-3: "Semalam HP-mu dirampas orang berjaket ormas. Kerja online tidak bisa lagi."
 
 ## Hari 7
 
@@ -211,7 +211,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
 
 1. **Mbak Rini** (tamu) _(muncul kalau: Mbak Rini belum mundur)_
    - "Pak, maaf mau ngomong sebentar."
-   - "Anak saya masuk SD, seragamnya mahal. Malam ini boleh minta tambahan Rp 30 ribu?"
+   - "Anak saya masuk SD, seragamnya mahal. Malam ini boleh minta tambahan Rp 30rb?"
    - "Kalau nggak bisa, besok saya izin dulu ya, ngurus sendiri."
    - _Malam itu muncul baris "Tambahan Mbak Rini (seragam anak)". Kalau tidak dibayar, hari 10 Mbak Rini izin: "Maaf Pak, ngurus seragam anak sendiri."_
 2. **Pak Bondan** (pembeli cerita, beli: minyak 4) _(muncul kalau: amplop Pak Bondan diterima)_
@@ -226,8 +226,8 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
 4. **Cucu Mbah Inah** (tamu) _(muncul kalau: Mbah Inah dikasih di hari 6)_
    - "Pak, saya cucunya Mbah Inah."
    - "Mbah sudah sehat. Ini titipan dari Bapak saya di Jakarta, katanya terima kasih sudah nolong Mbah."
-   - _Kartu: Titipan keluarga Mbah Inah_ — Amplop putih bertuliskan "Untuk Pak Manajer". Isinya Rp 100.000.
-     - **Terima** (+Rp 100.000 (Kas Pribadi)) → "Makasih ya, Pak. Mbah titip salam."
+   - _Kartu: Titipan keluarga Mbah Inah_ — Amplop putih bertuliskan "Untuk Pak Manajer". Isinya Rp 100rb.
+     - **Terima** (+Rp 100rb (Kas Pribadi)) → "Makasih ya, Pak. Mbah titip salam."
      - **Tolak dengan halus** (Kepuasan +3) → "Bapak baik banget. Nanti saya ceritain ke warga."
 
 ## Hari 10
