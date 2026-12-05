@@ -745,7 +745,7 @@ _Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timba
 - Tolak: Integritas +1. Acak: "Yah, Bapak kaku amat. Kayak kerupuk kena angin." / "Ya sudah. Amplopnya saya pakai buat beli kerupuk." / "Nanti saya coba lagi, Pak. Saya orangnya sabar."
 
 **Besoknya** (pasti datang kalau amplop diterima):
-- "Pak, yang kemarin. {b}, sesuai janji." / "Pak Manajer! {b}, yang sudah lunas pakai amplop." / "Sesuai kesepakatan kita, Pak. {b}. Kesepakatan tidak tertulis."
+- "Pak, yang kemarin. {b}, sesuai janji." / "Pak Manajer! {b}, yang kemarin sudah pakai amplop." / "Sesuai kesepakatan kita, Pak. {b}. Kesepakatan tidak tertulis."
 - Dikasih penuh (MELANGGAR): "Mantap! Hajatan aman, Pak." / "Bapak memang mitra terbaik." / "Nanti saya kirim nasi kotak, Pak. Lauknya ayam."
 - Tidak dikasih penuh: sama seperti hari 9 ("Lho, kemarin udah terima amplop!", Kepuasan −4, besoknya WA −3).
 
