@@ -252,6 +252,7 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 | 27 | Ormas kunjungan ke-4 lebih dulu (minta Rp 300rb Kas Kopdes), **baru** 🚚 tengkulak (Haji Asim, sehari sebelum setoran 4). Urutan ini supaya pemain yang memberi ormas bisa memilih menambal Kas Kopdes dengan menjual ke tengkulak. |
 | 27–29 | Opsi malam "Berangkat sama Anton" (hanya kalau sudah transfer). |
 | 28 | 🏛️ Setoran 4. 💸 Mas Rendy menagih semua sisa utang. Tidak bisa bayar → game over, kecuali sudah berangkat malam 27 (keputusan final masih terbuka). |
+| 29 | Siang: perpisahan warga, kalimat pembeli mencerminkan Kepuasan (tinggi: "Pak Manajer jangan ke mana-mana ya"; rendah: "Katanya mau dievaluasi ya? Syukurin"). WA Anton: "Besok subuh jemputan dateng, Bro. Ini kesempatan terakhir." WA petugas Agrinanas: "Besok evaluasi jam 9. Siapkan buku kas." Malam 29: kesempatan terakhir berangkat dan tutup selisih. |
 
 **Tombol layar malam**
 
