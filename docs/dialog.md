@@ -513,7 +513,7 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 2. **Mas Rendy** (sebelum Anton, supaya bisa pinjam untuk pelunasan)
    - Masih berutang: "Pak, yang kemarin belum lunas ya. Rp 750rb." / "Kalau belum ada, bisa ditutup pakai pinjaman baru. Praktis kan?"
      - **Bayar** [P] → "Lunas, Pak! Nomor Bapak saya simpan di daftar VIP." / **Tutup pakai pinjaman baru** (utang ×1,5, mis. Rp 1,125jt, jatuh tempo hari 26, teror berhenti) → "Beres, Pak! Utang lama lunas, utang baru hari 26. Gampang kan?"
-   - Tidak berutang: "Pak Manajer! Limit Bapak naik lho." / "Rp 500rb, balikin Rp 750rb hari 26. Cair 5 menit."
+   - Tidak berutang: "Pak Manajer! Hari ini banyak bayar-bayar ya? Rendy siap bantu." / "Rp 500rb, balikin Rp 750rb hari 26. Cair 5 menit."
      - **Pinjam Rp 500rb** → "Sip, sudah cair! Hari 26 saya mampir ya, Pak." / **Tolak** → "Oke, Pak. Limitnya saya simpan ya."
 3. **Anton** (kalau DP dibayar)
    - "Bro! Hari pelunasan. Rp 1,5jt, terus lu tinggal siap-siap."
