@@ -250,4 +250,4 @@ Yang ikut terdampak saat implementasi:
 
 ## Debug: lompat ke hari 11 (5 Des 2026) ✅
 
-Tombol debug **"Ke hari 11"** membuat state seolah hari 1–10 sudah dimainkan dengan jujur: Kas Kopdes Rp 600rb, Kas Pribadi Rp 950rb (dompet sudah tampil), Integritas dan Kepuasan 60, sudah kenal Anton (catatan DP hari 14), kerja online, silaturahmi, dan sisihkan dikit sudah terbuka, buku harian dan tab Pegawai aktif, semua pegawai digaji.
+Tombol debug **"Ke hari 11"** membuat state seolah hari 1–10 sudah dimainkan dengan jujur: Kas Kopdes Rp 600rb, Kas Pribadi Rp 950rb (dompet sudah tampil), Integritas dan Kepuasan 60, sudah kenal Anton (catatan DP hari 14), kerja online, silaturahmi, dan sisihkan dikit sudah terbuka, buku harian dan tab Pegawai aktif, semua pegawai digaji, dan ormas sudah ditolak sekali di hari 6 (jadi menolak ormas hari 11 = penolakan ke-2, besok dipalak Rp 150rb).

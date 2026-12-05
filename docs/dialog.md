@@ -278,9 +278,8 @@ _Kalau Asep sudah mundur: Bu Tejo "Kopdes sekarang ada yang ngerekam ya?" / Pak 
 
 **Kartu pagi (mulai hari 11, setiap hari)**
 
-- Asep hadir, hari 11: "Asep pasang HP di tripod depan meja. Semua yang terjadi di meja direkam. Tiap pelanggaran, Integritas −4."
-- Asep hadir, hari 12+: "Asep live lagi hari ini. Tiap pelanggaran, Integritas −4."
-- Asep telat: "Asep telat. Begitu dia datang, live mulai. Tiap pelanggaran, Integritas −4."
+- Asep hadir: "Asep live hari ini. Setiap pelanggaran, Integritas berkurang 2× lipat."
+- Asep telat: "Asep telat. Begitu dia datang, live mulai. Setiap pelanggaran, Integritas berkurang 2× lipat."
 - Asep bolos: "Asep tidak datang. Status WA-nya: "kerja tapi gak dibayar 🙃". Hari ini tidak ada live."
 
 **Siang**
