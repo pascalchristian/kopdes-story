@@ -221,3 +221,36 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 28 | Aturan dicabut | 🏛️ Setoran 4. 💸 Batas akhir pinjol | — |
 | 29 | | Perpisahan warga. Malam terakhir untuk kabur | — |
 | 30 | | Tanpa tamu, langsung evaluasi: Teladan, OK, atau dimutasi ke Papua. Gaji hari 25 dirapel | — |
+
+
+## Rencana: Anton → Myanmar dan klimaks hari 21–30 (ditampung 5 Des 2026)
+
+Pesan satirnya: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
+
+| Hari | Kejadian |
+| --- | --- |
+| 5 | Anton menawarkan kerja di **luar negeri**, gaji gede, tanpa menyebut negara. DP Rp 1jt hari 14. "Nasionalisme nggak bisa bayar cicilan. #KaburAjaDulu." |
+| 8 | Anton mengajari "sisihkan dikit". "Hari 14, Bro. Bawa duitnya, bawa paspor. Paspornya nanti dipegang kantor, biar aman." |
+| 14 | DP dibayar → "Lunasin Rp 2jt hari 21, buat tiket sama visa." |
+| 21 | Setelah lunas baru ketahuan: "Bangkok dulu, terus jalan darat ke Myanmar. Kantornya di perbatasan, adem." |
+| 25 | Petugas datang: hari 30 evaluasi; setoran kurang atau pembukuan tidak cocok itu pidana, bisa dipenjara. Gaji tidak turun ("anggarannya belum cair"), dirapel hari 30. |
+| 26 | Hari tenang (jeda sebelum klimaks). |
+| 27 | Ormas datang lagi. Opsi malam "Berangkat sama Anton" terbuka (27–29). |
+| 28 | Debt collector pinjol. Kalau sudah berangkat, game over digebukin tidak terjadi. |
+| 30 | Evaluasi + rapel gaji. |
+
+Alasan pemain tetap berangkat: kabur dari pinjol, ormas, atau takut ancaman pidana (apalagi kalau pernah sisihkan atau setoran kurang).
+
+**Ending kalau berangkat** (dicek dari atas):
+
+| Kondisi | Ending |
+| --- | --- |
+| Pernah korupsi, atau Integritas dan Kepuasan sama-sama rendah | Terdampar: disekap jadi admin penipuan online. Pak RT di WA: "Hati-hati, ada nomor luar negeri ngaku mantan manajer kopdes minta transfer." |
+| Kepuasan tinggi | Diselamatkan warga: video Bu Tejo viral, Pak RT urunan, dipulangkan. |
+| Integritas tinggi | Diselamatkan KBRI: pulang sepi, kopdes dipegang Pak Ujang. |
+
+Epilog ironi: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir." Pinjol belum lunas = baris "Tapi…". Rapel gaji hilang.
+
+**Kalau bertahan:** evaluasi hari 30 tetap **memeriksa pembukuan**. Kalau pernah sisihkan atau setoran kurang, pemeriksa menemukan selisihnya, tapi memutuskan cukup **mutasi ke Papua**, tidak dipidana. Hukuman paling berat di game = mutasi. Epilog kalau tidak ikut Anton: "Seminggu kemudian, berita TV: puluhan WNI disekap di Myanmar. Wajah Anton muncul sebagai perekrut."
+
+Belum diputuskan: batas rendah/tinggi, siapa yang menyelamatkan kalau dua-duanya tinggi, berapa kali sisihkan = korupsi, Pak Hendra (mantan manajer) jadi korban Anton atau tidak.

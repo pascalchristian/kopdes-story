@@ -319,6 +319,8 @@ Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris
 
 ### #KaburAjaDulu
 
+> **Direvisi (5 Des 2026):** tujuan Anton diganti dari Jepang ke Myanmar (jebakan kerja). Lihat "Rencana: Anton → Myanmar" di story-events.md. Tabel di bawah adalah versi lama.
+
 - Target dibuka bertahap lewat Anton:
   - Hari 3: "DP dulu aja Rp 1 juta hari 14."
   - Hari 14, setelah DP dibayar: "Lunasin Rp 2 juta hari 21."
