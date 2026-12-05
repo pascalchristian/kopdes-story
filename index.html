@@ -476,7 +476,7 @@ const WA={
 6:[['Bu Yati','Mbah Inah katanya lagi sakit ya?'],['Pak Kades','Besok setoran perdana ya, Dik. Siapin kasnya.']],
 7:[['Pak Kades','Keponakan saya Ujang mulai bantu di kopdes ya.'],['Pak Ujang','Siap om 👍👍👍'],['Bu Tejo','Setoran itu apa sih Pak?'],['Pak Kades','Urusan dinas, Bu.']],
 8:[['Bu Haji Romlah','Katanya kopdes mau jual telur? Buat kue pengajian.'],['Bu Tejo','Telurnya jangan yang retak ya Pak!']],
-9:[['Pak Darto','Ada orang kota nanya-nanya mau borong beras, Dik. Hati-hati.'],['Pak Ujang','[stiker jempol]'],['Mbak Rini','Pak Ujang hari ini masuk?'],['Pak Ujang','lagi koordinasi']],
+9:()=>[['Pak Darto','Ada orang kota nanya-nanya mau borong beras, Dik. Hati-hati.'],['Pak Ujang','[stiker jempol]']].concat(S.staff.rini.gone?[]:[['Mbak Rini','Pak Ujang hari ini masuk?'],['Pak Ujang','lagi koordinasi']]),
 10:[['Bu Tejo','Katanya ada pegawai baru, anak muda.'],['Pak Kades','Petugas Agrinanas datang lagi hari ini.'],['Bu Tejo','Petugas apa sih? Petugas hati?'],['Pak RT','Bu...']],
 11:()=>joined('asep')?[['Asep','Nanti jam 8 live dari Kopdes Sukamundur ya gaes! Jangan lupa follow 🙏'],['Bu Tejo','Live apa? Live jualan?'],['Pak RT','Bu, itu anak muda. Biarin.']]:[['Bu Tejo','Kopdes sekarang ada yang ngerekam ya?'],['Pak RT','Bu, itu anak muda. Biarin.']],
 12:()=>(S.flags.anton?[['Anton (pribadi)','[foto: gedung berpagar tinggi, ada kawat di atasnya]'],['Anton (pribadi)','Kantor gw, Bro! Pagernya tinggi, aman. Fasilitas lengkap!']]:[]).concat([['Bu Tejo','Kemarin ada pedagang borong minyak di kopdes, sekarang dijual di warungnya 25 ribu!'],['Pak RT','Nanti saya urus, Bu.']]),
@@ -619,7 +619,7 @@ const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
 const DAGANG=[{order:[{k:'beras',q:4}],line0:'Beras 4 kilo, Pak. Mau saya jual lagi di warung, harga pasar lagi naik.'},{order:[{k:'minyak',q:2}],line0:'Minyak 2 liter ya. Buat dijual lagi, tetangga pada nitip.'},{order:[{k:'telur',q:10}],line0:'Telur 10 butir, Pak. Buat dijual lagi, eceran sebutir 3 ribu.'}];
 function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['telur']:[]),used=(SQ[d]||[]).map(([,it])=>it.id).filter(Boolean),ids=shuf(Object.keys(CAST).filter(k=>!CAST[k].story&&!used.includes(k)&&!(S.moved||[]).includes(k)));
  const qty=k=>k==='minyak'?1+rnd(3):k==='beras'?1+rnd(6):3+rnd(6);
- const st=(SQ[d]||[]).filter(([,it])=>!it.if||it.if()),nb=Math.max(0,Math.min(CUSTN[d],8-st.length));
+ /* tamu pegawai yang sudah mundur tidak muncul */const st=(SQ[d]||[]).filter(([,it])=>(!it.if||it.if())&&!(it.g&&G[it.g]&&STAFF[G[it.g].who]&&S.staff[G[it.g].who].gone)),nb=Math.max(0,Math.min(CUSTN[d],8-st.length));
  for(let i=0;i<nb;i++){const id=ids[i%ids.length];
   if(d>=4&&Math.random()<.2){const k=pick(items);q.push({type:'free',id,order:[{k,q:k==='telur'?5:1}],pat:30});continue}
   if(d>=13&&!q.some(x=>x.resell)&&Math.random()<.15){const t=pick(DAGANG);q.push({type:'buy',id:pick(['acid','odah']),resell:1,order:t.order.map(o=>({...o})),line0:t.line0,pat:Math.max(24,40-d)});continue}

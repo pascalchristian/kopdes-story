@@ -207,7 +207,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
 
 - **Pak Darto:** Ada orang kota nanya-nanya mau borong beras, Dik. Hati-hati.
 - **Pak Ujang:** [stiker jempol]
-- **Mbak Rini:** Pak Ujang hari ini masuk?
+- **Mbak Rini:** Pak Ujang hari ini masuk? _(hanya kalau Mbak Rini belum mundur)_
 - **Pak Ujang:** lagi koordinasi
 
 **Siang**
