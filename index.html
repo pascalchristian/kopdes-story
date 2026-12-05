@@ -638,7 +638,7 @@ function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['te
   const n=d<=2?1:d<=7?1+rnd(2):2+rnd(2);q.push({type:'buy',id,order:shuf(items).slice(0,n).map(k=>({k,q:qty(k)})),pat:Math.max(24,40-d)})}
  st.forEach(([at,it])=>{const c={...it,pat:it.pat||36};if(c.order)c.order=c.order.map(o=>({...o}));q.splice(Math.min(at,q.length),0,c)});
  /* bayar duluan: satu pembeli acak, paling banyak satu per hari, tidak di hari terakhir */
- if(d>=6&&d<LAST&&Math.random()<.2){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),pl=fill(pick(PP_PAY),brg(p.k,p.q),ch.call),g0=pick(ch.greet);c.prepay={...p,nid:'pp'+d};c.line0=g0.length+pl.length<130?g0+' '+pl:pl}}
+ if(d>=6&&d<LAST&&Math.random()<.2){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),pl=fill(pick(PP_PAY),brg(p.k,p.q),ch.call);c.prepay={...p,nid:'pp'+d};c.line0=pl}}
  /* penipu acak */
  if(d>=11&&Math.random()<.1){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&!x.prepay&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),b=brg(p.k,p.q);Object.assign(c,{type:'free',claim:'fake',order:[p],pat:30,line0:fill(isFem(ch)&&Math.random()<.4?PP_FAKE_F:pick(PP_FAKE),b,ch.call),refusedLine:pick(['Oh... masa sih? Ya udah deh.','Kok nggak ada ya? Lain kali aja.']),gaveLine:`Makasih, ${ch.call}. Hehe.`})}}
  /* pengambil titipan kemarin: pasti datang, di paruh awal antrean */

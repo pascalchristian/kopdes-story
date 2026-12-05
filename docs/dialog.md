@@ -391,7 +391,7 @@ Hanya kalau uang dipinjamkan ke Teh Imas.
 
 `{b}` = barang ("beras 3 kilo"), `{s}` = sapaan pembeli (Pak, Mas, A, ...). Dipilih acak.
 
-**Hari N, bayar duluan** (disambung setelah sapaan biasa kalau muat):
+**Hari N, bayar duluan** (menggantikan sapaan biasa, tanpa disambung):
 - "Oh iya, {b} saya bayar sekarang ya. Ambilnya besok, tangan udah penuh."
 - "Sekalian bayar {b} buat besok, {s}. Takut keburu habis."
 - "{b} saya lunasin sekarang, besok saya ambil. Berat bawanya."
