@@ -403,9 +403,11 @@ _Teh Imas izin tampil di daftar pegawai pagi (tanpa kartu terpisah)._
    - "Kiriman ke kopdes mulai hari ini dikurangi. Katanya anggaran pusat lagi diketatin."
    - "Stok bakal makin mepet. Atur baik-baik ya, Dik, jangan sampai warga ribut."
 2. **Bu Tejo** (pembeli cerita, minyak 2)
-   - "Pak, nanti Bu Yati jangan dikasih banyak ya. Dia suka nimbun, nanti kita nggak kebagian."
+   - "Pak, Bu Yati nanti kasih beras 2 kilo aja ya. Dia suka nimbun, nanti kita nggak kebagian."
+   - _Setelah dilayani, masuk Catatan: "Bu Tejo minta beras Bu Yati dibatasi 2 kg" (hilang besok pagi)._
 3. **Bu Yati** (pembeli cerita, beras 5, masih dalam batas)
    - "Beras 5 kilo, Pak. Tadi Bu Tejo ngomong apa? Saya denger lho."
+   - _Catatan Bu Tejo bisa ditunjuk ke Bu Yati: pesanan jadi 2 kg, "Lho, kok dibatasi? Itu aturan dari mana, Pak?" Dikasih 2 kg setelah itu = MELANGGAR (permintaan warga bukan aturan). Menunjuk catatan ke pembeli lain: "Itu bukan saya, Pak."_
    - _Dikasih penuh: "Makasih, Pak. Tuh kan, sesuai aturan." Dikurangi: "Pasti gara-gara Bu Tejo ya, Pak?"_
 
 ### Hari 17
