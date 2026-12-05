@@ -383,7 +383,7 @@ Kalimat setelah dilayani dan akibatnya sama dengan hari 9.
 - "Mas Rendy menagih Rp 750rb hari 19." (kalau meminjam)
 - "Teh Imas izin hari 16–17." + "Uang Rp 200rb belum jelas kapan kembali." (kalau dipinjamkan)
 
-## Hari 16–30 (hari 16–20 sudah di prototipe; 21–30 masih draft)
+## Hari 16–30 (hari 16–25 sudah di prototipe; 26–30 masih draft)
 
 _Setoran naik tiap minggu: hari 7 Rp 650rb, hari 14 Rp 700rb, hari 21 Rp 750rb, hari 28 Rp 800rb (berdampak juga ke dialog hari 13–14 di prototipe)._
 
@@ -509,15 +509,16 @@ _(kalau Bu Yati dikurangi)_
      - **Belum ada uang** → "Yah, Bro. DP lu hangus ya. Slotnya gw kasih orang lain."
 3. **Mas Rendy**
    - Masih berutang: "Pak, yang kemarin belum lunas ya. Rp 750rb." / "Kalau belum ada, bisa ditutup pakai pinjaman baru. Praktis kan?"
-     - **Bayar Rp 750rb** [P] / **Tutup pakai pinjaman baru** (utang jadi Rp 1,125jt, jatuh tempo hari 26)
+     - **Bayar** [P] → "Lunas, Pak! Nomor Bapak saya simpan di daftar VIP." / **Tutup pakai pinjaman baru** (utang ×1,5, mis. Rp 1,125jt, jatuh tempo hari 26, teror berhenti) → "Beres, Pak! Utang lama lunas, utang baru hari 26. Gampang kan?"
    - Tidak berutang: "Pak Manajer! Limit Bapak naik lho." / "Rp 500rb, balikin Rp 750rb hari 26. Cair 5 menit."
-     - **Pinjam Rp 500rb** / **Tolak**
+     - **Pinjam Rp 500rb** → "Sip, sudah cair! Hari 26 saya mampir ya, Pak." / **Tolak** → "Oke, Pak. Limitnya saya simpan ya."
 
 ### Hari 22
 
 **Grup WA pagi**
 - **Anton (pribadi):** [foto: tiket pesawat Jakarta–Bangkok] _(kalau lunas)_
 - **Anton (pribadi):** Lima hari lagi, Bro! 🛫
+- _Kalau tidak lunas:_ **Bu Tejo:** Cabe di pasar naik lagi. Kopdes jual cabe nggak, Pak? / **Mas Gilang:** Kopdes jual kuota nggak? Buat live.
 
 **Siang**
 - **Pak Ujang** (tamu, pertama kali ke meja)
@@ -525,7 +526,7 @@ _(kalau Bu Yati dikurangi)_
   - "Om Kades bilang karyawan teladan pantas naik gaji. Empat puluh ribu aja, Pak."
   - "Kalau nggak, saya resign lho. Kopdes ini bisa lumpuh tanpa saya."
   - _Kartu: Pak Ujang minta naik gaji_ — Pak Ujang menunjukkan tangkapan layar chat dari Om Kades.
-    - **Naikkan jadi Rp 40rb** (gaji malam seterusnya) → "Mantap, Pak! Kopdes aman di tangan saya."
+    - **Naikkan jadi Rp 40rb** (keterangan: "Gaji malam +Rp 10rb") → "Mantap, Pak! Kopdes aman di tangan saya."
     - **Tetap Rp 30rb** → "Hmm. Kita lihat saja nanti, Pak."
 
 ### Hari 23
@@ -570,7 +571,8 @@ _(kalau Bu Yati dikurangi)_
   - "Satu lagi, Pak. Gaji Bapak periode ini belum bisa cair. Anggarannya belum turun dari pusat."
   - "Dirapel hari 30, sekalian evaluasi akhir kontrak."
   - "Evaluasi nanti cek pembukuan, Pak. Kalau kas nggak cocok, itu bisa pidana."
-  - _Kartu: Gaji manajer_ — "Gaji Rp X ditahan, dirapel hari 30." Pilihan: **Ya sudah**.
+  - _Kartu: Gaji manajer_ — "Gaji Rp X ditahan, dirapel hari 30." Pilihan: **Ya sudah** → "Sampai hari 30, Pak. Pembukuannya dirapikan ya."
+  - _Review KPI hari 10, 15, 25 menilai setoran: "Setoran ke Pak Kades lancar." / "Setoran ke Pak Kades minggu ini kurang, Pak. Saya catat."_
   - _Kalau selisih > 0: catatan "Selisih kas: Rp X. Evaluasi hari 30." Malam: tombol "Tutup selisih (−Rp X [P])"._
 
 ### Hari 26

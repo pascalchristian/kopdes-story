@@ -241,7 +241,7 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 
 Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA pinjol (usulan Kepuasan −2 per pagi); alasan ormas hari 19; dialog per hari.
 
-## Rencana hari 21–28 (draft 5 Des 2026, belum di prototipe)
+## Rencana hari 21–28 (draft 5 Des 2026; hari 21–25 sudah di prototipe)
 
 | Hari | Event |
 | --- | --- |
