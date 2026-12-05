@@ -598,7 +598,7 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
     - **Bayar Rp X** [P] → "Lunas, Pak! Rendy bangga sama Bapak."
     - **Minta mundur ke hari 28** (keterangan: "Utang tetap Rp X · teror tiap pagi") → "Boleh, Pak. Hari 28 ya. Itu yang terakhir lho."
     - _(Tutup pakai pinjaman baru hanya ada di hari 21, supaya tidak dobel dengan mundur.)_
-    - **Pinjam Rp 1jt tambahan** (+Rp 1jt [P], utang +Rp 1,5jt, jatuh tempo 28) → "Sip, sudah cair! Hari 28 saya mampir ya, Pak."
+    - **Pinjam Rp 1jt tambahan** (keterangan: "+Rp 1jt [P] · +Rp 1,5jt [U] · ditagih hari 28") → "Sip, sudah cair! Hari 28 saya mampir ya, Pak."
   - Tidak berutang: "Pak, denger-denger gaji belum cair ya? Rendy siap bantu." / "Rp 1jt, balikin Rp 1,5jt hari 28. Cair 5 menit."
     - **Pinjam Rp 1jt** / **Tolak** → "Oke, Pak. Kalau berubah pikiran, WA saya."
 

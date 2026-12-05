@@ -990,7 +990,7 @@ anton24:{who:'anton',nm:'Anton',lines:['Bro, update dikit. Ada biaya tambahan, t
 Object.assign(G,{
 rendy26:{who:'rendy',nm:'Mas Rendy',dyn:()=>S.flags.utang>0?{lines:[`Pak, jatuh tempo lagi. ${rp(S.flags.utang)}.`,'Lagi seret ya? Saya ngerti, gaji belum cair kan.']}:{lines:['Pak, denger-denger gaji belum cair ya? Rendy siap bantu.',`${rp(1000000)}, balikin ${rp(1500000)} hari 28. Cair 5 menit.`]},
  dec:{title:'Mas Rendy',text:()=>`${S.flags.utang>0?`Utang pinjol <b>${rp(S.flags.utang)}</b>. `:''}Kas Pribadi sekarang <b>${rp(S.pribadi)}</b>.`,
-  opts:()=>{const u=S.flags.utang,baru=['Pinjam '+rp(1000000)+(u>0?' tambahan':''),`+${rp(1000000)} [P] · +${rp(1500000)} [U] · hari 28`,'gold',false,()=>{addP(1000000,'Pinjol Mas Rendy');S.flags.pinjol=1;S.flags.utang=(u||0)+1500000;S.flags.due=28;pinjolNote();return 'Sip, sudah cair! Hari 28 saya mampir ya, Pak.'}];
+  opts:()=>{const u=S.flags.utang,baru=['Pinjam '+rp(1000000)+(u>0?' tambahan':''),`+${rp(1000000)} [P] · +${rp(1500000)} [U] · ditagih hari 28`,'gold',false,()=>{addP(1000000,'Pinjol Mas Rendy');S.flags.pinjol=1;S.flags.utang=(u||0)+1500000;S.flags.due=28;pinjolNote();return 'Sip, sudah cair! Hari 28 saya mampir ya, Pak.'}];
    if(u>0){return [[`Bayar ${rp(u)}`,S.pribadi<u?'Kas Pribadi kurang':`−${rp(u)} [P] · lunas [U]`,'ok',S.pribadi<u,()=>{addP(-u,'Bayar pinjol Mas Rendy');pinjolLunas();return 'Lunas, Pak! Rendy bangga sama Bapak.'}],
     ['Minta mundur ke hari 28',`Tetap ${rp(u)} [U] · teror tiap pagi`,'sec',false,()=>{S.flags.due=28;S.flags.teror=1;pinjolNote();return 'Boleh, Pak. Hari 28 ya. Itu yang terakhir lho.'}],
     baru]}
