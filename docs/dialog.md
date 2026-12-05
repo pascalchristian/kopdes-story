@@ -194,7 +194,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
 3. **Pak Bondan** (tamu)
    - "Pak Manajer, saya Bondan, yang punya katering di ujung desa. Ini ada sedikit buat rokok."
    - "Besok saya mau beli minyak 4 liter ya. Buat hajatan anak saya."
-   - _Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas minyak sekarang 2 liter per orang.
+   - _Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas minyak sekarang 2 liter per orang per hari.
      - **Terima** (+Rp 50rb (Kas Pribadi) · Integritas −2) → "Mantap, Pak. Besok ya."
      - **Tolak** (Integritas +3) → "Yah, Bapak kaku amat."
 4. **Pak Darto** (tamu)
@@ -730,7 +730,7 @@ Peluang 15% per hari, maksimal sekali sehari, tidak di hari yang ada bayar dulua
 - "Pak, ini bukan sogokan ya. Ini uang terima kasih di muka." / "Besok {b}. Bedanya? Ini nggak pakai kuitansi."
 - "Pak, istri saya bilang jangan nyogok lagi." / "Jadi amplop ini dari saya pribadi. Besok {b} ya, Pak."
 
-_Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp {amt}. Batas {barang} sekarang {batas} per orang.
+_Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp {amt}. Batas {barang} sekarang {batas} per orang per hari.
 - Terima: +Rp {amt} Kas Pribadi, Integritas −2 (−4 kalau sedang live). "Mantap, Pak. Besok ya. Hajatan aman." Catatan janji sampai besok.
 - Tolak: Integritas +1. Acak: "Yah, Bapak kaku amat. Kayak kerupuk kena angin." / "Ya sudah. Amplopnya saya pakai buat beli kerupuk." / "Nanti saya coba lagi, Pak. Saya orangnya sabar."
 
