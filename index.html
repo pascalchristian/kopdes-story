@@ -585,7 +585,7 @@ function startDay(){saveGame();S.dst={};S.pegNew=0;if(S.day>=3&&rules(S.day).som
 function newTray(){/* rak telur hanya visual; retak cuma hiasan */S.eggSel=[];S.crPos=shuf([...Array(10).keys()]).slice(0,rnd(3))}
 function trayView(){let left=S.stock.telur;return [...Array(10).keys()].map(i=>S.crPos.includes(i)?'cr':left-->0?'ok':'no')}
 const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
-2:[[0,{type:'guest',g:'kades2'}],[2,{type:'free',id:'busumi',order:[{k:'beras',q:3}],story:'sumi',line0:'Pak, beras 3 kilo ya. Bayarnya hari 4, pas suami gajian.'}]],
+2:[[0,{type:'guest',g:'kades2'}],[2,{type:'free',id:'busumi',order:[{k:'beras',q:3}],story:'sumi',line0:'Pak, beras 3 kilo ya. Bayarnya hari 4, pas suami gajian. Dicatat di buku harian aja, nanti ada tab Catatan.'}]],
 3:[[0,{type:'guest',g:'kab3'}],[2,{type:'free',id:'yati',order:[{k:'beras',q:2}],line0:'Pak, dompet ketinggalan. Bayar besok ya?'}]],
 4:[[0,{type:'guest',g:'rt4'}],[1,{type:'guest',g:'imas4'}],[3,{type:'buy',id:'tejo',order:[{k:'beras',q:8}],line0:'Pak, beras 8 kilo ya. Buat syukuran cucu.'}],[4,{type:'guest',g:'sumi4',if:()=>S.flags.sumi==='gave'}],[6,{type:'buy',id:'darto',order:[{k:'minyak',q:1}],prepay:{k:'beras',q:3},line0:'Minyak seliter, Dik. Oh iya, besok istri saya ambil beras 3 kilo ya. Saya bayar sekarang sekalian.'}]],
 5:[[0,{type:'guest',g:'insp'}],[2,{type:'free',id:'budarto',order:[{k:'beras',q:3}],claim:'darto',line0:'Mas, beras 3 kilo. Coba dicek catatannya, kemarin sudah dibayar suami saya.'}],[4,{type:'guest',g:'anton5'}]],
@@ -766,7 +766,7 @@ function serve(c,why){const r=RULES[S.day],ch=CAST[c.id]||{},msg=[];let di=0,dk=
    q=n===1?'Oke. Hati-hati di jalan pulang, Pak.':'Bapak ini nggak kapok ya.'}}
  if(c.story){S.flags[c.story]=gave?'gave':'refused';
   if(c.story==='inah'&&!gave)S.later.push({day:S.day+1,t:'Pak RT di grup WA: "Mohon doanya, Mbah Inah dibawa ambulans ke puskesmas tadi malam." Kepuasan −8.',dk:-8});
-  if(c.story==='sumi'&&gave){addNote({id:'sumi',type:'utang',t:'Bu Sumi utang beras 3 kg, janji bayar hari 4',day:S.day});q='Dicatat di buku harian ya, Pak, tab Catatan. Biar nggak lupa saya utang.'}}
+  if(c.story==='sumi'&&gave){addNote({id:'sumi',type:'utang',t:'Bu Sumi utang beras 3 kg, janji bayar hari 4',day:S.day})}}
  if(c.promise&&!over){dk-=4;q='Lho, kemarin udah terima amplop!';S.later.push({day:S.day+1,t:'Kang Dedi di grup WA: "Manajer kopdes terima amplop tapi ingkar janji." Kepuasan −3.',dk:-3});S.notes=S.notes.filter(n=>n.id!=='dedi')}
  setMood(!gave||!full||(c.promise&&!over)?'angry':'happy');chg(di,dk);log(msg,q);finish(stamp)}
 const G={
