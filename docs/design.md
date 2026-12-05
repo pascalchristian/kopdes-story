@@ -375,4 +375,4 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 
 - Pegawai yang bolos atau sudah mundur (yang memegang barang) mengunci opsi malam karena manajer menyiapkan barang sendiri.
 - WA Pak Kades soal Kepuasan muncul kalau Kepuasan di bawah 20.
-- Kiriman harian = total pesanan pembeli yang bayar (dipotong kuota) × 1,1 + 1, termasuk telur. Permintaan gratis, ormas, dan tengkulak tidak dihitung, jadi memberi mereka mengambil jatah pembeli lain. Di hari 1 petugas kabupaten hanya bilang kirimannya terbatas dan yang dikasih gratis bisa membuat warga yang mau beli tidak kebagian (tanpa menyebut rumusnya).
+- Kiriman harian = total pesanan pembeli yang bayar (dipotong kuota) × 1,1 + 1, termasuk telur. Permintaan gratis, ormas, dan tengkulak tidak dihitung, jadi memberi mereka mengambil jatah pembeli lain. Di hari 1 petugas kabupaten bilang: "Kirimannya terbatas, Pak. Tugas Pak Manajer untuk atur agar semua warga kebagian." (tanpa menyebut rumusnya).
