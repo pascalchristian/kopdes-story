@@ -249,7 +249,7 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 | 24 | ✈️ Anton datang: butuh tambahan Rp 1jt untuk transportasi darat dari Bangkok ke Myanmar ("kantornya di perbatasan, adem"), paling lambat hari 26. **Pertama kali Myanmar disebut.** Malam 24–26: tombol "Transfer ke Anton (−Rp 1jt)". |
 | 25 | 💰 Petugas Agrinanas: gaji manajer tidak cair (dirapel hari 30), peringatan evaluasi hari 30 memeriksa pembukuan. Kalau ada selisih, catatan "Selisih kas: Rp X". Malam 25: tombol "Tutup selisih" muncul pertama kali. |
 | 26 | 💸 Mas Rendy: bayar utang hari 21 / minta mundur ke 28 / bayar pakai pinjaman baru / pinjaman baru Rp 1jt dibayar Rp 1,5jt hari 28. Malam 26: kesempatan terakhir transfer ke Anton; tidak transfer → besok WA "DP hangus, Bro", opsi berangkat tidak muncul. |
-| 27 | 🚚 Tengkulak (Haji Asim) datang, sehari sebelum setoran 4. Ormas kunjungan ke-4 (minta Rp 300rb Kas Kopdes). |
+| 27 | Ormas kunjungan ke-4 lebih dulu (minta Rp 300rb Kas Kopdes), **baru** 🚚 tengkulak (Haji Asim, sehari sebelum setoran 4). Urutan ini supaya pemain yang memberi ormas bisa memilih menambal Kas Kopdes dengan menjual ke tengkulak. |
 | 27–29 | Opsi malam "Berangkat sama Anton" (hanya kalau sudah transfer). |
 | 28 | 🏛️ Setoran 4. 💸 Mas Rendy menagih semua sisa utang. Tidak bisa bayar → game over, kecuali sudah berangkat malam 27 (keputusan final masih terbuka). |
 
