@@ -272,7 +272,7 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 **Tagihan pinjol hari 28** (kartu keputusan Mas Rendy):
 1. **Bayar penuh sendiri** — dari Kas Pribadi (mati kalau tidak cukup).
 2. **Bayar pakai Kas Kopdes** — Kas Pribadi dipakai dulu sampai 0, sisanya dari Kas Kopdes; bagian dari Kas Kopdes menambah selisih kas. Mati kalau Kas Pribadi + Kas Kopdes tidak cukup.
-3. **Panggil beking ormas** — selalu tampil; aktif hanya kalau memberi ke ormas di kunjungan 2–4 (3 dari 3). Kalau tidak memenuhi: abu-abu dengan keterangan "Kurang akrab dengan ormas". Debt collector mundur.
+3. **Panggil beking ormas** — selalu tampil; aktif hanya kalau memberi ke ormas di kunjungan 2–4 (3 dari 3). Kalau tidak memenuhi: abu-abu dengan keterangan "Kurang akrab dengan ormas". Kalau aktif, tombol tanpa keterangan (biar kejutan). Debt collector mundur.
 4. **Tolak** → game over (teks game over umum, sama dengan game over lain).
 
 Urutan hari 28: Mas Rendy dulu, baru setoran 4 (opsi 2 bisa membuat setoran kurang). Tombol opsi 2 menyebut angkanya (−Kas Pribadi, −Kas Kopdes, Selisih kas +X).

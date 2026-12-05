@@ -1005,7 +1005,7 @@ rendy28:{who:'rendy',nm:'Mas Rendy',dyn:()=>({lines:[`Pak Manajer, hari terakhir
   opts:()=>{const u=S.flags.utang,a=Math.min(S.pribadi,u),k=u-a,bk=(S.ormasYes||0)>=3;
    return [['Bayar penuh',S.pribadi<u?'Kas Pribadi kurang':`−${rp(u)} [P] · lunas [U]`,'ok',S.pribadi<u,()=>{addP(-u,'Lunasi pinjol Mas Rendy');pinjolLunas();return 'Lunas! Senang berbisnis, Pak.'}],
     ...(k<=0?[]:[['Bayar pakai Kas Kopdes',S.pribadi+S.kas<u?'Kas tidak cukup':[a?`−${rp(a)} [P]`:'',`−${rp(k)} [K]`,`Selisih kas +${rp(k)}`,'lunas [U]'].filter(Boolean).join(' · '),'gold',S.pribadi+S.kas<u,()=>{if(a)addP(-a,'Lunasi pinjol Mas Rendy');S.kas-=k;bump(0,0,-k);S.selisih+=k;selisihNote();pinjolLunas();return 'Lunas! Asal duitnya ada, Pak.'}]]),
-    ['Panggil beking ormas',bk?'Debt collector mundur':'Kurang akrab dengan ormas','sec',!bk,()=>{pinjolLunas();return ['Eh... bapak-bapak jaket hitam di belakang Bapak itu siapa?','Oh, orang ormas. Oke, oke, Pak. Utangnya anggap lunas.','Tim, kita cabut. Sekarang.']}],
+    ['Panggil beking ormas',bk?'':'Kurang akrab dengan ormas','sec',!bk,()=>{pinjolLunas();return ['Eh... bapak-bapak jaket hitam di belakang Bapak itu siapa?','Oh, orang ormas. Oke, oke, Pak. Utangnya anggap lunas.','Tim, kita cabut. Sekarang.']}],
     ['Tolak','','red',false,()=>{S.over=true;setTimeout(()=>gameOver('pinjol'),1500);return 'Oke. Tim lapangan, silakan masuk.'}]]}}},
 setoran28:{who:'kades',nm:'Pak Kades',dyn:()=>({lines:[`Setoran terakhir sebelum evaluasi, Dik. ${rp(setor())}.`]}),dec:{...G.setoran7.dec,title:'Setoran keempat'}}
 });
