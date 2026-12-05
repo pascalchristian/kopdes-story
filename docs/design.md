@@ -343,7 +343,7 @@ Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris
 
 ## Telur retak (hiasan)
 
-Telur retak bukan bagian gameplay dan bukan aturan. Tiap pembeli, 0–2 lubang rak diisi telur retak sebagai hiasan: tidak bisa diketuk, tidak dihitung stok, tidak ada penalti.
+Telur retak bukan bagian gameplay dan bukan aturan. Tiap pembeli, 0–2 lubang rak diisi telur retak dengan label merah RETAK seperti desain lama, sebagai hiasan: tidak bisa diketuk, tidak dihitung stok, tidak ada penalti. Telur retak boleh disebut di flavour text (misalnya Bu Tejo di grup WA hari 8), tanpa efek ke gameplay.
 
 
 ## Font angka

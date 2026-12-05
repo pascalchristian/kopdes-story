@@ -93,7 +93,7 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 .egg{width:50px;height:56px;padding:0;min-height:0;background:#e6d2ac;box-shadow:inset 0 0 0 2px #b48d50;border-radius:50%;display:grid;place-items:center}
 .egg svg{width:36px;height:44px}
 .egg.sel{background:#bfe7c8;box-shadow:inset 0 0 0 4px var(--ok)}
-.egg.no svg{display:none}.egg.crk{opacity:.75}
+.egg.no svg{display:none}
 .auto{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;font-weight:700}
 .auto svg{width:56px;height:64px;flex:none}
 .auto.row{flex:none;flex-direction:row;text-align:left;justify-content:flex-start;gap:10px}
@@ -470,7 +470,7 @@ const WA={
 5:[['Pak Kades','Hari ini petugas kabupaten datang, sekalian gajian manajer 🙏'],['Bu Tejo','Manajer gajian, traktir dong 😋'],['Nomor tak dikenal','Hati2 ada yg minta uang keamanan ke warung2.']],
 6:[['Bu Yati','Mbah Inah katanya lagi sakit ya?'],['Pak Kades','Besok setoran perdana ya, Dik. Siapin kasnya.']],
 7:[['Pak Kades','Keponakan saya Ujang mulai bantu di kopdes ya.'],['Pak Ujang','Siap om 👍👍👍'],['Bu Tejo','Setoran itu apa sih Pak?'],['Pak Kades','Urusan dinas, Bu.']],
-8:[['Bu Haji Romlah','Katanya kopdes mau jual telur? Buat kue pengajian.'],['Bu Tejo','Telurnya yang gede-gede ya Pak!']],
+8:[['Bu Haji Romlah','Katanya kopdes mau jual telur? Buat kue pengajian.'],['Bu Tejo','Telurnya jangan yang retak ya Pak!']],
 9:[['Pak Darto','Ada orang kota nanya-nanya mau borong beras, Dik. Hati-hati.'],['Pak Ujang','[stiker jempol]'],['Mbak Rini','Pak Ujang hari ini masuk?'],['Pak Ujang','lagi koordinasi']],
 10:[['Bu Tejo','Katanya ada pegawai baru, anak muda.'],['Pak Kades','Petugas kabupaten datang lagi hari ini.']]};
 const AMBIENT=['Seekor kucing masuk dan tidur di atas karung beras.','Lampu berkedip. Semua orang menoleh ke kamu.','Pak Ujang mengirim stiker jempol di grup.','Terdengar suara toa masjid: pengumuman kerja bakti.','Sinyal HP hilang. Hanya ada di atas tangki air.','Angkot lewat, debunya masuk ke toko.','Anak-anak SD lewat sambil teriak "Kopdes! Kopdes!"'];
@@ -560,7 +560,7 @@ function showCover(){clearInterval(timer);clearInterval(cvTimer);$('#modal').cla
   const el=document.createElement('div');el.id='dec';el.innerHTML=`<div class="dcard" role="dialog" aria-label="Mulai baru"><b class="px" style="font-size:18px">Mulai dari hari 1?</b><div class="dtxt">Simpanan lama (${esc(info)}) akan ditimpa. Bu Tejo pasti tetap ingat kamu.</div><button class="dopt red" id="cvYes"><span>Ya, mulai baru</span></button><button class="dopt sec" id="cvNo"><span>Batal</span></button></div>`;$('#app').appendChild(el);
   $('#cvNo').onclick=()=>el.remove();$('#cvYes').onclick=()=>{el.remove();clearSave();$('#hud').style.display='';newGame()}};
  const c=$('#cvCont');if(c&&sv)c.onclick=continueGame;
- if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){const LINES=['Beras ada, Pak?','Bayar besok ya…','Minyak 2 liter!','Kok harganya naik?','Telurnya ada, Pak?','Catat dulu ya, Pak.','Pak Manajer baru, ya?'];let last=-1;
+ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){const LINES=['Beras ada, Pak?','Bayar besok ya…','Minyak 2 liter!','Kok harganya naik?','Telurnya jangan yang retak!','Catat dulu ya, Pak.','Pak Manajer baru, ya?'];let last=-1;
   cvTimer=setInterval(()=>{const box=$('.cvppl');if(!box){clearInterval(cvTimer);return}const ps=[...box.children];let i=rnd(ps.length);if(i===last)i=(i+1)%ps.length;last=i;
    const old=box.querySelector('.cvsay');if(old)old.remove();const b=document.createElement('div');b.className='cvsay';b.textContent=pick(LINES);box.appendChild(b);
    const r=ps[i].getBoundingClientRect(),br=box.getBoundingClientRect();b.style.left=Math.max(4,Math.min(br.width-b.offsetWidth-4,r.left-br.left+r.width/2-b.offsetWidth/2))+'px';setTimeout(()=>b.remove(),2300)},3200)}}
@@ -713,7 +713,7 @@ function renderStation(){const el=$('#station');if(!el||!S.tab)return;const k=S.
   $('#taruh').onclick=()=>{if(S.scale<=0)return;S.counter.push({k:'beras',q:S.scale});S.scale=0;renderCounter();closeSheet();renderCrew()}}
  else{const n=S.eggSel.length,tv=trayView();
   el.innerHTML=`<div class="stk"><span>${needTxt(k)}${(()=>{const c=cur(),o=c&&c.order?c.order.find(x=>x.k==='telur'):null;return o?` · dipilih <b>${n}</b>${o.q>n?` · <b class="neg">kurang ${o.q-n}</b>`:''}`:''})()}</span><span>${stkS('telur')}</span></div>
-<div class="rig"><div class="tray">${tv.map((t,i)=>t==='ok'?`<button class="egg ${S.eggSel.includes(i)?'sel':''}" data-i="${i}" aria-label="telur">${egg(false)}</button>`:`<span class="egg ${t==='cr'?'crk':'no'}" aria-hidden="true">${t==='cr'?egg(true):''}</span>`).join('')}</div><div class="val">${n}<small>dipilih</small></div></div>
+<div class="rig"><div class="tray">${tv.map((t,i)=>t==='ok'?`<button class="egg ${S.eggSel.includes(i)?'sel':''}" data-i="${i}" aria-label="telur">${egg(false)}</button>`:`<span class="egg ${t==='cr'?'crk':'no'}" aria-hidden="true">${t==='cr'?egg(true)+'<i class="rtk">RETAK</i>':''}</span>`).join('')}</div><div class="val">${n}<small>dipilih</small></div></div>
 <div class="ctl"><button class="sec" id="batal">Batal pilih</button><button class="ok" id="taruh">Taruh ${n} butir</button></div>`;
   el.querySelectorAll('button.egg').forEach(b=>b.onclick=()=>{const i=+b.dataset.i,p=S.eggSel.indexOf(i);if(p<0)S.eggSel.push(i);else S.eggSel.splice(p,1);renderStation()});
   $('#batal').onclick=()=>{S.eggSel=[];renderStation()};
