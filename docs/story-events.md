@@ -265,7 +265,26 @@ Belum diputuskan: ending prototipe pindah ke hari 20 atau tidak; besar teror WA 
 
 **Jadwal Mas Rendy:** 14 (tawaran) → 19 (tagih) → 21 (tagih/tawar) → 26 (tagih/tawar, termasuk gali lubang) → 28 (tagihan terakhir). Tidak pernah dua hari berturut-turut.
 
-Masih terbuka: hari 23, Pak Hendra, kunjungan ormas berikutnya, game over hari 28.
+Masih terbuka: hari 23, Pak Hendra, game over hari 28. Ormas: lihat bagian Rencana ormas.
+
+## Rencana ormas (disepakati 5 Des 2026, belum di prototipe)
+
+Empat kunjungan. Ormas tanpa nama pemimpin.
+
+| Kunjungan | Hari | Minta | Konsekuensi |
+| --- | --- | --- | --- |
+| 1 (intro) | 6 | Beras 2 kg "buat posko" | Hanya penilaian biasa di meja. Memberi atau menolak **tidak dihitung** |
+| 2 | 11 | Beras + minyak (sadar direkam Asep) | Dihitung |
+| 3 | 19 | Barang melebihi batas aturan | Dihitung |
+| 4 | 27 | **Uang dari Kas Kopdes** (uang keamanan terakhir). Kartu keputusan dan dialog harus jelas bahwa uang ini keluar tanpa catatan dan **menambah selisih kas** (catatan "Selisih kas" yang muncul hari 25 ikut bertambah) | Dihitung |
+
+**Penolakan (hanya kunjungan 2–4):** tolak ke-1 → dipalak Rp 150rb (Kas Pribadi), ke-2 → HP dirampas (kerja online terkunci), ke-3 → digebukin, game over.
+
+**Memberi 3 dari 3:** ormas jadi beking. Hari 28 saat Mas Rendy menagih dan pemain tidak bisa bayar, ormas muncul dan debt collector mundur: tidak game over karena pinjol. (Uang hari 27 tetap menambah selisih kas.)
+
+**Menolak 3 dari 3 dan Asep live di ketiga hari itu (11, 19, 27)** → tidak game over. Asep harus selalu hadir (tidak pernah bolos di hari-hari itu, belum mundur). Hari 28 pagi: grup WA dan kartu pagi mengabarkan ormas ditangkap karena video live viral.
+
+Perlu diubah di prototipe saat implementasi: penolakan hari 6 sekarang masih dihitung (`ormasNo`) dan memberi ancaman di catatan.
 
 ## Rencana: Anton → Myanmar dan klimaks hari 21–30 (ditampung 5 Des 2026)
 
