@@ -562,9 +562,11 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 
 **Siang**
 - **Anton** (kalau lunas)
-  - "Bro, update dikit. Ada biaya tambahan."
-  - "Dari Bangkok kita jalan darat ke Myanmar. Kantornya di perbatasan, adem."
-  - "Transport darat Rp 1jt. Transfer paling lambat hari 26 ya, Bro."
+  - "Bro, update dikit. Ada biaya tambahan, transport darat dari Bangkok ke Myanmar."
+  - "Kantornya di perbatasan, Bro. Adem, gaji dolar, makan ditanggung."
+  - "Cuma Rp 1jt kok, Bro. Kecil lah dibanding gaji lu nanti."
+  - "Sayang kan, Rp 2,5jt yang udah masuk hangus kalau ini nggak dibayar."
+  - "Transfer paling lambat malam 26 ya. Slotnya banyak yang ngincer, Bro."
   - _Catatan: "Transfer Rp 1jt ke Anton, paling lambat malam 26". Malam 24–26 tombol "Transfer ke Anton (−Rp 1jt [P])"._
 
 ### Hari 25
