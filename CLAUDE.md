@@ -1,0 +1,82 @@
+# CLAUDE.md — panduan handover untuk agent
+
+Game: **Kopdes Manager Story** (Kopdes Story). Sim jenaka manajer Koperasi Desa Merah Putih di Desa Sukamundur. Gaya pixel ala Kairosoft, keputusan ala *Papers, Please*. HP portrait (360×640). Prototipe = hari 1–10.
+
+Pemilik proyek: Pascal. **Selalu balas dalam Bahasa Indonesia.**
+
+## Cara kerja dengan Pascal
+
+- **"Diskusikan dulu" / "jangan implementasi dulu" / "draft dulu"** → jangan ubah kode. Berikan draft atau opsi, sertakan saran, lalu tunggu jawaban.
+- **"Tampung"** → catat di `docs/feedback.md` (atau dokumen yang relevan), jangan implementasi.
+- **Tes singkat saja.** Tes terarah untuk perubahan yang dibuat (Playwright, beberapa kasus). Tes lengkap hanya kalau diminta ("full test").
+- **Playtest pakai agent** harus seperti pemain sungguhan: hanya lihat screenshot dan ketuk layar, tanpa baca kode, console, atau dokumen.
+- Tunjukkan dialog baru dalam bentuk draft dulu kalau Pascal minta draft. Saat implementasi, cek dengan screenshot bahwa tiap kalimat muat di kotak dialog (maksimal 3 baris, sekitar 130 karakter). Kalau terpotong, pecah jadi dua kalimat.
+
+## Alur kerja setiap perubahan
+
+1. Edit prototipe (sumber kerja: `/home/claude/kopdes/index.html` di sesi lama; di repo: `index.html`).
+2. Cek sintaks JS dan tes singkat.
+3. Publish artifact prototipe (slug `38b66e65-c81b-4a20-a61b-d03fd779774a`, judul "Kopdes Story Prototipe") memakai versi live sebagai `base_version`.
+4. Salin ke repo `index.html`.
+5. Perbarui dokumen di `docs/` yang terdampak (terutama `dialog.md` kalau dialog berubah).
+6. Commit dan push ke `origin` (github.com/pascalchristian/kopdes-story).
+
+Cek sintaks cepat:
+```bash
+node -e "const s=require('fs').readFileSync('index.html','utf8');s.match(/<script>([\s\S]*?)<\/script>/g).forEach(x=>new Function(x.replace(/<\/?script>/g,'')));console.log('js ok')"
+```
+
+Harness tes (Playwright Python, Chromium di `/opt/pw-browsers/chromium-1243/chrome-linux64/chrome`):
+```bash
+cp index.html /tmp/t/test.html && sed -i 's/let S,timer;/let S,timer;window.ev=x=>eval(x);/' /tmp/t/test.html
+```
+Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam scope game, misalnya `localStorage.clear();newGame();clearInterval(timer);S.day=8;startDay()`. Klik `#go` sampai habis untuk masuk siang. `arrive()` memanggil pengunjung ke-`S.qi`, `serve(cur())` menyerahkan meja.
+
+## Isi repo
+
+| Path | Isi |
+| --- | --- |
+| `index.html` | Prototipe satu file (vanilla JS, ~920 baris). Tidak butuh build |
+| `docs/design.md` | Desain dan angka balancing yang diterapkan |
+| `docs/prototype-scope.md` | Scope dan event hari 1–10 |
+| `docs/dialog.md` | **Semua dialog story event hari 1–10** (sumber review dialog) |
+| `docs/story-events.md` | Rencana 30 hari, alur Anton → Myanmar, klimaks hari 21–30 |
+| `docs/characters.md` | Karakter |
+| `docs/feedback.md` | Tampungan feedback, hasil playtest, simulasi, backlog |
+| `mockup/`, `archive/` | Mockup UI dan versi lama |
+
+## Arsitektur prototipe (index.html)
+
+- **State** `S` (objek global). `defaultState()`, `newGame()`, `startDay()`, `saveGame()` (localStorage `kopdesSave`, `{v:1, s:{SAVE_KEYS}}`, disimpan di awal tiap hari).
+- **Fase:** pagi (`renderPagi`/`pagePagi`, grup WA + papan aturan + kartu) → siang (`tick` tiap 50 ms, antrean `S.queue`, `arrive`, `serve`) → malam (`renderMalam`, `endDay`).
+- **Data cerita:**
+  - `G` = tamu cerita (`lines`, `dyn()`, `dec` kartu keputusan, `onLine`, `end`). Kunci yang muncul belakangan menimpa yang awal.
+  - `SQ[hari]` = jadwal event per hari `[posisi, item]`; item bisa `guest`, `buy`, `free` (kasbon/gratis, `claim`, `story`), `pungli` (ormas), `tengkulak`, dengan `if:()=>...` opsional.
+  - `WA[hari]` = grup WA pagi. `CAST` = warga (pembeli), `story:true` = tidak muncul acak. `NPC` = tampilan tamu/pegawai. `STAFF` = rini, imas, ujang, asep.
+  - `S.later` = kejadian yang muncul di pagi hari tertentu. `S.carry` = kartu pagi besok. `S.notes` = catatan buku harian.
+- **Penilaian dua dimensi** (`serve`): semua transaksi di meja (pembeli, kasbon, ormas, tengkulak, klaim) dinilai sama.
+  - Integritas: melanggar −2 (lewat kuota, lebih dari pesanan, gratis mulai hari 3); tidak melanggar +1; permintaan sah ditolak 0.
+  - Kepuasan: dapat semua +1, sebagian −1, tidak dapat −2 (termasuk pergi karena kelamaan).
+  - Stempel satu kata: PAS hijau, KURANG oranye, DITOLAK merah (sah) / biru (melanggar), MELANGGAR merah, DIBATASI biru.
+  - Akibat cerita (ormas, WA tengkulak −4, Mbah Inah −8, Pak Bondan ingkar janji) tetap terpisah.
+- **Kasbon = minta gratis.** Hanya Bu Sumi (cerita) yang dicatat dan membayar (hari 4, Kepuasan +3). Warga biasa keceplosan tidak akan bayar (`KB_SAY`, `KB_ALL`).
+- **Stok:** satu inventori per barang. Kiriman: hari 1–2 semua permintaan ×1,25+1; hari 3–5 pembeli bayar ×1,25+1; hari 6+ (minyak langka) ×1,1+1. Ormas/tengkulak tidak dihitung. Rak telur hanya visual; telur retak = hiasan berlabel RETAK, tidak bisa diketuk.
+- **Aturan** (`RULES`, `ruleObjs`): "Kasih sesuai pesanan" (hari 1+), "Wajib bayar kontan" (hari 3+), beras maks 5 kg (hari 4+), minyak maks 2 L (hari 6+). Tab Aturan di buku harian sejak hari 1.
+- **Ending prototipe** setelah malam hari 10: Teladan (I≥75 & K≥75, setoran lancar), Aman (≥45), Waspada (mutasi ke Papua). Game over kalau Integritas atau Kepuasan 0.
+
+## Konvensi konten
+
+- **PT Agrinanas Pangan Nusantara** (pelesetan BUMN pengelola kopdes). Petugasnya "Petugas Agrinanas", nada korporat (KPI, SOP, offboarding, update). Jangan pakai nama perusahaan sungguhan. Jangan pakai kata "kabupaten" untuk pemberi aturan/harga/kiriman/gaji.
+- Format uang di tampilan: **"Rp 50rb"**, "Rp 1jt". Obrolan bebas boleh "50 ribu".
+- Sapaan untuk manajer: "Pak Manajer" (petugas), "Dik" (Pak Kades), "Bro" (Anton), "Le" (Mbah Inah, Mbah Karto).
+- Istilah: "meja" (bukan counter). Stempel tanpa alasan di stempelnya; angka detail di gelembung.
+- Dialog jangan membocorkan mekanik atau rumus (misalnya jangan bilang kiriman dihitung dari pembeli).
+- Telur retak boleh disebut sebagai flavour, tanpa efek gameplay.
+- Pak Bondan (juragan katering) = penyogok hari 8–9, karakter khusus event. Kang Dedi = pembeli acak biasa.
+
+## Keputusan terbuka
+
+- Batas "rendah/tinggi" untuk ending Myanmar, dan siapa yang menyelamatkan kalau Integritas dan Kepuasan sama-sama tinggi.
+- Pak Hendra (mantan manajer) jadi korban Anton atau tidak.
+- Simulasi ulang batas ending setelah sistem dua dimensi.
+- Sisa temuan playtest di `docs/feedback.md` (P3 alasan hasil tidak tampil, P4 "Bertahan 11 hari", P9–P11, P13, P15–P21).

@@ -8,6 +8,7 @@ Kamu melayani warga di meja kasir, menegakkan aturan kabupaten yang berganti tia
 
 | Path | Isi |
 | --- | --- |
+| `CLAUDE.md` / `AGENTS.md` | Panduan handover untuk agent (alur kerja, arsitektur, konvensi) |
 | `index.html` | Prototipe yang bisa dimainkan (satu file, HP portrait, layar sentuh), hari 1–10 |
 | `mockup/` | Mockup UI layar siang (file `.dc.html` + `canvas.json` dari kanvas desain) |
 | `docs/design.md` | Dokumen desain sesuai prototipe sekarang |
