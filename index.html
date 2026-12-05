@@ -952,7 +952,7 @@ rini9:{who:'rini',nm:'Mbak Rini',lines:['Pak, maaf ganggu sebentar.','Besok saya
 G.setoran14.dec={...G.setoran7.dec,title:'Setoran kedua'};
 Object.assign(G,{
 kades16:{who:'kades',nm:'Pak Kades',lines:['Dik, ada kabar kurang enak dari Agrinanas.','Kiriman ke kopdes mulai hari ini dikurangi. Katanya anggaran pusat lagi diketatin.','Stok bakal makin mepet. Atur baik-baik ya, Dik, jangan sampai warga ribut.']},
-kab18:{who:'dinas',nm:'Petugas Agrinanas',lines:['Selamat pagi, Pak Manajer. Ada update SOP dalam rangka HUT RI.','Mulai hari ini lansia boleh beli minyak maksimal 3 liter. Program apresiasi warga senior.','Daftar lansia sudah saya catat di buku harian Bapak, tab Catatan. Jangan sampai salah, Pak.'],
+kab18:{who:'dinas',nm:'Petugas Agrinanas',lines:['Selamat pagi, Pak Manajer. Kami terima banyak keluhan soal pembatasan minyak.','Jadi SOP kami update. Mulai hari ini lansia yang membutuhkan boleh beli minyak maksimal 3 liter.','Daftar lansia sudah saya catat di buku harian Bapak, tab Catatan. Jangan sampai salah, Pak.'],
  onLine:i=>{if(i===1){S.ruleNew=1;S.bookNew=1;bookBadge()}if(i===2&&!S.notes.some(n=>n.id==='lansia'))addNote({id:'lansia',type:'info',t:'Lansia (minyak maks 3 L): Mbah Wati, Mbah Karto, Mbah Inah',day:S.day,until:LAST})}},
 ujo18:{who:'ujo',nm:'Kang Ujo',lines:['Punten, Pak. Saya Ujo, suaminya Imas. Baru pulang kerja dari Taiwan.',`Makasih sudah nolong istri saya. Ini ${rp(250000)}, lebihnya tanda terima kasih.`,'Untung saya lewat jalur resmi, Pak. Teman saya hampir ketipu calo, katanya kerja kantoran.','Hati-hati, Pak, kalau ada yang nawarin kerja di luar negeri. Banyak penipuan.'],
  onLine:i=>{if(i===1&&!S.flags.ujo){S.flags.ujo=1;addP(250000,'Kang Ujo bayar utang Teh Imas');S.notes=S.notes.filter(n=>n.id!=='imas')}}},

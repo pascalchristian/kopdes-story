@@ -434,8 +434,8 @@ _Tidak ada tamu cerita. Teh Imas masih izin._
 **Siang** (urutan antrean: Petugas Agrinanas, Kang Ujo / Teh Imas, Bu Tejo, Mbah Karto)
 
 1. **Petugas Agrinanas** (tamu pertama)
-   - "Selamat pagi, Pak Manajer. Ada update SOP dalam rangka HUT RI."
-   - "Mulai hari ini lansia boleh beli minyak maksimal 3 liter. Program apresiasi warga senior."
+   - "Selamat pagi, Pak Manajer. Kami terima banyak keluhan soal pembatasan minyak."
+   - "Jadi SOP kami update. Mulai hari ini lansia yang membutuhkan boleh beli minyak maksimal 3 liter."
    - "Daftar lansia sudah saya catat di buku harian Bapak, tab Catatan. Jangan sampai salah, Pak."
    - _Aturan baru di papan: "Lansia: minyak maks 3 L". Catatan: "Lansia (minyak maks 3 L): Mbah Wati, Mbah Karto, Mbah Inah"_
 2. **Bu Tejo** (pembeli cerita, minyak 3: bukan lansia)
