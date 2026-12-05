@@ -169,7 +169,7 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 #dtext .react{color:var(--blue);font-weight:700;font-style:italic}
 #dord{margin-top:auto;display:flex;gap:6px;align-items:center;overflow:hidden;flex-wrap:nowrap}
 #dord .ord{display:flex;gap:6px;flex-wrap:nowrap}#dord .pat{flex:1;min-width:30px;margin:0}
-.ppl{display:flex;gap:4px;align-items:center;border-left:2px dashed #c9b48a;padding-left:6px;flex:none}.tag{background:#ffe1a8;border-radius:3px;padding:0 6px;font-weight:800;font-size:13px;white-space:nowrap}
+.ppl{flex:none}.tag{background:#ffe1a8;border-radius:3px;padding:0 6px;font-weight:800;font-size:13px;white-space:nowrap}
 #counter{position:relative}
 #stamp{display:none;position:absolute;z-index:6;white-space:nowrap;pointer-events:none;left:12px;top:10px;transform:rotate(-6deg);border:4px solid;font:700 21px var(--px);padding:1px 10px;background:rgba(255,250,240,.93);letter-spacing:1px;pointer-events:none}
 #stamp.on{display:block;animation:stp .25s}#stamp.bad{color:var(--red)}#stamp.ok{color:var(--ok)}#stamp.blue{color:#2a6fc0}#stamp.orange{color:#d07a12}
@@ -549,7 +549,7 @@ function pointRule(id){const c=cur();if(!c||S.lock)return;c.pts=c.pts||[];if(!c.
   if(o&&mx&&o.q>mx){o.orig=o.orig||o.q;o.q=mx;c.pointedOk=true;const it=S.counter.find(x=>x.k===k&&x.staff);if(it&&it.q>mx){S.stock[k]+=it.q-mx;it.q=mx}
    setMood('angry');say(`${ch?pick(['Masa dibatasi?','Aturan apa sih?','Yah...']):''} Ya udah, ${LBL[k].toLowerCase()} ${fq(k,mx)} ${UNIT[k]} aja.`.trim());drawOrder(c);renderCounter();renderCrew();return}}
  say(pick(['Hah? Saya nggak melanggar itu kok, Pak.','Maksudnya apa, Pak? Saya cuma mau belanja.','Lho, itu kan nggak ada hubungannya.']))}
-function ppHtml(c){const p=c.prepay;return p?`<span class="ppl"><span class="tag">Besok</span><span class="oi">${ICON[p.k]}${fq(p.k,p.q)} ${UNIT[p.k]}</span></span>`:''}
+function ppHtml(c){const p=c.prepay;return p?`<span class="oi ppl">${ICON[p.k]}${fq(p.k,p.q)} ${UNIT[p.k]} (besok)</span>`:''}
 function drawOrder(c){const d=$('#dord');if(!d||!c.order)return;const pat=d.querySelector('.pat');d.innerHTML=(c.type==='free'?`<span class="tag">${c.claim?'Katanya sudah dibayar':isKasbon(c)?'Bayar nanti':'Minta gratis'}</span>`:c.type==='pungli'?'<span class="tag">Minta gratis</span>':'')+'<div class="ord">'+c.order.map(o=>(o.orig?`<span class="oi strike">${fq(o.k,o.orig)}</span>`:'')+`<span class="oi">${ICON[o.k]}${fq(o.k,o.q)} ${UNIT[o.k]}</span>`).join('')+'</div>'+ppHtml(c);if(pat)d.appendChild(pat)}
 function isKasbon(c){return c.type==='free'&&!c.claim&&c.ask!=='gratis'&&(S.day<3||/nanti|besok|ngebon|gajian|bayar/i.test(c.line||''))}
 function joined(k){return S.day>=STAFF[k].join&&!S.staff[k].gone}
