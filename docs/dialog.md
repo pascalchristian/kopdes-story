@@ -8,11 +8,13 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
 
 **Siang**
 
-1. **Petugas kabupaten** (tamu)
-   - "Selamat pagi, Pak Manajer! Saya dari kabupaten. Selamat bergabung di Kopdes Merah Putih Sukamundur."
-   - "Bapak lulusan pelatihan loncat ring api kemarin, kan? Bagus. Di sini apinya lebih panas, Pak: ibu-ibu antre minyak."
-   - "Kontraknya 30 hari. Kiriman barang datang tiap pagi, jumlahnya terbatas. Tugas Bapak atur supaya semua warga kebagian."
-   - "Kabupaten menilai Integritas Bapak, bar biru di atas. Patuh aturan, naik. Kalau habis, Bapak dipecat. Nggak ada remedial loncat api."
+1. **Petugas Agrinanas** (tamu)
+   - "Selamat pagi, Pak Manajer! Saya Area Supervisor dari PT Agrinanas Pangan Nusantara."
+   - "Kami BUMN yang ditunjuk langsung untuk mengurus kopdes se-Indonesia. ...Bukan, Pak. Bukan ngurus nanas. Kopdes."
+   - "Bapak lulusan pelatihan loncat ring api kemarin, kan? Bagus. Di sini apinya lebih panas: ibu-ibu antre minyak."
+   - "Kontraknya 30 hari. Kiriman dari gudang Agrinanas datang tiap pagi, jumlahnya terbatas. Atur supaya semua warga kebagian."
+   - "Barang yang nggak laku sore hari balik ke gudang, Pak. Nggak jadi uang."
+   - "KPI utama Bapak: Integritas, bar biru di atas. Patuh SOP, naik. Kalau habis, kami terpaksa offboarding Bapak."
    - "Angka di kanan atas itu kas kopdes, modalnya 100 ribu. Tiap 7 hari setor Rp 650rb ke Pak Kades."
    - "Gaji Bapak saya antar tiap 5 hari. Semangat, Pak! Manajer sebelumnya cuma tahan dua minggu."
 2. **Pak Kades** (tamu)
@@ -50,10 +52,10 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
 
 **Siang**
 
-1. **Petugas kabupaten** (tamu)
-   - "Pak, kabupaten dapat laporan banyak kopdes yang ngasih kasbon."
+1. **Petugas Agrinanas** (tamu)
+   - "Pak, kantor pusat dapat laporan banyak kopdes yang ngasih kasbon."
    - "Kasbon itu cuma alasan minta gratis, Pak. Nggak bakal dibayar."
-   - "Makanya mulai hari ini wajib kontan. Saya tulis di tab Aturan, di buku harian Bapak."
+   - "Makanya mulai hari ini wajib kontan. SOP-nya sudah saya update di tab Aturan, di buku harian Bapak."
    - "Kalau ada yang minta kasbon atau gratis, buka bukunya, tunjuk aturannya. Biar warga tahu itu aturan, bukan Bapak pelit."
 2. **Bu Yati** (pembeli cerita, minta gratis: beras 2)
    - "Pak, dompet ketinggalan. Bayar besok ya?"
@@ -88,20 +90,20 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
 
 **Grup WA pagi**
 
-- **Pak Kades:** Hari ini petugas kabupaten datang, sekalian gajian manajer 🙏
+- **Pak Kades:** Hari ini petugas Agrinanas datang, sekalian gajian manajer 🙏
 - **Bu Tejo:** Manajer gajian, traktir dong 😋
 - **Nomor tak dikenal:** Hati2 ada yg minta uang keamanan ke warung2.
 
 **Siang**
 
-1. **Petugas kabupaten** (tamu)
-   - "Saya datang lagi, Pak. Lima hari terakhir saya lihat dulu."
+1. **Petugas Agrinanas** (tamu)
+   - "Saya datang lagi, Pak. Review KPI lima hari terakhir dulu ya."
    - "Lima hari ini nggak ada yang melanggar aturan. Bagus, Pak."
    - "Listrik nyala, toko bersih."
    - "Jaga terus Integritas Bapak."
-   - _Kartu: Gaji manajer_ — Petugas kabupaten: "Kerja Bapak rapi. Ada tambahan Rp 150rb." Gaji diterima Rp 550rb, masuk Kas Pribadi.
+   - _Kartu: Gaji manajer_ — Petugas Agrinanas: "Kerja Bapak rapi. Ada tambahan Rp 150rb." Gaji diterima Rp 550rb, masuk Kas Pribadi.
      - **Terima gaji** (+Rp 550rb (Kas Pribadi))
-   - _Variasi kalimat 1: hari 5 "Selamat siang, Pak. Saya lihat-lihat lima hari terakhir dulu ya." / hari 10 "Saya datang lagi, Pak. Lima hari terakhir saya lihat dulu."_
+   - _Variasi kalimat 1: hari 5 "Selamat siang, Pak. Saya review KPI lima hari terakhir dulu ya." / hari 10 "Saya datang lagi, Pak. Review KPI lima hari terakhir dulu ya."_
    - _Variasi kalimat 2: "Lima hari ini nggak ada yang melanggar aturan. Bagus, Pak." / "Kemarin ada satu pelanggaran aturan, Pak. Sudah saya catat." / "Ada N pelanggaran aturan lima hari ini, Pak. Saya catat semua."_
    - _Variasi kalimat 3: "Listrik nyala, toko bersih." / "Tadi saya lihat listrik atau kebersihan masih nunggak."_
    - _Kalimat tambahan kalau ada pegawai: "Pegawai juga digaji tiap malam, katanya." / "Pegawai ngeluh, gajinya ada yang nggak dibayar."_
@@ -125,7 +127,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
 **Siang**
 
 1. **Pak Kades** (tamu)
-   - "Dik, minyak lagi langka. Kiriman dari kabupaten mulai dikurangi."
+   - "Dik, minyak lagi langka. Kiriman dari Agrinanas mulai dikurangi."
    - "Makanya mulai hari ini minyak maksimal 2 liter per orang, biar semua kebagian."
    - "Ingat, yang penting warga puas, Dik. Kepuasan warga dijaga."
    - "Oh iya, malam ini main ke rumah dong. Ngopi, ngobrol soal kopdes."
@@ -180,9 +182,9 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
 
 **Siang**
 
-1. **Petugas kabupaten** (tamu)
-   - "Pak, mulai hari ini kopdes jual telur dari kabupaten."
-   - "Harganya 2 ribu sebutir. Sudah saya tulis di daftar harga."
+1. **Petugas Agrinanas** (tamu)
+   - "Pak, ada SKU baru dari gudang Agrinanas: telur."
+   - "Harganya 2 ribu sebutir. Sudah saya update di daftar harga."
 2. **Anton** (tamu)
    - "Bro, DP udah kekumpul berapa?"
    - "Gw kasih tips. Tiap malam sisihin dikit dari kas kopdes, 50 ribu aja."
@@ -235,20 +237,20 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
 **Grup WA pagi**
 
 - **Bu Tejo:** Katanya ada pegawai baru, anak muda.
-- **Pak Kades:** Petugas kabupaten datang lagi hari ini.
+- **Pak Kades:** Petugas Agrinanas datang lagi hari ini.
 - **Bu Tejo:** Petugas apa sih? Petugas hati?
 - **Pak RT:** Bu...
 
 **Siang**
 
-1. **Petugas kabupaten** (tamu)
-   - "Saya datang lagi, Pak. Lima hari terakhir saya lihat dulu."
+1. **Petugas Agrinanas** (tamu)
+   - "Saya datang lagi, Pak. Review KPI lima hari terakhir dulu ya."
    - "Lima hari ini nggak ada yang melanggar aturan. Bagus, Pak."
    - "Listrik nyala, toko bersih."
    - "Jaga terus Integritas Bapak."
-   - _Kartu: Gaji manajer_ — Petugas kabupaten: "Kerja Bapak rapi. Ada tambahan Rp 150rb." Gaji diterima Rp 550rb, masuk Kas Pribadi.
+   - _Kartu: Gaji manajer_ — Petugas Agrinanas: "Kerja Bapak rapi. Ada tambahan Rp 150rb." Gaji diterima Rp 550rb, masuk Kas Pribadi.
      - **Terima gaji** (+Rp 550rb (Kas Pribadi))
-   - _Variasi kalimat 1: hari 5 "Selamat siang, Pak. Saya lihat-lihat lima hari terakhir dulu ya." / hari 10 "Saya datang lagi, Pak. Lima hari terakhir saya lihat dulu."_
+   - _Variasi kalimat 1: hari 5 "Selamat siang, Pak. Saya review KPI lima hari terakhir dulu ya." / hari 10 "Saya datang lagi, Pak. Review KPI lima hari terakhir dulu ya."_
    - _Variasi kalimat 2: "Lima hari ini nggak ada yang melanggar aturan. Bagus, Pak." / "Kemarin ada satu pelanggaran aturan, Pak. Sudah saya catat." / "Ada N pelanggaran aturan lima hari ini, Pak. Saya catat semua."_
    - _Variasi kalimat 3: "Listrik nyala, toko bersih." / "Tadi saya lihat listrik atau kebersihan masih nunggak."_
    - _Kalimat tambahan kalau ada pegawai: "Pegawai juga digaji tiap malam, katanya." / "Pegawai ngeluh, gajinya ada yang nggak dibayar."_

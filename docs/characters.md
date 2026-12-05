@@ -131,3 +131,8 @@ Aturan gaji pegawai: 1× telat bayar → telat masuk, 2× → bolos, 3× → mun
 - **Bu Tejo ↔ Bu Yati:** saling sindir di grup WA.
 - **Pak Darto ↔ Bu Darto:** suami istri, contoh pertama tab Catatan.
 - **Mbah Inah ↔ cucunya:** kebaikan di hari 6 dibalas di hari 9.
+
+
+## Petugas Agrinanas (5 Des 2026)
+
+Petugas kabupaten diganti menjadi **Petugas Agrinanas**, Area Supervisor dari **PT Agrinanas Pangan Nusantara** (pelesetan BUMN pengelola kopdes). Nada korporat: KPI, SOP, offboarding, "update", "kantor pusat", "SKU baru". Lelucon pembuka: "Bukan, Pak. Bukan ngurus nanas. Kopdes." Aturan, harga, kiriman, dan gaji datang dari Agrinanas; setoran tetap ke Pak Kades.
