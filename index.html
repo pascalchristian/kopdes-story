@@ -1116,8 +1116,12 @@ function dbg(){const p=$('#dbg');const B=[['Skip hari',()=>{clearInterval(timer)
  ['Ke hari 26',()=>dbgJump(26,{kas:900000,pribadi:1200000,selisih:150000,gajiTahan:400000},{dp:1,lunas:1,imasIzin:1},[{id:'antonfee',type:'info',t:`Transfer ${rp(ANTON_FEE)} ke Anton, paling lambat malam 26`,day:24,until:26},{id:'selisih',type:'info',t:`Selisih kas: ${rp(150000)}. Evaluasi hari 30.`,day:25,until:30}])],
  ['Mundur 1 hari',()=>{if(!S||S.day<=1)return;clearInterval(timer);$('#modal').classList.remove('on');const dx=$('#dec');if(dx)dx.remove();closeSheet();const d=S.day-1,h=DBG_HIST[d];if(h)S={...defaultState(),...JSON.parse(h),queue:[],counter:[]};else{S.day=d;S.over=false}S.paused=false;$('#hud').style.display='';startDay()}],
  ['Kopdes +100rb',()=>{S.kas+=100000;hud()}],['Kopdes −100rb',()=>{S.kas-=100000;hud()}],['Pribadi +100rb',()=>{S.pOn=true;S.pribadi+=100000;hud()}],
+ ['Pinjol +250rb',()=>dbgPinjol(250000)],[`Pinjol −250rb (utang ${kasS((S&&S.flags.utang)||0)})`,()=>dbgPinjol(-250000)],
  ['Integritas +10',()=>chg(10,0)],['Integritas −10',()=>chg(-10,0)],['Kepuasan +10',()=>chg(0,10)],['Kepuasan −10',()=>chg(0,-10)]];
  p.innerHTML='';B.forEach(([l,f])=>{const b=document.createElement('button');b.textContent=l;b.style.cssText='min-height:36px;font-size:13px;padding:2px 4px';b.onclick=f;p.appendChild(b)})}
+/* debug: ubah utang pinjol; jatuh tempo ikut kunjungan Mas Rendy berikutnya */
+function dbgPinjol(v){const f=S.flags,u=Math.max(0,(f.utang||0)+v);if(!u){pinjolLunas();dbg();return}
+ f.pinjol=1;f.utang=u;if(!f.due||f.due<S.day)f.due=[19,21,26,28].find(x=>x>=S.day)||28;pinjolNote();if(S.phase==='pagi')pagePagi();dbg()}
 function askExit(){if($('#exd'))return;const wasP=S.paused;S.paused=true;const el=document.createElement('div');el.id='exd';
  el.innerHTML=`<div class="dcard" role="dialog" aria-label="Keluar"><b class="px" style="font-size:18px">Keluar ke layar depan?</b><div class="dtxt">Game tersimpan tiap pagi. Kemajuan sejak pagi hari ${S.day} akan hilang.</div><button class="dopt red" id="exYes"><span>Keluar</span></button><button class="dopt sec" id="exNo"><span>Lanjut main</span></button></div>`;
  $('#app').appendChild(el);$('#exNo').onclick=()=>{el.remove();S.paused=wasP};$('#exYes').onclick=()=>{el.remove();closeSheet();showCover()}}
