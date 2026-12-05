@@ -35,7 +35,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 
 ### Hari 3
 - **Aturan baru:** wajib bayar kontan.
-- **Pagi, grup WA:** Bu Haji Romlah mengeluh utang arisan Bu Wiwin tiga bulan tidak dibayar dan orangnya pindah; Bu Tejo: "Bilangnya 'besok' terus, besoknya nggak pernah datang." Papan aturan menandai "Wajib bayar kontan" BARU.
+- **Pagi, grup WA:** Bu Haji Romlah mengeluh utang arisan Bu Wiwin tiga bulan tidak dibayar dan orangnya pindah; Bu Tejo: "Bilangnya 'besok' terus, besoknya nggak pernah datang."; Pak RT: "Ibu-ibu, ini grup warga, bukan grup arisan."; Pak Kades: petugas kabupaten datang lagi (4 pesan). Papan aturan menandai "Wajib bayar kontan" BARU.
 - **Siang:**
   1. **Petugas kabupaten** (tamu pertama):
      - "Pak, kabupaten dapat laporan banyak kopdes yang ngasih kasbon."
