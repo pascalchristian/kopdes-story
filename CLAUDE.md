@@ -62,7 +62,7 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
 - **Kasbon = minta gratis.** Hanya Bu Sumi (cerita) yang dicatat dan membayar (hari 4, Kepuasan +3). Warga biasa keceplosan tidak akan bayar (`KB_SAY`, `KB_ALL`).
 - **Stok:** satu inventori per barang. Kiriman: hari 1–2 semua permintaan ×1,25+1; hari 3–5 pembeli bayar ×1,25+1; hari 6+ (minyak langka) ×1,1+1. Ormas/tengkulak tidak dihitung. Rak telur hanya visual; telur retak = hiasan berlabel RETAK, tidak bisa diketuk.
 - **Aturan** (`RULES`, `ruleObjs`): "Kasih sesuai pesanan" (hari 1+), "Wajib bayar kontan" (hari 3+), beras maks 5 kg (hari 4+), minyak maks 2 L (hari 6+), "Dilarang beli untuk dijual lagi" (hari 12+, pembeli `resell`, pedagang Mang Acid/Ceu Odah). Tab Aturan di buku harian sejak hari 1.
-- **Pegawai tidak digaji:** 1× dan 2× bolos, 3× mundur (tidak ada status telat). Pak Ujang tidak pernah masuk dan tidak pernah mundur.
+- **Pegawai tidak digaji:** 1× dan 2× bolos, 3× mundur (tidak ada status telat). Pak Ujang tidak pernah masuk dan tidak pernah mundur. Pegawai izin (`isIzin`) tidak digaji: baris "(izin)" Rp 0, tidak dihitung tunggakan.
 - **Asep live** (`liveNow()`, hari 11+ selama Asep hadir): pelanggaran di meja Integritas ×2.
 - **Hari 14–15:** pinjol Mas Rendy (`flags.pinjol`), DP Anton (`flags.dp` / `flags.antonGone`), Teh Imas pinjam (`flags.imasLoan`, izin 16–17 lewat `flags.imasIzin`).
 - **Ending prototipe** setelah malam hari 15 (`LAST`): Teladan (I≥75 & K≥75, setoran lancar), Aman (≥45), Waspada (mutasi ke Papua). Game over kalau Integritas atau Kepuasan 0.

@@ -89,7 +89,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Siang:**
   1. 🏛️ **Pak Kades** (tamu pertama): menagih **setoran Rp 750rb** lewat popup (setor penuh, setengah, atau tolak). Sebelum menagih: "Gimana warga, Dik? Puas? Kepuasan warga itu nomor satu."
   2. **Pak Ujang** (tamu kedua): "Om Kades nyuruh saya bantu. Saya pegang grup WA aja ya, Pak."
-- **Malam:** baris gaji Pak Ujang muncul, dengan keterangan "tak pernah masuk".
+- **Malam:** baris gaji Pak Ujang muncul (tanpa keterangan).
 
 ### Hari 8
 - **Pagi:** kotak telur muncul di stok kiriman.
@@ -106,7 +106,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
   - **Pak Bondan** minta minyak 4 L, padahal batasnya 2 L (hanya kalau sogokannya diterima). Dikasih → pelanggaran. Ditolak → dia ngomel dan hari 10 mengadu di grup WA. Setelah dia datang (dikasih, ditolak, atau pergi), catatan janjinya hilang dari buku harian.
   - **Haji Asim** (tengkulak) mau beli apa saja dengan harga dua kali lipat.
   - **Cucu Mbah Inah** membawa amplop Rp 100rb, kalau Mbah Inah dulu ditolong.
-  - **Mbak Rini** pamit: besok (hari 10) izin ambil rapor anak, izin resmi jadi tetap digaji.
+  - **Mbak Rini** pamit: besok (hari 10) izin ambil rapor anak, izin resmi. Hari izin tidak digaji: baris gaji ditulis "(izin)" Rp 0 dan tidak dihitung tunggakan.
 - **Malam:** biasa.
 
 ### Hari 10
@@ -114,7 +114,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
   1. 💰 **Petugas Agrinanas** (tamu pertama, gajian kedua).
   2. **Asep** (tamu kedua): "Saya Asep, mulai hari ini pegang telur. Mulai besok saya live TikTok tiap hari dari kopdes ya, Pak."
   3. **Teh Euis** mengaku "kemarin sudah dibayar adik saya", padahal tidak ada di Catatan.
-- **Malam:** baris gaji Asep ("besok live dari kopdes").
+- **Malam:** baris gaji Asep muncul.
 
 ### Hari 11 — Asep live
 - **Asep live permanen mulai hari 11**, setiap hari selama Asep ada di toko (digaji tadi malam). Selama live, **setiap pelanggaran di meja Integritas ×2** (−2 jadi −4). Kepuasan tidak berubah. Sisihkan dikit dan amplop tidak ikut dikali.
@@ -140,7 +140,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 
 ### Hari 15 — Gajian
 1. 💰 **Petugas Agrinanas**, gajian ketiga.
-2. **Teh Imas** pinjam Rp 200rb dari Kas Pribadi (tidak menjanjikan kembali). Apa pun pilihannya, dia **izin hari 16–17** jemput suami di kota (izin resmi, tetap digaji; minyak disiapkan sendiri, malam capek).
+2. **Teh Imas** pinjam Rp 200rb dari Kas Pribadi (tidak menjanjikan kembali). Apa pun pilihannya, dia **izin hari 16–17** jemput suami di kota (izin resmi, tidak digaji di hari izin; minyak disiapkan sendiri, malam capek).
    - Rencana hari 18 (belum di prototipe): kalau dipinjamkan, suaminya Kang Ujo baru pulang kerja dari Taiwan dan membayar Rp 250rb, dengan foreshadow halus soal calo.
 - **Malam:** layar pratinjau evaluasi "Bersambung" (Anton, pinjol, Teh Imas).
 

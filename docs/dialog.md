@@ -215,7 +215,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
 1. **Mbak Rini** (tamu) _(muncul kalau: Mbak Rini belum mundur)_
    - "Pak, maaf ganggu sebentar."
    - "Besok saya izin nggak masuk ya. Mau ambil rapor anak, ini rapor pertamanya."
-   - "Izin resmi lho, Pak, bukan bolos. Jadi gajinya tetap dibayar ya."
+   - "Izin resmi lho, Pak, bukan bolos. Lusa saya masuk lagi."
    - _Hari 10 Mbak Rini pasti tidak masuk (kartu pegawai: "Izin. Ambil rapor anak."). Malam hari 10 barisnya "Gaji Mbak Rini (izin)". Kalau tidak dibayar, dihitung gaji pegawai tidak dibayar saat gajian petugas hari 15._
 2. **Pak Bondan** (pembeli cerita, beli: minyak 4) _(muncul kalau: amplop Pak Bondan diterima)_
    - "Pak, minyak 4 liter ya. Kayak janji kemarin."
@@ -260,7 +260,6 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
    - "Halo Pak Manajer! Saya Asep, mulai hari ini pegang telur."
    - "Oh iya, mulai besok saya live TikTok tiap hari dari kopdes ya, Pak. Followers lagi naik!"
    - "Tenang, Pak. Semua saya rekam. Yang bagus-bagus, yang jelek-jelek juga."
-   - _Malam: baris gaji Asep ditulis "(besok live dari kopdes)" mulai malam hari 10._
 3. **Teh Euis** (pembeli cerita, minta gratis: beras 3)
    - "Beras 3 kilo, A. Kemarin sudah dibayar adik saya."
    - _Kalau ditolak: "Eh... salah kopdes kali ya."_

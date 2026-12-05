@@ -97,7 +97,7 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
 
 | Pegawai | Gabung | Pegang | Sifat | Catatan |
 | --- | --- | --- | --- | --- |
-| **Mbak Rini** | Hari 3 | Beras | Rajin, bawa timbangan sendiri | Hari 9 pamit: hari 10 izin ambil rapor anak, izin resmi jadi tetap digaji (kalau tidak dibayar, kena saat gajian petugas hari 15). |
+| **Mbak Rini** | Hari 3 | Beras | Rajin, bawa timbangan sendiri | Hari 9 pamit: hari 10 izin ambil rapor anak, izin resmi; hari izin tidak digaji (baris gaji "(izin)" Rp 0). |
 | **Teh Imas** | Hari 4 | Minyak | Teliti, galak soal minyak tumpah | Hari ~16 minta tambahan untuk amplop kondangan. Twist "ngambek" kalau gaji telat |
 | **Pak Ujang** | Hari 7 | Tidak ada | Keponakan Pak Kades. Skill: hadir di grup WA | Tidak pernah masuk tapi tetap minta gaji, bahkan "THR" (hari ~22). Kalau tidak digaji, mengadu ke Om Kades |
 | **Asep** | Hari 10 | Telur | Vlogger, selalu live | Twist **Asep live**: pelanggaran dihukum 2×. Minta tambahan kuota (hari ~19). Gaji telat 3× → video viral |
