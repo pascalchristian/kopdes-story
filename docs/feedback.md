@@ -227,3 +227,23 @@ Belum:
 ## Penilaian dua dimensi (5 Des 2026) ✅
 
 Semua transaksi di meja dinilai di dua dimensi: Integritas (melanggar −2 / tidak +1 / tolak permintaan sah 0) dan Kepuasan (semua +1 / sebagian −1 / tidak dapat −2). Kasbon = gratis; hanya event cerita yang membayar. Stempel satu kata dengan warna (PAS, KURANG, DITOLAK, MELANGGAR, DIBATASI). Kiriman stok bertahap: hari 1–2 semua permintaan ×1,25+1, hari 3–5 pembeli bayar ×1,25+1, hari 6+ (minyak langka) ×1,1+1. Tengkulak tetap terima apa saja (dalam kuota PAS, lewat kuota MELANGGAR, tolak DITOLAK biru). Amplop Dedi −2. Pembeli pergi −2. Kemungkinan perlu simulasi ulang batas ending.
+
+## Gaji pegawai tidak dibayar: hapus "Telat" (ditampung 5 Des 2026) ⬜
+
+Keputusan Pascal, belum dikoding. Mekanik sekarang (1× telat, 2× bolos, 3× mundur) diganti:
+
+| Gaji belum dibayar | Status besok |
+| --- | --- |
+| 1× | **Bolos** (langsung, tidak ada lagi "telat") |
+| 2× | Bolos |
+| 3× | Mundur |
+
+- Berlaku untuk Mbak Rini, Teh Imas, dan Asep.
+- **Pak Ujang dikecualikan:** tidak pernah masuk dan tidak pernah mundur. Akibat tidak digaji tetap seperti sekarang (mengadu ke Om Kades, Kepuasan −4).
+- Akibat bolos tetap sama: barangnya disiapkan sendiri dan malamnya capek (hanya bisa tidur).
+
+Yang ikut terdampak saat implementasi:
+- `startDay()`: status `telat` dan logika "datang setelah dua pembeli" (`staffAt`) dihapus.
+- Label "Telat" di layar pagi, tab Pegawai, dan dokumen (`prototype-scope.md` bagian Tab Pegawai, `design.md`).
+- Asep live (hari 11+): kamera hanya ada kalau Asep hadir. Asep bolos sejak 1× tidak digaji, jadi tidak ada kasus "live setelah telat".
+- Pegawai bolos sudah mengunci opsi malam. Mulai sekarang ini terjadi sejak 1× tidak digaji, jadi tidak menggaji pegawai jauh lebih terasa.
