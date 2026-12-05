@@ -231,6 +231,13 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Jam dinding: kedua jarum langsung loncat ke posisi baru setiap pengunjung baru datang, tanpa animasi putar.
 - Setiap perubahan berjalan halus sekitar 2,5 detik.
 
+## Bayar duluan acak
+
+- Hari 6–14, peluang 20% per hari (maks satu): satu pembeli acak membayar barang untuk besok. Uang masuk Kas Kopdes kalau dia dilayani; catatan otomatis di tab Catatan.
+- Hari berikutnya orang yang sama pasti datang di paruh awal antrean, label "Katanya sudah dibayar". Tunjuk catatannya → PAS. Ditolak → DITOLAK merah, Kepuasan −2. Barangnya ikut dihitung di kiriman.
+- Tidak ada bayar duluan di hari 15 (hari terakhir), jadi catatan tidak pernah hangus.
+- Penipu acak mulai hari 11 (peluang 10%): mengaku sudah bayar tanpa catatan. Tunjuk "Wajib bayar kontan" → DITOLAK biru.
+
 ## Pegawai sebagai tamu
 
 - Tamu cerita pegawai (Mbak Rini hari 9, Teh Imas hari 15) hanya datang kalau pegawai itu hadir hari itu. Kalau dia bolos atau sudah mundur, event-nya dilewati (tidak ada izin hari 10, tidak ada pinjaman dan izin hari 16–17). Pak Ujang dikecualikan.

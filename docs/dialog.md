@@ -387,6 +387,28 @@ Hanya kalau uang dipinjamkan ke Teh Imas.
    - "Makasih sudah nolong istri saya, Pak. Ini Rp 250rb, lebihnya tanda terima kasih."
    - Foreshadow halus soal calo, misalnya: "Untung saya lewat jalur resmi, Pak. Teman saya hampir ketipu calo, katanya kerja kantoran."
 
+## Bayar duluan acak (hari 6+, penipu hari 11+)
+
+`{b}` = barang ("beras 3 kilo"), `{s}` = sapaan pembeli (Pak, Mas, A, ...). Dipilih acak.
+
+**Hari N, bayar duluan** (disambung setelah sapaan biasa kalau muat):
+- "Oh iya, {b} saya bayar sekarang ya. Ambilnya besok, tangan udah penuh."
+- "Sekalian bayar {b} buat besok, {s}. Takut keburu habis."
+- "{b} saya lunasin sekarang, besok saya ambil. Berat bawanya."
+
+Catatan: "{Nama} sudah bayar {b}, diambil hari {N+1}".
+
+**Hari N+1, orang yang sama mengambil** (label "Katanya sudah dibayar"):
+- "{s}, mau ambil {b} yang kemarin. Sudah saya bayar, coba dicek."
+- "Yang kemarin ya, {s}. {b}, sudah lunas."
+- Diserahkan: "Makasih, {s}. Pas." · Ditolak: "Lho, kemarin kan sudah saya bayar, {s}!"
+
+**Penipu** (tanpa catatan):
+- "{b}, {s}. Kemarin sudah saya bayar kok."
+- "Ambil titipan, {s}. {b}, sudah lunas dari kemarin."
+- "{b} ya. Udah dibayar sama suami saya." (pembeli perempuan)
+- Ditolak: "Oh... masa sih? Ya udah deh." / "Kok nggak ada ya? Lain kali aja." · Dikasih: "Makasih, {s}. Hehe."
+
 ## Kalimat kasbon warga biasa (setelah dikasih)
 
 Muncul kalau warga biasa minta dengan alasan utang lalu dikasih (hari mana pun).
