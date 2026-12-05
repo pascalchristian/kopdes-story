@@ -2,6 +2,8 @@
 
 Status: draft untuk didiskusikan. Belum ada di prototipe kecuali yang ditandai.
 
+> **Hari 11–15 sudah di prototipe** dan berbeda dari jadwal 30 hari di bawah. Acuannya [`prototype-scope.md`](prototype-scope.md): Asep live permanen (11), ormas minta barang (11), dilarang jual lagi (12), hari tenang (13), setoran + pinjol Rp 500rb + DP Anton (14), gajian + Teh Imas pinjam Rp 200rb dan izin 16–17 (15). Rencana: Kang Ujo bayar Rp 250rb hari 18.
+
 Semua event memakai bentuk yang sudah ada di game:
 
 - **Tamu ngobrol:** ucapan beberapa halaman, lanjut dengan →.
@@ -31,7 +33,7 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | 6 | Pak Kades: "Besok setoran perdana ya. Siapin kasnya." | Popup setoran |
 | 7 | Petugas Agrinanas: "Besok ada kiriman telur. Tolong dijual." | Telur mulai dijual |
 | 9 | Petugas Agrinanas: "Kiriman minyak minggu ini dipotong, cuma 8 liter." | Stok terbatas |
-| 10 | Asep: "Besok saya izin TikTok live ya, Pak." | Twist harian pertama |
+| 10 | Asep: "Mulai besok saya live TikTok tiap hari ya, Pak." | Asep live permanen (hari 11+) |
 | 12 | Pak Darto: "Ada orang kota nanya-nanya borong beras, Dik." | Tengkulak (Haji Asim) |
 | 12 | Pak RT: "Kopdes kemarin hampir kemalingan. Ikut ronda, Dik?" | Opsi malam: ronda |
 | 13 | Pak RT: "Ada yang beli buat dijual lagi di warungnya!" | Aturan dilarang jual lagi |
@@ -232,7 +234,7 @@ Pesan satirnya: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
 | Hari | Kejadian |
 | --- | --- |
 | 5 | Anton menawarkan kerja di **luar negeri**, gaji gede, tanpa menyebut negara. DP Rp 1jt hari 14. "Nasionalisme nggak bisa bayar cicilan. #KaburAjaDulu." |
-| 8 | Anton mengajari "sisihkan dikit". "Hari 14, Bro. Bawa duitnya, bawa paspor. Paspornya nanti dipegang kantor, biar aman." |
+| 8 | Anton mengajari "sisihkan dikit". "Hari 14, Bro. Bawa duitnya aja, sisanya gw yang urus." (paspor tidak disebut) |
 | 14 | DP dibayar → "Lunasin Rp 2jt hari 21, buat tiket sama visa." |
 | 21 | Setelah lunas baru ketahuan: "Bangkok dulu, terus jalan darat ke Myanmar. Kantornya di perbatasan, adem." |
 | 25 | Petugas datang: hari 30 evaluasi; setoran kurang atau pembukuan tidak cocok itu pidana, bisa dipenjara. Gaji tidak turun ("anggarannya belum cair"), dirapel hari 30. |

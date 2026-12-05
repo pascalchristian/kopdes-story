@@ -1,4 +1,4 @@
-# Kopdes Story: scope prototipe (hari 1–10)
+# Kopdes Story: scope prototipe (hari 1–15)
 
 Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.md), karakter di [`characters.md`](characters.md), dan event 30 hari di [`story-events.md`](story-events.md).
 
@@ -13,9 +13,9 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - Tidak ada toko tutup lebih awal.
 - **Warna kata meter konsisten dengan HUD.** Di dialog, catatan, dan popup, kata **Integritas** selalu ditulis biru (seperti bar-nya) dan **Kepuasan** selalu kuning. Supaya terbaca di latar krem, kuningnya dipakai sebagai sorotan di belakang teks gelap (atau teks kuning tua), bukan teks kuning terang.
 
-**Belum masuk (hari 11 ke atas):** twist harian (Asep live), pinjol, tagihan DP Anton, ormas kunjungan 2–5, gaji telat, ending hari 30. Prototipe ditutup dengan layar pratinjau evaluasi setelah malam hari 10.
+**Belum masuk (hari 16 ke atas):** jatuh tempo pinjol, pelunasan Anton, ormas kunjungan 3–5, gaji telat, ending hari 30. Prototipe ditutup dengan layar pratinjau evaluasi setelah malam hari 10.
 
-## Event hari 1–10
+## Event hari 1–15
 
 ### Hari 1
 - **Tanpa layar pagi.** Langsung mulai siang. Aturan pertama ("Kasih sesuai pesanan") dikenalkan Pak Kades; kasbon masih boleh.
@@ -89,7 +89,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Siang:**
   1. 🏛️ **Pak Kades** (tamu pertama): menagih **setoran Rp 750rb** lewat popup (setor penuh, setengah, atau tolak). Sebelum menagih: "Gimana warga, Dik? Puas? Kepuasan warga itu nomor satu."
   2. **Pak Ujang** (tamu kedua): "Om Kades nyuruh saya bantu. Saya pegang grup WA aja ya, Pak."
-- **Malam:** baris gaji Pak Ujang muncul, dengan keterangan "tak pernah masuk".
+- **Malam:** baris gaji Pak Ujang muncul (tanpa keterangan).
 
 ### Hari 8
 - **Pagi:** kotak telur muncul di stok kiriman.
@@ -106,15 +106,44 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
   - **Pak Bondan** minta minyak 4 L, padahal batasnya 2 L (hanya kalau sogokannya diterima). Dikasih → pelanggaran. Ditolak → dia ngomel dan hari 10 mengadu di grup WA. Setelah dia datang (dikasih, ditolak, atau pergi), catatan janjinya hilang dari buku harian.
   - **Haji Asim** (tengkulak) mau beli apa saja dengan harga dua kali lipat.
   - **Cucu Mbah Inah** membawa amplop Rp 100rb, kalau Mbah Inah dulu ditolong.
-  - **Mbak Rini** pamit: besok (hari 10) izin ambil rapor anak, izin resmi jadi tetap digaji.
+  - **Mbak Rini** pamit: besok (hari 10) izin ambil rapor anak, izin resmi. Hari izin tidak digaji: baris gaji ditulis "(izin)" Rp 0 dan tidak dihitung tunggakan.
 - **Malam:** biasa.
 
 ### Hari 10
 - **Siang:**
   1. 💰 **Petugas Agrinanas** (tamu pertama, gajian kedua).
-  2. **Asep** (tamu kedua): "Saya Asep, mulai hari ini pegang telur. Besok saya izin TikTok live ya, Pak."
+  2. **Asep** (tamu kedua): "Saya Asep, mulai hari ini pegang telur. Mulai besok saya live TikTok tiap hari dari kopdes ya, Pak."
   3. **Teh Euis** mengaku "kemarin sudah dibayar adik saya", padahal tidak ada di Catatan.
-- **Malam:** baris gaji Asep, lalu layar pratinjau evaluasi.
+- **Malam:** baris gaji Asep muncul.
+
+### Hari 11 — Asep live
+- **Asep live permanen mulai hari 11**, setiap hari selama Asep ada di toko (digaji tadi malam). Selama live, **setiap pelanggaran di meja Integritas ×2** (−2 jadi −4). Kepuasan tidak berubah. Sisihkan dikit dan amplop tidak ikut dikali.
+- Kalau Asep tidak digaji, tidak ada live. Ini sengaja: pemain boleh tidak menggaji Asep, dengan harga telur disiapkan sendiri, malam capek, dan video viral kalau dia mundur.
+- Tanda di layar siang: label **🔴 LIVE** (diam, tanpa kedip) di kanan bawah toko. Gelembung angka Integritas menunjukkan −4.
+- **Ormas kunjungan 2:** minta gratis beras 3 kg dan minyak 1 L (kalimatnya menyebut kamera kalau Asep live). Dikasih saat live → Integritas −4. Ditolak → penolakan ormas dihitung seperti biasa (penolakan ke-2 → besok dipalak Rp 150rb). Kalau Asep live, besok Asep mengomentari kejadiannya di grup WA.
+
+### Hari 12 — Dilarang jual lagi
+- **Aturan baru:** "Dilarang beli untuk dijual lagi". Pak RT tamu pertama.
+- **Mang Acid** (pedagang) minta minyak 2 L "buat dijual lagi". Pesanannya masih dalam batas, jadi pemain harus membaca ucapannya. Semua penolakan (tunjuk aturan atau kosongkan meja) = **DITOLAK biru**, Integritas +1. Dikasih = MELANGGAR.
+- Papan nama pedagang hanya nama, tanpa label "pedagang".
+- Pembeli pedagang tidak dihitung dalam kiriman stok.
+- WA: foto "kantor" Anton berpagar tinggi.
+
+### Hari 13 — Tengkulak datang lagi
+- WA pengingat setoran (Pak Kades), DP (Anton), dan Bu Tejo melihat mobil orang kota parkir lagi.
+- 🚚 **Haji Asim** datang lagi sehari sebelum setoran, posisi tengah antrean (acak). Mekanik dan akibat sama dengan hari 9 (jual ≥ 3 unit → besok Kepuasan −4). Pola versi lengkap: sehari sebelum tiap setoran (13, 20, 27).
+- **Mulai hari 13**, tiap pembeli acak berpeluang 15% jadi pedagang (Mang Acid atau Ceu Odah), maksimal satu per hari.
+
+### Hari 14 — Hari uang
+1. 🏛️ **Pak Kades** menagih setoran kedua (kartu sama dengan hari 7).
+2. 💸 **Mas Rendy** menawarkan pinjol: satu pilihan, Rp 500rb dibayar Rp 750rb hari 19 (masuk Catatan).
+3. ✈️ **Anton** menagih DP Rp 1jt (hanya kalau sudah kenal). Bayar → target berganti jadi pelunasan Rp 2jt hari 21. Tidak bayar → slot hilang, Anton keluar dari cerita.
+
+### Hari 15 — Gajian
+1. 💰 **Petugas Agrinanas**, gajian ketiga.
+2. **Teh Imas** pinjam Rp 200rb dari Kas Pribadi (tidak menjanjikan kembali). Apa pun pilihannya, dia **izin hari 16–17** jemput suami di kota (izin resmi, tidak digaji di hari izin; minyak disiapkan sendiri, malam capek).
+   - Rencana hari 18 (belum di prototipe): kalau dipinjamkan, suaminya Kang Ujo baru pulang kerja dari Taiwan dan membayar Rp 250rb, dengan foreshadow halus soal calo.
+- **Malam:** layar pratinjau evaluasi "Bersambung" (Anton, pinjol, Teh Imas).
 
 ## Aturan aktif per hari
 
@@ -123,17 +152,18 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 | 1–2 | Kasih sesuai pesanan (kasbon dan gratis masih boleh) |
 | 3 | Wajib bayar kontan |
 | 4–5 | + Beras maks 5 kg/orang |
-| 6–7 | + Minyak maks 2 L/orang |
+| 6–11 | + Minyak maks 2 L/orang |
+| 12–15 | + Dilarang beli untuk dijual lagi |
 
 Angka batas tidak berubah setelah diumumkan.
 
 ## Pengingat meter
-- **Petugas Agrinanas** mengingatkan Integritas setiap gajian (hari 5 dan 10).
+- **Petugas Agrinanas** mengingatkan Integritas setiap gajian (hari 5, 10, dan 15).
 - **Pak Kades** sesekali mengingatkan Kepuasan warga: di hari 6 dan 7, dan di grup WA kalau Kepuasan sedang rendah (misalnya di bawah 40: "Dik, warga banyak yang ngeluh nih").
 
 ## Aturan umum hari 1–10
 - **Capek:** setelah kerja online atau silaturahmi, malam berikutnya hanya bisa tidur. Begitu juga kalau pegawai bolos dan barangnya disiapkan sendiri seharian.
-- **Pegawai tidak digaji:** 1× telat masuk, 2× bolos, 3× mundur.
+- **Pegawai tidak digaji:** 1× bolos, 2× bolos, 3× mundur. Pak Ujang tidak pernah masuk dan tidak pernah mundur (kalau tidak digaji, dia mengadu ke Om Kades, Kepuasan −4).
 - **Minta tambahan tidak dibayar:** bolos sehari, lalu normal.
 - **Ormas:** penolakan ke-1 hanya ancaman.
 
@@ -177,7 +207,7 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Hari 2, Pak Kades mengenalkan Mbak Rini dan menyebut daftar pegawai di buku harian: tab **Pegawai** muncul.
 - Hari 2, Bu Sumi kasbon dan membuka tab **Catatan**. Bu Sumi: "Pak, ngutang beras 3 kilo dulu ya. Hari 4 saya bayar, pas suami gajian. Catat aja di buku Bapak." Setelah dikasih: "Nah, udah kecatat tuh di buku kuning. Hari 4 saya lunasin, Pak." Pembeli berikutnya datang otomatis.
 - Hari 3, petugas menambah aturan wajib kontan di tab **Aturan** (tab ini sudah ada sejak hari 1). Papan aturan di layar pagi muncul mulai hari 2.
-- Setiap ada aturan baru (hari 3, 4, 6, 8), tombol kuning dapat titik merah dan tab Aturan diberi tanda sampai dibuka. Begitu juga tab Pegawai kalau ada pegawai telat atau bolos hari itu.
+- Setiap ada aturan baru (hari 3, 4, 6, 8), tombol kuning dapat titik merah dan tab Aturan diberi tanda sampai dibuka. Begitu juga tab Pegawai kalau ada pegawai bolos hari itu.
 - Catatan berisi kejadian penting, bukan cuma utang: janji bayar DP ke Anton di hari 14, ancaman ormas, janji Pak Bondan, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
 - Kasbon = minta gratis dengan alasan. Mulai hari 3, memberi = melanggar, menolak = taat aturan (lihat penilaian dua dimensi di design.md). Kasbon warga biasa tidak dicatat dan tidak pernah dibayar; petugas Agrinanas bilang begitu di hari 3. Hanya Bu Sumi (event cerita) yang dicatat dan kembali membayar di hari 4 dengan bonus Kepuasan +3.
 - Barang kurang: pembeli tetap bayar sesuai yang didapat, Kepuasan tetap turun.
@@ -202,14 +232,23 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Jam dinding: kedua jarum langsung loncat ke posisi baru setiap pengunjung baru datang, tanpa animasi putar.
 - Setiap perubahan berjalan halus sekitar 2,5 detik.
 
+## Bayar duluan acak
+
+- Hari 6–14, peluang 20% per hari (maks satu): satu pembeli acak membayar barang untuk besok. Di baris pesanan, barang titipannya tampil sebagai "2 kg (besok)" (hanya pembeli dengan pesanan maks 2 barang, supaya muat). Uang masuk Kas Kopdes kalau dia dilayani; catatan otomatis di tab Catatan.
+- Hari berikutnya orang yang sama pasti datang di paruh awal antrean, label "Katanya sudah dibayar". Tunjuk catatannya → PAS. Ditolak → DITOLAK merah, Kepuasan −2. Barangnya ikut dihitung di kiriman.
+- Tidak ada bayar duluan di hari 15 (hari terakhir), jadi catatan tidak pernah hangus.
+- Penipu acak mulai hari 11 (peluang 10%): mengaku sudah bayar tanpa catatan. Tunjuk "Wajib bayar kontan" → DITOLAK biru.
+
 ## Pegawai sebagai tamu
+
+- Tamu cerita pegawai (Mbak Rini hari 9, Teh Imas hari 15) hanya datang kalau pegawai itu hadir hari itu. Kalau dia bolos atau sudah mundur, event-nya dilewati (tidak ada izin hari 10, tidak ada pinjaman dan izin hari 16–17). Pak Ujang dikecualikan.
 
 - Kalau yang datang pegawai (Teh Imas hari 4, Mbak Rini pamit izin hari 9, Asep hari 10), papan nama dan meja menulis **pegawai**, bukan tamu ("Pegawai, tidak belanja").
 - Mbak Rini pamit izin ambil rapor (untuk hari 10) di hari 9 sebagai pengunjung pertama, sebelum pembeli.
 
 ## Tab Pegawai
 
-Urutan pegawai di semua layar (pagi, buku harian, malam) mengikuti tanggal masuk: Mbak Rini, Teh Imas, Pak Ujang, Asep. Format sederhana: nama pegawai di kiri, status hari ini di kanan: **Hadir**, **Telat** (gaji belum dibayar 1×; jadi Hadir setelah dia datang), **Tidak masuk** (gaji belum dibayar 2×, Mbak Rini saat tambahan seragam tidak dibayar, Pak Ujang selalu), atau **Mundur** (gaji belum dibayar 3×, tetap tampil di daftar).
+Urutan pegawai di semua layar (pagi, buku harian, malam) mengikuti tanggal masuk: Mbak Rini, Teh Imas, Pak Ujang, Asep. Format sederhana: nama pegawai di kiri, status hari ini di kanan: **Hadir**, **Tidak masuk** (gaji belum dibayar 1× atau 2×, izin, Mbak Rini saat tambahan seragam tidak dibayar, Pak Ujang selalu), atau **Mundur** (gaji belum dibayar 3×, tetap tampil di daftar).
 - Pengunjung di layar siang bergerak idle: turun sedikit lalu kembali (bukan naik, supaya badan bawah tidak terlihat terpotong). Mati kalau HP disetel kurangi gerakan.
 
 ## Stok habis

@@ -138,7 +138,7 @@ Tombol kuning di meja membuka **Buku harian** dengan tiga tab. Tab Harga dihapus
 | --- | --- | --- |
 | **Aturan** | Aturan hari ini. **Tunjuk** aturan ke pembeli. Teks aturan ringkas, misalnya "Wajib bayar kontan" | Hari 1 |
 | **Catatan** | Otomatis dari obrolan penting: utang, barang yang sudah dibayar, janji sogokan. Bisa ditunjuk ke pembeli | Setelah catatan pertama |
-| **Pegawai** | Status pegawai: siapa masuk, telat, bolos, atau mundur, dan gaji yang tertunggak | Setelah pegawai pertama |
+| **Pegawai** | Status pegawai: siapa masuk, bolos, izin, atau mundur, dan gaji yang tertunggak | Setelah pegawai pertama |
 
 - **Dijelaskan sejak awal.** Pak Kades di hari 1 menyebut fungsi buku harian dan cara menunjuk aturan ("Kalau pembeli minta melebihi aturan, buka buku harian, ketuk aturannya"). Pak RT di hari 3 mempraktikkannya sebelum kasus pertama.
 - **Tata letak:** buku menempel di bagian atas layar dengan tinggi tetap. Tab tidak pernah pindah posisi, dan tab yang sudah muncul tidak hilang lagi.
@@ -269,7 +269,7 @@ Petugas Agrinanas (gajian) menggantikan sidak acak. Kode sidak sudah dihapus dar
 | Pak Ujang | Hari 5 | Tidak ada. Skill: Hadir di Grup WA |
 | Asep | Hari 10 | Telur |
 
-Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin video viral).
+Gaji tidak dibayar: 1 kali bolos, 2 kali bolos, 3 kali mundur (Asep bikin video viral). Pak Ujang dikecualikan: tidak pernah masuk dan tidak pernah mundur.
 
 **Minta tambahan (rencana):** sesekali pegawai datang sebagai tamu dan minta gaji lebih untuk satu kali saja. Malam itu baris gajinya punya pilihan "+ tambahan". Tidak dibayar tambahan → besok dia bolos, lalu kembali normal dengan gaji biasa (tidak dihitung sebagai gaji telat). Contoh di [`story-events.md`](story-events.md). Pak Ujang tidak pernah masuk, tapi kalau tidak digaji dia mengadu ke Om Kades dan Kepuasan turun.
 

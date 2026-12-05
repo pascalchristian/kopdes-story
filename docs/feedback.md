@@ -227,3 +227,35 @@ Belum:
 ## Penilaian dua dimensi (5 Des 2026) ✅
 
 Semua transaksi di meja dinilai di dua dimensi: Integritas (melanggar −2 / tidak +1 / tolak permintaan sah 0) dan Kepuasan (semua +1 / sebagian −1 / tidak dapat −2). Kasbon = gratis; hanya event cerita yang membayar. Stempel satu kata dengan warna (PAS, KURANG, DITOLAK, MELANGGAR, DIBATASI). Kiriman stok bertahap: hari 1–2 semua permintaan ×1,25+1, hari 3–5 pembeli bayar ×1,25+1, hari 6+ (minyak langka) ×1,1+1. Tengkulak tetap terima apa saja (dalam kuota PAS, lewat kuota MELANGGAR, tolak DITOLAK biru). Amplop Dedi −2. Pembeli pergi −2. Kemungkinan perlu simulasi ulang batas ending.
+
+## Gaji pegawai tidak dibayar: hapus "Telat" (5 Des 2026) ✅
+
+Keputusan Pascal, sudah dikoding. Mekanik lama (1× telat, 2× bolos, 3× mundur) diganti:
+
+| Gaji belum dibayar | Status besok |
+| --- | --- |
+| 1× | **Bolos** (langsung, tidak ada lagi "telat") |
+| 2× | Bolos |
+| 3× | Mundur |
+
+- Berlaku untuk Mbak Rini, Teh Imas, dan Asep.
+- **Pak Ujang dikecualikan:** tidak pernah masuk dan tidak pernah mundur. Akibat tidak digaji tetap seperti sekarang (mengadu ke Om Kades, Kepuasan −4).
+- Akibat bolos tetap sama: barangnya disiapkan sendiri dan malamnya capek (hanya bisa tidur).
+
+Yang ikut terdampak saat implementasi:
+- `startDay()`: status `telat` dan logika "datang setelah dua pembeli" (`staffAt`) dihapus.
+- Label "Telat" di layar pagi, tab Pegawai, dan dokumen (`prototype-scope.md` bagian Tab Pegawai, `design.md`).
+- Asep live (hari 11+): kamera hanya ada kalau Asep hadir. Asep bolos sejak 1× tidak digaji, jadi tidak ada kasus "live setelah telat".
+- Pegawai bolos sudah mengunci opsi malam. Mulai sekarang ini terjadi sejak 1× tidak digaji, jadi tidak menggaji pegawai jauh lebih terasa.
+
+## Debug: lompat ke hari 11 (5 Des 2026) ✅
+
+Tombol debug **"Ke hari 11"** membuat state seolah hari 1–10 sudah dimainkan dengan jujur: Kas Kopdes Rp 600rb, Kas Pribadi Rp 950rb (dompet sudah tampil), Integritas dan Kepuasan 60, sudah kenal Anton (catatan DP hari 14), kerja online, silaturahmi, dan sisihkan dikit sudah terbuka, buku harian dan tab Pegawai aktif, semua pegawai digaji, dan ormas sudah ditolak sekali di hari 6 (jadi menolak ormas hari 11 = penolakan ke-2, besok dipalak Rp 150rb).
+
+## Debug: mundur 1 hari (5 Des 2026) ✅
+
+Tombol debug **"Mundur 1 hari"** memulihkan state di awal hari sebelumnya (snapshot disimpan di memori setiap pagi, sama seperti simpanan otomatis). Kalau snapshot hari itu tidak ada (misalnya setelah "Ke hari 11" atau setelah halaman dimuat ulang), hanya nomor harinya yang dimundurkan dan state lain tetap.
+
+## Balasan kartu keputusan terlalu cepat hilang (5 Des 2026) ✅
+
+Pesan pelunasan Anton hari 14 hilang dalam 1,5 detik, jadi pemain tidak tahu ada pelunasan Rp 2jt hari 21. Sekarang semua balasan setelah kartu keputusan menunggu ketukan "→" (bisa beberapa kalimat, dengan penghitung 1/3). Balasan Anton setelah DP dipecah jadi tiga kalimat, dan catatan pelunasan memberi titik merah di buku harian.
