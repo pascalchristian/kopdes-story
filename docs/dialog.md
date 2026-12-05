@@ -2,7 +2,7 @@
 
 Semua dialog cerita per hari, diambil langsung dari prototipe. Urutan di tiap hari sesuai urutan kedatangan. Pembeli acak dan kalimat sapaan acak tidak dimasukkan, kecuali kalimat kasbon.
 
-Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pembeli dengan kalimat khusus, dinilai di meja. **Kartu** = pilihan keputusan.
+Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu keputusan juga menunggu ketukan sebelum pengunjung berikutnya datang. **Pembeli cerita** = pembeli dengan kalimat khusus, dinilai di meja. **Kartu** = pilihan keputusan.
 
 ## Hari 1
 
@@ -351,7 +351,7 @@ _Kalau Asep sudah mundur: Bu Tejo "Kopdes sekarang ada yang ngerekam ya?" / Pak 
    - "Bro! Hari H nih. DP Rp 1jt, slot lu udah gw tahan dari kemarin."
    - "Lu tinggal bayar, sisanya gw yang urus. Visa, tiket, kantor, semua."
    - _Kartu: DP Anton_ — Anton menyodorkan nomor rekening di HP-nya.
-     - **Bayar Rp 1jt** (mati kalau Kas Pribadi kurang) → "Sip! Lunasin Rp 2jt hari 21 ya, buat tiket sama visa. #KaburAjaDulu" Catatan: "Hari 21: lunasi Rp 2jt ke Anton"
+     - **Bayar Rp 1jt** (mati kalau Kas Pribadi kurang) → tiga kalimat, diketuk satu per satu: "Sip, DP masuk! Slot lu aman, Bro." / "Tinggal pelunasan Rp 2jt hari 21. Buat tiket sama visa." / "Jangan telat ya. #KaburAjaDulu" Catatan: "Hari 21: lunasi Rp 2jt ke Anton" (titik merah di buku harian)
      - **Belum ada uang** → "Yah, Bro. Slotnya gw kasih orang lain ya. Jangan nyesel."
 
 ## Hari 15

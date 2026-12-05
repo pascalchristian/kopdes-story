@@ -255,3 +255,7 @@ Tombol debug **"Ke hari 11"** membuat state seolah hari 1–10 sudah dimainkan d
 ## Debug: mundur 1 hari (5 Des 2026) ✅
 
 Tombol debug **"Mundur 1 hari"** memulihkan state di awal hari sebelumnya (snapshot disimpan di memori setiap pagi, sama seperti simpanan otomatis). Kalau snapshot hari itu tidak ada (misalnya setelah "Ke hari 11" atau setelah halaman dimuat ulang), hanya nomor harinya yang dimundurkan dan state lain tetap.
+
+## Balasan kartu keputusan terlalu cepat hilang (5 Des 2026) ✅
+
+Pesan pelunasan Anton hari 14 hilang dalam 1,5 detik, jadi pemain tidak tahu ada pelunasan Rp 2jt hari 21. Sekarang semua balasan setelah kartu keputusan menunggu ketukan "→" (bisa beberapa kalimat, dengan penghitung 1/3). Balasan Anton setelah DP dipecah jadi tiga kalimat, dan catatan pelunasan memberi titik merah di buku harian.
