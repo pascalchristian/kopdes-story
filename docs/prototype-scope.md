@@ -103,7 +103,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 
 | Hari | Aturan |
 | --- | --- |
-| 1–2 | Belum ada (kasbon boleh) |
+| 1–2 | Kasih sesuai pesanan (kasbon dan gratis masih boleh) |
 | 3 | Wajib bayar kontan |
 | 4–5 | + Beras maks 5 kg/orang |
 | 6–7 | + Minyak maks 2 L/orang |
@@ -156,10 +156,10 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 
 ## Buku harian dan kasbon
 
-- Hari 1, **Pak Kades** (tamu kedua) menjelaskan Siapkan, panah merah, cara batal ("tekan barangnya di meja, nanti balik ke stok"), lalu mengenalkan tombol kuning: buku harian, isinya daftar harga dulu.
+- Hari 1, **Pak Kades** (tamu kedua) menjelaskan Siapkan, panah merah, cara batal ("tekan barangnya di meja, nanti balik ke stok"), lalu mengenalkan tombol kuning: buku harian, isinya tab Aturan (aturan pertama: "Kasih sesuai pesanan") dan tab Harga.
 - Hari 2, Pak Kades mengenalkan Mbak Rini dan menyebut daftar pegawai di buku harian: tab **Pegawai** muncul.
 - Hari 2, Bu Sumi kasbon dan membuka tab **Catatan**. Setelah kasbon dikasih, layar menunggu pemain menekan panah dulu (panah merah biasa, seperti tamu yang tidak belanja) supaya penjelasannya terbaca.
-- Hari 3, petugas menambahkan tab **Aturan** di tombol yang sama.
+- Hari 3, petugas menambah aturan wajib kontan di tab **Aturan** (tab ini sudah ada sejak hari 1). Papan aturan di layar pagi muncul mulai hari 2.
 - Setiap ada aturan baru (hari 3, 4, 6, 8), tombol kuning dapat titik merah dan tab Aturan diberi tanda sampai dibuka. Begitu juga tab Pegawai kalau ada pegawai telat atau bolos hari itu.
 - Catatan berisi kejadian penting, bukan cuma utang: janji bayar DP ke Anton di hari 14, ancaman ormas, janji Kang Dedi, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
 - Kasbon = minta gratis dengan alasan. Mulai hari 3, memberi = melanggar, menolak = taat aturan (lihat penilaian dua dimensi di design.md). Kasbon warga biasa tidak dicatat dan tidak pernah dibayar; petugas kabupaten bilang begitu di hari 3. Hanya Bu Sumi (event cerita) yang dicatat dan kembali membayar di hari 4 dengan bonus Kepuasan +3.
