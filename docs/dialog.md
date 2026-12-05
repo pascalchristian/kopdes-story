@@ -186,14 +186,16 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
 1. **Petugas Agrinanas** (tamu)
    - "Pak, ada SKU baru dari gudang Agrinanas: telur."
    - "Harganya 2 ribu sebutir. Sudah saya update di daftar harga."
+   - _Telur baru muncul di tab Harga buku harian mulai hari 8._
 2. **Anton** (tamu)
    - "Bro, DP udah kekumpul berapa?"
    - "Gw kasih tips. Tiap malam sisihin dikit dari kas kopdes, 50 ribu aja."
    - "Nggak ada yang ngitung, bro. Semua manajer kopdes juga gitu."
    - _Membuka "Sisihkan dikit" di layar malam._
 3. **Pak Bondan** (tamu)
-   - "Pak Manajer, saya Bondan, yang punya katering di ujung desa. Ini ada sedikit buat rokok."
-   - "Besok saya mau beli minyak 4 liter ya. Buat hajatan anak saya."
+   - "Pak Manajer! Saya Bondan, juragan katering ujung desa. Katering terbesar se-RT 03."
+   - "Besok saya hajatan. Butuh minyak 4 liter, buat goreng kerupuk seribu biji."
+   - "Ini ada sedikit buat rokok. Kalau Bapak nggak ngerokok, buat beli permen aja."
    - _Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas minyak sekarang 2 liter per orang per hari.
      - **Terima** (+Rp 50rb (Kas Pribadi) · Integritas −2) → "Mantap, Pak. Besok ya."
      - **Tolak** (Integritas +1) → "Yah, Bapak kaku amat."
