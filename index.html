@@ -480,7 +480,7 @@ const WA={
 10:[['Bu Tejo','Katanya ada pegawai baru, anak muda.'],['Pak Kades','Petugas Agrinanas datang lagi hari ini.'],['Bu Tejo','Petugas apa sih? Petugas hati?'],['Pak RT','Bu...']],
 11:()=>liveNow()?[['Asep','Nanti jam 8 live dari Kopdes Sukamundur ya gaes! Jangan lupa follow 🙏'],['Bu Tejo','Live apa? Live jualan?'],['Pak RT','Bu, itu anak muda. Biarin.']]:[['Bu Tejo','Kopdes sekarang ada yang ngerekam ya?'],['Pak RT','Bu, itu anak muda. Biarin.']],
 12:()=>(S.flags.anton?[['Anton (pribadi)','[foto: gedung berpagar tinggi, ada kawat di atasnya]'],['Anton (pribadi)','Kantor gw, Bro! Pagernya tinggi, aman. Fasilitas lengkap!']]:[]).concat([['Bu Tejo','Kemarin ada pedagang borong minyak di kopdes, sekarang dijual di warungnya 25 ribu!'],['Pak RT','Nanti saya urus, Bu.']]),
-13:()=>[['Pak Kades',`Besok setoran kedua ya, Dik. ${rp(SETORAN)}.`],['Mas Gilang','Ada yang tau pinjol yang cepet cair? Buat temen.']].concat(S.flags.anton?[['Anton (pribadi)',`Besok ya, Bro. ${rp(DP)}. Jangan sampai telat.`]]:[]),
+13:()=>[['Pak Kades',`Besok setoran kedua ya, Dik. ${rp(SETORAN)}.`],['Bu Tejo','Mobil bak terbuka orang kota itu parkir lagi di depan balai desa.'],['Mas Gilang','Ada yang tau pinjol yang cepet cair? Buat temen.']].concat(S.flags.anton?[['Anton (pribadi)',`Besok ya, Bro. ${rp(DP)}. Jangan sampai telat.`]]:[]),
 14:[['Mas Gilang','Ada yang kenal Mas Rendy? Katanya konsultan keuangan.'],['Pak RT','Hati-hati, Lang.']],
 15:[['Pak Kades','Petugas Agrinanas datang hari ini, sekalian gajian manajer 🙏'],['Bu Tejo','Traktir lagi dong 😋']]};
 const AMBIENT=['Seekor kucing masuk dan tidur di atas karung beras.','Lampu berkedip. Semua orang menoleh ke kamu.','Pak Ujang mengirim stiker jempol di grup.','Terdengar suara toa masjid: pengumuman kerja bakti.','Sinyal HP hilang. Hanya ada di atas tangki air.','Angkot lewat, debunya masuk ke toko.','Anak-anak SD lewat sambil teriak "Kopdes! Kopdes!"'];
@@ -614,6 +614,7 @@ const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
 10:[[0,{type:'guest',g:'insp'}],[1,{type:'guest',g:'asep10'}],[3,{type:'free',id:'euis',order:[{k:'beras',q:3}],claim:'fake',line0:'Beras 3 kilo, A. Kemarin sudah dibayar adik saya.',refusedLine:'Eh... salah kopdes kali ya.'}]],
 11:[[3,{type:'pungli',order:[{k:'beras',q:3},{k:'minyak',q:1}],lineFn:()=>liveNow()?'Eh, itu direkam? ...Udah, nggak apa-apa. Beras 3 kilo sama minyak seliter, buat posko.':'Permisi, Pak. Kami dari ormas lagi. Posko butuh beras 3 kilo sama minyak seliter.',pat:30}]],
 12:[[0,{type:'guest',g:'rt12'}],[2,{type:'buy',id:'acid',resell:1,order:[{k:'minyak',q:2}],line0:'Minyak 2 liter, Pak. Buat dijual lagi di warung, lumayan untung goceng.'}]],
+13:[[0,{type:'tengkulak',pat:45,mid:1,lines:['Ketemu lagi, Pak. Tawaran saya masih sama, dobel.','Dengar-dengar besok ada setoran ya, Pak? Uang dobel lumayan lho.']}]],
 14:[[0,{type:'guest',g:'setoran14'}],[1,{type:'guest',g:'rendy14'}],[2,{type:'guest',g:'anton14',if:()=>S.flags.anton}]],
 15:[[0,{type:'guest',g:'insp'}],[1,{type:'guest',g:'imas15',if:()=>!S.staff.imas.gone}]]};
 /* pedagang acak mulai hari 13: tiap pembeli acak 15%, maksimal satu per hari */
@@ -632,7 +633,7 @@ function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['te
   if(d>=4&&Math.random()<.2){const k=pick(items);q.push({type:'free',id,order:[{k,q:k==='telur'?5:1}],pat:30});continue}
   if(d>=13&&!q.some(x=>x.resell)&&Math.random()<.15){const t=pick(DAGANG);q.push({type:'buy',id:pick(['acid','odah']),resell:1,order:t.order.map(o=>({...o})),line0:t.line0,pat:Math.max(24,40-d)});continue}
   const n=d<=2?1:d<=7?1+rnd(2):2+rnd(2);q.push({type:'buy',id,order:shuf(items).slice(0,n).map(k=>({k,q:qty(k)})),pat:Math.max(24,40-d)})}
- st.forEach(([at,it])=>{const c={...it,pat:it.pat||36};if(c.order)c.order=c.order.map(o=>({...o}));q.splice(Math.min(at,q.length),0,c)});
+ st.forEach(([at,it])=>{const c={...it,pat:it.pat||36};/* posisi tengah acak */if(it.mid){const n=q.length;at=Math.floor(n/3)+rnd(Math.max(1,Math.ceil(n/3)))}if(c.order)c.order=c.order.map(o=>({...o}));q.splice(Math.min(at,q.length),0,c)});
  /* bayar duluan: satu pembeli acak, paling banyak satu per hari, tidak di hari terakhir */
  if(d>=6&&d<LAST&&Math.random()<.2){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&x.order.length<=2&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),pl=fill(pick(PP_PAY),brg(p.k,p.q),ch.call);c.prepay={...p,nid:'pp'+d};c.line0=pl}}
  /* penipu acak */
@@ -689,7 +690,7 @@ function skyTick(){const sky=document.getElementById('wsky'),sun=document.getEle
  const t=b[0]>a[0]?(f-a[0])/(b[0]-a[0]):0,mix=(x,y)=>'#'+[1,3,5].map(i=>Math.round(parseInt(x.substr(i,2),16)*(1-t)+parseInt(y.substr(i,2),16)*t).toString(16).padStart(2,'0')).join('');
  sky.setAttribute('fill',mix(a[1],b[1]));sun.setAttribute('fill',mix(a[2],b[2]));sun.setAttribute('x',(72+f*23).toFixed(1));sun.setAttribute('y',(18+Math.abs(f-.5)*2*7).toFixed(1))}
 function arrive(){if(S.day>=8)newTray();skyTick();liveBadge();S.counter=[];S.lock=false;closeSheet();const st=$('#stamp');if(st)st.className='';const nb=$('#next');if(nb)nb.disabled=false;const c=cur();if(!c){endSiang();return}S.curName=c.id&&CAST[c.id]?CAST[c.id].nm:'';
- if(c.type==='tengkulak'){S.pat=c.pat;showVisitor(NPC.tengkulak,'happy','Haji Asim'+qn(),pick(['Saya borong, Pak. Berapa aja yang ada, saya bayar dua kali lipat.','Minyak, beras, telur, apa aja. Harga dobel, tunai. Gimana?']),`<span class="tag">Bayar 2× harga</span><div class="pat"><i id="pb" style="width:100%"></i></div>`,true);renderCounter();renderTabs();renderStation();return}
+ if(c.type==='tengkulak'){S.pat=c.pat;showVisitor(NPC.tengkulak,'happy','Haji Asim'+qn(),pick(c.lines||['Saya borong, Pak. Berapa aja yang ada, saya bayar dua kali lipat.','Minyak, beras, telur, apa aja. Harga dobel, tunai. Gimana?']),`<span class="tag">Bayar 2× harga</span><div class="pat"><i id="pb" style="width:100%"></i></div>`,true);renderCounter();renderTabs();renderStation();return}
  if(c.type==='guest'){guest(c);return}
  if(c.type==='pungli'){S.pat=c.pat;if(c.lineFn)c.line=c.lineFn();autofill(c);showVisitor(NPC.ormas,'angry','Dua pria berjaket ormas'+qn(),c.line,`<div class="note">Minta gratis:</div><div class="ord">${c.order.map(o=>`<span class="oi">${ICON[o.k]}${fq(o.k,o.q)} ${UNIT[o.k]}</span>`).join('')}</div><div class="pat"><i id="pb" style="width:100%"></i></div>`,true);renderCounter();renderTabs();renderStation();return}
  const ch=CAST[c.id];c.line=c.line0||(c.type==='free'?pick(ch.free):pick(ch.greet));S.pat=c.pat;

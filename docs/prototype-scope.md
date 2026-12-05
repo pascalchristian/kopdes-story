@@ -129,8 +129,9 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - Pembeli pedagang tidak dihitung dalam kiriman stok.
 - WA: foto "kantor" Anton berpagar tinggi.
 
-### Hari 13 — Hari tenang
-- Tanpa event. WA pengingat setoran (Pak Kades) dan DP (Anton).
+### Hari 13 — Tengkulak datang lagi
+- WA pengingat setoran (Pak Kades), DP (Anton), dan Bu Tejo melihat mobil orang kota parkir lagi.
+- 🚚 **Haji Asim** datang lagi sehari sebelum setoran, posisi tengah antrean (acak). Mekanik dan akibat sama dengan hari 9 (jual ≥ 3 unit → besok Kepuasan −4). Pola versi lengkap: sehari sebelum tiap setoran (13, 20, 27).
 - **Mulai hari 13**, tiap pembeli acak berpeluang 15% jadi pedagang (Mang Acid atau Ceu Odah), maksimal satu per hari.
 
 ### Hari 14 — Hari uang

@@ -321,10 +321,15 @@ _Kalau Asep bolos atau mundur (tanpa pesan Asep): **Bu Tejo:** "Kopdes sekarang 
 **Grup WA pagi**
 
 - **Pak Kades:** Besok setoran kedua ya, Dik. Rp 650rb.
+- **Bu Tejo:** Mobil bak terbuka orang kota itu parkir lagi di depan balai desa.
 - **Mas Gilang:** Ada yang tau pinjol yang cepet cair? Buat temen.
 - **Anton (pribadi):** Besok ya, Bro. Rp 1jt. Jangan sampai telat. _(kalau sudah kenal Anton)_
 
-**Siang:** tanpa event.
+**Siang: Haji Asim (tengkulak) datang lagi**, posisi tengah antrean. Kalimat datang (acak):
+- "Ketemu lagi, Pak. Tawaran saya masih sama, dobel."
+- "Dengar-dengar besok ada setoran ya, Pak? Uang dobel lumayan lho."
+
+Kalimat setelah dilayani dan akibatnya sama dengan hari 9.
 
 ## Hari 14
 
