@@ -227,6 +227,8 @@ Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk
 | 30 | | Tanpa tamu, langsung evaluasi: Teladan, OK, atau dimutasi ke Papua. Gaji hari 25 dirapel | — |
 
 
+**Setoran mingguan naik:** hari 7 Rp 650rb, 14 Rp 700rb, 21 Rp 750rb, 28 Rp 800rb.
+
 ## Rencana hari 16–20 (disepakati 5 Des 2026, belum di prototipe)
 
 | Hari | Event |
