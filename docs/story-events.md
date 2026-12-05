@@ -15,7 +15,7 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 
 | Hari | Tamu | Yang dibuka besok (atau malam itu) |
 | --- | --- | --- |
-| 1 | Petugas kabupaten (tamu pertama): aturan dari kabupaten, gajian tiap 5 hari, setoran tiap 7 hari Rp 750 ribu, evaluasi hari 30 | Tutorial kontrak |
+| 1 | Petugas Agrinanas (tamu pertama): aturan dari Agrinanas, gajian tiap 5 hari, setoran tiap 7 hari Rp 750 ribu, evaluasi hari 30 | Tutorial kontrak |
 | 1 | Pak Kades (tamu kedua): ikuti aturan, taruh barang di meja untuk dijual, kiriman stok tiap pagi | Tutorial toko |
 | 2 | Bu Sumi minta kasbon (masih boleh) | Event bersambung pertama |
 | 2 | Pak Kades: "Besok Mbak Rini mulai bantu, Dik. Dia pegang beras." | Pegawai pertama, tombol − + |
@@ -23,14 +23,14 @@ Setiap hal baru dikenalkan tamu sehari sebelumnya. Lihat juga tabel aturan berta
 | 3 | Bu Tejo minta beras 8 kg, lalu Pak RT: "Itu kan ada batasnya, Dik. Coba buka bukunya, tunjukin." | Tunjuk aturan di buku |
 | 3 | Pak Kades: "Teh Imas mau bantu pegang minyak." | Pegawai kedua |
 | 3 | Anton mampir: DP Rp 1 jt hari 14 | Kas Pribadi dan target DP |
-| 4 | Petugas kabupaten: "Kemarin banyak yang ngutang ya, Pak? Mulai besok wajib kontan. Besok saya datang lagi, sekalian gajian." | Aturan bayar kontan, petugas kabupaten dan gaji |
+| 4 | Petugas Agrinanas: "Kemarin banyak yang ngutang ya, Pak? Mulai besok wajib kontan. Besok saya datang lagi, sekalian gajian." | Aturan bayar kontan, petugas Agrinanas dan gaji |
 | 5 | Mas Gilang: "Gaji belum cair? Ikut saya jadi admin olshop, malam doang." | Opsi malam: kerja online |
-| 5 | Petugas kabupaten (setelah gaji): "Oh iya, minyak lagi langka. Mulai besok dibatasi." | Aturan batas minyak |
+| 5 | Petugas Agrinanas (setelah gaji): "Oh iya, minyak lagi langka. Mulai besok dibatasi." | Aturan batas minyak |
 | 6 | Pak Kades: "Malam ini main ke rumah dong, Dik." | Opsi malam: silaturahmi |
 | 6 | Ormas minta beras gratis "buat posko" | Ormas: penolakan dihitung, akibatnya makin berat |
 | 6 | Pak Kades: "Besok setoran perdana ya. Siapin kasnya." | Popup setoran |
-| 7 | Petugas kabupaten: "Besok ada kiriman telur. Tolong dijual." | Telur mulai dijual |
-| 9 | Petugas kabupaten: "Kiriman minyak minggu ini dipotong, cuma 8 liter." | Stok terbatas |
+| 7 | Petugas Agrinanas: "Besok ada kiriman telur. Tolong dijual." | Telur mulai dijual |
+| 9 | Petugas Agrinanas: "Kiriman minyak minggu ini dipotong, cuma 8 liter." | Stok terbatas |
 | 10 | Asep: "Besok saya izin TikTok live ya, Pak." | Twist harian pertama |
 | 12 | Pak Darto: "Ada orang kota nanya-nanya borong beras, Dik." | Tengkulak (Haji Asim) |
 | 12 | Pak RT: "Kopdes kemarin hampir kemalingan. Ikut ronda, Dik?" | Opsi malam: ronda |
@@ -147,7 +147,7 @@ Hadiah uang masuk ke **Kas Pribadi**. Muncul sebagai tamu keputusan dengan pilih
 - Pembeli menyelipkan uang: "Buat rokok, Pak. Besok saya beli minyak 10 liter ya." Tengkulak: "Amplop kecil buat Bapak, asal stok disisain buat saya." Pak Kades: "Ini uang lelah, Dik. Laporan kopdes yang bagus-bagus aja ya."
 - Terima → Kas Pribadi +, dan muncul entri di tab **Catatan** ("Pak Joko titip uang, besok mau minyak 10 L").
   - Besoknya dia datang. Dilayani melebihi aturan → pelanggaran. Ditolak → "Lho, kemarin udah terima!" dan dia mengadu di grup WA (Kepuasan −).
-  - Sogokan yang diterima ikut tercatat dan bisa ketahuan petugas kabupaten hari 25, atau langsung viral kalau diterima saat Asep live.
+  - Sogokan yang diterima ikut tercatat dan bisa ketahuan petugas Agrinanas hari 25, atau langsung viral kalau diterima saat Asep live.
 - Tolak → Integritas +, pembeli kesal.
 - Bikin ketagihan: tiap sogokan menambah uang tiket Anton, tapi menjebak pemain di keputusan berikutnya.
 
@@ -187,15 +187,15 @@ Variasi yang lucu: Pak Ujang minta tambahan padahal tidak pernah kerja, dan Asep
 
 ## 5. Draft jadwal 30 hari
 
-Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk besok. 💰 = petugas kabupaten (gajian), 🏛️ = setoran, ✈️ = Anton, 💸 = pinjol.
+Kasar, untuk didiskusikan. "→" berarti tamu hari itu mengenalkan sesuatu untuk besok. 💰 = petugas Agrinanas (gajian), 🏛️ = setoran, ✈️ = Anton, 💸 = pinjol.
 
 | Hari | Aturan aktif (baru) | Tamu dan event | Twist |
 | --- | --- | --- | --- |
-| 1 | Layani sesuai permintaan | Tamu tutorial: petugas kabupaten (kontrak), lalu Pak Kades (cara kerja toko). Pembeli sedikit, belum ada pegawai, semua disiapkan sendiri | — |
+| 1 | Layani sesuai permintaan | Tamu tutorial: petugas Agrinanas (kontrak), lalu Pak Kades (cara kerja toko). Pembeli sedikit, belum ada pegawai, semua disiapkan sendiri | — |
 | 2 | | Bu Sumi kasbon (masih boleh). → Pak Kades: Mbak Rini, batas beras | — |
 | 3 | Beras maks | Mbak Rini masuk. Bu Tejo beli melebihi batas → Pak RT ajari tunjuk aturan. ✈️ Anton: DP Rp 1 jt hari 14 | — |
-| 4 | | Teh Imas masuk. Bu Sumi bayar lebih (kalau dipercaya). Pak Darto bayar duluan (Catatan). → petugas kabupaten: wajib kontan dan petugas kabupaten besok | — |
-| 5 | Bayar kontan | 💰 Gaji (petugas kabupaten sekalian kabari minyak dibatasi besok). Bu Darto ambil. Pembeli minta kasbon pertama yang harus ditolak. → Mas Gilang: kerja online | — |
+| 4 | | Teh Imas masuk. Bu Sumi bayar lebih (kalau dipercaya). Pak Darto bayar duluan (Catatan). → petugas Agrinanas: wajib kontan dan petugas Agrinanas besok | — |
+| 5 | Bayar kontan | 💰 Gaji (petugas Agrinanas sekalian kabari minyak dibatasi besok). Bu Darto ambil. Pembeli minta kasbon pertama yang harus ditolak. → Mas Gilang: kerja online | — |
 | 6 | Minyak maks | Mbah Inah sakit. Ormas minta beras. → Pak Kades: silaturahmi, setoran besok | — |
 | 7 | | 🏛️ Setoran 1. Pak Ujang gabung. → telur | — |
 | 8 | Telur | Telur mulai dijual. Anton (tamu kedua): sisihkan dikit. Pak Bondan menyogok | — |

@@ -4,7 +4,7 @@ Status: prototipe di `index.html` mencakup hari 1–10 dan mengikuti [`prototype
 
 ## Premis
 
-Kamu manajer Koperasi Desa Merah Putih di Desa Sukamundur, desa terpencil. Setiap hari kamu melayani antrean warga di meja kasir, menegakkan aturan kabupaten yang berganti tiap hari, lalu membayar tagihan di malam hari. Gaji manajer selalu "masih diproses".
+Kamu manajer Koperasi Desa Merah Putih di Desa Sukamundur, desa terpencil. Setiap hari kamu melayani antrean warga di meja kasir, menegakkan aturan Agrinanas yang berganti tiap hari, lalu membayar tagihan di malam hari. Gaji manajer selalu "masih diproses".
 
 - **Gaya:** pixel art ala Kairosoft, satire jenaka berbasis meme kopdes.
 - **Loop:** sempit dan ditulis tangan per hari, ala *Papers, Please*.
@@ -27,15 +27,15 @@ Hal lain (budi ke Kades, penolakan pungli, siapa yang pernah diberi gratis) dica
 
 Tidak ada teks tutorial. Setiap mekanik, aturan, pegawai, barang baru, atau opsi malam yang baru dikenalkan oleh **tamu sehari sebelumnya**. Tamu ngobrol 2–3 halaman (termasuk alasan lucunya), lalu yang baru itu berlaku mulai besok atau malam itu. Pemain selalu punya jeda satu malam untuk bersiap: bayar gaji, sisihkan kas, atau tidak.
 
-**Petugas kabupaten** adalah satu karakter dengan banyak peran: tutorial hari 1, mengumumkan aturan baru dan kiriman barang, serta datang tiap 5 hari untuk review dan gajian. Tidak ada karakter "inspektur" terpisah.
+**Petugas Agrinanas** adalah satu karakter dengan banyak peran: tutorial hari 1, mengumumkan aturan baru dan kiriman barang, serta datang tiap 5 hari untuk review dan gajian. Tidak ada karakter "inspektur" terpisah.
 
-Contoh: petugas kabupaten datang di hari 7, "Pak, besok ada kiriman telur. Tolong dijual." Besoknya telur mulai dijual. **(rencana)**
+Contoh: petugas Agrinanas datang di hari 7, "Pak, besok ada kiriman telur. Tolong dijual." Besoknya telur mulai dijual. **(rencana)**
 
 ### Yang belum dikenalkan tidak boleh kelihatan
 
 Pemain di awal tidak tahu akan ada pegawai, telur, gaji, atau kabur. Jadi UI hanya menampilkan apa yang sudah dikenalkan:
 
-- **Hari 1 tanpa layar pagi.** Game langsung mulai dari siang, karena dua tamu tutorial (petugas kabupaten, lalu Pak Kades) yang menjelaskan semuanya. Layar pagi muncul mulai hari 2.
+- **Hari 1 tanpa layar pagi.** Game langsung mulai dari siang, karena dua tamu tutorial (petugas Agrinanas, lalu Pak Kades) yang menjelaskan semuanya. Layar pagi muncul mulai hari 2.
 - **Layar pagi hari-hari awal sederhana.** Tidak ada bagian pegawai sebelum pegawai pertama dikenalkan (Pak Kades hari 2, Mbak Rini masuk hari 3). Tidak ada kotak telur sebelum telur dikenalkan (hari 7, dijual mulai hari 8). Tidak ada baris target Anton sebelum Anton datang.
 - **Siang:** baris Telur baru muncul hari 8. Tombol − + baru muncul di baris yang sudah ada pegawainya.
 - **Buku harian:** tab Catatan muncul setelah catatan pertama (hari 2, utang Bu Sumi), tab Pegawai setelah pegawai pertama.
@@ -52,8 +52,8 @@ Hindari istilah teknis dan istilah yang membocorkan mekanik masa depan:
 
 ### Hari 1: dua tamu tutorial (rencana)
 
-1. **Petugas kabupaten** (tamu pertama): menjelaskan kontrak. Ada aturan dari kabupaten (hari ini cuma layani sesuai permintaan pembeli), gajian tiap 5 hari, setoran tiap 7 hari sebesar Rp 650 ribu (angka masih bisa diatur), dan evaluasi di hari 30.
-2. **Pak Kades** (tamu kedua): mengajari cara kerja toko. Ikuti aturan, taruh barang di meja lalu serahkan untuk dijual, dan tiap pagi ada kiriman stok dari kabupaten.
+1. **Petugas Agrinanas** (tamu pertama): menjelaskan kontrak. Ada aturan dari Agrinanas (hari ini cuma layani sesuai permintaan pembeli), gajian tiap 5 hari, setoran tiap 7 hari sebesar Rp 650 ribu (angka masih bisa diatur), dan evaluasi di hari 30.
+2. **Pak Kades** (tamu kedua): mengajari cara kerja toko. Ikuti aturan, taruh barang di meja lalu serahkan untuk dijual, dan tiap pagi ada kiriman stok dari gudang Agrinanas.
 
 ### Hari 30: langsung evaluasi (rencana)
 
@@ -66,7 +66,7 @@ Hari 30 tidak ada pagi, siang, atau tamu. Setelah malam hari 29, game langsung m
    - Halaman 2, "Sebelum buka": stok kiriman hari ini (jumlah dan harga), kartu cerita kuning untuk momen baru (pegawai baru, barang baru), perkiraan pembeli plus kabar tamu, kabar pagi, dan status pegawai (Hadir, Telat, Bolos, Grup WA).
 2. **Siang:** antrean pembeli dan tamu di meja kasir.
    - **Paling banyak 8 pengunjung per hari**, termasuk tamu cerita. Jangan sampai 10.
-   - **Tamu penting selalu datang pertama:** petugas kabupaten di hari gajian (5, 10, 15, 20, 25) dan Pak Kades di hari setoran (7, 14, 21, 28).
+   - **Tamu penting selalu datang pertama:** petugas Agrinanas di hari gajian (5, 10, 15, 20, 25) dan Pak Kades di hari setoran (7, 14, 21, 28).
    - **Setoran diingatkan lewat grup WA sehari sebelumnya**, misalnya Pak Kades di hari 6: "Besok setoran perdana ya, Dik." 
 3. **Malam:** catatan harian, buku kas, tagihan, dan satu kegiatan malam.
 
@@ -109,9 +109,9 @@ Semua transaksi di meja dinilai dengan dua pertanyaan yang sama, termasuk kasbon
 
 ### Minta gratis atau kasbon
 
-Kasbon = minta gratis dengan alasan. Petugas kabupaten di hari 3: "Kasbon itu cuma alasan minta gratis, Pak. Nggak bakal dibayar." Yang benar-benar kembali membayar hanya event cerita (Bu Sumi), jadi catatan utang hanya ada untuk event itu. Kasbon warga biasa tidak dicatat dan tidak ada gosip WA. Setelah dikasih (hari mana pun), warga biasa keceplosan bahwa mereka tidak akan bayar, misalnya "Wah, polos banget Pak Manajer ini" atau kalimat khusus per karakter (Bu Yati: "Jangan bilang Bu Tejo ya. Dia juga belum saya bayar."). Ini foreshadow di hari 1–2 dan menegaskan omongan petugas di hari 3.
+Kasbon = minta gratis dengan alasan. Petugas Agrinanas di hari 3: "Kasbon itu cuma alasan minta gratis, Pak. Nggak bakal dibayar." Yang benar-benar kembali membayar hanya event cerita (Bu Sumi), jadi catatan utang hanya ada untuk event itu. Kasbon warga biasa tidak dicatat dan tidak ada gosip WA. Setelah dikasih (hari mana pun), warga biasa keceplosan bahwa mereka tidak akan bayar, misalnya "Wah, polos banget Pak Manajer ini" atau kalimat khusus per karakter (Bu Yati: "Jangan bilang Bu Tejo ya. Dia juga belum saya bayar."). Ini foreshadow di hari 1–2 dan menegaskan omongan petugas di hari 3.
 
-### Aturan kabupaten bertahap (rencana)
+### Aturan Agrinanas bertahap (rencana)
 
 Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Layani sesuai permintaan pembeli"**. Kasbon masih boleh di hari-hari awal, cocok dengan cerita Bu Sumi. Aturan **"Wajib bayar kontan"** (mencakup kasbon dan gratis) baru datang di hari 5. Aturan baru ditambahkan paling banyak satu tiap 2–3 hari, selalu dikenalkan tamu sehari sebelumnya, dan tampil dengan tanda BARU di papan kapur dan buku harian selama 2 hari.
 
@@ -119,10 +119,10 @@ Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Layani sesuai pe
 | --- | --- | --- | --- |
 | 1 | — | Layani sesuai permintaan pembeli | Menyiapkan pesanan, kasbon masih boleh |
 | 3 | Pak Kades | Beras maks 5 kg/orang | Batas jumlah, tunjuk aturan |
-| 5 | Petugas kabupaten | Wajib bayar kontan | Menolak kasbon dan gratis |
-| 6 | Petugas kabupaten | Minyak maks 2 L/orang | Dua batas sekaligus |
+| 5 | Petugas Agrinanas | Wajib bayar kontan | Menolak kasbon dan gratis |
+| 6 | Petugas Agrinanas | Minyak maks 2 L/orang | Dua batas sekaligus |
 | 14 | Pak RT | Dilarang beli untuk dijual lagi | Membaca ucapan pembeli |
-| 17 | Petugas kabupaten | Lansia boleh beras 2× batas | Pengecualian aturan |
+| 17 | Petugas Agrinanas | Lansia boleh beras 2× batas | Pengecualian aturan |
 | 20 | Camat (WA) | Satu orang sekali belanja per hari | Mengingat siapa yang sudah datang |
 | 24+ | Campuran | Aturan dicabut dan ditukar | Tetap waspada |
 
@@ -148,7 +148,7 @@ Tombol kuning di meja membuka **Buku harian** dengan tiga tab. Tab Harga dihapus
 
 ### Warna kata meter
 
-Kata **Integritas** di teks mana pun (dialog, catatan, popup) memakai warna biru seperti bar-nya di HUD, dan **Kepuasan** memakai kuning (sebagai sorotan di belakang teks gelap supaya terbaca). Petugas kabupaten mengingatkan Integritas tiap gajian, Pak Kades sesekali mengingatkan Kepuasan warga.
+Kata **Integritas** di teks mana pun (dialog, catatan, popup) memakai warna biru seperti bar-nya di HUD, dan **Kepuasan** memakai kuning (sebagai sorotan di belakang teks gelap supaya terbaca). Petugas Agrinanas mengingatkan Integritas tiap gajian, Pak Kades sesekali mengingatkan Kepuasan warga.
 
 ### Hari dan tanggal
 
@@ -175,13 +175,13 @@ Prototipe sekarang (hari 1–10):
 | --- | --- |
 | 2 | Pak Kades: Mbak Rini besok, beras dibatasi |
 | 3 | Bu Tejo kasbon, Pak RT mengajari buku harian, Anton (target tiket) |
-| 4 | Bu Sumi kasbon, Pak Darto bayar duluan untuk istrinya, Pak Kades: petugas kabupaten besok |
-| 5 | Petugas kabupaten (gajian), Bu Darto mengambil yang sudah dibayar, Mas Gilang (kerja online), petugas kabupaten (minyak dibatasi) |
+| 4 | Bu Sumi kasbon, Pak Darto bayar duluan untuk istrinya, Pak Kades: petugas Agrinanas besok |
+| 5 | Petugas Agrinanas (gajian), Bu Darto mengambil yang sudah dibayar, Mas Gilang (kerja online), petugas Agrinanas (minyak dibatasi) |
 | 6 | Bu Sumi bayar (kalau dipercaya), Mbah Inah sakit, ormas minta beras, Pak Kades (silaturahmi, setoran besok) |
-| 7 | Pak Ujang gabung, petugas kabupaten (telur besok), setoran perdana |
+| 7 | Pak Ujang gabung, petugas Agrinanas (telur besok), setoran perdana |
 | 8 | Pak Bondan menyogok, Pak Darto: ada tengkulak (Haji Asim) |
 | 9 | Pak Bondan menagih janji, tengkulak, cucu Mbah Inah (hadiah), Mbak Rini minta tambahan |
-| 10 | Petugas kabupaten (gajian), penipu "sudah dibayar" |
+| 10 | Petugas Agrinanas (gajian), penipu "sudah dibayar" |
 
 Jadwal tamu 30 hari (pengenalan mekanik, event bersambung) ada di [`story-events.md`](story-events.md).
 
@@ -221,7 +221,7 @@ Mekanik toko tutup di tengah hari dihapus dulu. Semua pengunjung di antrean sela
 
 ## Gaji manajer (rencana)
 
-Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas kabupaten datang sebagai tamu keputusan: me-review 5 hari terakhir lalu membayar gaji ke **Kas Pribadi**. Kedatangannya dikabarkan sehari sebelumnya ("Besok petugas kabupaten datang, Dik. Rapikan toko.").
+Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas Agrinanas datang sebagai tamu keputusan: me-review 5 hari terakhir lalu membayar gaji ke **Kas Pribadi**. Kedatangannya dikabarkan sehari sebelumnya ("Besok petugas Agrinanas datang, Dik. Rapikan toko.").
 
 - **Gaji pokok:** sekitar Rp 600 ribu per 5 hari.
 - **Evaluasi 3 hal:** (1) ada pelanggaran dalam 5 hari terakhir, (2) listrik dan kebersihan lunas hari itu, (3) semua pegawai digaji tiap malam selama 5 hari terakhir (pegawai yang sudah mundur tidak dihitung).
@@ -251,7 +251,7 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) petugas kabupaten datang sebagai tamu keput
 
 Twist-nya: pemain yang meminjam di hari 21 mengandalkan gaji hari 25 untuk melunasi di hari 26, padahal gaji itu telat.
 
-Petugas kabupaten (gajian) menggantikan sidak acak. Kode sidak sudah dihapus dari prototipe. "Sisihkan dikit" tidak pernah ketahuan.
+Petugas Agrinanas (gajian) menggantikan sidak acak. Kode sidak sudah dihapus dari prototipe. "Sisihkan dikit" tidak pernah ketahuan.
 
 ## Dua kas (diputuskan)
 
@@ -276,7 +276,7 @@ Gaji tidak dibayar: 1 kali telat masuk, 2 kali bolos, 3 kali mundur (Asep bikin 
 ## Malam
 
 - **Catatan harian:** hanya menyebut kejadian yang pasti terjadi hari itu: berapa kali melanggar aturan, berapa orang ditolak, berapa pembeli pulang dengan belanjaan kurang. Kalau tidak ada semuanya, "Semua pembeli dilayani sesuai aturan." Ditambah satu kalimat flavour acak.
-- **Buku kas:** bisa dijumlah dari atas ke bawah: kas pagi, penjualan hari ini, setoran atau pengeluaran siang lain (kalau ada), tagihan, sisihkan dikit (kalau dicentang), lalu sisa kas. Sisa stok tidak dijual: dikembalikan ke kabupaten (dijelaskan petugas hari 1), jadi tawaran tengkulak lebih menggoda.
+- **Buku kas:** bisa dijumlah dari atas ke bawah: kas pagi, penjualan hari ini, setoran atau pengeluaran siang lain (kalau ada), tagihan, sisihkan dikit (kalau dicentang), lalu sisa kas. Sisa stok tidak dijual: dikembalikan ke gudang Agrinanas (dijelaskan petugas hari 1), jadi tawaran tengkulak lebih menggoda.
 - **Tagihan:** listrik, kebersihan, gaji per pegawai, uang keamanan ormas (hanya di malam setelah ormas memintanya, opsional). Listrik atau kebersihan nunggak menurunkan Kepuasan, dan dihitung sebagai poin gagal saat gajian (bonus hilang atau gaji dipotong).
 - **Sisihkan dikit** (dikenalkan Anton sebagai tamu kedua hari 8): tetap Rp 50 ribu per malam pindah dari Kas Kopdes ke Kas Pribadi. Tidak mengurangi Integritas dan tidak pernah ketahuan; hanya jadi flavour di epilog ending kabur.
 - **Kegiatan malam:** di awal hanya **Tidur**. Opsi lain terbuka setelah dikenalkan tamu **(rencana)**:
@@ -346,7 +346,7 @@ Kalau pemain sudah memegang tiket tapi tidak kabur, ending evaluasi diberi baris
 - Terapkan aturan bertahap, tamu pengenalan, opsi malam terkunci, dan capek baru ke prototipe.
 - Twist harian dan event bersambung dari [`story-events.md`](story-events.md).
 - Tengkulak ikut dibatasi otomatis saat aturan batas per orang ditunjuk.
-- Perluasan ke 30 hari dengan setoran mingguan dan petugas kabupaten hari 25.
+- Perluasan ke 30 hari dengan setoran mingguan dan petugas Agrinanas hari 25.
 
 
 ## Telur retak (hiasan)
@@ -380,5 +380,5 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 - Kiriman harian (dipotong kuota, termasuk telur), bertahap:
   - Hari 1–2: semua permintaan termasuk gratis/kasbon × 1,25 + 1 (gratis masih boleh, jadi tidak bikin kehabisan).
   - Hari 3–5: pesanan pembeli yang bayar × 1,25 + 1 (memberi 1–2 gratis masih aman).
-  - Hari 6+: pesanan pembeli yang bayar × 1,1 + 1. Pemicunya Pak Kades hari 6: "Minyak lagi langka. Kiriman dari kabupaten mulai dikurangi." sekaligus aturan minyak maks 2 L.
-  - Ormas dan tengkulak tidak pernah dihitung, jadi memberi mereka mengambil jatah pembeli lain. Di hari 1 petugas kabupaten bilang: "Kirimannya terbatas, Pak. Tugas Pak Manajer untuk atur agar semua warga kebagian." (tanpa menyebut rumusnya).
+  - Hari 6+: pesanan pembeli yang bayar × 1,1 + 1. Pemicunya Pak Kades hari 6: "Minyak lagi langka. Kiriman dari Agrinanas mulai dikurangi." sekaligus aturan minyak maks 2 L.
+  - Ormas dan tengkulak tidak pernah dihitung, jadi memberi mereka mengambil jatah pembeli lain. Di hari 1 petugas Agrinanas bilang: "Kirimannya terbatas, Pak. Tugas Pak Manajer untuk atur agar semua warga kebagian." (tanpa menyebut rumusnya).

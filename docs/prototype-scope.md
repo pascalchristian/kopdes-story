@@ -20,13 +20,15 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 ### Hari 1
 - **Tanpa layar pagi.** Langsung mulai siang. Aturan pertama ("Kasih sesuai pesanan") dikenalkan Pak Kades; kasbon masih boleh.
 - **Siang:**
-  1. **Petugas kabupaten** (tamu pertama), 6 kalimat:
-     - "Selamat pagi, Pak Manajer! Saya dari kabupaten. Selamat bergabung di Kopdes Merah Putih Sukamundur."
-     - "Bapak lulusan pelatihan loncat ring api kemarin, kan? Bagus. Di sini apinya lebih panas, Pak: ibu-ibu antre minyak."
-     - "Kontraknya 30 hari. Kiriman barang datang tiap pagi, jumlahnya terbatas. Tugas Bapak atur supaya semua warga kebagian."
-     - "Kabupaten menilai Integritas Bapak, bar biru di atas. Patuh aturan, naik. Kalau habis, Bapak dipecat. Nggak ada remedial loncat api."
+  1. **Petugas Agrinanas** (tamu pertama), 8 kalimat:
+     - "Selamat pagi, Pak Manajer! Saya Area Supervisor dari PT Agrinanas Pangan Nusantara."
+     - "Kami BUMN yang ditunjuk langsung untuk mengurus kopdes se-Indonesia. ...Bukan, Pak. Bukan ngurus nanas. Kopdes."
+     - "Bapak lulusan pelatihan loncat ring api kemarin, kan? Bagus. Di sini apinya lebih panas: ibu-ibu antre minyak."
+     - "Kontraknya 30 hari. Kiriman dari gudang Agrinanas datang tiap pagi, jumlahnya terbatas. Atur supaya semua warga kebagian."
+     - "Barang yang nggak laku sore hari balik ke gudang, Pak. Nggak jadi uang."
+     - "KPI utama Bapak: Integritas, bar biru di atas. Patuh SOP, naik. Kalau habis, kami terpaksa offboarding Bapak."
      - "Angka di kanan atas itu kas kopdes, modalnya 100 ribu. Tiap 7 hari setor 650 ribu ke Pak Kades."
-     - "Gaji Bapak saya antar tiap 5 hari. Semangat, Pak! Manajer sebelumnya cuma tahan dua minggu." 
+     - "Gaji Bapak saya antar tiap 5 hari. Semangat, Pak! Manajer sebelumnya cuma tahan dua minggu."
   2. **Pak Kades** (tamu kedua), politisi desa yang memikirkan citra, 6 kalimat:
      - "Dik! Akhirnya ada manajer. Selamat datang di kopdes kebanggaan Sukamundur. Nanti foto bareng ya, buat baliho."
      - "Gampang kok. Pembeli minta apa, tekan Siapkan, barangnya ada di meja. Serahkan pakai panah merah."
@@ -48,10 +50,10 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 - **Aturan baru:** wajib bayar kontan.
 - **Pagi, grup WA:** Bu Haji Romlah mengeluh utang arisan Bu Wiwin tiga bulan tidak dibayar dan orangnya pindah; Bu Tejo: "Bilangnya 'besok' terus, besoknya nggak pernah datang."; Pak RT: "Ibu-ibu, ini grup warga, bukan grup arisan." (3 pesan). Papan aturan menandai "Wajib bayar kontan" BARU.
 - **Siang:**
-  1. **Petugas kabupaten** (tamu pertama):
-     - "Pak, kabupaten dapat laporan banyak kopdes yang ngasih kasbon."
+  1. **Petugas Agrinanas** (tamu pertama):
+     - "Pak, kantor pusat dapat laporan banyak kopdes yang ngasih kasbon."
      - "Kasbon itu cuma alasan minta gratis, Pak. Nggak bakal dibayar."
-     - "Makanya mulai hari ini wajib kontan. Saya tulis di tab Aturan, di buku harian Bapak." (titik merah di tombol kuning muncul di kalimat ini)
+     - "Makanya mulai hari ini wajib kontan. SOP-nya sudah saya update di tab Aturan, di buku harian Bapak." (titik merah di tombol kuning muncul di kalimat ini)
      - "Kalau ada yang minta kasbon atau gratis, buka bukunya, tunjuk aturannya. Biar warga tahu itu aturan, bukan Bapak pelit." 
   2. **Bu Yati** minta kasbon, jadi latihan pertama menunjuk aturan kontan.
 - **Malam:** biasa.
@@ -68,7 +70,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 
 ### Hari 5
 - **Siang:**
-  1. 💰 **Petugas kabupaten** (tamu pertama, gajian): rekap pelanggaran, gaji masuk ke **Kas Pribadi**. Dia mengingatkan: "Jaga terus Integritas Bapak. Makin sering melanggar, makin kecil gajinya." Chip Kas Pribadi muncul di HUD bersama popup "Sekarang ada dua kas".
+  1. 💰 **Petugas Agrinanas** (tamu pertama, gajian): rekap pelanggaran, gaji masuk ke **Kas Pribadi**. Dia mengingatkan: "Jaga terus Integritas Bapak. Makin sering melanggar, makin kecil gajinya." Chip Kas Pribadi muncul di HUD bersama popup "Sekarang ada dua kas".
   2. **Bu Darto:** "Coba dicek catatannya, Pak. Suami saya sudah bayar." Pemain menunjuk Catatan.
   3. **Anton:** "Ikut gw ke Jepang, bro. DP dulu Rp 1jt, hari 14 gw ambil." Target DP muncul di layar pagi dan di Kantong Pribadi.
 - **Malam:** Kantong Pribadi muncul di layar malam.
@@ -92,7 +94,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 ### Hari 8
 - **Pagi:** kotak telur muncul di stok kiriman.
 - **Siang:**
-  1. **Petugas kabupaten** (tamu pertama): "Mulai hari ini kopdes jual telur dari kabupaten. Harganya 2 ribu sebutir." Baris Telur muncul dengan tombol Siapkan.
+  1. **Petugas Agrinanas** (tamu pertama): "Mulai hari ini kopdes jual telur dari gudang Agrinanas. Harganya 2 ribu sebutir." Baris Telur muncul dengan tombol Siapkan.
   2. **Anton** (tamu kedua, kalau sudah kenal): "Tiap malam sisihin 50 ribu dari kas kopdes. Nggak ada yang ngitung." Membuka "Sisihkan dikit".
   3. **Pak Bondan** (juragan katering, karakter khusus event ini) menyogok Rp 50rb: "Besok saya mau beli minyak 4 liter ya. Buat hajatan anak saya." Kalau diterima, catatan: "Pak Bondan kasih amplop Rp 50rb, minta minyak 4 L hari 9."
   4. **Pak Darto** (tamu): "Dik, kemarin ada orang kota nanya-nanya ke rumah saya. Mau borong beras katanya, bayar dobel. Hati-hati, nanti warga nggak kebagian." Aba-aba sebelum tengkulak datang di hari 9.
@@ -109,7 +111,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 
 ### Hari 10
 - **Siang:**
-  1. 💰 **Petugas kabupaten** (tamu pertama, gajian kedua).
+  1. 💰 **Petugas Agrinanas** (tamu pertama, gajian kedua).
   2. **Asep** (tamu kedua): "Saya Asep, mulai hari ini pegang telur. Besok saya izin TikTok live ya, Pak."
   3. **Teh Euis** mengaku "kemarin sudah dibayar adik saya", padahal tidak ada di Catatan.
 - **Malam:** baris gaji Asep, lalu layar pratinjau evaluasi.
@@ -126,7 +128,7 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
 Angka batas tidak berubah setelah diumumkan.
 
 ## Pengingat meter
-- **Petugas kabupaten** mengingatkan Integritas setiap gajian (hari 5 dan 10).
+- **Petugas Agrinanas** mengingatkan Integritas setiap gajian (hari 5 dan 10).
 - **Pak Kades** sesekali mengingatkan Kepuasan warga: di hari 6 dan 7, dan di grup WA kalau Kepuasan sedang rendah (misalnya di bawah 40: "Dik, warga banyak yang ngeluh nih").
 
 ## Aturan umum hari 1–10
@@ -153,7 +155,7 @@ Angka batas tidak berubah setelah diumumkan.
 - **Chip dompet di HUD** (mulai hari 5) berdampingan tanpa jarak.
 - **Catatan di buku harian** tidak menampilkan "hari x" di sisi kanan. Setiap catatan menulis sendiri harinya, misalnya "Pak Darto sudah bayar beras 3 kg untuk Bu Darto, diambil hari 5".
 
-## Gajian petugas kabupaten (hari 5, 10, ...)
+## Gajian petugas Agrinanas (hari 5, 10, ...)
 
 Petugas mengecek tiga hal:
 
@@ -177,7 +179,7 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 - Hari 3, petugas menambah aturan wajib kontan di tab **Aturan** (tab ini sudah ada sejak hari 1). Papan aturan di layar pagi muncul mulai hari 2.
 - Setiap ada aturan baru (hari 3, 4, 6, 8), tombol kuning dapat titik merah dan tab Aturan diberi tanda sampai dibuka. Begitu juga tab Pegawai kalau ada pegawai telat atau bolos hari itu.
 - Catatan berisi kejadian penting, bukan cuma utang: janji bayar DP ke Anton di hari 14, ancaman ormas, janji Pak Bondan, titipan Pak Darto. Nanti pengingat pinjol juga masuk sini.
-- Kasbon = minta gratis dengan alasan. Mulai hari 3, memberi = melanggar, menolak = taat aturan (lihat penilaian dua dimensi di design.md). Kasbon warga biasa tidak dicatat dan tidak pernah dibayar; petugas kabupaten bilang begitu di hari 3. Hanya Bu Sumi (event cerita) yang dicatat dan kembali membayar di hari 4 dengan bonus Kepuasan +3.
+- Kasbon = minta gratis dengan alasan. Mulai hari 3, memberi = melanggar, menolak = taat aturan (lihat penilaian dua dimensi di design.md). Kasbon warga biasa tidak dicatat dan tidak pernah dibayar; petugas Agrinanas bilang begitu di hari 3. Hanya Bu Sumi (event cerita) yang dicatat dan kembali membayar di hari 4 dengan bonus Kepuasan +3.
 - Barang kurang: pembeli tetap bayar sesuai yang didapat, Kepuasan tetap turun.
 - Barang lebih dari pesanan (tanpa toleransi): melanggar aturan "Kasih sesuai pesanan" yang disebut Pak Kades di hari 1. Integritas −2, Kepuasan +1, stempel MELANGGAR. Pembeli hanya bayar sesuai pesanan dan berkomentar senang.
 - Stempel satu kata: **PAS** hijau, **KURANG** oranye, **DITOLAK** merah (permintaan sah), **MELANGGAR** merah, **DIBATASI** biru, **DITOLAK** biru (permintaan melanggar). Angka detail ada di gelembung dekat tamu.
@@ -216,4 +218,4 @@ Kalau stok satu barang habis, baris barang di layar siang menampilkan label mera
 
 ## Tutorial kas (hari 1)
 
-Petugas kabupaten menjelaskan angka di kanan atas adalah kas kopdes (modal awal 100 ribu, uang jualan masuk ke situ) sebelum menyebut setoran 650 ribu ke Pak Kades tiap 7 hari.
+Petugas Agrinanas menjelaskan angka di kanan atas adalah kas kopdes (modal awal 100 ribu, uang jualan masuk ke situ) sebelum menyebut setoran 650 ribu ke Pak Kades tiap 7 hari.

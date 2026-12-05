@@ -7,7 +7,7 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
 ### Manajer Kopdes (kamu)
 - **Peran:** manajer Koperasi Desa Merah Putih di Desa Sukamundur, kontrak 30 hari.
 - **Dipanggil:** Pak, Dik, Mas, Bang, A, Le, Nak (tergantung siapa yang bicara).
-- **Situasi:** gaji "masih diproses", desa terpencil, aturan kabupaten berganti terus.
+- **Situasi:** gaji "masih diproses", desa terpencil, aturan Agrinanas berganti terus.
 - **Tujuan:** bertahan sampai evaluasi hari 30, atau kumpulkan uang dan kabur ke Jepang bersama Anton.
 
 ## Penguasa dan pemberi uang
@@ -23,8 +23,8 @@ Daftar karakter utama dan perannya di cerita dan mekanik. Hari mengikuti jadwal 
   - Keponakannya Pak Ujang dipekerjakan di kopdes
 - **Ciri bicara:** "Dik...", "Urusan dinas, Bu."
 
-### Petugas kabupaten
-- **Peran:** satu karakter rangkap untuk semua urusan kabupaten. Tidak ada inspektur terpisah.
+### Petugas Agrinanas
+- **Peran:** satu karakter rangkap untuk semua urusan Agrinanas. Tidak ada inspektur terpisah.
 - **Penampilan:** topi dinas hijau, kacamata hitam tebal, kemeja krem berkerah hijau, bawa map.
 - **Sifat:** birokrat datar, bawa map, sesekali curhat soal anggaran.
 - **Mekanik:**
@@ -126,7 +126,7 @@ Aturan gaji pegawai: 1× telat bayar → telat masuk, 2× → bolos, 3× → mun
 ## Hubungan antar karakter
 
 - **Pak Kades → Pak Ujang:** paman dan keponakan. Tidak menggaji Pak Ujang berarti Pak Kades ikut kesal.
-- **Pak Kades ↔ Petugas kabupaten:** Kades menagih setoran dari kas kopdes, petugas membayar gaji ke kantong pribadi manajer.
+- **Pak Kades ↔ Petugas Agrinanas:** Kades menagih setoran dari kas kopdes, petugas membayar gaji ke kantong pribadi manajer.
 - **Anton ↔ Mas Rendy:** keduanya butuh uang pribadi manajer. Pinjol sengaja datang tepat sebelum Anton menagih.
 - **Bu Tejo ↔ Bu Yati:** saling sindir di grup WA.
 - **Pak Darto ↔ Bu Darto:** suami istri, contoh pertama tab Catatan.
@@ -135,4 +135,4 @@ Aturan gaji pegawai: 1× telat bayar → telat masuk, 2× → bolos, 3× → mun
 
 ## Petugas Agrinanas (5 Des 2026)
 
-Petugas kabupaten diganti menjadi **Petugas Agrinanas**, Area Supervisor dari **PT Agrinanas Pangan Nusantara** (pelesetan BUMN pengelola kopdes). Nada korporat: KPI, SOP, offboarding, "update", "kantor pusat", "SKU baru". Lelucon pembuka: "Bukan, Pak. Bukan ngurus nanas. Kopdes." Aturan, harga, kiriman, dan gaji datang dari Agrinanas; setoran tetap ke Pak Kades.
+Petugas Agrinanas diganti menjadi **Petugas Agrinanas**, Area Supervisor dari **PT Agrinanas Pangan Nusantara** (pelesetan BUMN pengelola kopdes). Nada korporat: KPI, SOP, offboarding, "update", "kantor pusat", "SKU baru". Lelucon pembuka: "Bukan, Pak. Bukan ngurus nanas. Kopdes." Aturan, harga, kiriman, dan gaji datang dari Agrinanas; setoran tetap ke Pak Kades.

@@ -20,7 +20,7 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai di prototipe
 
 | # | Masalah | Usulan awal | Status |
 | --- | --- | --- | --- |
-| B1 | **Integritas dan Kepuasan tidak pernah dijelaskan** (catatan Pascal) | Petugas kabupaten menjelaskan Integritas ("habis = dipecat"), Pak Kades menjelaskan Kepuasan ("habis = didemo"). Bar di HUD berkedip saat disebut | ✅ |
+| B1 | **Integritas dan Kepuasan tidak pernah dijelaskan** (catatan Pascal) | Petugas Agrinanas menjelaskan Integritas ("habis = dipecat"), Pak Kades menjelaskan Kepuasan ("habis = didemo"). Bar di HUD berkedip saat disebut | ✅ |
 | B2 | **Kas Kopdes dan Kas Pribadi tidak jelas** (catatan Pascal). Kas Pribadi tidak terlihat di HUD, di layar malam keduanya bercampur, jadi keputusan soal uang pribadi tidak jelas | HUD dua chip 🏪 Kas Kopdes dan 👛 Kas Pribadi (muncul setelah Anton, angka disingkat). Layar malam dipisah jadi Buku Kas Kopdes dan Kantong Pribadi, "sisihkan dikit" jadi baris pindah 🏪 → 👛. Efek di popup selalu memakai ikon dompet. Dijelaskan petugas (hari 1) dan Anton (hari 3). Perlu mockup | ✅ |
 | B3 | "Ketuk → untuk lanjut" tidak jelas maksudnya tombol merah, bukan kotak dialog | Kotak dialog tamu juga bisa diketuk untuk lanjut, atau teksnya menyebut tombol panah merah | ✅ |
 | B4 | Cara menunjuk aturan diajarkan setelah kasus pertama (Bu Tejo 8 kg) | Pak RT datang sebelum Bu Tejo, atau Bu Tejo menunggu sampai diajari | ✅ |
@@ -51,7 +51,7 @@ Status: ⬜ belum · 🟨 sedang dibahas · ✅ selesai di prototipe
 
 | # | Keputusan | Status |
 | --- | --- | --- |
-| F1 | Petugas kabupaten di hari gajian selalu jadi tamu pertama, tidak muncul di tengah | ✅ |
+| F1 | Petugas Agrinanas di hari gajian selalu jadi tamu pertama, tidak muncul di tengah | ✅ |
 | F2 | Setoran juga jadi tamu pertama, dan diingatkan lewat grup WA sehari sebelumnya | ✅ |
 | F3 | Hapus mekanik toko tutup di tengah hari | ✅ |
 | F4 | Paling banyak 8 pengunjung per hari, termasuk tamu cerita | ✅ |
