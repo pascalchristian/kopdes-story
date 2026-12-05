@@ -180,7 +180,7 @@ Prototipe sekarang (hari 1–10):
 | 6 | Bu Sumi bayar (kalau dipercaya), Mbah Inah sakit, ormas minta beras, Pak Kades (silaturahmi, setoran besok) |
 | 7 | Pak Ujang gabung, petugas Agrinanas (telur besok), setoran perdana |
 | 8 | Pak Bondan menyogok, Pak Darto: ada tengkulak (Haji Asim) |
-| 9 | Pak Bondan menagih janji, tengkulak, cucu Mbah Inah (hadiah), Mbak Rini minta tambahan |
+| 9 | Pak Bondan menagih janji, tengkulak, cucu Mbah Inah (hadiah), Mbak Rini pamit izin ambil rapor |
 | 10 | Petugas Agrinanas (gajian), penipu "sudah dibayar" |
 
 Jadwal tamu 30 hari (pengenalan mekanik, event bersambung) ada di [`story-events.md`](story-events.md).

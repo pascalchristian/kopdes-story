@@ -213,10 +213,10 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. **Pembeli cerita** = pem
 **Siang**
 
 1. **Mbak Rini** (tamu) _(muncul kalau: Mbak Rini belum mundur)_
-   - "Pak, maaf mau ngomong sebentar."
-   - "Anak saya masuk SD, seragamnya mahal. Malam ini boleh minta tambahan Rp 30rb?"
-   - "Kalau nggak bisa, besok saya izin dulu ya, ngurus sendiri."
-   - _Malam itu muncul baris "Tambahan Mbak Rini (seragam anak)". Kalau tidak dibayar, hari 10 Mbak Rini izin: "Maaf Pak, ngurus seragam anak sendiri."_
+   - "Pak, maaf ganggu sebentar."
+   - "Besok saya izin nggak masuk ya. Mau ambil rapor anak, ini rapor pertamanya."
+   - "Izin resmi lho, Pak, bukan bolos. Jadi gajinya tetap dibayar ya."
+   - _Hari 10 Mbak Rini pasti tidak masuk (kartu pegawai: "Izin. Ambil rapor anak."). Malam hari 10 barisnya "Gaji Mbak Rini (izin)". Kalau tidak dibayar, dihitung gaji pegawai tidak dibayar saat gajian petugas hari 15._
 2. **Pak Bondan** (pembeli cerita, beli: minyak 4) _(muncul kalau: amplop Pak Bondan diterima)_
    - "Pak, minyak 4 liter ya. Kayak janji kemarin."
    - _Kalau tidak dikasih 4 L: "Lho, kemarin udah terima amplop!" (Kepuasan −4). Besoknya: Pak Bondan di grup WA: "Manajer kopdes terima amplop tapi ingkar janji." Kepuasan −3._

@@ -106,8 +106,8 @@ Spesifikasi prototipe di `index.html`. Desain umum ada di [`design.md`](design.m
   - **Pak Bondan** minta minyak 4 L, padahal batasnya 2 L (hanya kalau sogokannya diterima). Dikasih → pelanggaran. Ditolak → dia ngomel dan hari 10 mengadu di grup WA. Setelah dia datang (dikasih, ditolak, atau pergi), catatan janjinya hilang dari buku harian.
   - **Haji Asim** (tengkulak) mau beli apa saja dengan harga dua kali lipat.
   - **Cucu Mbah Inah** membawa amplop Rp 100rb, kalau Mbah Inah dulu ditolong.
-  - **Mbak Rini** minta tambahan Rp 30rb untuk seragam SD anaknya.
-- **Malam:** baris "Tambahan Mbak Rini". Kalau tidak dibayar, hari 10 dia bolos.
+  - **Mbak Rini** pamit: besok (hari 10) izin ambil rapor anak, izin resmi jadi tetap digaji.
+- **Malam:** biasa.
 
 ### Hari 10
 - **Siang:**
@@ -204,8 +204,8 @@ Petugas menyampaikan hasil cek lewat ucapan (bukan checklist). Popup hanya menul
 
 ## Pegawai sebagai tamu
 
-- Kalau yang datang pegawai (Teh Imas hari 4, Mbak Rini minta tambahan seragam hari 9, Asep hari 10), papan nama dan meja menulis **pegawai**, bukan tamu ("Pegawai, tidak belanja").
-- Mbak Rini minta tambahan biaya seragam hari 9 sebagai pengunjung pertama, sebelum pembeli.
+- Kalau yang datang pegawai (Teh Imas hari 4, Mbak Rini pamit izin hari 9, Asep hari 10), papan nama dan meja menulis **pegawai**, bukan tamu ("Pegawai, tidak belanja").
+- Mbak Rini pamit izin ambil rapor (untuk hari 10) di hari 9 sebagai pengunjung pertama, sebelum pembeli.
 
 ## Tab Pegawai
 
