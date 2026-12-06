@@ -335,3 +335,8 @@ Paket A dengan salah hitung pemain 7,5%, Bondan masih −5/−10 (perlu simulasi
 - Bonus harian tanpa pelanggaran (salah klik terlalu mahal).
 - Antrean 7, biaya naik, setoran naik (pemain jujur sering gagal setor).
 - Varian ending "nyaris Teladan" (terlalu rumit).
+
+## Tampungan 6 Des 2026: kartu "Asep live" tiap pagi (belum diterapkan)
+
+- Masalah: selama Asep digaji, kartu pagi "Asep live hari ini. Setiap pelanggaran, Integritas berkurang 2× lipat." muncul setiap hari dari hari 11 sampai 29, jadi terasa seperti noise.
+- Usul: kartu hanya muncul saat status berubah: hari pertama live (hari 11), live lagi setelah sempat tidak live, berhenti live, atau Asep bolos/mundur. Badge live di layar siang tetap jadi pengingat harian.
