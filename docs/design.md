@@ -17,7 +17,7 @@ Kamu manajer Koperasi Desa Merah Putih di Desa Sukamundur, desa terpencil. Setia
 | Kas Kopdes | Uang toko, untuk setoran ke Pak Kades dan tagihan malam | Chip kuning ikon toko, selalu tampil |
 | Kas Pribadi | Uang manajer (gaji, kerja online, hadiah, sogokan) | Chip biru ikon dompet, muncul saat Anton datang hari 5 bersama kartu penjelasan "dua kas" |
 | Utang | Pinjol Mas Rendy | Chip merah muda ikon rantai, muncul setelah pinjam pertama bersama kartu penjelasan; tetap tampil "0" setelah lunas |
-| Integritas | Bar biru. Habis = game over viral | Mulai 30. Naik saat patuh aturan, turun saat melanggar |
+| Integritas | Bar biru. Habis = game over dipecat Agrinanas | Mulai 30. Naik saat patuh aturan, turun saat melanggar |
 | Kepuasan | Bar kuning. Habis = game over didemo warga | Mulai 30. Naik saat warga dapat pesanannya, turun saat ditolak atau tagihan desa nunggak |
 
 - Uang di tampilan ditulis "Rp 50rb" / "Rp 1,5jt": rb tanpa desimal dan dibulatkan ke atas, jt maksimal 3 desimal.
@@ -196,7 +196,7 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) Petugas Agrinanas me-review 5 hari terakhir
 
 | Ending | Syarat |
 | --- | --- |
-| Viral, dipecat Agrinanas | Integritas 0 |
+| Dipecat Agrinanas | Integritas 0 |
 | Didemo warga, dipecat | Kepuasan 0 |
 | Dikeroyok ormas (pagi hari 28) | Menolak ormas 3 kali (kunjungan 2–4, terakhir hari 27), kecuali ketiganya direkam Asep live |
 | Dijemput debt collector | Menolak bayar pinjol hari 28 |

@@ -148,14 +148,14 @@ Tutup selisih memindahkan seluruh selisih dari Kas Pribadi ke Kas Kopdes sekalig
 
 ## Ending
 
-**Game over:** Integritas 0 (dipecat Agrinanas, viral), Kepuasan 0 (didemo warga), pinjol hari 28 (menolak bayar, dijemput debt collector), ormas hari 28 (pagi setelah penolakan ke-3 di hari 27, dikeroyok).
+**Game over:** Integritas 0 (dipecat Agrinanas), Kepuasan 0 (didemo warga), pinjol hari 28 (menolak bayar, dijemput debt collector), ormas hari 28 (pagi setelah penolakan ke-3 di hari 27, dikeroyok).
 
 **Bertahan sampai hari 30** (dicek dari atas):
 
 | Kondisi | Ending |
 | --- | --- |
 | Selisih kas masih ada | Mutasi ke Papua |
-| Integritas > 75 dan Kepuasan > 75 | Teladan |
+| Integritas > 75, Kepuasan > 75, setoran tidak pernah kurang | Teladan |
 | Lainnya | Aman |
 
 **Berangkat bersama Anton** (layar ending langsung setelah memilih berangkat, dicek dari atas):

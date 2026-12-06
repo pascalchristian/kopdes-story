@@ -710,7 +710,7 @@ Sekarang: kalimat statistik (melanggar, ditolak, kurang, dibatasi) + satu dari *
 ### Ending (hari 30, atau langsung setelah berangkat)
 
 **Bertahan**
-- **Teladan** — "Pahlawan Koperasi Desa" / "Kopdes Sukamundur Jadi Percontohan" / "Tiga puluh hari, pembukuan rapi sampai rupiah terakhir. Petugas Agrinanas memotret kopdes untuk laporan direksi."
+- **Teladan** (I>75, K>75, tanpa selisih kas, setoran tidak pernah kurang) — "Pahlawan Koperasi Desa" / "Kopdes Sukamundur Jadi Percontohan" / "Tiga puluh hari, pembukuan rapi sampai rupiah terakhir. Petugas Agrinanas memotret kopdes untuk laporan direksi."
 - **Aman** — "Mengabdi kepada Bangsa" / "Kontrak Manajer Diperpanjang" / ""Lumayan lah, Pak," kata petugas Agrinanas sambil menutup map. Rapel gaji cair, kopdes tetap buka."
 - **Mutasi** — "Dimutasi ke Papua" / "Pembukuan Kopdes Sukamundur Tidak Cocok" / "Pemeriksa menemukan selisih kas Rp X. Tidak dipidana, tapi minggu depan kamu bertugas di pedalaman Papua."
 
@@ -720,6 +720,7 @@ Sekarang: kalimat statistik (melanggar, ditolak, kurang, dibatasi) + satu dari *
 - **Terdampar** — "Terdampar di Myanmar" / "Mantan Manajer Kopdes Disekap di Perbatasan" / "Kantor di perbatasan ternyata pusat penipuan online. Paspormu ditahan. Tiap hari kamu mengetik "Halo Kak, mau kerja online?""
 
 **Game over**
+- **Dipecat Agrinanas** (Integritas 0): "Kamu Dipecat" / tag INTEGRITAS HABIS / "Manajer Kopdes Dipecat Agrinanas" / "KPI Integritas Bapak tinggal nol. Petugas Agrinanas datang pukul 7 pagi dengan surat pemberhentian. "Mohon maaf, Pak. Ini offboarding."" (kalau pernah terima amplop, kalimat pertama: "Laporan amplop dan pelanggaran menumpuk di kantor pusat.") Epilog: "Pak Ujang mengirim stiker jempol ke grup."
 - **Ormas** (pagi 28): teks yang sudah ada ("Manajer Kopdes Dikeroyok di Jembatan").
 - **Pinjol** (umum): "Manajer Kopdes Dijemput Debt Collector" / "Tim penagih datang ke kopdes di depan antrean warga. Agrinanas memutus kontrak hari itu juga."
 
