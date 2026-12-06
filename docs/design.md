@@ -219,7 +219,7 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 | --- | --- | --- |
 | Transaksi di meja | melanggar −2 (−4 live) / DITOLAK biru +1 / lainnya 0 | semua +1 / sebagian −1 / dibatasi aturan 0 / DITOLAK biru −1 / tidak dapat −2 |
 | Amplop Pak Bondan: terima / tolak | −4 (−8 live) / +1 | — |
-| Pinjamkan Rp 200rb ke Teh Imas (hari 15) | +5 | — |
+| Pinjamkan Rp 200rb ke Teh Imas (hari 15) | — | +5 |
 | Sisihkan dikit (per malam) | −5 | — |
 | Silaturahmi (malam) | +2 | +2 |
 | Setor penuh / sebisanya (kas kurang, semua kas) / tolak | +3 / −15 / −30 | — |
