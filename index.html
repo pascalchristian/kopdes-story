@@ -1177,7 +1177,7 @@ function ending(){const i=S.integ,k=S.kep,cat=S.selisih>0?'papua':i>75&&k>75&&!S
    story:['Besoknya, dia kembali membawa dua kalkulator.',`Selisih ${rp(S.selisih)}. Kamu tidak dipidana, tapi minggu depan kamu dimutasi ke Papua.`]}}[cat];
  endScreen({...E0,story:op.concat(E0.story,storyTail(false)),epi:epiLines(cat==='papua'?'papua':'stay')})}
 /* berangkat sama Anton: ending langsung */
-function endingMyanmar(){const i=S.integ,k=S.kep,cat=k>75?'warga':i>90&&!(S.selisih>0)&&!S.flags.sogok?'kbri':'sekap';
+function endingMyanmar(){const i=S.integ,k=S.kep,cat=k>75?'warga':i>80&&!(S.selisih>0)&&!S.flags.sogok?'kbri':'sekap';
  const op=['Kamu dan Anton terbang ke Thailand, lalu ke perbatasan Myanmar.','HP kamu diambil. "Untuk keamanan, Bro."',''];
  const E0={warga:{title:'Diselamatkan Warga',tag:'🏠 PULANG',top:'#2f9a4f',tagbg:'#2a1a0e',ill:'pulang',illbg:'#e9e0d3',head:'Kambing Pak RT Dijual Demi Pulangkan Manajer',body:'Video Bu Tejo ditonton dua juta kali. Separuh komentarnya tanya resep gorengan.',
    story:['Bu Tejo bikin video: "Pulangkan manajer kami!"','Pak RT jual kambing. Kamu pulang.']},

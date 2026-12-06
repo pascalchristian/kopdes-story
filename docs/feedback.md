@@ -305,7 +305,7 @@ Pesan pelunasan Anton hari 14 hilang dalam 1,5 detik, jadi pemain tidak tahu ada
 7. **Teladan:** I>75, K>75, tanpa selisih kas, setoran tidak pernah kurang, dan **tidak pernah terima amplop** (`flags.sogok`).
 8. **Myanmar:**
    - Diselamatkan warga: **K>75** (sebelumnya K>80).
-   - KBRI: **I>90, tanpa selisih kas, tidak pernah terima amplop** (sebelumnya I>80 dan tanpa selisih). Simulasi 18 run pemain bersih (pinjol + Anton, 7,5% salah hitung): I saat berangkat 60–100, sekitar sepertiga lolos KBRI. Sempat dicoba I>80 (65% lolos), dikembalikan ke I>90.
+   - KBRI: **I>80, tanpa selisih kas, tidak pernah terima amplop** (sebelumnya I>80 dan tanpa selisih). Simulasi 18 run pemain bersih (pinjol + Anton, 7,5% salah hitung): I saat berangkat 60–100, 11/17 lolos KBRI (I>90 hanya 6/17). Tetap I>80 karena pemain yang ikut Anton hampir pasti juga Sisihkan atau terima amplop Bondan, dan itu sudah menutup jalur KBRI.
    - Urutan cek tetap: warga → KBRI → disekap.
 9. **Epilog Bondan** (halaman 2, ending Aman dan Papua): kalau pernah terima amplop, baris Bondan diganti **"Pak Bondan diwawancarai petugas: \"Manajernya kooperatif.\""**. Kalau tidak, baris lama tetap. Tidak ada varian ending baru.
 
