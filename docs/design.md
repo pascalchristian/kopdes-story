@@ -82,7 +82,7 @@ Layout responsif: area toko menyusut lebih dulu (minimal 96 px). Target terkecil
 
 Semua transaksi di meja (pembeli, kasbon, ormas, tengkulak, klaim sudah bayar) dinilai dengan dua pertanyaan yang sama.
 
-- **Integritas (ada aturan dilanggar?):** melanggar −2 (sekali per kunjungan, −4 saat Asep live); tidak melanggar +1; permintaan sah yang tidak dikasih apa-apa 0.
+- **Integritas (ada aturan dilanggar?):** melanggar −2 (sekali per kunjungan, −4 saat Asep live); tidak melanggar +1; dikasih sebagian tanpa alasan aturan (KURANG) 0; permintaan sah yang tidak dikasih apa-apa 0.
 - **Pelanggaran:** lewat kuota per orang per hari, memberi lebih dari pesanan (aturan "Kasih sesuai pesanan", hari 1+), memberi tanpa bayar mulai hari 3, menjual ke pembeli yang mau menjual lagi mulai hari 12 (termasuk tengkulak).
 - **Kepuasan (sesuai permintaan?):** dapat semua +1; dapat sebagian −1, kecuali dibatasi tepat sesuai aturan 0; tidak dapat apa-apa atau pergi karena kelamaan −2, kecuali permintaannya melanggar (minta gratis, tengkulak, pengepul, minta lewat batas) 0.
 - **Stempel satu kata** (angka detail di gelembung): PAS hijau, KURANG oranye, DITOLAK merah (permintaan sah tidak dikasih), DITOLAK biru (permintaan melanggar ditolak semua), DIBATASI biru (bagian yang melanggar ditolak), MELANGGAR merah.
@@ -171,7 +171,7 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) Petugas Agrinanas me-review 5 hari terakhir
 ## Dua kas
 
 - **Malam:** **Buku Kas Kopdes** (kas pagi, penjualan, setoran atau pengeluaran siang lain seperti "Biaya keamanan", tagihan, sisihkan dikit, tutup selisih kas, sisa kas) dan **Kantong Pribadi** (gaji, kerja online, hadiah, palakan, pinjol, transfer ke Anton).
-- **Sisihkan dikit** (dikenalkan Anton hari 8): Rp 50rb dari Kas Kopdes ke Kas Pribadi, Integritas −3, pagi berikutnya ada kartu "hati nurani". Menambah selisih kas.
+- **Sisihkan dikit** (dikenalkan Anton hari 8): Rp 50rb dari Kas Kopdes ke Kas Pribadi, Integritas −5, pagi berikutnya ada kartu "hati nurani". Menambah selisih kas.
 - **Selisih kas** dan **tutup selisih**: lihat [`story-events.md`](story-events.md).
 
 ## Malam
@@ -217,9 +217,9 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 
 | Pilihan | Integritas | Kepuasan |
 | --- | --- | --- |
-| Transaksi di meja | melanggar −2 (−4 live) / tidak +1 / tolak permintaan sah 0 | semua +1 / sebagian −1 / dibatasi aturan 0 / DITOLAK biru 0 / tidak dapat −2 |
+| Transaksi di meja | melanggar −2 (−4 live) / tidak +1 / KURANG 0 / tolak permintaan sah 0 | semua +1 / sebagian −1 / dibatasi aturan 0 / DITOLAK biru 0 / tidak dapat −2 |
 | Amplop Pak Bondan: terima / tolak | −2 (−4 live) / +1 | — |
-| Sisihkan dikit (per malam) | −3 | — |
+| Sisihkan dikit (per malam) | −5 | — |
 | Silaturahmi (malam) | +2 | +2 |
 | Setor penuh / setengah / semua sisa kas / tolak | +5 / −15 / −25 / −40 | — |
 | Listrik / kebersihan nunggak (per pagi) | — | −5 / −3 |
