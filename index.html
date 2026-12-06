@@ -1126,7 +1126,8 @@ const UJANG_PENGGANTI='Pak Ujang diangkat jadi manajer pengganti. Dia tetap tida
 function storyTail(pergi,go){const f=S.flags,e=[''];
  if(pergi&&S.selisih>0)e.push(`Selisih kas ${rp(S.selisih)} ketahuan setelah kamu pergi.`);
  if(f.utang>0&&go!=='pinjol')e.push(pergi?`Mas Rendy menagih pinjol ${rp(f.utang)} ke semua kontak kamu.`:`Mas Rendy tetap menagih pinjol ${rp(f.utang)}.`);
- if(f.sekolah)e.push(SEKOLAH_L);
+ /* satu slot: atap SD, kalau tidak ada baru nasib ormas (tidak di game over ormas) */
+ if(f.sekolah)e.push(SEKOLAH_L);else if(go!=='ormas')e.push(f.ormasViral||S.ormasLive>=3?'Atas jasa kamu, ormas hilang dari desa. Posnya jadi warung kopi.':(S.ormasYes||0)>=3?'Kamu jadi anggota kehormatan ormas. Iurannya tetap bayar.':'Ormas masih berkeliaran. Posnya sekarang ada dua.');
  if(!pergi&&!go){if(f.lunas)e.push('Tiket kamu ke Thailand hangus.');else if(f.dp)e.push('DP tiket kamu hangus.')}
  e.push(pergi||go?UJANG_PENGGANTI:f.ujangNaik?'Pak Ujang tetap digaji, dan tetap tidak masuk.':'Pak Ujang masih belum pernah masuk.');
  return e}

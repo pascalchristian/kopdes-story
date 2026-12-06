@@ -721,7 +721,7 @@ Dua halaman. **Halaman 1** = layar hitam, teks font pixel rata tengah muncul bar
 | Aman | Tiga minggu kemudian, email datang. / Subjek: Re: Fwd: Re: Evaluasi (2). / Isinya: kontrakmu diperpanjang. | Manajer Kopdes Lolos Evaluasi, Tidak Ada yang Kaget / Kopdes Sukamundur lolos evaluasi dengan nilai C+. Menurut Agrinanas, C+ artinya "masih bisa diperbaiki, tapi jangan sekarang." |
 | Mutasi Papua (selisih kas) | Besoknya, dia kembali membawa dua kalkulator. / Selisih Rp X. Kamu tidak dipidana, tapi minggu depan kamu dimutasi ke Papua. | Selisih Kas Rp X, Manajer Dapat Tiket Gratis ke Papua / Polisi menolak kasus selisih kas Rp X: "Bensin patrolinya lebih mahal." Agrinanas mengirim manajer ke Papua, sekalian cek di sana ada kopdes atau belum. |
 
-Penutup halaman 1: atap SD (`sekolah`) "Atas jasa kamu, atap SD diperbaiki. Plakatnya pakai nama Pak Kades." · sudah lunas ke Anton "Tiket kamu ke Thailand hangus." / baru DP "DP tiket kamu hangus." · selalu: naik gaji "Pak Ujang tetap digaji, dan tetap tidak masuk." / tidak "Pak Ujang masih belum pernah masuk."
+Penutup halaman 1: satu slot, dicek dari atas: atap SD (`sekolah`) "Atas jasa kamu, atap SD diperbaiki. Plakatnya pakai nama Pak Kades." / ormas hilang (`ormasViral` atau ketiga penolakan direkam live) "Atas jasa kamu, ormas hilang dari desa. Posnya jadi warung kopi." / bayar ketiga kunjungan (`ormasYes`≥3) "Kamu jadi anggota kehormatan ormas. Iurannya tetap bayar." / lainnya "Ormas masih berkeliaran. Posnya sekarang ada dua." (baris ormas tidak muncul di game over ormas; slot ini berlaku di semua ending) · sudah lunas ke Anton "Tiket kamu ke Thailand hangus." / baru DP "DP tiket kamu hangus." · selalu: naik gaji "Pak Ujang tetap digaji, dan tetap tidak masuk." / tidak "Pak Ujang masih belum pernah masuk."
 
 Epilog: rapel gaji cair (`gajiTahan`), berita TV Anton (kalau kenal Anton), warung Teh Imas & Kang Ujo (`ujo`). Pak Bondan: Teladan/Aman "Pak Bondan masih datang ke kopdes membawa amplop." / Papua "Pak Bondan datang ke kopdes membawa amplop untuk manajer baru."
 
@@ -735,7 +735,7 @@ Epilog: rapel gaji cair (`gajiTahan`), berita TV Anton (kalau kenal Anton), waru
 | KBRI (I>80, tanpa selisih) | Sebulan kemudian, kantor itu digerebek. / Catatanmu bersih. KBRI memulangkanmu duluan. | 47 WNI Dipulangkan, Satu Minta Duduk Dekat Jendela / KBRI memulangkan 47 WNI dari perbatasan. Salah satunya langsung tanya harga minyak hari ini. |
 | Disekap | Tiap hari kamu mengetik "Halo Kak, mau kerja online?" / Di sini juga ada KPI. | Mantan Manajer Kopdes Kini Admin Penipuan / Pak RT mengingatkan: ada nomor luar negeri ngaku mantan manajer kopdes. Bu Tejo sudah transfer dua kali. |
 
-Penutup halaman 1: selisih kas "Selisih kas Rp X ketahuan setelah kamu pergi." · utang pinjol "Mas Rendy menagih pinjol Rp X ke semua kontak kamu." · atap SD · selalu "Pak Ujang diangkat jadi manajer pengganti. Dia tetap tidak masuk."
+Penutup halaman 1: selisih kas "Selisih kas Rp X ketahuan setelah kamu pergi." · utang pinjol "Mas Rendy menagih pinjol Rp X ke semua kontak kamu." · atap SD atau nasib ormas · selalu "Pak Ujang diangkat jadi manajer pengganti. Dia tetap tidak masuk."
 
 Epilog: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir. Rapel gaji hangus." · kenal Anton: "Anton masih posting lowongan kerja ke Thailand." · warung Teh Imas & Kang Ujo.
 
@@ -748,7 +748,7 @@ Epilog: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir. Rapel gaji 
 | Pinjol (hari 28, ilustrasi debt collector TAGIHAN) | Hari 28. Mas Rendy datang bersama tiga orang berbadan besar. / Mereka menunggu di belakang antrean minyak. / Semua warga merekam. / Sorenya, Agrinanas memutus kontrakmu. | Debt Collector Ikut Antre Minyak di Kopdes / Sebelum menagih, tim penagih sempat beli minyak 2 liter. "Sesuai aturan," kata Mbak Rini. |
 | Ormas (pagi 28) | Malam itu, beberapa orang menunggumu di jembatan. / Kamu bangun di puskesmas. / Agrinanas mengirim parsel buah dan surat pemberhentian. | Manajer Kopdes Dirawat, Ormas Kirim Bunga / Ketua ormas membantah terlibat: "Kami cuma ngobrol, Pak. Ngobrolnya agak keras." |
 
-Penutup halaman 1: utang pinjol (selain game over pinjol) "Mas Rendy tetap menagih pinjol Rp X." · atap SD · selalu Pak Ujang manajer pengganti.
+Penutup halaman 1: utang pinjol (selain game over pinjol) "Mas Rendy tetap menagih pinjol Rp X." · atap SD atau nasib ormas · selalu Pak Ujang manajer pengganti.
 
 Epilog: "Pak Bondan datang ke kopdes membawa amplop untuk manajer baru." (hari 8+) · berita TV Anton · warung Teh Imas & Kang Ujo.
 
