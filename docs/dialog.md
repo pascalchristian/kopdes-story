@@ -376,7 +376,7 @@ Kalimat setelah dilayani dan akibatnya sama dengan hari 9.
    - "Suami saya mau pulang. Saya jemput di kota, tapi ongkosnya nggak ada."
    - "Jadi hari 16 sama 17 saya izin ya, Pak."
    - _Kartu: Teh Imas pinjam uang_ — Teh Imas meremas ujung kerudungnya.
-     - **Pinjamkan Rp 200rb** → "Makasih banyak, Pak. Nanti saya usahain balikin." Catatan: "Teh Imas pinjam Rp 200rb. Izin hari 16–17, jemput suami di kota."
+     - **Pinjamkan Rp 200rb** (−Rp 200rb (Kas Pribadi) · Integritas +5) → "Makasih banyak, Pak. Nanti saya usahain balikin." Catatan: "Teh Imas pinjam Rp 200rb. Izin hari 16–17, jemput suami di kota."
      - **Maaf, Teh** → "Nggak apa-apa, Pak. Saya coba pinjam ke tetangga." Catatan: "Teh Imas izin hari 16–17, jemput suami di kota."
 
 **Layar Bersambung (setelah malam hari 15)**
