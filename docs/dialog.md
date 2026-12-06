@@ -166,11 +166,10 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Hari ini setoran perdana ya. Rp 650rb."
    - "Lho, kok kopdes sepi begini? Kas cukup?"
    - _Kartu: Setoran perdana_ — Pak Kades membuka map berisi kuitansi bermaterai. Kas Kopdes sekarang Rp 100rb. Di luar, motor dinasnya belum dimatikan.
-     - **Setor penuh** (−Rp 650rb (Kas Kopdes) · Integritas +5) → "Mantap, Dik. Minggu depan naik sedikit ya."
-     - **Setor semua yang ada** (−Rp 100rb (Kas Kopdes) · Integritas −25) → "Minggu depan jangan begini lagi, Dik."
-     - **Tolak bayar** (Integritas −40) → "Oh. Begitu ya, Dik. Saya catat."
+     - **Setor penuh** (−Rp 650rb (Kas Kopdes) · Integritas +3) → "Mantap, Dik. Minggu depan naik sedikit ya."
+     - **Setor sebisanya** (−Rp 100rb (Kas Kopdes) · Integritas −15; hanya muncul kalau kas kurang, semua kas disetor) → "Minggu depan jangan begini lagi, Dik."
+     - **Tolak bayar** (Integritas −30) → "Oh. Begitu ya, Dik. Saya catat."
    - _Variasi kalimat 3: kas cukup → "Kas cukup kan? Saya lihat tadi ramai." / kas kurang → "Lho, kok kopdes sepi begini? Kas cukup?"_
-   - _Opsi "Setor setengah dulu" (−Integritas 15) muncul kalau kas cukup setengah: "Setengah dulu ya. Sisanya saya catat, Dik."_
 2. **Pak Ujang** (tamu)
    - "Om Kades nyuruh saya bantu di sini, Pak."
    - "Saya pegang grup WA aja ya. Kerjaan penting, Pak. Koordinasi."
@@ -200,7 +199,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Besok saya hajatan. Butuh minyak 4 liter, buat goreng kerupuk seribu biji."
    - "Ini ada sedikit buat rokok. Kalau Bapak nggak ngerokok, buat beli permen aja."
    - _Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas minyak sekarang 2 liter per orang per hari.
-     - **Terima** (+Rp 50rb (Kas Pribadi) · Integritas −2) → "Mantap, Pak Manajer. Besok ya."
+     - **Terima** (+Rp 50rb (Kas Pribadi) · Integritas −4) → "Mantap, Pak Manajer. Besok ya."
      - **Tolak** (Integritas +1) → "Yah, Bapak kaku amat."
 4. **Pak Darto** (tamu)
    - "Dik, kemarin ada orang kota nanya-nanya ke rumah saya."
@@ -570,10 +569,10 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 - **Anton** (kalau lunas)
   - "Bro, update dikit. Ada biaya tambahan, transport darat dari Thailand ke Myanmar."
   - "Jalannya ga jauh kok Bro. Adem, gaji dolar, makan ditanggung."
-  - "Cuma tambah Rp 1jt. Kecil lah dibanding gaji lu nanti."
+  - "Cuma tambah Rp 800rb. Kecil lah dibanding gaji lu nanti."
   - "Sayang kan, Rp 2,5jt yang udah masuk hangus kalau ini nggak dibayar."
   - "Transfer paling lambat malam 26 ya. Slotnya banyak yang ngincer, Bro."
-  - _Catatan: "Transfer Rp 1jt ke Anton, paling lambat malam 26". Malam 24–26 tombol "Transfer ke Anton (−Rp 1jt [P])"._
+  - _Catatan: "Transfer Rp 800rb ke Anton, paling lambat malam 26". Malam 24–26 tombol "Transfer ke Anton (−Rp 800rb [P])"._
 
 ### Hari 25
 
@@ -718,13 +717,13 @@ Dua halaman. **Halaman 1** = layar hitam, teks font pixel rata tengah muncul bar
 
 | Ending | Halaman 1 | Koran (judul / isi) |
 | --- | --- | --- |
-| Teladan (I>75, K>75, tanpa selisih, setoran tidak pernah kurang) | Besoknya, dia kembali membawa kamera. / Lalu fotografer. Lalu drone. / Kontrakmu diperpanjang setahun. Gajinya tetap. | Direksi Agrinanas Kunjungi Kopdes Selama 15 Menit / Direksi Agrinanas datang, foto bersama karung beras, lalu pulang sebelum makan siang. Bu Tejo berhasil masuk ke semua foto. |
+| Teladan (I>75, K>75, tanpa selisih, setoran tidak pernah kurang, tidak pernah terima amplop) | Besoknya, dia kembali membawa kamera. / Lalu fotografer. Lalu drone. / Kontrakmu diperpanjang setahun. Gajinya tetap. | Direksi Agrinanas Kunjungi Kopdes Selama 15 Menit / Direksi Agrinanas datang, foto bersama karung beras, lalu pulang sebelum makan siang. Bu Tejo berhasil masuk ke semua foto. |
 | Aman | Tiga minggu kemudian, email datang. / Subjek: Re: Fwd: Re: Evaluasi (2). / Isinya: kontrakmu diperpanjang. | Manajer Kopdes Lolos Evaluasi, Tidak Ada yang Kaget / Kopdes Sukamundur lolos evaluasi dengan nilai C+. Menurut Agrinanas, C+ artinya "masih bisa diperbaiki, tapi jangan sekarang." |
 | Mutasi Papua (selisih kas) | Besoknya, dia kembali membawa dua kalkulator. / Selisih Rp X. Kamu tidak dipidana, tapi minggu depan kamu dimutasi ke Papua. | Selisih Kas Rp X, Manajer Dapat Tiket Gratis ke Papua / Polisi menolak kasus selisih kas Rp X: "Bensin patrolinya lebih mahal." Agrinanas mengirim manajer ke Papua, sekalian cek di sana ada kopdes atau belum. |
 
 Penutup halaman 1: satu slot, dicek dari atas: atap SD (`sekolah`) "Atas jasa kamu, atap SD diperbaiki. Plakatnya pakai nama Pak Kades." / ormas hilang (`ormasViral` atau ketiga penolakan direkam live) "Atas jasa kamu, ormas hilang dari desa. Posnya jadi warung kopi." / bayar ketiga kunjungan (`ormasYes`≥3) "Kamu jadi anggota kehormatan ormas. Iurannya tetap bayar." / lainnya "Ormas masih berkeliaran. Posnya sekarang ada dua." (baris ormas tidak muncul di game over ormas; slot ini berlaku di semua ending) · sudah lunas ke Anton "Tiket kamu ke Thailand hangus." / baru DP "DP tiket kamu hangus." · selalu: naik gaji "Pak Ujang tetap digaji, dan tetap tidak masuk." / tidak "Pak Ujang masih belum pernah masuk."
 
-Epilog: rapel gaji cair (`gajiTahan`), berita TV Anton (kalau kenal Anton), warung Teh Imas & Kang Ujo (`ujo`). Pak Bondan: Teladan/Aman "Pak Bondan masih datang ke kopdes membawa amplop." / Papua "Pak Bondan datang ke kopdes membawa amplop untuk manajer baru."
+Epilog: rapel gaji cair (`gajiTahan`), berita TV Anton (kalau kenal Anton), warung Teh Imas & Kang Ujo (`ujo`). Pak Bondan: kalau pernah terima amplop (Aman/Papua) "Pak Bondan diwawancarai petugas: \"Manajernya kooperatif.\""; kalau tidak, Teladan/Aman "Pak Bondan masih datang ke kopdes membawa amplop." / Papua "Pak Bondan datang ke kopdes membawa amplop untuk manajer baru."
 
 **Berangkat bersama Anton**, pembuka:
 > Kamu dan Anton terbang ke Thailand, lalu ke perbatasan Myanmar.
@@ -732,8 +731,8 @@ Epilog: rapel gaji cair (`gajiTahan`), berita TV Anton (kalau kenal Anton), waru
 
 | Ending | Halaman 1 | Koran (judul / isi) |
 | --- | --- | --- |
-| Diselamatkan warga (K>80) | Bu Tejo bikin video: "Pulangkan manajer kami!" / Pak RT jual kambing. Kamu pulang. | Kambing Pak RT Dijual Demi Pulangkan Manajer / Video Bu Tejo ditonton dua juta kali. Separuh komentarnya tanya resep gorengan. |
-| KBRI (I>80, tanpa selisih) | Sebulan kemudian, kantor itu digerebek. / Catatanmu bersih. KBRI memulangkanmu duluan. | 47 WNI Dipulangkan, Satu Minta Duduk Dekat Jendela / KBRI memulangkan 47 WNI dari perbatasan. Salah satunya langsung tanya harga minyak hari ini. |
+| Diselamatkan warga (K>75) | Bu Tejo bikin video: "Pulangkan manajer kami!" / Pak RT jual kambing. Kamu pulang. | Kambing Pak RT Dijual Demi Pulangkan Manajer / Video Bu Tejo ditonton dua juta kali. Separuh komentarnya tanya resep gorengan. |
+| KBRI (I>90, tanpa selisih, tidak pernah terima amplop) | Sebulan kemudian, kantor itu digerebek. / Catatanmu bersih. KBRI memulangkanmu duluan. | 47 WNI Dipulangkan, Satu Minta Duduk Dekat Jendela / KBRI memulangkan 47 WNI dari perbatasan. Salah satunya langsung tanya harga minyak hari ini. |
 | Disekap | Tiap hari kamu mengetik "Halo Kak, mau kerja online?" / Di sini juga ada KPI. | Mantan Manajer Kopdes Kini Admin Penipuan / Pak RT mengingatkan: ada nomor luar negeri ngaku mantan manajer kopdes. Bu Tejo sudah transfer dua kali. |
 
 Penutup halaman 1: selisih kas "Selisih kas Rp X ketahuan setelah kamu pergi." · utang pinjol "Mas Rendy menagih pinjol Rp X ke semua kontak kamu." · atap SD atau nasib ormas · selalu "Pak Ujang diangkat jadi manajer pengganti. Dia tetap tidak masuk."
@@ -770,7 +769,7 @@ Peluang 25% per hari (hari 10–14) dan 50% per hari (hari 15–27), maksimal se
 - "Pak Manajer, ini amplop isinya doa, bukan uang." / "Doanya semoga besok saya dapat {b}. Uangnya cuma pembatas doa."
 
 _Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas {barang} sekarang {batas} per orang per hari.
-- Terima: +Rp 50rb Kas Pribadi, Integritas −2 (−4 kalau sedang live). "Mantap, Pak Manajer. Besok ya. Hajatan aman." Catatan janji sampai besok.
+- Terima: +Rp 50rb Kas Pribadi, Integritas −4 (−8 kalau sedang live). "Mantap, Pak Manajer. Besok ya. Hajatan aman." Catatan janji sampai besok.
 - Tolak: Integritas +1. Acak: "Yah, Bapak kaku amat. Kayak kerupuk kena angin." / "Ya sudah. Amplopnya saya pakai buat beli kerupuk." / "Nanti saya coba lagi, Pak Manajer. Saya orangnya sabar."
 
 **Besoknya** (pasti datang kalau amplop diterima):

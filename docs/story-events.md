@@ -40,7 +40,7 @@ Setiap hal baru dikenalkan tamu, paling lambat di hari yang sama. Tamu penting d
 | 21 | | 🏛️ Setoran 3 (Rp 750rb). 💸 Mas Rendy menagih / gali lubang ×1,5 / tawaran baru (jatuh tempo 26). ✈️ Anton menagih pelunasan Rp 1,5jt, menyebut "tiket pesawat ke Thailand" |
 | 22 | | Pak Ujang mampir pertama kali, minta naik gaji jadi Rp 40rb. Anton kirim foto tiket |
 | 23 | | Pak Kades: urunan atap SD yang ambrol karena hujan (Kas Pribadi: Rp 1jt / 500rb / 150rb) |
-| 24 | | ✈️ Anton: biaya tambahan Rp 1jt untuk transport darat Thailand → Myanmar (Myanmar pertama kali disebut). Transfer paling lambat malam 26 |
+| 24 | | ✈️ Anton: biaya tambahan Rp 800rb untuk transport darat Thailand → Myanmar (Myanmar pertama kali disebut). Transfer paling lambat malam 26 |
 | 25 | | 💰 Gaji ditahan (dirapel hari 30). Petugas memperingatkan audit pembukuan; catatan selisih kas muncul kalau ada |
 | 26 | | 💸 Mas Rendy: bayar / mundur ke hari 28 / pinjam Rp 1jt tambahan (kembali Rp 1,5jt). Petunjuk: "pinjam dulu aja dana kopdes" |
 | 27 | | Ormas kunjungan 4 (Rp 300rb dari Kas Kopdes, "Biaya keamanan"), lalu Haji Asim. Opsi malam "Berangkat sama Anton" (kalau sudah transfer) |
@@ -89,7 +89,7 @@ Satirnya: jadi manajer kopdes itu susah; mau kabur, eh malah ke Myanmar.
 | 14 | Menagih DP. Bayar → pelunasan Rp 1,5jt seminggu lagi. Tidak bayar → slot hilang |
 | 21 | "Tiket pesawat ke Thailand" disebut sebelum dibayar. Lunas → berangkat hari 27. Tidak bayar → DP hangus |
 | 22 | Foto tiket ke Thailand |
-| 24 | Minta Rp 1jt lagi untuk jalan darat ke Myanmar, jebakan sunk cost ("Sayang kan, Rp 2,5jt yang udah masuk hangus") |
+| 24 | Minta Rp 800rb lagi untuk jalan darat ke Myanmar, jebakan sunk cost ("Sayang kan, Rp 2,5jt yang udah masuk hangus") |
 | 24–26 | Malam: tombol "Transfer ke Anton". Tidak transfer → hari 27 WA "DP lu hangus" |
 | 27–29 | Malam: opsi "Berangkat sama Anton" → ending Myanmar |
 
@@ -155,15 +155,15 @@ Tutup selisih memindahkan seluruh selisih dari Kas Pribadi ke Kas Kopdes sekalig
 | Kondisi | Ending |
 | --- | --- |
 | Selisih kas masih ada | Mutasi ke Papua |
-| Integritas > 75, Kepuasan > 75, setoran tidak pernah kurang | Teladan |
+| Integritas > 75, Kepuasan > 75, setoran tidak pernah kurang, tidak pernah terima amplop Pak Bondan | Teladan |
 | Lainnya | Aman |
 
 **Berangkat bersama Anton** (layar ending langsung setelah memilih berangkat, dicek dari atas):
 
 | Kondisi | Ending |
 | --- | --- |
-| Kepuasan > 80 | Diselamatkan warga ("Ayo pulang, Pak!") |
-| Integritas > 80 dan tidak ada selisih kas | Dipulangkan KBRI |
+| Kepuasan > 75 | Diselamatkan warga ("Ayo pulang, Pak!") |
+| Integritas > 90, tidak ada selisih kas, tidak pernah terima amplop Pak Bondan | Dipulangkan KBRI |
 | Lainnya | Disekap jadi admin penipuan online |
 
 **Layar ending dua halaman:** halaman 1 layar hitam bercerita (pembuka, akibat, baris dinamis: atap SD, tiket/DP Anton, selisih kas, pinjol, dan Pak Ujang selalu jadi penutup), halaman 2 kliping koran jenaka + statistik + epilog (rapel gaji, Anton, warung Teh Imas & Kang Ujo, Pak Bondan untuk game over). Semua teks di [`dialog.md`](dialog.md) bagian Ending.

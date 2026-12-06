@@ -278,7 +278,7 @@ Pesan pelunasan Anton hari 14 hilang dalam 1,5 detik, jadi pemain tidak tahu ada
   - Kalimat datang hari 13+ bisa menyinggung aturan: "Aturan baru ya, Pak? Ah, siapa yang tahu. Saya bayar dobel."
 - Status: sudah diimplementasi (hari 13, 20, 27).
 
-## Tampungan 6 Des 2026: paket balancing A (belum diterapkan)
+## Paket balancing A (diterapkan 6 Des 2026)
 
 **Masalah.** Playtest bot (±100 run penuh): Integritas pemain jujur mentok 100 di hari 12–13, Kepuasan di hari ~23. Sekitar 81% kenaikan Integritas datang dari transaksi biasa di meja, jadi amplop Bondan dan dosa lain tertutup dalam 1–2 hari. Uang tidak bermasalah.
 

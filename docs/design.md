@@ -82,9 +82,9 @@ Layout responsif: area toko menyusut lebih dulu (minimal 96 px). Target terkecil
 
 Semua transaksi di meja (pembeli, kasbon, ormas, tengkulak, klaim sudah bayar) dinilai dengan dua pertanyaan yang sama.
 
-- **Integritas (ada aturan dilanggar?):** melanggar −2 (sekali per kunjungan, −4 saat Asep live); tidak melanggar +1; dikasih sebagian tanpa alasan aturan (KURANG) 0; permintaan sah yang tidak dikasih apa-apa 0.
+- **Integritas (ada aturan dilanggar?):** melanggar −2 (sekali per kunjungan, −4 saat Asep live); menolak permintaan yang melanggar (DITOLAK biru: penipu/kasbon, tengkulak, pedagang, klaim palsu, minta lewat batas) +1; lainnya 0 (PAS, DIBATASI, KURANG, permintaan sah ditolak).
 - **Pelanggaran:** lewat kuota per orang per hari, memberi lebih dari pesanan (aturan "Kasih sesuai pesanan", hari 1+), memberi tanpa bayar mulai hari 3, menjual ke pembeli yang mau menjual lagi mulai hari 12 (termasuk tengkulak).
-- **Kepuasan (sesuai permintaan?):** dapat semua +1; dapat sebagian −1, kecuali dibatasi tepat sesuai aturan 0; tidak dapat apa-apa atau pergi karena kelamaan −2, kecuali permintaannya melanggar (minta gratis, tengkulak, pengepul, minta lewat batas) 0.
+- **Kepuasan (sesuai permintaan?):** dapat semua +1; dapat sebagian −1, kecuali dibatasi tepat sesuai aturan 0; tidak dapat apa-apa atau pergi karena kelamaan −2, kecuali permintaannya melanggar (DITOLAK biru: minta gratis, tengkulak, pengepul, minta lewat batas) −1.
 - **Stempel satu kata** (angka detail di gelembung): PAS hijau, KURANG oranye, DITOLAK merah (permintaan sah tidak dikasih), DITOLAK biru (permintaan melanggar ditolak semua), DIBATASI biru (bagian yang melanggar ditolak), MELANGGAR merah.
 - **Ormas:** memberi semua stok yang ada walau kurang dari permintaan dihitung penuh.
 - **Akibat cerita terpisah dari penilaian meja:** ormas (ancaman, palak, game over), WA tengkulak borongan (Kepuasan −4), Mbah Inah ditolak (Kepuasan −8 besoknya), Pak Bondan ingkar janji, Bu Sumi bayar utang (Kepuasan +3).
@@ -217,11 +217,11 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 
 | Pilihan | Integritas | Kepuasan |
 | --- | --- | --- |
-| Transaksi di meja | melanggar −2 (−4 live) / tidak +1 / KURANG 0 / tolak permintaan sah 0 | semua +1 / sebagian −1 / dibatasi aturan 0 / DITOLAK biru 0 / tidak dapat −2 |
-| Amplop Pak Bondan: terima / tolak | −2 (−4 live) / +1 | — |
+| Transaksi di meja | melanggar −2 (−4 live) / DITOLAK biru +1 / lainnya 0 | semua +1 / sebagian −1 / dibatasi aturan 0 / DITOLAK biru −1 / tidak dapat −2 |
+| Amplop Pak Bondan: terima / tolak | −4 (−8 live) / +1 | — |
 | Sisihkan dikit (per malam) | −5 | — |
 | Silaturahmi (malam) | +2 | +2 |
-| Setor penuh / setengah / semua sisa kas / tolak | +5 / −15 / −25 / −40 | — |
+| Setor penuh / sebisanya (kas kurang, semua kas) / tolak | +3 / −15 / −30 | — |
 | Listrik / kebersihan nunggak (per pagi) | — | −3 / −3 |
 | Pembeli pergi karena kelamaan | — | −2 |
 | Teror WA pinjol (per pagi) | — | −2 |
