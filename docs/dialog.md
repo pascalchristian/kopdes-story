@@ -9,38 +9,39 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
 **Siang**
 
 1. **Petugas Agrinanas** (tamu)
-   - "Selamat pagi, Pak Manajer! Saya Area Supervisor dari PT Agrinanas Pangan Nusantara."
+   - "Selamat pagi, Pak Manajer! Selamat datang di Desa Sukamundur. Saya Area Supervisor dari PT Agrinanas."
    - "Kami BUMN yang ditunjuk langsung untuk mengurus kopdes se-Indonesia. ...Bukan, Pak. Bukan ngurus nanas. Kopdes."
    - "Bapak lulusan pelatihan loncat ring api kemarin, kan? Bagus. Di sini apinya lebih panas: ibu-ibu antre minyak."
    - "Kontraknya 30 hari. Kiriman dari gudang Agrinanas datang tiap pagi, jumlahnya terbatas. Atur supaya semua warga kebagian."
    - "Barang yang nggak laku sore hari balik ke gudang, Pak. Nggak jadi uang."
    - "KPI utama Bapak: Integritas, bar biru di atas. Patuh SOP, naik. Kalau habis, kami terpaksa offboarding Bapak."
-   - "Angka di kanan atas itu kas kopdes, modalnya 100 ribu. Tiap 7 hari setor Rp 650rb ke Pak Kades."
-   - "Gaji Bapak saya antar tiap 5 hari. Semangat, Pak! Manajer sebelumnya cuma tahan dua minggu."
+   - "Angka di kanan atas itu kas kopdes, modalnya 100 ribu. Tiap 7 hari setor ke Pak Kades, mulai dari Rp 650rb."
+   - "Gaji Bapak Rp 400rb saya antar tiap 5 hari. Semangat, Pak! Manajer sebelumnya cuma tahan dua minggu."
 2. **Pak Kades** (tamu)
    - "Dik! Akhirnya ada manajer. Selamat datang di kopdes kebanggaan Sukamundur. Nanti foto bareng ya, buat baliho."
    - "Gampang kok. Pembeli minta apa, tekan Siapkan, barangnya ada di meja. Serahkan pakai panah merah."
-   - "Salah ambil? Tekan barangnya di meja, balik lagi ke stok."
-   - "Tombol kuning itu buku harian. Isinya aturan sama harga. Aturan pertama: kasih sesuai pesanan. Barang subsidi, jangan dilebihin."
+   - "Salah ambil? Klik barangnya di meja, balik lagi ke stok."
+   - "Tombol kuning itu buku harian. Isinya aturan sama harga. Aturan pertama: kasih sesuai pesanan. Jangan kurang, jangan lebih."
    - "Bar kuning di atas itu Kepuasan warga. Jaga ya, Dik. Kalau warga demo, yang masuk berita saya, bukan Adik."
-   - "Ingat, Dik, kopdes ini program unggulan saya. Kalau berhasil, itu karena saya. Kalau gagal, itu karena Adik."
+   - "Ingat, Dik, kopdes ini tanggung jawab saya. Kalau berhasil, itu karena saya. Kalau gagal, itu karena Adik."
 
 ## Hari 2
 
 **Grup WA pagi**
 
+- **Mas Gilang:** Udah pada pergi ke kopdes? Baru buka kemarin!
 - **Pak RT:** Mohon warga jangan minta gratis ke kopdes. Itu milik bersama.
-- **Mas Gilang:** Kopdes ada wifi gak?
 - **Pak RT:** Kecuali RT.
 
 **Siang**
 
 1. **Pak Kades** (tamu)
    - "Dik, mulai hari ini Mbak Rini bantu pegang beras."
-   - "Enak, Dik. Sekarang beras langsung disiapkan sesuai permintaan warga, nggak usah nimbang sendiri."
+   - "Sekarang beras langsung disiapkan sesuai permintaan warga, nggak usah nimbang sendiri."
    - "Tapi ingat, gajinya dibayar tiap malam ya. Daftar pegawai ada di buku harian, tombol kuning."
 2. **Bu Sumi** (pembeli cerita, minta gratis: beras 3)
    - "Pak, ngutang beras 3 kilo dulu ya. Hari 4 saya bayar, pas suami gajian. Catat aja di buku Bapak."
+   - _Dikasih → "Nah, udah kecatat tuh di buku kuning. Hari 4 saya lunasin, Pak." Catatan: "Bu Sumi utang beras 3 kg, janji bayar hari 4"._
 
 ## Hari 3
 
@@ -59,7 +60,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Kalau ada yang minta kasbon atau gratis, buka bukunya, tunjuk aturannya. Biar warga tahu itu aturan, bukan Bapak pelit."
 2. **Bu Yati** (pembeli cerita, minta gratis: beras 2)
    - "Pak, dompet ketinggalan. Bayar besok ya?"
-   - _Kalau dikasih: "Makasih, Pak. Jangan bilang Bu Tejo ya. Dia juga belum saya bayar."_
+   - _Kalau dikasih: "Makasih, Pak. Saya bayar besok-besok ya. Kalau inget."_
 
 ## Hari 4
 
@@ -70,7 +71,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
 
 **Siang**
 
-1. **Pak RT** (tamu)
+1. **Pak Kades** (tamu)
    - "Dik, mulai hari ini beras dibatasi 5 kilo per orang, biar kebagian semua."
    - "Tapi Mbak Rini tetap nyiapin sesuai permintaan warga lho, dia nggak ngurusin aturan."
    - "Itu tugas Dik Manajer: kalau ada yang minta lebih, tunjukin aturannya atau kurangi sendiri."
@@ -101,42 +102,43 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Lima hari ini nggak ada yang melanggar aturan. Bagus, Pak."
    - "Listrik nyala, toko bersih."
    - "Jaga terus Integritas Bapak."
-   - _Kartu: Gaji manajer_ — Petugas Agrinanas: "Kerja Bapak rapi. Ada tambahan Rp 150rb." Gaji diterima Rp 550rb, masuk Kas Pribadi.
+   - _Kartu: Gaji manajer_ — Petugas Agrinanas: "Kerja Bapak rapi. Ada tambahan bonus Rp 150rb." Gaji diterima Rp 550rb, masuk Kas Pribadi.
      - **Terima gaji** (+Rp 550rb (Kas Pribadi))
    - _Variasi kalimat 1: hari 5 "Selamat siang, Pak. Saya review KPI lima hari terakhir dulu ya." / hari 10 "Saya datang lagi, Pak. Review KPI lima hari terakhir dulu ya."_
    - _Variasi kalimat 2: "Lima hari ini nggak ada yang melanggar aturan. Bagus, Pak." / "Kemarin ada satu pelanggaran aturan, Pak. Sudah saya catat." / "Ada N pelanggaran aturan lima hari ini, Pak. Saya catat semua."_
    - _Variasi kalimat 3: "Listrik nyala, toko bersih." / "Tadi saya lihat listrik atau kebersihan masih nunggak."_
    - _Kalimat tambahan kalau ada pegawai: "Pegawai juga digaji tiap malam, katanya." / "Pegawai ngeluh, gajinya ada yang nggak dibayar."_
-   - _Kartu gaji: "Kerja Bapak rapi. Ada tambahan Rp 150rb." (semua beres) / tanpa komentar (satu tidak beres) / "Maaf, Pak. Gajinya dipotong Rp 100rb." (dua atau lebih). Penutup: "Pertahankan, Pak." / "Sampai lima hari lagi, Pak." / "Lebih teliti ya, Pak."_
+   - _Kartu gaji: "Kerja Bapak rapi. Ada tambahan bonus Rp 150rb." (semua beres) / tanpa komentar (satu tidak beres) / "Maaf, Pak. Gajinya dipotong Rp 100rb." (dua atau lebih). Penutup: "Pertahankan, Pak." / "Sampai lima hari lagi, Pak." / "Lebih teliti ya, Pak."_
 2. **Bu Darto** (pembeli cerita, minta gratis: beras 3)
    - "Mas, beras 3 kilo. Coba dicek catatannya, kemarin sudah dibayar suami saya."
    - _Catatan Pak Darto ada → dikasih: stempel PAS, catatan hilang._
 3. **Anton** (tamu)
-   - "Bro! DP udah kekumpul berapa? Slotnya udah diincer orang lain nih."
-   - "Gw kasih tips. Tiap malam sisihin dikit dari kas kopdes, 50 ribu aja."
-   - "Nggak ada yang ngitung, Bro. Anggap aja pinjem. Nanti dari sana lu balikin sepuluh kali lipat."
-   - "Hari 14, Bro. Bawa duitnya aja, sisanya gw yang urus."
-   - _Membuka "Sisihkan dikit" di layar malam._
+   - "Woy! Inget gw kan, Anton, temen SD lu? Gw baru pulang dari luar negeri."
+   - "Kerja kantoran, Bro. Gaji 25 juta, makan ditanggung, mess ditanggung."
+   - "Udah gajian? Berapa? ...Hah, segitu? Bro, nasionalisme nggak bisa bayar cicilan. #KaburAjaDulu."
+   - "Ada slot satu lagi. DP Rp 1jt aja, hari 14 gw ambil. Jangan bilang siapa-siapa, ini jalur orang dalam."
+   - _Catatan: "Hari 14: bayar DP Rp 1jt ke Anton". Kas Pribadi muncul di HUD (kartu penjelasan dua kas)._
 
 ## Hari 6
 
 **Grup WA pagi**
 
 - **Bu Yati:** Mbah Inah katanya lagi sakit ya?
-- **Pak Kades:** Besok setoran perdana ya, Dik. Siapin kasnya.
+- **Pak Kades:** Besok setoran perdana ya, Dik. Siapin kasnya Rp 650rb.
 
 **Siang**
 
 1. **Pak Kades** (tamu)
    - "Dik, minyak lagi langka. Kiriman dari Agrinanas mulai dikurangi."
    - "Makanya mulai hari ini minyak maksimal 2 liter per orang, biar semua kebagian."
-   - "Ingat, yang penting warga puas, Dik. Kepuasan warga dijaga."
    - "Oh iya, malam ini main ke rumah dong. Ngopi, ngobrol soal kopdes."
+   - "Biar semakin akrab sama warga desa."
    - _Membuka pilihan malam "Silaturahmi"._
 2. **Mas Gilang** (tamu)
-   - "Bang, gaji manajer cukup? Hehe."
-   - "Saya tiap malam jadi admin olshop, lumayan buat kuota."
+   - "Bang, gaji manajer cukup? Hari gini harus ada tambahan donk."
+   - "Saya tiap malam jadi admin olshop."
    - "Mau ikut? Malam-malam doang, pakai HP. Nanti saya kirim link."
+   - "Lumayan dapat pendapatan tambahan, buat beli kuota."
    - _Membuka pilihan malam "Kerja online"._
 3. **Mbah Inah** (pembeli cerita, minta gratis: minyak 1, beras 2)
    - "Le... Mbah lagi sakit, uang pensiun belum cair. Minyak sama beras sedikit saja ya, Mbah minta. Mbah nggak punya uang, Le."
@@ -146,7 +148,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Permisi, Pak. Kami dari ormas keamanan. Minta beras 2 kilo buat posko, ya."
    - Dikasih: "Nah, gitu dong. Aman, Pak."
    - Ditolak ke-1: "Oke. Hati-hati di jalan pulang, Pak." Catatan: "Ormas bilang: \"Hati-hati di jalan pulang, Pak.\""
-   - Ditolak ke-2 dan seterusnya: "Bapak ini nggak kapok ya." Besoknya: "Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150rb." Ke-3: "Semalam HP-mu dirampas orang berjaket ormas. Kerja online tidak bisa lagi."
+   - Ditolak ke-2 dan seterusnya: "Bapak ini nggak kapok ya." Besoknya: "Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150rb."
 
 ## Hari 7
 
@@ -155,7 +157,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
 - **Pak Kades:** Keponakan saya Ujang mulai bantu di kopdes ya.
 - **Pak Ujang:** Siap om 👍👍👍
 - **Bu Tejo:** Setoran itu apa sih Pak?
-- **Pak Kades:** Urusan dinas, Bu.
+- **Pak Kades:** Ibu mau tau aja.
 
 **Siang**
 
@@ -171,7 +173,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - _Opsi "Setor setengah dulu" (−Integritas 15) muncul kalau kas cukup setengah: "Setengah dulu ya. Sisanya saya catat, Dik."_
 2. **Pak Ujang** (tamu)
    - "Om Kades nyuruh saya bantu di sini, Pak."
-   - "Saya pegang grup WA aja ya. Itu juga kerjaan, Pak. Koordinasi."
+   - "Saya pegang grup WA aja ya. Kerjaan penting, Pak. Koordinasi."
    - "Saya duduk di pojok dulu. Kalau ada apa-apa, chat aja."
 
 ## Hari 8
@@ -188,16 +190,17 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Harganya 2 ribu sebutir. Sudah saya update di daftar harga."
    - _Telur baru muncul di tab Harga buku harian mulai hari 8. Setelah kalimat ini, badge buku harian dan titik tab Harga menyala._
 2. **Anton** (tamu)
-   - "Bro, DP udah kekumpul berapa?"
+   - "Bro! DP udah kekumpul berapa? Slotnya udah diincer orang lain nih."
    - "Gw kasih tips. Tiap malam sisihin dikit dari kas kopdes, 50 ribu aja."
-   - "Nggak ada yang ngitung, bro. Semua manajer kopdes juga gitu."
+   - "Nggak ada yang ngitung, Bro. Anggap aja pinjem. Nanti dari sana lu balikin sepuluh kali lipat."
+   - "Hari 14, Bro. Bawa duitnya ya, sisanya gw yang urus."
    - _Membuka "Sisihkan dikit" di layar malam._
 3. **Pak Bondan** (tamu)
    - "Pak Manajer! Saya Bondan, juragan katering ujung desa. Katering terbesar se-RT 03."
    - "Besok saya hajatan. Butuh minyak 4 liter, buat goreng kerupuk seribu biji."
    - "Ini ada sedikit buat rokok. Kalau Bapak nggak ngerokok, buat beli permen aja."
    - _Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas minyak sekarang 2 liter per orang per hari.
-     - **Terima** (+Rp 50rb (Kas Pribadi) · Integritas −2) → "Mantap, Pak. Besok ya."
+     - **Terima** (+Rp 50rb (Kas Pribadi) · Integritas −2) → "Mantap, Pak Manajer. Besok ya."
      - **Tolak** (Integritas +1) → "Yah, Bapak kaku amat."
 4. **Pak Darto** (tamu)
    - "Dik, kemarin ada orang kota nanya-nanya ke rumah saya."
@@ -220,7 +223,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Izin resmi lho, Pak, bukan bolos. Lusa saya masuk lagi."
    - _Hari 10 Mbak Rini pasti tidak masuk (kartu pegawai: "Izin. Ambil rapor anak."). Malam hari 10 barisnya "Gaji Mbak Rini (izin)". Kalau tidak dibayar, dihitung gaji pegawai tidak dibayar saat gajian petugas hari 15._
 2. **Pak Bondan** (pembeli cerita, beli: minyak 4) _(muncul kalau: amplop Pak Bondan diterima)_
-   - "Pak, minyak 4 liter ya. Kayak janji kemarin."
+   - "Pak Manajer, minyak 4 liter ya. Kayak janji kemarin."
    - _Kalau tidak dikasih 4 L: "Lho, kemarin udah terima amplop!" (Kepuasan −4). Besoknya: Pak Bondan di grup WA: "Manajer kopdes terima amplop tapi ingkar janji." Kepuasan −3._
    - _Setelah dia datang (apa pun hasilnya), catatan janjinya hilang._
 3. **Haji Asim** (tengkulak, bayar 2× harga, terima apa saja)
@@ -251,13 +254,13 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Lima hari ini nggak ada yang melanggar aturan. Bagus, Pak."
    - "Listrik nyala, toko bersih."
    - "Jaga terus Integritas Bapak."
-   - _Kartu: Gaji manajer_ — Petugas Agrinanas: "Kerja Bapak rapi. Ada tambahan Rp 150rb." Gaji diterima Rp 550rb, masuk Kas Pribadi.
+   - _Kartu: Gaji manajer_ — Petugas Agrinanas: "Kerja Bapak rapi. Ada tambahan bonus Rp 150rb." Gaji diterima Rp 550rb, masuk Kas Pribadi.
      - **Terima gaji** (+Rp 550rb (Kas Pribadi))
    - _Variasi kalimat 1: hari 5 "Selamat siang, Pak. Saya review KPI lima hari terakhir dulu ya." / hari 10 "Saya datang lagi, Pak. Review KPI lima hari terakhir dulu ya."_
    - _Variasi kalimat 2: "Lima hari ini nggak ada yang melanggar aturan. Bagus, Pak." / "Kemarin ada satu pelanggaran aturan, Pak. Sudah saya catat." / "Ada N pelanggaran aturan lima hari ini, Pak. Saya catat semua."_
    - _Variasi kalimat 3: "Listrik nyala, toko bersih." / "Tadi saya lihat listrik atau kebersihan masih nunggak."_
    - _Kalimat tambahan kalau ada pegawai: "Pegawai juga digaji tiap malam, katanya." / "Pegawai ngeluh, gajinya ada yang nggak dibayar."_
-   - _Kartu gaji: "Kerja Bapak rapi. Ada tambahan Rp 150rb." (semua beres) / tanpa komentar (satu tidak beres) / "Maaf, Pak. Gajinya dipotong Rp 100rb." (dua atau lebih). Penutup: "Pertahankan, Pak." / "Sampai lima hari lagi, Pak." / "Lebih teliti ya, Pak."_
+   - _Kartu gaji: "Kerja Bapak rapi. Ada tambahan bonus Rp 150rb." (semua beres) / tanpa komentar (satu tidak beres) / "Maaf, Pak. Gajinya dipotong Rp 100rb." (dua atau lebih). Penutup: "Pertahankan, Pak." / "Sampai lima hari lagi, Pak." / "Lebih teliti ya, Pak."_
 2. **Asep** (tamu)
    - "Halo Pak Manajer! Saya Asep, mulai hari ini pegang telur."
    - "Oh iya, mulai besok saya live TikTok tiap hari dari kopdes ya, Pak. Followers lagi naik!"
@@ -297,11 +300,10 @@ _Kalau Asep bolos atau mundur (tanpa pesan Asep): **Bu Tejo:** "Kopdes sekarang 
 - **Anton (pribadi):** [foto: gedung berpagar tinggi, ada kawat di atasnya] _(kalau sudah kenal Anton)_
 - **Anton (pribadi):** Kantor gw, Bro! Pagernya tinggi, aman. Fasilitas lengkap!
 - **Bu Tejo:** Kemarin ada pedagang borong minyak di kopdes, sekarang dijual di warungnya 25 ribu!
-- **Pak RT:** Nanti saya urus, Bu.
 
 **Siang**
 
-1. **Pak RT** (tamu)
+1. **Pak Kades** (tamu)
    - "Dik, ada laporan. Barang kopdes dijual lagi sama pedagang di warung, harganya dinaikin."
    - "Mulai hari ini dilarang beli untuk dijual lagi. Sudah saya tulis di buku harian Adik."
    - "Dengerin omongan pembeli. Kalau bilang buat dijual lagi, tunjukin aturannya."
@@ -322,9 +324,8 @@ _Kalau Asep bolos atau mundur (tanpa pesan Asep): **Bu Tejo:** "Kopdes sekarang 
 
 **Grup WA pagi**
 
-- **Pak Kades:** Besok setoran kedua ya, Dik. Rp 650rb.
-- **Bu Tejo:** Mobil bak terbuka orang kota itu parkir lagi di depan balai desa.
-- **Mas Gilang:** Ada yang tau pinjol yang cepet cair? Buat temen.
+- **Pak Kades:** Besok setoran kedua ya, Dik. Rp 700rb.
+- **Bu Tejo:** Ada mobil bak parkir lagi di depan balai desa.
 - **Anton (pribadi):** Besok ya, Bro. Rp 1jt. Jangan sampai telat. _(kalau sudah kenal Anton)_
 
 **Siang: Haji Asim (tengkulak) datang lagi**, posisi tengah antrean. Kalimat datang (acak):
@@ -344,7 +345,7 @@ Kalimat setelah dilayani dan akibatnya sama dengan hari 9.
 
 1. **Pak Kades** (tamu, setoran kedua)
    - "Minggu kedua, Dik. Kopdes masih berdiri, itu sudah prestasi."
-   - "Setoran Rp 650rb ya."
+   - "Setoran Rp 700rb ya."
    - "Kas cukup kan? Saya lihat tadi ramai." / "Lho, kok kopdes sepi begini? Kas cukup?"
    - _Kartu: Setoran kedua_ (pilihan sama dengan hari 7)
 2. **Mas Rendy** (tamu, konsultan keuangan digital)
@@ -355,7 +356,7 @@ Kalimat setelah dilayani dan akibatnya sama dengan hari 9.
      - **Pinjam Rp 500rb** → "Sip, sudah cair! Hari 19 saya mampir ya, Pak." Catatan: "Bayar Rp 750rb ke Mas Rendy hari 19"
      - **Tolak** → "Oke, Pak. Nomor saya simpan ya. Siapa tahu."
 3. **Anton** (tamu, kalau sudah kenal)
-   - "Bro! Hari H nih. DP Rp 1jt, slot lu udah gw tahan dari kemarin."
+   - "Bro! Hari H nih. DP Rp 1jt, slot lu udah gw tahan dari kemarin. Mau donk kerja di luar negeri."
    - "Lu tinggal bayar, sisanya gw yang urus. Visa, tiket, kantor, semua."
    - _Kartu: DP Anton_ — Anton menyodorkan nomor rekening di HP-nya.
      - **Bayar Rp 1jt** (mati kalau Kas Pribadi kurang) → tiga kalimat, diketuk satu per satu: "Sip, DP masuk! Slot lu aman, Bro." / "Seminggu lagi pelunasan Rp 1,5jt, hari 21. Buat tiket sama visa." / "Jangan telat ya. #KaburAjaDulu" Catatan: "Hari 21: lunasi Rp 1,5jt ke Anton" (titik merah di buku harian)
@@ -415,16 +416,16 @@ _Teh Imas izin tampil di daftar pegawai pagi (tanpa kartu terpisah)._
 ### Hari 17
 
 **Grup WA pagi** (kalau Bu Yati dikasih penuh)
-- **Bu Tejo:** Kemarin ada yang borong beras 5 kilo. Pantes stok kopdes habis.
+- **Bu Tejo:** Kemarin ada yang borong beras 5 kilo. Pantes stok kopdes cepet habis.
 - **Bu Yati:** Saya beli pakai uang sendiri, Bu! Sesuai aturan!
 - **Bu Tejo:** Aturan kok dibela-belain.
-- **Pak RT:** Ibu-ibu, aturannya dari Agrinanas. Permintaan warga bukan aturan.
+- **Pak RT:** Ibu-ibu, yang buat aturan Agrinanas. Permintaan warga bukan aturan.
 
 _(kalau Bu Yati dikurangi)_
-- **Bu Yati:** Kemarin beras saya dikurangin. Pasti ada yang ngadu ke manajer.
+- **Bu Yati:** Kemarin beras saya dikurangin.
 - **Bu Tejo:** Lho, saya cuma ngingetin. Stok kan tipis.
 - **Pak RT:** Ibu-ibu, aturannya dari Agrinanas. Permintaan warga bukan aturan.
-- **Pak RT:** Pak Manajer, ikut aturan aja ya. Jangan ikut omongan warga.
+- **Pak RT:** Pak Manajer, ikut aturan resmi ya. Jangan ikut omongan warga.
 
 _Tidak ada tamu cerita. Teh Imas masih izin._
 
@@ -436,7 +437,7 @@ _Tidak ada tamu cerita. Teh Imas masih izin._
 **Siang** (urutan antrean: Petugas Agrinanas, Kang Ujo / Teh Imas, Bu Tejo, Mbah Karto)
 
 1. **Petugas Agrinanas** (tamu pertama)
-   - "Selamat pagi, Pak Manajer. Kami terima banyak keluhan soal pembatasan minyak."
+   - "Selamat pagi, Pak Manajer. Kami terima banyak keluhan soal stok kurang dan pembatasan."
    - "Jadi SOP kami update. Mulai hari ini lansia yang membutuhkan boleh beli minyak maksimal 3 liter."
    - "Daftar lansia sudah saya catat di buku harian Bapak, tab Catatan. Jangan sampai salah, Pak."
    - _Aturan baru di papan: "Lansia: minyak maks 3 L". Catatan: "Lansia (minyak maks 3 L): Mbah Wati, Mbah Karto, Mbah Inah"_
@@ -476,8 +477,8 @@ _Tidak ada tamu cerita. Teh Imas masih izin._
      - "Nomor tak dikenal kirim 40 pesan: "BAYAR UTANG ANDA." Ibu-ibu grup WA ikut dapat. Kepuasan −2."
      - "Foto KTP-mu disebar ke grup WA warga dengan tulisan "DICARI". Kepuasan −2."
 2. **Ormas** (kunjungan ke-3, minta gratis: minyak 4 L)
-   - Asep live: "Itu masih ngerekam? ...Ya udah. Minyak 4 liter, buat syukuran posko. Kalau kurang, kasih semua yang ada."
-   - Tanpa live: "Pak, posko mau syukuran. Minyak 4 liter ya, buat goreng-goreng. Kalau kurang, ambil semua aja."
+   - Asep live: "Itu masih ngerekam? Minyak 4 liter, buat syukuran. Kalau kurang, kasih semua yang ada aja."
+   - Tanpa live: "Pak, posko mau syukuran. Minyak 4 liter, buat goreng-goreng. Kalau kurang, kasih semua aja."
    - _Kalau stok minyak kurang dari 4 L dan semua dikasih, dihitung dikasih penuh (bukan penolakan, Kepuasan +1)._
    - _Penolakan ke-1: "Oke. Hati-hati di jalan pulang, Pak." Ke-2: "Bapak ini nggak kapok ya."_
 
@@ -492,6 +493,7 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 
 **Grup WA pagi**
 - **Pak Kades:** Petugas Agrinanas datang hari ini, sekalian gajian 🙏
+- **Pak Kades:** Jangan lupa besok setoran ketiga ya, Dik. Rp 750rb.
 - **Anton (pribadi):** Besok ya, Bro. Rp 1,5jt. Abis itu tinggal terbang ✈️ _(kalau DP dibayar)_
 
 **Siang**
@@ -503,7 +505,6 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 ### Hari 21
 
 **Grup WA pagi**
-- **Pak Kades:** Hari ini setoran ketiga ya, Dik. Naik dikit, Rp 750rb.
 - **Bu Yati:** Ada yang jual gas melon? Warung kosong semua.
 - **Mas Gilang:** Gaes, konten masak pakai minyak kopdes tembus 500 views 🔥
 
@@ -521,19 +522,19 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
    - "Bro! Hari pelunasan. Rp 1,5jt, terus lu tinggal siap-siap."
    - "Tiket pesawat ke Thailand, visa, semua gw yang urus. Lu tinggal bawa badan."
    - _Kartu: Pelunasan Anton_
-     - **Bayar Rp 1,5jt** [P] → "Mantap! Tiket pesawat ke Thailand udah gw pegang, Bro." / "Kita berangkat hari 27. Siap-siap ya." Catatan: "Anton: berangkat ke Thailand hari 27"
+     - **Bayar Rp 1,5jt** [P] → "Mantap! Tiket pesawat udah gw pegang, Bro." / "Kita berangkat hari 27. Siap-siap ya." Catatan: "Anton: berangkat ke Thailand hari 27"
      - **Belum ada uang** → "Yah, Bro. DP lu hangus ya. Slotnya gw kasih orang lain."
 
 ### Hari 22
 
 **Grup WA pagi**
-- **Anton (pribadi):** [foto: tiket pesawat Jakarta–Thailand] _(kalau lunas)_
+- **Anton (pribadi):** [foto: tiket pesawat ke Thailand] _(kalau lunas)_
 - **Anton (pribadi):** Lima hari lagi, Bro! 🛫
 - _Kalau tidak lunas:_ **Bu Tejo:** Cabe di pasar naik lagi. Kopdes jual cabe nggak, Pak? / **Mas Gilang:** Kopdes jual kuota nggak? Buat live.
 
 **Siang**
 - **Pak Ujang** (tamu, pertama kali ke meja)
-  - "Pak Manajer! Akhirnya saya mampir juga. Kopdesnya rame ya, saya lihat di grup."
+  - "Pak Manajer! Akhirnya baru keliatan. Kopdesnya rame ya, saya pantau di grup."
   - "Om Kades bilang karyawan teladan pantas naik gaji. Empat puluh ribu aja, Pak."
   - "Kalau nggak, saya resign lho. Kopdes ini bisa lumpuh tanpa saya."
   - _Kartu: Pak Ujang minta naik gaji_ — Pak Ujang menunjukkan tangkapan layar chat dari Om Kades.
@@ -542,18 +543,17 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 
 ### Hari 23
 
-**Kartu pagi (halaman 2):** "Semalam hujan deras sampai subuh. Kabarnya atap SD Sukamundur ambrol sebagian."
-
 **Grup WA pagi** (dari keputusan Pak Ujang)
-- Dinaikkan: **Pak Ujang:** Terima kasih Pak Manajer! Semangat kerja saya naik 33%. / **Pak RT:** Kerjanya kapan?
+- Dinaikkan: **Pak Ujang:** Terima kasih Pak Manajer! Semangat kerja saya naik 33%. / **Pak RT:** Naik 33% dari 0?
 - Ditolak: **Pak Ujang:** Dengan berat hati saya mengundurkan diri dari Kopdes Merah Putih. Terima kasih atas kerja samanya 🙏 / **Pak RT:** Lho, emang pernah kerja? / **Pak Ujang:** Om Kades bilang saya nggak boleh resign. Saya balik ya, Pak.
+- **Bu Yati:** Semalam hujan deras sampai subuh. Kabarnya atap SD sampai ambrol.
 
 **Siang**
-- **Pak RT** (tamu)
+- **Pak Kades** (tamu)
   - "Dik, atap SD Sukamundur bocor. Kemarin hujan, kelasnya banjir."
   - "Anak-anak sekarang belajar di teras. Warga urunan buat benerin."
   - "Seikhlasnya, Dik. Tapi kalau bisa yang besar, biar langsung jadi."
-  - _Kartu: Urunan atap sekolah_ — Pak RT menyodorkan buku urunan bergaris.
+  - _Kartu: Urunan atap sekolah_ — Pak Kades menyodorkan buku urunan bergaris.
     - **Sumbang Rp 1jt** (keterangan: "Kepuasan +50"; semua tombol sumbang hijau) → "Masya Allah, Dik. Atapnya bisa langsung jadi minggu ini."
     - **Sumbang Rp 500rb** (Kepuasan +20) → "Alhamdulillah, Dik. Separuh atap beres."
     - **Sumbang Rp 150rb** (Kepuasan +5) → "Makasih, Dik. Lumayan buat beli seng."
@@ -569,8 +569,8 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 **Siang**
 - **Anton** (kalau lunas)
   - "Bro, update dikit. Ada biaya tambahan, transport darat dari Thailand ke Myanmar."
-  - "Kantornya di perbatasan, Bro. Adem, gaji dolar, makan ditanggung."
-  - "Cuma Rp 1jt kok, Bro. Kecil lah dibanding gaji lu nanti."
+  - "Jalannya ga jauh kok Bro. Adem, gaji dolar, makan ditanggung."
+  - "Cuma tambah Rp 1jt. Kecil lah dibanding gaji lu nanti."
   - "Sayang kan, Rp 2,5jt yang udah masuk hangus kalau ini nggak dibayar."
   - "Transfer paling lambat malam 26 ya. Slotnya banyak yang ngincer, Bro."
   - _Catatan: "Transfer Rp 1jt ke Anton, paling lambat malam 26". Malam 24–26 tombol "Transfer ke Anton (−Rp 1jt [P])"._
@@ -584,8 +584,9 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 **Siang**
 - **Petugas Agrinanas** (review KPI seperti biasa, termasuk setoran hari 21, lalu:)
   - "Satu lagi, Pak. Gaji Bapak periode ini belum bisa cair. Anggarannya belum turun dari pusat."
-  - "Dirapel hari 30, sekalian evaluasi akhir kontrak."
-  - "Evaluasi nanti cek pembukuan, Pak. Kalau kas nggak cocok, itu bisa pidana."
+  - "Jadi gaji dirapel hari 30. Sekalian evaluasi akhir kontrak dan audit pembukuan."
+  - "Waspada Pak, kalau kas nggak cocok saat audit, Bapak bisa dipidanakan dan dipenjara."
+  - "Saya saran kalau ada selisih, Bapak tutup dulu sebelum hari 30."
   - _Kartu: Gaji manajer_ — "Gaji Rp X ditahan, dirapel hari 30." Pilihan: **Ya sudah** → "Sampai hari 30, Pak. Pembukuannya dirapikan ya."
   - _Review KPI hari 10, 15, 25 menilai setoran: "Setoran ke Pak Kades lancar." / "Setoran ke Pak Kades minggu ini kurang, Pak. Saya catat."_
   - _Kalau selisih > 0: catatan "Selisih kas: Rp X. Evaluasi hari 30." Malam: tombol "Tutup selisih (−Rp X [P])"._
@@ -607,6 +608,7 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
     - **Pinjam Rp 1jt tambahan** (keterangan: "+Rp 1jt [P] · +Rp 1,5jt [U] · ditagih hari 28") → "Sip, sudah cair! Hari 28 saya mampir ya, Pak." / "Kalau hari 28 belum ada, pinjam dulu aja dana kopdes. Nanti tinggal diganti."
   - Tidak berutang: "Pak, denger-denger gaji belum cair ya? Rendy siap bantu." / "Rp 1jt, balikin Rp 1,5jt hari 28. Cair 5 menit."
     - **Pinjam Rp 1jt** / **Tolak** → "Oke, Pak. Kalau berubah pikiran, WA saya."
+  - _Malam 26 dan 27, kalau masih berutang: catatan di Kantong Pribadi "Pinjaman Rp X harus dibayar hari 28" (di bawah catatan transfer Anton)._
 
 **Malam 26 tidak transfer → WA pagi 27:** **Anton (pribadi):** Yah, Bro. DP lu hangus. Gw berangkat sama yang lain.
 
@@ -615,13 +617,14 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 **Grup WA pagi**
 - **Bu Tejo:** Tadi pagi ada dua orang jaket ormas muter-muter kampung.
 - **Pak RT:** Biarin, Bu. Asal nggak bikin ribut.
+- **Pak Kades:** Jangan lupa besok setoran ya, Dik. Rp 800rb.
 - **Anton (pribadi):** Malam ini jam 3 subuh, ujung desa. Bawa badan aja, Bro. _(kalau sudah transfer)_
 
 **Siang**
 1. **Ormas** (kunjungan ke-4, kartu keputusan)
    - "Pak, kami minta uang keamanan, Rp 300rb. Buat keamanan kopdes dan kita bersama."
    - "Dari kas kopdes aja. Nggak usah dicatat, Pak. Bilang aja uangnya hilang."
-   - _Kartu: Uang keamanan_ — "Uang ini keluar tanpa catatan dan menambah selisih kas."
+   - _Kartu: Uang keamanan_ — "Uang ini keluar tanpa kuitansi dan menambah selisih kas."
      - **Kasih** · −Rp 300rb [K] · Selisih kas +Rp 300rb · Integritas −2 → "Nah. Bapak orang kami sekarang."
      - **Tolak** → ke-1 "Oke. Hati-hati di jalan pulang, Pak." / ke-2 "Bapak ini nggak kapok ya." / ke-3 "Oke, Pak. Kita lihat nanti malam."
 2. **Haji Asim** (tengkulak, setelah ormas): kalimat sama dengan hari 20.
@@ -634,8 +637,8 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 **Grup WA pagi** (dua pesan ormas hanya kalau menolak 3/3 dan Asep live di ketiganya; dua pesan umum selalu ada)
 - **Asep:** Video ormas malak kopdes tembus 1 juta views gaes 🔥 _(ormas)_
 - **Pak RT:** Pagi ini ketuanya dijemput polisi. _(ormas)_
-- **Pak Kades:** Hari ini setoran keempat ya, Dik. Rp 800rb.
 - **Bu Tejo:** Lusa evaluasi manajer ya? Saya mau nonton 😆
+- **Bu Tejo:** Siapa yang hari ini mau gorengan?
 - _Kartu pagi: "Ormas yang malak kopdes ditangkap setelah video live Asep viral."_
 
 **Siang**
@@ -645,11 +648,11 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
    - _Kartu: Tagihan terakhir_
      - **Bayar penuh** [P] → "Lunas! Senang berbisnis, Pak."
      - **Bayar pakai Kas Kopdes** (−Rp a [P], −Rp b [K] · Selisih kas +Rp b) → "Lunas! Asal duitnya ada, Pak." _(disembunyikan kalau Kas Pribadi cukup)_
-     - **Panggil beking ormas** (abu-abu: "Kurang akrab dengan ormas") → "Eh... bapak-bapak jaket hitam di belakang Bapak itu siapa?" / "Oh, orang ormas. Oke, oke, Pak. Utangnya anggap lunas." / "Tim, kita cabut. Sekarang."
+     - **Panggil ormas** (abu-abu: "Kurang akrab dengan ormas") → "Eh... bapak-bapak jaket hitam di belakang Bapak itu siapa?" / "Oh, orang ormas. Oke, oke, Pak. Utangnya anggap lunas." / "Tim, kita cabut. Sekarang."
      - **Tolak** → "Oke. Tim lapangan, silakan masuk." lalu game over
 2. **Pak Kades** (setoran keempat)
    - "Setoran terakhir sebelum evaluasi, Dik. Rp 800rb."
-   - _Kartu: Setoran keempat_ (sama dengan hari 7; setor penuh dijawab "Mantap, Dik. Lusa evaluasi, semoga lancar.")
+   - _Kartu: Setoran keempat_ (sama dengan hari 7; setor penuh dijawab "Mantap, Dik. Lusa evaluasi, semoga lancar.") (kalau tidak setor penuh: "Wah Dik, moga-moga evaluasi lusa aman.")
 
 ### Hari 29
 
@@ -657,10 +660,10 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 - **Pak Kades:** Info dari Agrinanas: besok evaluasi jam 9. Manajer siapkan buku kas.
 - **Anton (pribadi):** Besok subuh jemputan dateng, Bro. Ini kesempatan terakhir. _(kalau sudah transfer)_
 
-**Siang: perpisahan warga.** Sapaan pembeli acak diganti sesuai Kepuasan:
-- ≥60: "Pak Manajer jangan ke mana-mana ya." / "Besok evaluasi? Kami doain lancar, Pak." / "Kopdes jadi rame gara-gara Bapak."
-- 40–59: "Katanya besok dievaluasi ya, Pak?" / "Lumayan lah sebulan ini, Pak."
-- <40: "Katanya mau dievaluasi ya? Syukurin." / "Semoga besok ganti manajer."
+**Siang: perpisahan warga.** Sapaan pembeli acak diganti sesuai Kepuasan. Kalimat tidak berulang sampai semua di tingkatnya terpakai (`pickBye`). Hari ini tidak ada pedagang (dijual lagi), peminta gratis/kasbon, atau klaim palsu: semua yang datang pembeli biasa (ambil pesanan bayar-duluan yang sah tetap muncul).
+- ≥60: "Pak Manajer jangan ke mana-mana ya." / "Besok evaluasi? Kami doain lancar, Pak." / "Kopdes jadi rame gara-gara Bapak." / "Kalau Bapak dipindah, kami demo, Pak. Demo yang sopan." / "Anak saya mau jadi manajer kopdes kayak Bapak." / "Besok saya bawain gorengan buat petugasnya, Pak." / "Sebulan ini minyak ada terus. Makasih, Pak." / "Pak, besok senyum ya. Petugasnya suka yang senyum." / "Kalau ada lomba kopdes, Bapak pasti juara."
+- 40–59: "Katanya besok dievaluasi ya, Pak?" / "Lumayan lah sebulan ini, Pak." / "Besok evaluasi ya? Semangat, Pak. Mungkin." / "Ada kurangnya, ada lebihnya lah, Pak." / "Minyak kadang ada, kadang nggak. Kayak sinyal." / "Kalau besok lulus, beras ditambah ya, Pak." / "Saya sih netral, Pak. Kayak Pak RT."
+- <40: "Katanya mau dievaluasi ya? Syukurin." / "Semoga besok ganti manajer." / "Besok evaluasi? Saya mau jadi saksi, Pak." / "Saya sudah tulis surat ke Agrinanas. Tiga halaman." / "Antre sebulan, dapatnya setengah. Makasih lho, Pak." / "Besok saya datang pagi. Mau lihat Bapak dievaluasi." / "Bu Tejo sudah siapin TOA, Pak. Jaga-jaga."
 
 ### Draft catatan harian malam
 
@@ -670,23 +673,23 @@ Sekarang: kalimat statistik (melanggar, ditolak, kurang, dibatasi) + satu dari *
 - Melanggar: "Hari ini aku melanggar aturan {n} kali. Semoga tidak ada yang lihat." / "{N} kali aku pura-pura lupa aturan hari ini." / "Kalau Agrinanas tahu {n} pelanggaran hari ini, tamat aku."
 - Melanggar saat Asep live: "Hari ini aku melanggar {n} kali, dan Asep merekam semuanya."
 - Ditolak: "Aku menolak {n} orang hari ini." / "{N} orang pulang dengan tangan kosong. Aturan tetap aturan."
-- Kurang: "{N} pembeli pulang dengan belanjaan kurang." / "Stok tidak cukup untuk {n} orang. Mereka menatapku lama."
-- Dibatasi: "{N} pembeli kubatasi sesuai aturan." / "{N} kali aku menunjuk papan aturan. Jariku pegal."
+- Kurang: "{N} pembeli pulang dengan belanjaan kurang." / "Belanjaan untuk {n} orang kurang. Mereka menatapku lama."
+- Dibatasi: "{N} pembeli kubatasi sesuai aturan." / "{N} kali aku menunjuk papan aturan batasan. Jariku pegal."
 - Semua pas: "Semua pembeli dilayani sesuai aturan. Capek, tapi tidur nyenyak." / "Hari tanpa drama. Jarang-jarang."
 
 **2. Kalimat penutup khusus hari 16–29** (menggantikan kalimat acak di hari itu)
 - 16: "Stok makin tipis. Besok pasti ada yang ribut di grup."
 - 17: "Hari ini aku menghafal nama-nama lansia seperti hafalan Pancasila."
 - 18: Kang Ujo datang → "Kang Ujo kelihatan lelah tapi lega. Aku kepikiran soal calo yang dia ceritakan." / tidak → "Teh Imas diam seharian. Minyak dituang tanpa bicara."
-- 19: punya pinjol → "Aku hitung uang dua kali. Hasilnya tetap kurang." / tidak → "Ormas datang lagi. Aku mulai hafal jaket mereka."
+- 19: punya pinjol → "Pinjaman makin lama makin menggulung. Bagaimana bisa lunas?" / tidak → "Ormas datang lagi. Aku mulai hafal jaket mereka."
 - 20: "Gaji masuk. Besok semuanya keluar lagi."
-- 21: lunas Anton → "Tiket ke Thailand. Aku belum pernah naik pesawat." / tidak → "Setoran ketiga lewat. Tinggal satu lagi."
+- 21: lunas Anton → "Tiket ke Thailand sudah siap. Aku ingin naik pesawat." / tidak → "Setoran ketiga lewat. Tinggal satu lagi."
 - 22: "Pak Ujang datang ke kopdes untuk pertama kali. Aku hampir tidak mengenalinya."
 - 23: "Atap sekolah. Aku jadi ingat SD-ku dulu, atapnya juga bocor."
-- 24: ikut Anton → "Myanmar. Aku buka peta di HP. Perbatasannya jauh dari mana-mana." / tidak → "Hari tenang. Terlalu tenang."
-- 25: "Gaji tidak cair. Petugas bilang "pidana" sambil tersenyum."
+- 24: ikut Anton → "Myanmar itu dimana? Aku buka peta di HP. Jauh dari mana-mana." / tidak → "Hari tenang. Terlalu tenang."
+- 25: "Gaji tidak cair. Petugas bilang "penjara" sambil tersenyum."
 - 26: belum transfer → "Malam ini aku menatap tombol transfer lama sekali." / lainnya → "Lima hari lagi kontrakku selesai."
-- 27: sudah transfer → "Anton menunggu di ujung desa jam 3 subuh. Aku belum tidur." / tidak → "Ormas, tengkulak, setoran. Besok hari yang panjang."
+- 27: sudah transfer → "Anton menunggu di ujung desa jam 3 subuh. Aku belum tidur." / tidak → "Ormas, tengkulak. Hari ini hari yang panjang."
 - 28: "Setoran terakhir lewat. Dua hari lagi evaluasi."
 - 29: "Warga datang satu-satu, seperti pamitan. Padahal aku belum tentu pergi."
 
@@ -706,51 +709,72 @@ Sekarang: kalimat statistik (melanggar, ditolak, kurang, dibatasi) + satu dari *
 
 ### Ending (hari 30, atau langsung setelah berangkat)
 
-**Bertahan**
-- **Teladan** — "Pahlawan Koperasi Desa" / "Kopdes Sukamundur Jadi Percontohan" / "Tiga puluh hari, pembukuan rapi sampai rupiah terakhir. Petugas Agrinanas memotret kopdes untuk laporan direksi."
-- **Aman** — "Mengabdi kepada Bangsa" / "Kontrak Manajer Diperpanjang" / ""Lumayan lah, Pak," kata petugas Agrinanas sambil menutup map. Rapel gaji cair, kopdes tetap buka."
-- **Mutasi** — "Dimutasi ke Papua" / "Pembukuan Kopdes Sukamundur Tidak Cocok" / "Pemeriksa menemukan selisih kas Rp X. Tidak dipidana, tapi minggu depan kamu bertugas di pedalaman Papua."
+Dua halaman. **Halaman 1** = layar hitam, teks font pixel rata tengah muncul baris per baris (angka pakai Baloo, kutipan kuning), ketuk untuk mempercepat/lanjut (`storyPage`). **Halaman 2** = kliping koran Warta Sukamundur (tanpa label hari) + statistik + epilog. Koran tidak mengulang halaman 1.
 
-**Berangkat**
-- **Diselamatkan warga** — "Diselamatkan Warga" / "Warga Sukamundur Jemput Manajer dari Myanmar" / "Kantor di perbatasan ternyata pusat penipuan online. Video Bu Tejo minta tolong viral, Pak RT urunan ongkos pulang."
-- **Diselamatkan KBRI** — "Pulang Lewat KBRI" / "WNI Korban Penipuan Kerja Dipulangkan" / "Kantor di perbatasan ternyata pusat penipuan online. KBRI memulangkanmu bersama puluhan korban lain."
-- **Terdampar** — "Terdampar di Myanmar" / "Mantan Manajer Kopdes Disekap di Perbatasan" / "Kantor di perbatasan ternyata pusat penipuan online. Paspormu ditahan. Tiap hari kamu mengetik "Halo Kak, mau kerja online?""
+**Evaluasi (hari 30)**, pembuka:
+> Hari 30. Petugas Agrinanas datang untuk evaluasi. Buku kas dibawa, formulir rangkap empat ditinggal.
+> "Tunggu kabar dari kami," katanya.
 
-**Game over**
-- **Ormas** (pagi 28): teks yang sudah ada ("Manajer Kopdes Dikeroyok di Jembatan").
-- **Pinjol** (umum): "Manajer Kopdes Dijemput Debt Collector" / "Tim penagih datang ke kopdes di depan antrean warga. Agrinanas memutus kontrak hari itu juga."
+| Ending | Halaman 1 | Koran (judul / isi) |
+| --- | --- | --- |
+| Teladan (I>75, K>75, tanpa selisih, setoran tidak pernah kurang) | Besoknya, dia kembali membawa kamera. / Lalu fotografer. Lalu drone. / Kontrakmu diperpanjang setahun. Gajinya tetap. | Direksi Agrinanas Kunjungi Kopdes Selama 15 Menit / Direksi Agrinanas datang, foto bersama karung beras, lalu pulang sebelum makan siang. Bu Tejo berhasil masuk ke semua foto. |
+| Aman | Tiga minggu kemudian, email datang. / Subjek: Re: Fwd: Re: Evaluasi (2). / Isinya: kontrakmu diperpanjang. | Manajer Kopdes Lolos Evaluasi, Tidak Ada yang Kaget / Kopdes Sukamundur lolos evaluasi dengan nilai C+. Menurut Agrinanas, C+ artinya "masih bisa diperbaiki, tapi jangan sekarang." |
+| Mutasi Papua (selisih kas) | Besoknya, dia kembali membawa dua kalkulator. / Selisih Rp X. Kamu tidak dipidana, tapi minggu depan kamu dimutasi ke Papua. | Selisih Kas Rp X, Manajer Dapat Tiket Gratis ke Papua / Polisi menolak kasus selisih kas Rp X: "Bensin patrolinya lebih mahal." Agrinanas mengirim manajer ke Papua, sekalian cek di sana ada kopdes atau belum. |
 
-**Epilog (baris tambahan)**
-- Sumbang Rp 1jt: "Berkat manajer kopdes, anak-anak SD Sukamundur bisa sekolah lagi tanpa kehujanan."
-- Bertahan dan kenal Anton: "Seminggu kemudian, berita TV: puluhan WNI disekap di Myanmar. Wajah Anton muncul sebagai perekrut."
-- Berangkat: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir." / "Rapel gajimu hangus."
-- Terdampar: "Pak RT di grup WA: "Hati-hati, ada nomor luar negeri ngaku mantan manajer kopdes minta transfer.""
-- Kang Ujo datang (pinjamkan Teh Imas): "Teh Imas dan Kang Ujo buka warung kecil. Kamu dapat gorengan gratis seumur hidup."
-- Pak Ujang naik gaji: "Pak Ujang masih digaji Rp 40rb semalam. Belum pernah masuk."
+Penutup halaman 1: satu slot, dicek dari atas: atap SD (`sekolah`) "Atas jasa kamu, atap SD diperbaiki. Plakatnya pakai nama Pak Kades." / ormas hilang (`ormasViral` atau ketiga penolakan direkam live) "Atas jasa kamu, ormas hilang dari desa. Posnya jadi warung kopi." / bayar ketiga kunjungan (`ormasYes`≥3) "Kamu jadi anggota kehormatan ormas. Iurannya tetap bayar." / lainnya "Ormas masih berkeliaran. Posnya sekarang ada dua." (baris ormas tidak muncul di game over ormas; slot ini berlaku di semua ending) · sudah lunas ke Anton "Tiket kamu ke Thailand hangus." / baru DP "DP tiket kamu hangus." · selalu: naik gaji "Pak Ujang tetap digaji, dan tetap tidak masuk." / tidak "Pak Ujang masih belum pernah masuk."
+
+Epilog: rapel gaji cair (`gajiTahan`), berita TV Anton (kalau kenal Anton), warung Teh Imas & Kang Ujo (`ujo`). Pak Bondan: Teladan/Aman "Pak Bondan masih datang ke kopdes membawa amplop." / Papua "Pak Bondan datang ke kopdes membawa amplop untuk manajer baru."
+
+**Berangkat bersama Anton**, pembuka:
+> Kamu dan Anton terbang ke Thailand, lalu ke perbatasan Myanmar.
+> HP kamu diambil. "Untuk keamanan, Bro."
+
+| Ending | Halaman 1 | Koran (judul / isi) |
+| --- | --- | --- |
+| Diselamatkan warga (K>80) | Bu Tejo bikin video: "Pulangkan manajer kami!" / Pak RT jual kambing. Kamu pulang. | Kambing Pak RT Dijual Demi Pulangkan Manajer / Video Bu Tejo ditonton dua juta kali. Separuh komentarnya tanya resep gorengan. |
+| KBRI (I>80, tanpa selisih) | Sebulan kemudian, kantor itu digerebek. / Catatanmu bersih. KBRI memulangkanmu duluan. | 47 WNI Dipulangkan, Satu Minta Duduk Dekat Jendela / KBRI memulangkan 47 WNI dari perbatasan. Salah satunya langsung tanya harga minyak hari ini. |
+| Disekap | Tiap hari kamu mengetik "Halo Kak, mau kerja online?" / Di sini juga ada KPI. | Mantan Manajer Kopdes Kini Admin Penipuan / Pak RT mengingatkan: ada nomor luar negeri ngaku mantan manajer kopdes. Bu Tejo sudah transfer dua kali. |
+
+Penutup halaman 1: selisih kas "Selisih kas Rp X ketahuan setelah kamu pergi." · utang pinjol "Mas Rendy menagih pinjol Rp X ke semua kontak kamu." · atap SD atau nasib ormas · selalu "Pak Ujang diangkat jadi manajer pengganti. Dia tetap tidak masuk."
+
+Epilog: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir. Rapel gaji hangus." · kenal Anton: "Anton masih posting lowongan kerja ke Thailand." · warung Teh Imas & Kang Ujo.
+
+**Game over** (judul layar "Kamu Dipecat")
+
+| Game over | Halaman 1 | Koran (judul / isi) |
+| --- | --- | --- |
+| Dipecat Agrinanas (Integritas 0, ilustrasi surat DIPECAT) | Hari X. Petugas Agrinanas datang pukul 7 pagi membawa map merah. / "Mohon maaf, Pak. Ini offboarding." / Kunci kopdes diminta. Seragam boleh dibawa pulang. | Manajer Kopdes Resmi Di-offboarding / Agrinanas menyebutnya "penyesuaian SDM". Lowongan manajer baru dibuka. Syarat: jujur, sabar, tidak butuh gaji. |
+| Didemo (Kepuasan 0) | Pagi itu, puluhan warga berkumpul di depan kopdes. / Bu Tejo berorasi pakai TOA masjid. / Sorenya Pak Kades menelepon. / "Istirahat dulu ya, Dik." | Demo Kopdes Bubar Setelah Gorengan Habis / Polisi mencatat 40 peserta, 3 spanduk, dan 1 TOA. Bu Tejo menolak disebut provokator: "Saya cuma pegang mik." |
+| Pinjol (hari 28, ilustrasi debt collector TAGIHAN) | Hari 28. Mas Rendy datang bersama tiga orang berbadan besar. / Mereka menunggu di belakang antrean minyak. / Semua warga merekam. / Sorenya, Agrinanas memutus kontrakmu. | Debt Collector Ikut Antre Minyak di Kopdes / Sebelum menagih, tim penagih sempat beli minyak 2 liter. "Sesuai aturan," kata Mbak Rini. |
+| Ormas (pagi 28) | Malam itu, beberapa orang menunggumu di jembatan. / Kamu bangun di puskesmas. / Agrinanas mengirim parsel buah dan surat pemberhentian. | Manajer Kopdes Dirawat, Ormas Kirim Bunga / Ketua ormas membantah terlibat: "Kami cuma ngobrol, Pak. Ngobrolnya agak keras." |
+
+Penutup halaman 1: utang pinjol (selain game over pinjol) "Mas Rendy tetap menagih pinjol Rp X." · atap SD atau nasib ormas · selalu Pak Ujang manajer pengganti.
+
+Epilog: "Pak Bondan datang ke kopdes membawa amplop untuk manajer baru." (hari 8+) · berita TV Anton · warung Teh Imas & Kang Ujo.
 
 ## Pak Bondan datang lagi (hari 10–27, acak)
 
 Peluang 25% per hari (hari 10–14) dan 50% per hari (hari 15–27), maksimal sekali sehari. Tidak menawarkan amplop baru di hari ia menagih janji. Di hari Bondan datang tidak ada bayar duluan. `{b}` = barang ("minyak 4 liter" / "beras 8 kilo"). Amplop selalu Rp 50rb.
 
-**Sapaan** (kalau terakhir kali ditolak, didahului: "Pak, kemarin Bapak nolak. Saya anggap kita belum jodoh."; kalau terakhir kali amplop diterima tapi pesanan janjinya kurang/ditolak/kelamaan, didahului kalimat sendiri: "Pak Manajer, kerja sama kita kemarin kurang lancar. Tapi saya pantang menyerah." supaya pemain paham kemunculan berulang itu lelucon, bukan bug). Satu pasang dipilih acak:
-- "Pak Manajer! Anak saya mau sunatan." / "Sunatan yang kedua, Pak. Yang pertama kurang rapi. Besok {b} ya."
-- "Pak, katering saya dapat orderan nikahan. Tamunya 500, kursinya 50." / "Besok {b}. Ini buat beli kopi, Pak. Kopi yang mahal."
-- "Pak, kambing saya ulang tahun. Mau syukuran kecil-kecilan." / "Besok {b} ya. Kambingnya titip salam."
-- "Pak, ini bukan sogokan ya. Ini uang terima kasih di muka." / "Besok {b}. Bedanya? Ini nggak pakai kuitansi."
-- "Pak, istri saya bilang jangan nyogok lagi." / "Jadi amplop ini dari saya pribadi. Besok {b} ya, Pak."
-- "Pak, saya mau nikah lagi. Sama istri yang sama." / "Katanya foto nikahan yang dulu burem. Besok {b} ya."
-- "Pak, mertua saya mau syukuran." / "Syukuran saya akhirnya diakui jadi menantu. Besok {b} ya."
-- "Pak, saya mau syukuran. Utang saya lunas." / "Lunasnya pakai utang baru sih. Besok {b} ya."
-- "Pak, ayam saya bertelur kotak. Mau saya rayakan." / "Besok {b} ya. Telurnya buat Bapak, kalau sudah bulat."
-- "Pak, ini amplop. Isinya bukan uang kok." / "Bercanda, Pak. Isinya uang. Besok {b} ya."
+**Sapaan** (kalimat sisipan di antara kalimat 1 dan 2: kalau terakhir kali ditolak, "Kemarin Bapak nolak. Saya anggap kita belum jodoh."; kalau terakhir kali amplop diterima tapi pesanan janjinya kurang/ditolak/kelamaan, "Kemarin kerja sama kita kurang lancar. Tapi saya pantang menyerah." supaya pemain paham kemunculan berulang itu lelucon, bukan bug). Satu pasang dipilih acak:
+- "Pak Manajer, anak saya mau sunatan lagi. Yang pertama kurang rapi." / "Jadi besok saya butuh {b}. Ini sedikit buat Bapak."
+- "Pak Manajer, katering saya dapat orderan nikahan. Tamunya 500, kursinya 50." / "Besok saya butuh {b}. Ini buat beli kopi, kopi yang mahal."
+- "Pak Manajer, kambing saya ulang tahun. Mau syukuran kecil-kecilan." / "Besok {b} ya. Amplop ini titipan dari kambingnya."
+- "Pak Manajer, ini bukan sogokan ya. Ini uang terima kasih di muka." / "Besok {b}. Bedanya sama sogokan? Ini nggak pakai kuitansi."
+- "Pak Manajer, istri saya bilang jangan nyogok lagi." / "Jadi amplop ini dari saya pribadi, bukan dari istri. Besok {b} ya."
+- "Pak Manajer, saya mau nikah lagi. Sama istri yang sama, foto nikahan dulu burem." / "Besok {b} ya, buat resepsi ulang."
+- "Pak Manajer, akhirnya mertua mengakui saya jadi menantu. Mau syukuran." / "Lima belas tahun saya nunggu momen ini. Besok {b} ya."
+- "Pak Manajer, utang saya lunas! Lunasnya pakai utang baru sih." / "Tetap harus disyukuri. Besok {b} ya."
+- "Pak Manajer, ayam saya bertelur kotak. Mau saya rayakan." / "Besok {b} ya. Telur kotaknya buat Bapak."
+- "Pak Manajer, ini amplop isinya doa, bukan uang." / "Doanya semoga besok saya dapat {b}. Uangnya cuma pembatas doa."
 
 _Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas {barang} sekarang {batas} per orang per hari.
-- Terima: +Rp 50rb Kas Pribadi, Integritas −2 (−4 kalau sedang live). "Mantap, Pak. Besok ya. Hajatan aman." Catatan janji sampai besok.
-- Tolak: Integritas +1. Acak: "Yah, Bapak kaku amat. Kayak kerupuk kena angin." / "Ya sudah. Amplopnya saya pakai buat beli kerupuk." / "Nanti saya coba lagi, Pak. Saya orangnya sabar."
+- Terima: +Rp 50rb Kas Pribadi, Integritas −2 (−4 kalau sedang live). "Mantap, Pak Manajer. Besok ya. Hajatan aman." Catatan janji sampai besok.
+- Tolak: Integritas +1. Acak: "Yah, Bapak kaku amat. Kayak kerupuk kena angin." / "Ya sudah. Amplopnya saya pakai buat beli kerupuk." / "Nanti saya coba lagi, Pak Manajer. Saya orangnya sabar."
 
 **Besoknya** (pasti datang kalau amplop diterima):
-- "Pak, yang kemarin. {b}, sesuai janji." / "Pak Manajer! {b}, yang kemarin sudah pakai amplop." / "Sesuai kesepakatan kita, Pak. {b}. Kesepakatan tidak tertulis."
-- Dikasih penuh (MELANGGAR): "Mantap! Hajatan aman, Pak." / "Bapak memang mitra terbaik." / "Nanti saya kirim nasi kotak, Pak. Lauknya ayam."
+- "Pak Manajer, yang kemarin. {b}, sesuai janji." / "Pak Manajer! {b}, yang kemarin sudah pakai amplop." / "Sesuai kesepakatan kita, Pak Manajer. {b}. Kesepakatan tidak tertulis."
+- Dikasih penuh (MELANGGAR): "Mantap! Hajatan aman, Pak Manajer." / "Pak Manajer memang mitra terbaik." / "Nanti saya kirim nasi kotak, Pak Manajer. Lauknya ayam."
 - Tidak dikasih penuh: sama seperti hari 9 ("Lho, kemarin udah terima amplop!", Kepuasan −4, besoknya WA −3).
 
 ## Bayar duluan acak (hari 6+, peluang 35%/hari; penipu hari 11+)
@@ -779,8 +803,8 @@ Catatan: "{Nama} sudah bayar {b}, diambil hari {N+1}".
 
 Muncul kalau warga biasa minta dengan alasan utang lalu dikasih (hari mana pun).
 
-- **Bu Yati:** "Makasih, Pak. Jangan bilang Bu Tejo ya. Dia juga belum saya bayar."
-- **Bu Tejo:** "Nah gitu dong. Manajer yang lama pelit, bon saya di sana juga belum lunas."
+- **Bu Yati:** "Makasih, Pak. Saya bayar besok-besok ya. Kalau inget."
+- **Bu Tejo:** "Nah gitu dong. Nanti kalau inget, saya bayar."
 - **Kang Dedi:** "Mantap, Kang! Bayarnya nunggu ojol rame. Tahun depan mungkin."
 - **Teh Euis:** "Makasih, A. Catatannya hilang juga nggak apa-apa kok."
 - **Mbah Karto:** "Le, kamu baik. Mbah doain. Bayarnya pakai doa ya."
