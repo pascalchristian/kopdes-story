@@ -1180,12 +1180,16 @@ showCover();
 <script>
 const Q=s=>document.querySelector(s);/* MOCKUP: ending 2 halaman. Halaman 1 = layar hitam epilog, halaman 2 = kliping koran yang sekarang */
 const MK={
- teladan:['Hari 30. Petugas Agrinanas datang untuk evaluasi.','Buku kas dibawa, formulir ditinggal.','<span class="q">"Tunggu kabar dari kami."</span>','','Besoknya, dia kembali membawa kamera.','<span class="q">"Koperasi percontohan,"</span> katanya.','Kontrakmu diperpanjang setahun.','','Atap SD sudah diperbaiki.','Pak Ujang naik gaji. Tetap tidak masuk.'],
- ok:['Hari 30. Petugas Agrinanas datang untuk evaluasi.','Buku kas dibawa, formulir ditinggal.','<span class="q">"Tunggu kabar dari kami."</span>','','Seminggu kemudian, surat datang.','Kontrakmu diperpanjang.','Tidak ada yang datang memotret.','','Atap SD sudah diperbaiki.','Pak Ujang naik gaji. Tetap tidak masuk.'],
- papua:['Hari 30. Petugas Agrinanas datang untuk evaluasi.','Buku kas dibawa, formulir ditinggal.','<span class="q">"Tunggu kabar dari kami."</span>','','Besoknya, dia kembali membawa kalkulator.','Ada selisih Rp 300rb di buku kas.','Minggu depan kamu berangkat ke Papua.','','Atap SD sudah diperbaiki.','Pak Ujang naik gaji. Tetap tidak masuk.'],
+ teladan:['Hari 30. Petugas Agrinanas datang untuk evaluasi.','Buku kas dibawa, formulir ditinggal.','<span class="q">"Tunggu kabar dari kami."</span>','','Besoknya, dia kembali membawa kamera.','<span class="q">"Koperasi percontohan,"</span> katanya.','Kontrakmu diperpanjang setahun.','','Atas jasa kamu, atap SD diperbaiki.','Tiket kamu ke Thailand hangus.','Pak Ujang tetap digaji, dan tetap tidak masuk.'],
+ ok:['Hari 30. Petugas Agrinanas datang untuk evaluasi.','Buku kas dibawa, formulir ditinggal.','<span class="q">"Tunggu kabar dari kami."</span>','','Seminggu kemudian, surat datang.','Kontrakmu diperpanjang.','Tidak ada yang datang memotret.','','Atas jasa kamu, atap SD diperbaiki.','Tiket kamu ke Thailand hangus.','Pak Ujang tetap digaji, dan tetap tidak masuk.'],
+ papua:['Hari 30. Petugas Agrinanas datang untuk evaluasi.','Buku kas dibawa, formulir ditinggal.','<span class="q">"Tunggu kabar dari kami."</span>','','Besoknya, dia kembali membawa kalkulator.','Ada selisih Rp 300rb di buku kas.','Kamu tidak dipidana, tapi minggu depan kamu dimutasi ke Papua.','','Atas jasa kamu, atap SD diperbaiki.','Tiket kamu ke Thailand hangus.','Pak Ujang tetap digaji, dan tetap tidak masuk.'],
  viral:['(draft kata-kata menyusul)']};
 let MKcur='teladan';
-function endScreen(o){const lines=MK[MKcur]||[];
+const MKP2={teladan:'Direksi Agrinanas berencana menerapkan SOP Sukamundur di semua kopdes. Manajernya belum dimintai pendapat.',
+ ok:'Kopdes Sukamundur lolos evaluasi dengan predikat "sesuai KPI minimum". Petugas Agrinanas menyebutnya pencapaian.',
+ papua:'Selisih kas Rp 300rb dinilai terlalu kecil untuk diproses polisi. Agrinanas memilih solusi internal: pedalaman Papua.'};
+const MKEPI=['Rapel gaji Rp 120rb cair di hari evaluasi.','Seminggu kemudian, berita TV: puluhan WNI disekap di Myanmar. Wajah Anton muncul sebagai perekrut.'];
+function endScreen(o){const lines=MK[MKcur]||[];if(MKP2[MKcur]){o={...o,body:MKP2[MKcur],epi:MKEPI}}
  _endScreen(o);/* halaman 2 dirender di bawah, ditutup layar hitam */
  const d=document.createElement('div');d.className='story';
  d.innerHTML=lines.map(t=>t?`<p>${t}</p>`:'<p class="gap"></p>').join('')+'<div class="tap">KETUK UNTUK LANJUT</div>';
