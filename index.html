@@ -534,7 +534,10 @@ listrikDebt:0,bersihDebt:0,silat:false,flags:{},notes:[],later:[],pLog:[],violPa
 function newGame(){S=defaultState();DBG_HIST={};startDay()}
 /* Mulai Baru: pudar ke hitam, lalu pudar masuk ke siang hari 1 */
 function newGameFade(){const f=document.createElement('div');f.id='fade';$('#app').appendChild(f);requestAnimationFrame(()=>f.classList.add('on'));
- setTimeout(()=>{$('#hud').style.display='';newGame()},450);setTimeout(()=>f.classList.remove('on'),700);setTimeout(()=>f.remove(),1150)}
+ setTimeout(()=>{$('#hud').style.display='';newGame();const cu=$('#cust');if(cu)cu.style.visibility='hidden'},450);
+ setTimeout(()=>f.classList.remove('on'),700);
+ /* tamu pertama baru berjalan masuk saat layar sudah hampir terang */
+ setTimeout(()=>{const cu=$('#cust');if(cu){cu.style.visibility='';cu.classList.remove('in');void cu.offsetWidth;cu.classList.add('in')}},950);setTimeout(()=>f.remove(),1150)}
 function chg(di,dk){S.integ=Math.max(0,Math.min(100,S.integ+di));S.kep=Math.max(0,Math.min(100,S.kep+dk));
  if(S.phase==='siang'&&(di||dk))bump(di,dk,0);else hud();
  if(!S.over&&(S.integ<=0||S.kep<=0)){S.over=true;setTimeout(()=>gameOver(S.integ<=0?'viral':'demo'),900)}}
