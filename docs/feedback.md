@@ -285,11 +285,13 @@ Latar: playtest bot (console + UI, ±100 run penuh) menunjukkan Integritas pemai
 Paket A (hasil diskusi):
 1. **Integritas: +1 hanya untuk DITOLAK biru** (menolak penipu/kasbon, tengkulak, pedagang, klaim palsu). PAS dan DIBATASI = 0. Pelanggaran tetap −2 (live −4).
 2. **Kepuasan: DITOLAK biru −1** (sebelumnya 0).
-3. **Amplop Bondan −5 (live −10)** (sebelumnya −2/−4). Hari 8 ikut −5.
+3. **Amplop Bondan −4 (live −8)** (sebelumnya −2/−4). Hari 8 ikut −4. (Simulasi awal pakai −5/−10; diturunkan setelah simulasi Myanmar.)
 4. **Setoran:** opsi "Setor setengah" dihapus. Pilihan: Setor penuh (Integritas +3, sebelumnya +5), Setor sebisanya kalau kas kurang (semua kas, −15; menggantikan "Setor semua yang ada" −25), Tolak bayar (−30, sebelumnya −40).
 5. **Transfer terakhir Anton 800rb** (sebelumnya 1jt). Pelunasan tetap 1,5jt.
 6. **Antrean maksimal 8** sebagai aturan keras (pengambil titipan "bayar duluan" ikut dihitung; sekarang bisa 9).
 7. **Teladan: tidak pernah terima amplop Pak Bondan.** Syarat lengkap jadi I>75, K>75, tanpa selisih kas, setoran tidak pernah kurang, dan tidak pernah terima amplop (pakai `flags.sogok`, sudah di-set saat amplop diterima hari 8 maupun kunjungan acak). Kalau pernah terima, ending maksimal Aman. `CLAUDE.md` ikut disesuaikan saat implementasi. Tidak ada varian ending baru. Penjelasan untuk pemain lewat epilog halaman 2 (ending Aman dan Papua): kalau `flags.sogok`, baris Bondan ("Pak Bondan masih datang ke kopdes membawa amplop." di Aman, "…membawa amplop untuk manajer baru." di Papua) diganti **"Pak Bondan diwawancarai petugas: \"Manajernya kooperatif.\""** (tanpa menyebut gelar teladan). Kalau tidak pernah terima amplop, baris lama tetap. `dialog.md` bagian epilog ikut diperbarui.
+8. **Ending Myanmar:** KBRI jadi **I>90, tanpa selisih kas, dan tidak pernah terima amplop** (sebelumnya I>80 & tanpa selisih). Diselamatkan warga jadi **K>75** (sebelumnya K>80, disamakan dengan Teladan). Urutan cek tetap: warga → KBRI → disekap.
+   - Simulasi (paket A, Bondan −5/−10): pemain bersih (pinjol + Anton saja) berangkat 3/4, KBRI 2/3 dengan I>80; K saat berangkat 20–39 (mengejar uang lewat kerja online, teror pinjol), jadi jalur warga jarang. Pemain yang Sisihkan selalu disekap (selisih). Pemain yang terima amplop berkali-kali umumnya dipecat sebelum berangkat.
 - Tetap: modal 100rb, listrik 25rb, kebersihan 10rb, setoran 650/700/750/800rb, urunan atap (kuat by design), silaturahmi I+2 K+2, kartu Mas Rendy hari 28.
 
 Hasil simulasi paket A (salah hitung pemain 7,5%):
