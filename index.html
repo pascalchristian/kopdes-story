@@ -1073,7 +1073,7 @@ function diary(){const t=S.dst||{},f=[],n=x=>x===1?'satu':String(x),N=x=>x===1?'
  if(t.DIBATASI)f.push(pick([`${N(t.DIBATASI)} pembeli kubatasi sesuai aturan.`,`${N(t.DIBATASI)} kali aku menunjuk papan aturan batasan. Jariku pegal.`]));
  if(!f.length)f.push(t.PAS?pick(['Semua pembeli dilayani sesuai aturan. Capek, tapi tidur nyenyak.','Hari tanpa drama. Jarang-jarang.']):'Hari yang sepi.');
  let end;if(DIARY_D[S.day])end=DIARY_D[S.day]();else{/* kalimat acak tidak berulang sampai semua terpakai */let u=S.diaryUsed=S.diaryUsed||[];let pool=DIARY.any.filter((_,i)=>!u.includes(i));if(!pool.length){u.length=0;pool=DIARY.any}const x=pick(pool);u.push(DIARY.any.indexOf(x));end=x}
- if((S.day===26||S.day===27)&&S.flags.utang>0&&S.pribadi+S.kas<S.flags.utang)end+=` Utang ${rp(S.flags.utang)}, kantong dan kas kopdes ${rp(S.pribadi+S.kas)}. Tagihan malam bisa nunggu, Pak Ujang apalagi. Mas Rendy tidak.`;
+ if((S.day===26||S.day===27)&&S.flags.utang>0&&S.pribadi+S.kas<S.flags.utang)end+=` Utang ${rp(S.flags.utang)}, uangku dan kas kopdes ${rp(S.pribadi+S.kas)}. Tagihan malam bisa nunggu, Pak Ujang apalagi. Mas Rendy tidak.`;
  return f.join(' ')+' '+end}
 function renderMalam(){const d=S.day,bills=[{id:'listrik',l:'Listrik',a:25000},{id:'bersih',l:'Kebersihan',a:10000}];
  for(const k in STAFF)if(joined(k))bills.push(isIzin(k,d)?{id:k,l:'Gaji '+STAFF[k].nm+' (izin)',a:0,izin:1}:{id:k,l:'Gaji '+STAFF[k].nm,a:k==='ujang'&&S.flags.ujangNaik?40000:30000});
