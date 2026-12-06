@@ -166,4 +166,4 @@ Tutup selisih memindahkan seluruh selisih dari Kas Pribadi ke Kas Kopdes sekalig
 | Integritas > 80 dan tidak ada selisih kas | Dipulangkan KBRI |
 | Lainnya | Disekap jadi admin penipuan online |
 
-**Epilog bersama:** sumbangan atap Rp 1jt → anak-anak bisa sekolah tanpa kehujanan; Kang Ujo → Teh Imas dan Kang Ujo buka warung; Pak Ujang naik gaji → masih belum pernah masuk. Bertahan: rapel gaji cair, dan kalau pernah kenal Anton, berita TV menampilkan Anton sebagai perekrut WNI yang disekap di Myanmar. Berangkat: "evaluasi hari 30 cuma isi formulir", rapel gaji hangus.
+**Layar ending dua halaman:** halaman 1 layar hitam bercerita (pembuka, akibat, baris dinamis: atap SD, tiket/DP Anton, selisih kas, pinjol, dan Pak Ujang selalu jadi penutup), halaman 2 kliping koran jenaka + statistik + epilog (rapel gaji, Anton, warung Teh Imas & Kang Ujo, Pak Bondan untuk game over). Semua teks di [`dialog.md`](dialog.md) bagian Ending.

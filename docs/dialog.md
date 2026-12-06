@@ -709,28 +709,48 @@ Sekarang: kalimat statistik (melanggar, ditolak, kurang, dibatasi) + satu dari *
 
 ### Ending (hari 30, atau langsung setelah berangkat)
 
-**Bertahan**
-- **Teladan** (I>75, K>75, tanpa selisih kas, setoran tidak pernah kurang) — "Pahlawan Koperasi Desa" / "Kopdes Sukamundur Jadi Percontohan" / "Tiga puluh hari, pembukuan rapi sampai rupiah terakhir. Petugas Agrinanas memotret kopdes untuk laporan direksi."
-- **Aman** — "Mengabdi kepada Bangsa" / "Kontrak Manajer Diperpanjang" / ""Lumayan lah, Pak," kata petugas Agrinanas sambil menutup map. Rapel gaji cair, kopdes tetap buka."
-- **Mutasi** — "Dimutasi ke Papua" / "Pembukuan Kopdes Sukamundur Tidak Cocok" / "Pemeriksa menemukan selisih kas Rp X. Tidak dipidana, tapi minggu depan kamu bertugas di pedalaman Papua."
+Dua halaman. **Halaman 1** = layar hitam, teks font pixel rata tengah muncul baris per baris (angka pakai Baloo, kutipan kuning), ketuk untuk mempercepat/lanjut (`storyPage`). **Halaman 2** = kliping koran Warta Sukamundur (tanpa label hari) + statistik + epilog. Koran tidak mengulang halaman 1.
 
-**Berangkat**
-- **Diselamatkan warga** — "Diselamatkan Warga" / "Warga Sukamundur Jemput Manajer dari Myanmar" / "Kantor di perbatasan ternyata pusat penipuan online. Video Bu Tejo minta tolong viral, Pak RT urunan ongkos pulang."
-- **Diselamatkan KBRI** — "Pulang Lewat KBRI" / "WNI Korban Penipuan Kerja Dipulangkan" / "Kantor di perbatasan ternyata pusat penipuan online. KBRI memulangkanmu bersama puluhan korban lain."
-- **Terdampar** — "Terdampar di Myanmar" / "Mantan Manajer Kopdes Disekap di Perbatasan" / "Kantor di perbatasan ternyata pusat penipuan online. Paspormu ditahan. Tiap hari kamu mengetik "Halo Kak, mau kerja online?""
+**Evaluasi (hari 30)**, pembuka:
+> Hari 30. Petugas Agrinanas datang untuk evaluasi. Buku kas dibawa, formulir rangkap empat ditinggal.
+> "Tunggu kabar dari kami," katanya.
 
-**Game over**
-- **Dipecat Agrinanas** (Integritas 0): "Kamu Dipecat" / tag INTEGRITAS HABIS / "Manajer Kopdes Dipecat Agrinanas" / "KPI Integritas Bapak tinggal nol. Petugas Agrinanas datang pukul 7 pagi dengan surat pemberhentian. "Mohon maaf, Pak. Ini offboarding."" (kalau pernah terima amplop, kalimat pertama: "Laporan amplop dan pelanggaran menumpuk di kantor pusat.") Epilog: "Pak Ujang mengirim stiker jempol ke grup."
-- **Ormas** (pagi 28): teks yang sudah ada ("Manajer Kopdes Dikeroyok di Jembatan").
-- **Pinjol** (umum): "Manajer Kopdes Dijemput Debt Collector" / "Tim penagih datang ke kopdes di depan antrean warga. Agrinanas memutus kontrak hari itu juga."
+| Ending | Halaman 1 | Koran (judul / isi) |
+| --- | --- | --- |
+| Teladan (I>75, K>75, tanpa selisih, setoran tidak pernah kurang) | Besoknya, dia kembali membawa kamera. / Lalu fotografer. Lalu drone. / Kontrakmu diperpanjang setahun. Gajinya tetap. | Direksi Agrinanas Kunjungi Kopdes Selama 15 Menit / Direksi Agrinanas datang, foto bersama karung beras, lalu pulang sebelum makan siang. Bu Tejo berhasil masuk ke semua foto. |
+| Aman | Tiga minggu kemudian, email datang. / Subjek: Re: Fwd: Re: Evaluasi (2). / Isinya: kontrakmu diperpanjang. | Manajer Kopdes Lolos Evaluasi, Tidak Ada yang Kaget / Kopdes Sukamundur lolos evaluasi dengan nilai C+. Menurut Agrinanas, C+ artinya "masih bisa diperbaiki, tapi jangan sekarang." |
+| Mutasi Papua (selisih kas) | Besoknya, dia kembali membawa dua kalkulator. / Selisih Rp X. Kamu tidak dipidana, tapi minggu depan kamu dimutasi ke Papua. | Selisih Kas Rp X, Manajer Dapat Tiket Gratis ke Papua / Polisi menolak kasus selisih kas Rp X: "Bensin patrolinya lebih mahal." Agrinanas mengirim manajer ke Papua, sekalian cek di sana ada kopdes atau belum. |
 
-**Epilog (baris tambahan)**
-- Sumbang Rp 1jt: "Berkat manajer kopdes, anak-anak SD Sukamundur bisa sekolah lagi tanpa kehujanan."
-- Bertahan dan kenal Anton: "Seminggu kemudian, berita TV: puluhan WNI disekap di Myanmar. Wajah Anton muncul sebagai perekrut."
-- Berangkat: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir." / "Rapel gajimu hangus."
-- Terdampar: "Pak RT di grup WA: "Hati-hati, ada nomor luar negeri ngaku mantan manajer kopdes minta transfer.""
-- Kang Ujo datang (pinjamkan Teh Imas): "Teh Imas dan Kang Ujo buka warung kecil. Kamu dapat gorengan gratis seumur hidup."
-- Pak Ujang naik gaji: "Pak Ujang masih digaji Rp 40rb semalam. Belum pernah masuk."
+Penutup halaman 1: atap SD (`sekolah`) "Atas jasa kamu, atap SD diperbaiki. Plakatnya pakai nama Pak Kades." · sudah lunas ke Anton "Tiket kamu ke Thailand hangus." / baru DP "DP tiket kamu hangus." · selalu: naik gaji "Pak Ujang tetap digaji, dan tetap tidak masuk." / tidak "Pak Ujang masih belum pernah masuk."
+
+Epilog: rapel gaji cair (`gajiTahan`), berita TV Anton (kalau kenal Anton), warung Teh Imas & Kang Ujo (`ujo`).
+
+**Berangkat bersama Anton**, pembuka:
+> Kamu dan Anton terbang ke Thailand, lalu ke perbatasan Myanmar.
+> HP kamu diambil. "Untuk keamanan, Bro."
+
+| Ending | Halaman 1 | Koran (judul / isi) |
+| --- | --- | --- |
+| Diselamatkan warga (K>80) | Bu Tejo bikin video: "Pulangkan manajer kami!" / Pak RT jual kambing. Kamu pulang. | Kambing Pak RT Dijual Demi Pulangkan Manajer / Video Bu Tejo ditonton dua juta kali. Separuh komentarnya tanya resep gorengan. |
+| KBRI (I>80, tanpa selisih) | Sebulan kemudian, kantor itu digerebek. / Catatanmu bersih. KBRI memulangkanmu duluan. | 47 WNI Dipulangkan, Satu Minta Duduk Dekat Jendela / KBRI memulangkan 47 WNI dari perbatasan. Salah satunya langsung tanya harga minyak hari ini. |
+| Disekap | Tiap hari kamu mengetik "Halo Kak, mau kerja online?" / Di sini juga ada KPI. | Mantan Manajer Kopdes Kini Admin Penipuan / Pak RT mengingatkan: ada nomor luar negeri ngaku mantan manajer kopdes. Bu Tejo sudah transfer dua kali. |
+
+Penutup halaman 1: selisih kas "Selisih kas Rp X ketahuan setelah kamu pergi." · utang pinjol "Mas Rendy menagih pinjol Rp X ke semua kontak kamu." · atap SD · selalu "Pak Ujang diangkat jadi manajer pengganti. Dia tetap tidak masuk."
+
+Epilog: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir." · rapel gaji hangus · kenal Anton: "Anton masih aktif di Facebook. Postingan terbarunya: lowongan kerja ke Thailand." · warung Teh Imas & Kang Ujo.
+
+**Game over** (judul layar "Kamu Dipecat")
+
+| Game over | Halaman 1 | Koran (judul / isi) |
+| --- | --- | --- |
+| Dipecat Agrinanas (Integritas 0, ilustrasi surat DIPECAT) | Hari X. Petugas Agrinanas datang pukul 7 pagi membawa map merah. / "Mohon maaf, Pak. Ini offboarding." / Kunci kopdes diminta. Seragam boleh dibawa pulang. | Manajer Kopdes Resmi Di-offboarding / Agrinanas menyebutnya "penyesuaian SDM". Lowongan manajer baru dibuka. Syarat: jujur, sabar, tidak butuh gaji. |
+| Didemo (Kepuasan 0) | Pagi itu, puluhan warga berkumpul di depan kopdes. / Bu Tejo berorasi pakai TOA masjid. / Sorenya Pak Kades menelepon. / "Istirahat dulu ya, Dik." | Demo Kopdes Bubar Setelah Gorengan Habis / Polisi mencatat 40 peserta, 3 spanduk, dan 1 TOA. Bu Tejo menolak disebut provokator: "Saya cuma pegang mik." |
+| Pinjol (hari 28, ilustrasi debt collector TAGIHAN) | Hari 28. Mas Rendy datang bersama tiga orang berbadan besar. / Mereka menunggu di belakang antrean minyak. / Semua warga merekam. / Sorenya, Agrinanas memutus kontrakmu. | Debt Collector Ikut Antre Minyak di Kopdes / Sebelum menagih, tim penagih sempat beli minyak 2 liter. "Sesuai aturan," kata Mbak Rini. |
+| Ormas (pagi 28) | Malam itu, beberapa orang menunggumu di jembatan. / Kamu bangun di puskesmas. / Agrinanas mengirim parsel buah dan surat pemberhentian. | Manajer Kopdes Dirawat, Ormas Kirim Bunga / Ketua ormas membantah terlibat: "Kami cuma ngobrol, Pak. Ngobrolnya agak keras." |
+
+Penutup halaman 1: utang pinjol (selain game over pinjol) "Mas Rendy tetap menagih pinjol Rp X." · atap SD · selalu Pak Ujang manajer pengganti.
+
+Epilog: "Pak Bondan datang ke kopdes membawa amplop untuk manajer baru." (hari 8+) · berita TV Anton · warung Teh Imas & Kang Ujo.
 
 ## Pak Bondan datang lagi (hari 10–27, acak)
 
