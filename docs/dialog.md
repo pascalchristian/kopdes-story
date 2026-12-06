@@ -609,7 +609,7 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
   - Tidak berutang: "Pak, denger-denger gaji belum cair ya? Rendy siap bantu." / "Rp 1jt, balikin Rp 1,5jt hari 28. Cair 5 menit."
     - **Pinjam Rp 1jt** / **Tolak** → "Oke, Pak. Kalau berubah pikiran, WA saya."
   - _Malam 26 dan 27, kalau masih berutang: catatan di Kantong Pribadi "Pinjaman Rp X harus dibayar hari 28" (di bawah catatan transfer Anton)._
-  - _Malam 26 dan 27, kalau Kas Pribadi + Kas Kopdes (sebelum tagihan) masih kurang dari utang, baris berikutnya:_ "Utang Rp X, kantong dan kas kopdes Rp Y. Tagihan malam bisa nunggu, Pak Ujang apalagi. Mas Rendy tidak."
+  - _Malam 26 dan 27, kalau Kas Pribadi + Kas Kopdes (sebelum tagihan) masih kurang dari utang, Catatan harian ditambah di akhir:_ "Utang Rp X, kantong dan kas kopdes Rp Y. Tagihan malam bisa nunggu, Pak Ujang apalagi. Mas Rendy tidak."
 
 **Malam 26 tidak transfer → WA pagi 27:** **Anton (pribadi):** Yah, Bro. DP lu hangus. Gw berangkat sama yang lain.
 
