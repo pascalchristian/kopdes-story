@@ -630,7 +630,10 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 2. **Haji Asim** (tengkulak, setelah ormas): kalimat sama dengan hari 20.
 
 **Malam 27–29: tombol "Berangkat sama Anton"** (kalau sudah transfer)
-- Konfirmasi: "Anton menunggu di ujung desa jam 3 subuh. Kopdes ditinggal begitu saja. Berangkat?"
+- Konfirmasi "Berangkat sama Anton?": "Anton menunggu di ujung desa jam 3 subuh. Kopdes ditinggal begitu saja." Tambahan:
+  - _Malam 27, kalau masih berutang:_ "Mas Rendy masih nunggu Rp X. Biar dia yang cari."
+  - _Kalau ada selisih kas:_ "Selisih kas Rp Z nggak akan ketahuan kalau aku sudah di luar negeri."
+  - Tombol: **Berangkat** / **Nggak jadi**
 
 ### Hari 28
 
