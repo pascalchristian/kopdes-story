@@ -734,7 +734,7 @@ Sekarang: kalimat statistik (melanggar, ditolak, kurang, dibatasi) + satu dari *
 
 Peluang 25% per hari (hari 10–14) dan 50% per hari (hari 15–27), maksimal sekali sehari. Tidak menawarkan amplop baru di hari ia menagih janji. Di hari Bondan datang tidak ada bayar duluan. `{b}` = barang ("minyak 4 liter" / "beras 8 kilo"). Amplop selalu Rp 50rb.
 
-**Sapaan** (kalau terakhir kali ditolak, didahului: "Pak, kemarin Bapak nolak. Saya anggap kita belum jodoh."; kalau terakhir kali amplop diterima tapi pesanan janjinya kurang/ditolak/kelamaan, didahului kalimat sendiri: "Pak Manajer, kerja sama kita kemarin kurang lancar. Tapi saya pantang menyerah." supaya pemain paham kemunculan berulang itu lelucon, bukan bug). Satu pasang dipilih acak:
+**Sapaan** (kalau terakhir kali ditolak, didahului: "Kemarin Bapak nolak. Saya anggap kita belum jodoh."; kalau terakhir kali amplop diterima tapi pesanan janjinya kurang/ditolak/kelamaan, didahului kalimat sendiri: "Kemarin kerja sama kita kurang lancar. Tapi saya pantang menyerah." supaya pemain paham kemunculan berulang itu lelucon, bukan bug). Satu pasang dipilih acak:
 - "Pak, anak saya mau sunatan." / "Sunatan yang kedua, Pak. Yang pertama kurang rapi. Besok {b} ya."
 - "Pak, katering saya dapat orderan nikahan. Tamunya 500, kursinya 50." / "Besok {b}. Ini buat beli kopi, Pak. Kopi yang mahal."
 - "Pak, kambing saya ulang tahun. Mau syukuran kecil-kecilan." / "Besok {b} ya. Kambingnya titip salam."

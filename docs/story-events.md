@@ -75,7 +75,7 @@ Setiap hal baru dikenalkan tamu, paling lambat di hari yang sama. Tamu penting d
 ### Pak Bondan (sogokan)
 - **Hari 8:** amplop Rp 50rb untuk minyak 4 L besok. Terima → Integritas −2 dan catatan janji. Tolak → Integritas +1.
 - **Hari 9:** menagih janji. Dilayani melebihi aturan → melanggar. Tidak dipenuhi → "Lho, kemarin udah terima amplop!", Kepuasan turun, besoknya dia gosip di grup WA.
-- **Hari 10–27:** datang lagi acak dengan alasan hajatan absurd. Amplop selalu Rp 50rb, Integritas −4 kalau Asep live. Kalau janji sebelumnya tidak dipenuhi, dia membuka dengan "kerja sama kita kemarin kurang lancar, tapi saya pantang menyerah".
+- **Hari 10–27:** datang lagi acak dengan alasan hajatan absurd. Amplop selalu Rp 50rb, Integritas −4 kalau Asep live. Kalau janji sebelumnya tidak dipenuhi, dia membuka dengan "Kemarin kerja sama kita kurang lancar. Tapi saya pantang menyerah.".
 
 ### Anton → Myanmar (jalur #KaburAjaDulu)
 

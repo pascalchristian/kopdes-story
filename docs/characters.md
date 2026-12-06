@@ -95,7 +95,7 @@ Daftar karakter dan perannya di cerita dan mekanik, sesuai prototipe (hari 1–3
   - Hari 8: amplop Rp 50rb untuk minyak 4 L besok; hari 9 menagih janji
   - Hari 10–27: datang lagi acak (25%/hari, 50% mulai hari 15) dengan alasan hajatan yang makin absurd ("Sunatan yang kedua, Pak. Yang pertama kurang rapi."). Amplop selalu Rp 50rb
   - Terima: Integritas −2 (−4 kalau Asep live), besok pasti datang menagih. Ingkar janji: Kepuasan turun dan dia gosip di grup WA. Tolak: Integritas +1
-  - Kalau amplop diambil tapi janji tidak dipenuhi, kunjungan berikutnya dibuka: "Kerja sama kita kemarin kurang lancar. Tapi saya pantang menyerah."
+  - Kalau amplop diambil tapi janji tidak dipenuhi, kunjungan berikutnya dibuka: "Kemarin kerja sama kita kurang lancar. Tapi saya pantang menyerah."
 - **Ciri bicara:** "Ini ada sedikit buat rokok."
 
 ### Mas Gilang
