@@ -660,10 +660,10 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 - **Pak Kades:** Info dari Agrinanas: besok evaluasi jam 9. Manajer siapkan buku kas.
 - **Anton (pribadi):** Besok subuh jemputan dateng, Bro. Ini kesempatan terakhir. _(kalau sudah transfer)_
 
-**Siang: perpisahan warga.** Sapaan pembeli acak diganti sesuai Kepuasan:
-- ≥60: "Pak Manajer jangan ke mana-mana ya." / "Besok evaluasi? Kami doain lancar, Pak." / "Kopdes jadi rame gara-gara Bapak."
-- 40–59: "Katanya besok dievaluasi ya, Pak?" / "Lumayan lah sebulan ini, Pak."
-- <40: "Katanya mau dievaluasi ya? Syukurin." / "Semoga besok ganti manajer."
+**Siang: perpisahan warga.** Sapaan pembeli acak diganti sesuai Kepuasan. Kalimat tidak berulang sampai semua di tingkatnya terpakai (`pickBye`). Hari ini tidak ada pedagang (dijual lagi), peminta gratis/kasbon, atau klaim palsu: semua yang datang pembeli biasa (ambil pesanan bayar-duluan yang sah tetap muncul).
+- ≥60: "Pak Manajer jangan ke mana-mana ya." / "Besok evaluasi? Kami doain lancar, Pak." / "Kopdes jadi rame gara-gara Bapak." / "Kalau Bapak dipindah, kami demo, Pak. Demo yang sopan." / "Anak saya mau jadi manajer kopdes kayak Bapak." / "Besok saya bawain gorengan buat petugasnya, Pak." / "Sebulan ini minyak ada terus. Makasih, Pak." / "Pak, besok senyum ya. Petugasnya suka yang senyum." / "Kalau ada lomba kopdes, Bapak pasti juara."
+- 40–59: "Katanya besok dievaluasi ya, Pak?" / "Lumayan lah sebulan ini, Pak." / "Besok evaluasi ya? Semangat, Pak. Mungkin." / "Ada kurangnya, ada lebihnya lah, Pak." / "Minyak kadang ada, kadang nggak. Kayak sinyal." / "Kalau besok lulus, beras ditambah ya, Pak." / "Saya sih netral, Pak. Kayak Pak RT."
+- <40: "Katanya mau dievaluasi ya? Syukurin." / "Semoga besok ganti manajer." / "Besok evaluasi? Saya mau jadi saksi, Pak." / "Saya sudah tulis surat ke Agrinanas. Tiga halaman." / "Antre sebulan, dapatnya setengah. Makasih lho, Pak." / "Besok saya datang pagi. Mau lihat Bapak dievaluasi." / "Bu Tejo sudah siapin TOA, Pak. Jaga-jaga."
 
 ### Draft catatan harian malam
 

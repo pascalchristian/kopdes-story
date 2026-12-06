@@ -705,8 +705,8 @@ function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['te
  const qty=k=>k==='minyak'?1+rnd(3):k==='beras'?1+rnd(6):3+rnd(6);
  /* tamu pegawai yang sudah mundur atau bolos hari itu tidak muncul */const st=(SQ[d]||[]).filter(([,it])=>(!it.if||it.if())&&!(it.g&&G[it.g]&&STAFF[G[it.g].who]&&G[it.g].who!=='ujang'&&(S.staff[G[it.g].who].gone||S.att[G[it.g].who]==='absen'))),nb=Math.max(0,Math.min(CUSTN[d],8-st.length));
  for(let i=0;i<nb;i++){const id=ids[i%ids.length];
-  if(d>=4&&Math.random()<.2){const k=pick(items);q.push({type:'free',id,order:[{k,q:k==='telur'?5:1}],pat:30});continue}
-  if(d>=13&&!q.some(x=>x.resell)&&Math.random()<.15){const t=pick(DAGANG);q.push({type:'buy',id:pick(['acid','odah']),resell:1,order:t.order.map(o=>({...o})),line0:t.line0,pat:Math.max(24,40-d)});continue}
+  if(d>=4&&d!==LAST-1&&Math.random()<.2){const k=pick(items);q.push({type:'free',id,order:[{k,q:k==='telur'?5:1}],pat:30});continue}
+  if(d>=13&&d!==LAST-1&&!q.some(x=>x.resell)&&Math.random()<.15){const t=pick(DAGANG);q.push({type:'buy',id:pick(['acid','odah']),resell:1,order:t.order.map(o=>({...o})),line0:t.line0,pat:Math.max(24,40-d)});continue}
   const n=d<=2?1:d<=7?1+rnd(2):2+rnd(2),od=shuf(items).slice(0,n).map(k=>({k,q:qty(k)}));
   /* lansia hari 17+: sering beli minyak 3 L */if(RULES[d].lansia&&CAST[id].L.old&&Math.random()<.5){const m=od.find(o=>o.k==='minyak');if(m)m.q=3;else od[0]={k:'minyak',q:3}}
   q.push({type:'buy',id,order:od,pat:Math.max(24,40-d)})}
@@ -718,7 +718,7 @@ function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['te
  /* bayar duluan: satu pembeli acak, paling banyak satu per hari, tidak di hari terakhir */
  if(!bd&&d>=6&&d<LAST-1&&Math.random()<.35){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&x.order.length<=2&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),pl=fill(pick(PP_PAY),brg(p.k,p.q),ch.call);c.prepay={...p,nid:'pp'+d};c.line0=pl}}
  /* penipu acak */
- if(d>=11&&Math.random()<.1){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&!x.prepay&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),b=brg(p.k,p.q);Object.assign(c,{type:'free',claim:'fake',order:[p],pat:30,line0:fill(isFem(ch)&&Math.random()<.4?PP_FAKE_F:pick(PP_FAKE),b,ch.call),refusedLine:pick(['Oh... masa sih? Ya udah deh.','Kok nggak ada ya? Lain kali aja.']),gaveLine:`Makasih, ${ch.call}. Hehe.`})}}
+ if(d>=11&&d!==LAST-1&&Math.random()<.1){const c=q.find(x=>x.type==='buy'&&!x.resell&&!x.line0&&!x.prepay&&CAST[x.id]&&!CAST[x.id].story);if(c){const ch=CAST[c.id],p=ppItem(items),b=brg(p.k,p.q);Object.assign(c,{type:'free',claim:'fake',order:[p],pat:30,line0:fill(isFem(ch)&&Math.random()<.4?PP_FAKE_F:pick(PP_FAKE),b,ch.call),refusedLine:pick(['Oh... masa sih? Ya udah deh.','Kok nggak ada ya? Lain kali aja.']),gaveLine:`Makasih, ${ch.call}. Hehe.`})}}
  /* pengambil titipan kemarin: pasti datang, di paruh awal antrean */
  if(pp){const ch=CAST[pp.id],b=brg(pp.k,pp.q);q.splice(1+rnd(Math.max(1,Math.ceil(q.length/2))),0,{type:'free',id:pp.id,order:[{k:pp.k,q:pp.q}],claim:pp.nid,pat:36,line0:fill(pick(PP_TAKE),b,ch.call),refusedLine:`Lho, kemarin kan sudah saya bayar, ${ch.call}!`,gaveLine:`Makasih, ${ch.call}. Pas.`})}
  return q}
@@ -774,7 +774,7 @@ function arrive(){if(S.day>=8)newTray();skyTick();liveBadge();S.counter=[];S.loc
  if(c.type==='tengkulak'){S.pat=c.pat;showVisitor(NPC.tengkulak,'happy','Haji Asim'+qn(),pick(c.lines||['Saya borong, Pak. Berapa aja yang ada, saya bayar dua kali lipat.','Minyak, beras, telur, apa aja. Harga dobel, tunai. Gimana?']),`<span class="tag">Bayar 2× harga</span><div class="pat"><i id="pb" style="width:100%"></i></div>`,true);renderCounter();renderTabs();renderStation();return}
  if(c.type==='guest'){guest(c);return}
  if(c.type==='pungli'){S.pat=c.pat;if(c.lineFn)c.line=c.lineFn();autofill(c);showVisitor(NPC.ormas,'angry','Dua pria berjaket ormas'+qn(),c.line,`<div class="note">Minta gratis:</div><div class="ord">${c.order.map(o=>`<span class="oi">${ICON[o.k]}${fq(o.k,o.q)} ${UNIT[o.k]}</span>`).join('')}</div><div class="pat"><i id="pb" style="width:100%"></i></div>`,true);renderCounter();renderTabs();renderStation();return}
- const ch=CAST[c.id];c.line=c.line0||(c.type==='free'?pick(ch.free):S.day===LAST-1?pick(S.kep>=60?BYE.hi:S.kep>=40?BYE.mid:BYE.lo):pick(ch.greet));S.pat=c.pat;
+ const ch=CAST[c.id];c.line=c.line0||(c.type==='free'?pick(ch.free):S.day===LAST-1?pickBye():pick(ch.greet));S.pat=c.pat;
  autofill(c);
  const ord=c.order.map(o=>`<span class="oi">${ICON[o.k]}${fq(o.k,o.q)} ${UNIT[o.k]}</span>`).join('');
  showVisitor(ch.L,c.type==='free'?'neutral':'happy',`${ch.nm}${qn()}`,c.line,`${c.type==='free'?(c.claim?'<span class="tag">Katanya sudah dibayar</span>':'<div class="note">Minta gratis:</div>'):''}<div class="ord">${ord}</div><div class="pat"><i id="pb" style="width:100%"></i></div>`,true);
@@ -1023,7 +1023,9 @@ G.bondanR={who:'bondan',nm:'Pak Bondan',dyn:()=>{const k=pick(['minyak','beras']
 function selisihNote(){S.notes=S.notes.filter(n=>n.id!=='selisih');if(S.selisih>0)addNote({id:'selisih',type:'info',t:`Selisih kas: ${rp(S.selisih)}. Evaluasi hari 30.`,day:S.day,until:LAST})}
 function pinjolNote(){S.notes=S.notes.filter(n=>n.id!=='pinjol');addNote({id:'pinjol',type:'info',t:`Pinjol ${rp(S.flags.utang)}, jatuh tempo hari ${S.flags.due}`,day:S.day,until:S.flags.due})}
 function pinjolLunas(){setU(0);S.flags.teror=0;S.notes=S.notes.filter(n=>n.id!=='pinjol')}
-const BYE={hi:['Pak Manajer jangan ke mana-mana ya.','Besok evaluasi? Kami doain lancar, Pak.','Kopdes jadi rame gara-gara Bapak.'],mid:['Katanya besok dievaluasi ya, Pak?','Lumayan lah sebulan ini, Pak.'],lo:['Katanya mau dievaluasi ya? Syukurin.','Semoga besok ganti manajer.']};
+const BYE={hi:['Pak Manajer jangan ke mana-mana ya.','Besok evaluasi? Kami doain lancar, Pak.','Kopdes jadi rame gara-gara Bapak.','Kalau Bapak dipindah, kami demo, Pak. Demo yang sopan.','Anak saya mau jadi manajer kopdes kayak Bapak.','Besok saya bawain gorengan buat petugasnya, Pak.','Sebulan ini minyak ada terus. Makasih, Pak.','Pak, besok senyum ya. Petugasnya suka yang senyum.','Kalau ada lomba kopdes, Bapak pasti juara.'],mid:['Katanya besok dievaluasi ya, Pak?','Lumayan lah sebulan ini, Pak.','Besok evaluasi ya? Semangat, Pak. Mungkin.','Ada kurangnya, ada lebihnya lah, Pak.','Minyak kadang ada, kadang nggak. Kayak sinyal.','Kalau besok lulus, beras ditambah ya, Pak.','Saya sih netral, Pak. Kayak Pak RT.'],lo:['Katanya mau dievaluasi ya? Syukurin.','Semoga besok ganti manajer.','Besok evaluasi? Saya mau jadi saksi, Pak.','Saya sudah tulis surat ke Agrinanas. Tiga halaman.','Antre sebulan, dapatnya setengah. Makasih lho, Pak.','Besok saya datang pagi. Mau lihat Bapak dievaluasi.','Bu Tejo sudah siapin TOA, Pak. Jaga-jaga.']};
+/* sapaan hari 29 tidak berulang sampai semua kalimat di tingkatnya terpakai */
+let BYE_USED=[];function pickBye(){const L=S.kep>=60?BYE.hi:S.kep>=40?BYE.mid:BYE.lo;let f=L.filter(x=>!BYE_USED.includes(x));if(!f.length){BYE_USED=BYE_USED.filter(x=>!L.includes(x));f=L}const t=pick(f);BYE_USED.push(t);return t}
 const TEROR=['Nomor tak dikenal kirim 40 pesan: "BAYAR UTANG ANDA." Ibu-ibu grup WA ikut dapat. Kepuasan −2.','Foto KTP-mu disebar ke grup WA warga dengan tulisan "DICARI". Kepuasan −2.'];
 function guestRes(c){if(!c.gd){const g=G[c.g];c.gd=g.dyn?{...g,...g.dyn()}:g;}return c.gd}
 function guestDraw(c){const g=guestRes(c),n=g.lines.length,last=c.gi>=n-1,ln=g.lines[c.gi]||'';const bs=document.querySelectorAll('#hud .bar');[[/Integritas/,0],[/Kepuasan/,1]].forEach(([re,i])=>{if(re.test(ln)&&bs[i]){bs[i].classList.add('flash');setTimeout(()=>bs[i].classList.remove('flash'),2600)}});$('#dtext').innerHTML=`“${kw(esc(g.lines[c.gi]))}”`;
