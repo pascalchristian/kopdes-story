@@ -41,6 +41,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Tapi ingat, gajinya dibayar tiap malam ya. Daftar pegawai ada di buku harian, tombol kuning."
 2. **Bu Sumi** (pembeli cerita, minta gratis: beras 3)
    - "Pak, ngutang beras 3 kilo dulu ya. Hari 4 saya bayar, pas suami gajian. Catat aja di buku Bapak."
+   - _Dikasih → "Nah, udah kecatat tuh di buku kuning. Hari 4 saya lunasin, Pak." Catatan: "Bu Sumi utang beras 3 kg, janji bayar hari 4"._
 
 ## Hari 3
 
@@ -112,11 +113,11 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Mas, beras 3 kilo. Coba dicek catatannya, kemarin sudah dibayar suami saya."
    - _Catatan Pak Darto ada → dikasih: stempel PAS, catatan hilang._
 3. **Anton** (tamu)
-   - "Bro! DP udah kekumpul berapa? Slotnya udah diincer orang lain nih."
-   - "Gw kasih tips. Tiap malam sisihin dikit dari kas kopdes, 50 ribu aja."
-   - "Nggak ada yang ngitung, Bro. Anggap aja pinjem. Nanti dari sana lu balikin sepuluh kali lipat."
-   - "Hari 14, Bro. Bawa duitnya aja, sisanya gw yang urus."
-   - _Membuka "Sisihkan dikit" di layar malam._
+   - "Woy! Inget gw kan, Anton, temen SD lu? Gw baru pulang dari luar negeri."
+   - "Kerja kantoran, Bro. Gaji 25 juta, makan ditanggung, mess ditanggung."
+   - "Udah gajian? Berapa? ...Hah, segitu? Bro, nasionalisme nggak bisa bayar cicilan. #KaburAjaDulu."
+   - "Ada slot satu lagi. DP Rp 1jt aja, hari 14 gw jemput. Jangan bilang siapa-siapa, ini jalur orang dalam."
+   - _Catatan: "Hari 14: bayar DP Rp 1jt ke Anton". Kas Pribadi muncul di HUD (kartu penjelasan dua kas)._
 
 ## Hari 6
 
@@ -188,9 +189,10 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Harganya 2 ribu sebutir. Sudah saya update di daftar harga."
    - _Telur baru muncul di tab Harga buku harian mulai hari 8. Setelah kalimat ini, badge buku harian dan titik tab Harga menyala._
 2. **Anton** (tamu)
-   - "Bro, DP udah kekumpul berapa?"
+   - "Bro! DP udah kekumpul berapa? Slotnya udah diincer orang lain nih."
    - "Gw kasih tips. Tiap malam sisihin dikit dari kas kopdes, 50 ribu aja."
-   - "Nggak ada yang ngitung, bro. Semua manajer kopdes juga gitu."
+   - "Nggak ada yang ngitung, Bro. Anggap aja pinjem. Nanti dari sana lu balikin sepuluh kali lipat."
+   - "Hari 14, Bro. Bawa duitnya aja, sisanya gw yang urus."
    - _Membuka "Sisihkan dikit" di layar malam._
 3. **Pak Bondan** (tamu)
    - "Pak Manajer! Saya Bondan, juragan katering ujung desa. Katering terbesar se-RT 03."
