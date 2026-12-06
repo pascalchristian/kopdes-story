@@ -105,7 +105,7 @@ Kang Ujo (hari 18) menjadi peringatan: dia kerja di Taiwan lewat jalur resmi, da
 | 26 | Bayar / mundur ke 28 (teror) / pinjam Rp 1jt tambahan, kembali Rp 1,5jt hari 28 |
 | 28 | Tagihan terakhir: bayar penuh / bayar pakai Kas Kopdes (sisanya masuk selisih kas) / panggil ormas (kalau sudah memberi ormas 3 dari 3) / tolak = game over |
 
-Malam 26 dan 27, kalau masih berutang, Kantong Pribadi menampilkan catatan "Tagihan Rp X harus dibayar hari 28" (di bawah catatan transfer Anton). Mas Rendy tidak pernah datang dua hari berturut-turut. Hari 28 dia datang sebelum setoran, jadi membayar pakai Kas Kopdes bisa membuat setoran kurang. Gaji hari 25 ditahan, jadi pemain yang meminjam hari 21 sulit melunasi di hari 26.
+Malam 26 dan 27, kalau masih berutang, Kantong Pribadi menampilkan catatan "Pinjaman Rp X harus dibayar hari 28" (di bawah catatan transfer Anton). Mas Rendy tidak pernah datang dua hari berturut-turut. Hari 28 dia datang sebelum setoran, jadi membayar pakai Kas Kopdes bisa membuat setoran kurang. Gaji hari 25 ditahan, jadi pemain yang meminjam hari 21 sulit melunasi di hari 26.
 
 ### Ormas
 
