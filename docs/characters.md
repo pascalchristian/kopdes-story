@@ -129,7 +129,7 @@ Pegawai digaji tiap malam dari Kas Kopdes. Tidak digaji 1× dan 2× → bolos, 3
 | **Teh Euis** | Hari 10, acak | Penjual gorengan. Hari 10 menipu "sudah dibayar adik saya" (tidak ada catatannya) | "Nuhun, A!" |
 | **Mang Acid, Ceu Odah** | Hari 12, acak 13+ | Pedagang warung yang beli untuk dijual lagi | "Lumayan untung goceng." |
 | **Kang Ujo** | Hari 18 | Suami Teh Imas, pulang dari Taiwan lewat jalur resmi. Membayar pinjaman istrinya Rp 250rb dan memperingatkan soal penipuan kerja di luar negeri | "Banyak penipuan, Pak." |
-| **Kang Dedi** | Acak | Ojek, pembeli biasa | "Cepet ya, Kang." |
+| **Kang Dedi** | Acak | Ojek, pembeli biasa | "Cepet ya Kang, ada orderan." |
 | **Bu Haji Romlah** | Grup WA, acak | Pengurus pengajian | "Buat masak di pengajian." |
 | **Mbah Karto** | Acak | Veteran, nostalgia harga zaman dulu | "Jaman mbah dulu minyak itu murah, Le." |
 | **Mbah Wati** | Acak | Nenek pendiam, sering lupa kacamata | "Nak, kacamata mbah ketinggalan." |
