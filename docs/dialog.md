@@ -732,7 +732,7 @@ Epilog: rapel gaji cair (`gajiTahan`), berita TV Anton (kalau kenal Anton), waru
 | Ending | Halaman 1 | Koran (judul / isi) |
 | --- | --- | --- |
 | Diselamatkan warga (K>75) | Bu Tejo bikin video: "Pulangkan manajer kami!" / Pak RT jual kambing. Kamu pulang. | Kambing Pak RT Dijual Demi Pulangkan Manajer / Video Bu Tejo ditonton dua juta kali. Separuh komentarnya tanya resep gorengan. |
-| KBRI (I>80, tanpa selisih, tidak pernah terima amplop) | Sebulan kemudian, kantor itu digerebek. / Catatanmu bersih. KBRI memulangkanmu duluan. | 47 WNI Dipulangkan, Satu Minta Duduk Dekat Jendela / KBRI memulangkan 47 WNI dari perbatasan. Salah satunya langsung tanya harga minyak hari ini. |
+| KBRI (I>90, tanpa selisih, tidak pernah terima amplop) | Sebulan kemudian, kantor itu digerebek. / Catatanmu bersih. KBRI memulangkanmu duluan. | 47 WNI Dipulangkan, Satu Minta Duduk Dekat Jendela / KBRI memulangkan 47 WNI dari perbatasan. Salah satunya langsung tanya harga minyak hari ini. |
 | Disekap | Tiap hari kamu mengetik "Halo Kak, mau kerja online?" / Di sini juga ada KPI. | Mantan Manajer Kopdes Kini Admin Penipuan / Pak RT mengingatkan: ada nomor luar negeri ngaku mantan manajer kopdes. Bu Tejo sudah transfer dua kali. |
 
 Penutup halaman 1: selisih kas "Selisih kas Rp X ketahuan setelah kamu pergi." · utang pinjol "Mas Rendy menagih pinjol Rp X ke semua kontak kamu." · atap SD atau nasib ormas · selalu "Pak Ujang diangkat jadi manajer pengganti. Dia tetap tidak masuk."

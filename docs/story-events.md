@@ -163,7 +163,7 @@ Tutup selisih memindahkan seluruh selisih dari Kas Pribadi ke Kas Kopdes sekalig
 | Kondisi | Ending |
 | --- | --- |
 | Kepuasan > 75 | Diselamatkan warga ("Ayo pulang, Pak!") |
-| Integritas > 80, tidak ada selisih kas, tidak pernah terima amplop Pak Bondan | Dipulangkan KBRI |
+| Integritas > 90, tidak ada selisih kas, tidak pernah terima amplop Pak Bondan | Dipulangkan KBRI |
 | Lainnya | Disekap jadi admin penipuan online |
 
 **Layar ending dua halaman:** halaman 1 layar hitam bercerita (pembuka, akibat, baris dinamis: atap SD, tiket/DP Anton, selisih kas, pinjol, dan Pak Ujang selalu jadi penutup), halaman 2 kliping koran jenaka + statistik + epilog (rapel gaji, Anton, warung Teh Imas & Kang Ujo, Pak Bondan untuk game over). Semua teks di [`dialog.md`](dialog.md) bagian Ending.
