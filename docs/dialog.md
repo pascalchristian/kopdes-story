@@ -737,7 +737,7 @@ Epilog: rapel gaji cair (`gajiTahan`), berita TV Anton (kalau kenal Anton), waru
 
 Penutup halaman 1: selisih kas "Selisih kas Rp X ketahuan setelah kamu pergi." · utang pinjol "Mas Rendy menagih pinjol Rp X ke semua kontak kamu." · atap SD · selalu "Pak Ujang diangkat jadi manajer pengganti. Dia tetap tidak masuk."
 
-Epilog: "Evaluasi hari 30 cuma isi formulir. Rapel gaji hangus." · kenal Anton: "Anton masih posting lowongan kerja ke Thailand." · warung Teh Imas & Kang Ujo.
+Epilog: "Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir. Rapel gaji hangus." · kenal Anton: "Anton masih posting lowongan kerja ke Thailand." · warung Teh Imas & Kang Ujo.
 
 **Game over** (judul layar "Kamu Dipecat")
 

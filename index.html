@@ -1132,7 +1132,7 @@ function storyTail(pergi,go){const f=S.flags,e=[''];
 const ANTON_TV='Seminggu kemudian, berita TV: puluhan WNI disekap di Myanmar. Wajah Anton muncul sebagai perekrut.';
 function epiLines(mode){const e=[],f=S.flags;
  if(mode==='go'){if(S.day>=8)e.push('Pak Bondan datang ke kopdes membawa amplop untuk manajer baru.');if(f.anton)e.push(ANTON_TV)}
- else if(mode==='pergi'){e.push('Evaluasi hari 30 cuma isi formulir. Rapel gaji hangus.');if(f.anton)e.push('Anton masih posting lowongan kerja ke Thailand.')}
+ else if(mode==='pergi'){e.push('Belakangan kamu dengar, evaluasi hari 30 cuma isi formulir. Rapel gaji hangus.');if(f.anton)e.push('Anton masih posting lowongan kerja ke Thailand.')}
  else{if(S.gajiTahan)e.push(`Rapel gaji ${rp(S.gajiTahan)} cair di hari evaluasi.`);if(f.anton)e.push(ANTON_TV)}
  if(f.ujo)e.push('Teh Imas dan Kang Ujo buka warung kecil. Kamu dapat gorengan gratis seumur hidup.');
  return e.length?e:null}
