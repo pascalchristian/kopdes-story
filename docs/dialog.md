@@ -148,7 +148,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Permisi, Pak. Kami dari ormas keamanan. Minta beras 2 kilo buat posko, ya."
    - Dikasih: "Nah, gitu dong. Aman, Pak."
    - Ditolak ke-1: "Oke. Hati-hati di jalan pulang, Pak." Catatan: "Ormas bilang: \"Hati-hati di jalan pulang, Pak.\""
-   - Ditolak ke-2 dan seterusnya: "Bapak ini nggak kapok ya." Besoknya: "Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150rb." 
+   - Ditolak ke-2 dan seterusnya: "Bapak ini nggak kapok ya." Besoknya: "Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150rb."
 
 ## Hari 7
 
@@ -543,8 +543,6 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 
 ### Hari 23
 
-**Kartu pagi (halaman 2):** "Semalam hujan deras sampai subuh. Kabarnya atap SD Sukamundur ambrol sebagian." → hapus
-
 **Grup WA pagi** (dari keputusan Pak Ujang)
 - Dinaikkan: **Pak Ujang:** Terima kasih Pak Manajer! Semangat kerja saya naik 33%. / **Pak RT:** Naik 33% dari 0?
 - Ditolak: **Pak Ujang:** Dengan berat hati saya mengundurkan diri dari Kopdes Merah Putih. Terima kasih atas kerja samanya 🙏 / **Pak RT:** Lho, emang pernah kerja? / **Pak Ujang:** Om Kades bilang saya nggak boleh resign. Saya balik ya, Pak.
@@ -737,7 +735,7 @@ Sekarang: kalimat statistik (melanggar, ditolak, kurang, dibatasi) + satu dari *
 Peluang 25% per hari (hari 10–14) dan 50% per hari (hari 15–27), maksimal sekali sehari. Tidak menawarkan amplop baru di hari ia menagih janji. Di hari Bondan datang tidak ada bayar duluan. `{b}` = barang ("minyak 4 liter" / "beras 8 kilo"). Amplop selalu Rp 50rb.
 
 **Sapaan** (kalau terakhir kali ditolak, didahului: "Pak, kemarin Bapak nolak. Saya anggap kita belum jodoh."; kalau terakhir kali amplop diterima tapi pesanan janjinya kurang/ditolak/kelamaan, didahului kalimat sendiri: "Pak Manajer, kerja sama kita kemarin kurang lancar. Tapi saya pantang menyerah." supaya pemain paham kemunculan berulang itu lelucon, bukan bug). Satu pasang dipilih acak:
-- "Pak, Anak saya mau sunatan." / "Sunatan yang kedua, Pak. Yang pertama kurang rapi. Besok {b} ya."
+- "Pak, anak saya mau sunatan." / "Sunatan yang kedua, Pak. Yang pertama kurang rapi. Besok {b} ya."
 - "Pak, katering saya dapat orderan nikahan. Tamunya 500, kursinya 50." / "Besok {b}. Ini buat beli kopi, Pak. Kopi yang mahal."
 - "Pak, kambing saya ulang tahun. Mau syukuran kecil-kecilan." / "Besok {b} ya. Kambingnya titip salam."
 - "Pak, ini bukan sogokan ya. Ini uang terima kasih di muka." / "Besok {b}. Bedanya? Ini nggak pakai kuitansi."
@@ -783,7 +781,7 @@ Catatan: "{Nama} sudah bayar {b}, diambil hari {N+1}".
 
 Muncul kalau warga biasa minta dengan alasan utang lalu dikasih (hari mana pun).
 
-- **Bu Yati:** "Makasih, Pak. Saya bayar besok ya, kalau inget."
+- **Bu Yati:** "Makasih, Pak. Saya bayar besok-besok ya. Kalau inget."
 - **Bu Tejo:** "Nah gitu dong. Nanti kalau inget, saya bayar."
 - **Kang Dedi:** "Mantap, Kang! Bayarnya nunggu ojol rame. Tahun depan mungkin."
 - **Teh Euis:** "Makasih, A. Catatannya hilang juga nggak apa-apa kok."

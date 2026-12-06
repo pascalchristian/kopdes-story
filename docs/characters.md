@@ -23,7 +23,7 @@ Daftar karakter dan perannya di cerita dan mekanik, sesuai prototipe (hari 1–3
   - Hari 8: telur mulai dijual, harga baru di tab Harga
   - Hari 18: SOP diubah karena banyak keluhan; lansia boleh minyak maks 3 L/orang/hari (daftar lansia di tab Catatan)
   - Hari 5, 10, 15, 20, 25: review KPI dan gaji manajer (bonus / pokok / potongan). Hari 10, 15, 25 ikut menilai setoran
-  - Hari 25: gaji ditahan, dirapel ke evaluasi hari 30
+  - Hari 25: gaji ditahan, dirapel ke evaluasi hari 30; memperingatkan audit pembukuan ("bisa dipidanakan dan dipenjara") dan menyarankan menutup selisih sebelum hari 30
 - **Ciri bicara:** "Pak Manajer", "SOP-nya sudah saya update."
 
 ### Pak Kades
@@ -32,19 +32,18 @@ Daftar karakter dan perannya di cerita dan mekanik, sesuai prototipe (hari 1–3
 - **Mekanik:**
   - Hari 1: tutorial toko (tamu kedua)
   - Hari 2: Mbak Rini mulai bantu pegang beras; daftar pegawai di buku harian
-  - Hari 6: minyak langka, maks 2 L/orang/hari; mengundang ngopi (membuka opsi malam **silaturahmi**)
-  - Hari 7, 14, 21, 28: menagih **setoran** (Rp 650/700/750/800rb)
+  - Hari 4: beras maks 5 kg/orang; mengajari menunjuk aturan atau mengurangi sendiri
+  - Hari 6: minyak langka, maks 2 L/orang/hari; mengundang ngopi "biar semakin akrab sama warga desa" (membuka opsi malam **silaturahmi**)
+  - Hari 7, 14, 21, 28: menagih **setoran** (Rp 650/700/750/800rb); sehari sebelumnya mengingatkan di grup WA
+  - Hari 12: aturan "dilarang beli untuk dijual lagi"
   - Hari 16: kiriman dari Agrinanas dikurangi
-- **Ciri bicara:** "Dik...", "Kepuasan warga dijaga ya."
+  - Hari 23: urunan atap SD yang bocor (Kas Pribadi, Kepuasan naik)
+- **Ciri bicara:** "Dik...", "Kalau berhasil, itu karena saya. Kalau gagal, itu karena Adik."
 
 ### Pak RT
 - **Peran:** tokoh desa yang merasa paling berjasa.
 - **Sifat:** sok penting, kadang membantu.
-- **Mekanik:**
-  - Hari 4: beras maks 5 kg/orang; mengajari menunjuk aturan atau mengurangi sendiri
-  - Hari 12: aturan "dilarang beli untuk dijual lagi"
-  - Hari 23: urunan atap SD yang bocor (Kas Pribadi, Kepuasan naik)
-  - Penengah di grup WA, pembawa kabar buruk (misalnya Mbah Inah masuk puskesmas)
+- **Mekanik:** penengah dan komentator di grup WA ("Kecuali RT.", "Naik 33% dari 0?"), pembawa kabar buruk (misalnya Mbah Inah masuk puskesmas).
 - **Ciri bicara:** "Saya RT di sini, lho.", "Kopdes ini dulu saya yang usulkan."
 
 ## Godaan dan bahaya
@@ -57,8 +56,8 @@ Daftar karakter dan perannya di cerita dan mekanik, sesuai prototipe (hari 1–3
   - Hari 8: mengajari **"sisihkan dikit"** dari kas kopdes (membuka tombol Sisihkan di malam hari)
   - Hari 12: kirim foto "kantor" berpagar tinggi di WA
   - Hari 14: menagih DP; "seminggu lagi" **pelunasan Rp 1,5jt hari 21**
-  - Hari 21: sebelum dibayar sudah menyebut "tiket pesawat ke Thailand" supaya pemain yakin. Setelah lunas: berangkat hari 27
-  - Hari 24: minta biaya tambahan Rp 1jt (transport darat Thailand → Myanmar), pakai jebakan sunk cost ("Sayang kan, Rp 2,5jt yang udah masuk hangus"). Transfer paling lambat malam 26
+  - Hari 21: sebelum dibayar sudah menyebut "tiket pesawat ke Thailand" supaya pemain yakin. Setelah lunas: berangkat hari 27, hari 22 kirim foto tiket
+  - Hari 24: minta biaya tambahan Rp 1jt (transport darat Thailand → Myanmar, "jalannya ga jauh kok"), pakai jebakan sunk cost ("Sayang kan, Rp 2,5jt yang udah masuk hangus"). Transfer paling lambat malam 26
   - Malam 27–29: opsi **Berangkat sama Anton** → ending Myanmar (diselamatkan warga / dipulangkan KBRI / disekap)
 - **Ciri bicara:** "Nasionalisme nggak bisa bayar cicilan. #KaburAjaDulu."
 
@@ -70,7 +69,7 @@ Daftar karakter dan perannya di cerita dan mekanik, sesuai prototipe (hari 1–3
   - Hari 19: menagih (bayar / mundur + teror WA)
   - Hari 21: menagih dan menawarkan gali lubang ×1,5, atau tawaran baru jatuh tempo hari 26
   - Hari 26: menagih / mundur ke hari 28 / pinjam Rp 1jt tambahan (kembali Rp 1,5jt). Foreshadow: "Kalau hari 28 belum ada, pinjam dulu aja dana kopdes."
-  - Hari 28: hari terakhir. Bayar / pakai Kas Kopdes (selisih kas) / panggil beking ormas (kalau sudah 3× memberi ormas) / tolak = game over
+  - Hari 28: hari terakhir. Bayar / pakai Kas Kopdes (selisih kas) / panggil ormas sebagai beking (kalau sudah 3× memberi ormas) / tolak = game over
   - Teror WA tiap pagi selama menunggak: Kepuasan −2
 - **Ciri bicara:** "Cair 5 menit, Pak.", "Rendy siap bantu."
 
@@ -101,7 +100,7 @@ Daftar karakter dan perannya di cerita dan mekanik, sesuai prototipe (hari 1–3
 
 ### Mas Gilang
 - **Peran:** konten kreator kecil (followers 312), sehari-hari admin olshop.
-- **Mekanik:** hari 6 menawarkan kerja admin olshop malam hari → opsi malam **kerja online** (Kas Pribadi +Rp 60rb, malam berikutnya harus tidur). Di hari lain jadi pembeli biasa, kadang minta gratis dengan alasan "endorse".
+- **Mekanik:** hari 6 menawarkan kerja admin olshop malam hari ("Hari gini harus ada tambahan donk") → opsi malam **kerja online** (Kas Pribadi +Rp 60rb, malam berikutnya harus tidur). Di hari lain jadi pembeli biasa, kadang minta gratis dengan alasan "endorse".
 - **Ciri bicara:** "Guys, kita di kopdes nih. Bang, sapa dong.", "Oke, nanti saya review bintang satu."
 
 ## Pegawai
@@ -136,7 +135,7 @@ Pegawai digaji tiap malam dari Kas Kopdes. Tidak digaji 1× dan 2× → bolos, 3
 
 ## Hubungan antar karakter
 
-- **Pak Kades → Pak Ujang:** paman dan keponakan.
+- **Pak Kades → Pak Ujang:** paman dan keponakan. Pak RT menyindir Pak Ujang yang tidak pernah kerja.
 - **Pak Kades ↔ Petugas Agrinanas:** Kades menagih setoran dari Kas Kopdes; Agrinanas membayar gaji ke Kas Pribadi manajer.
 - **Anton ↔ Mas Rendy:** keduanya mengincar uang pribadi manajer. Pinjol datang tepat sebelum Anton menagih (hari 14 dan 21).
 - **Anton ↔ Kang Ujo:** Ujo pulang lewat jalur resmi dan memperingatkan soal tawaran "kerja kantoran" di luar negeri.

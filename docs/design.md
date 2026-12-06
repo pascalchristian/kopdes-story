@@ -121,7 +121,7 @@ Aturan tidak langsung kompleks. Hari 1 cuma ada satu aturan: **"Layani sesuai pe
 | 3 | Pak Kades | Beras maks 5 kg/orang | Batas jumlah, tunjuk aturan |
 | 5 | Petugas Agrinanas | Wajib bayar kontan | Menolak kasbon dan gratis |
 | 6 | Petugas Agrinanas | Minyak maks 2 L/orang | Dua batas sekaligus |
-| 14 | Pak RT | Dilarang beli untuk dijual lagi | Membaca ucapan pembeli |
+| 12 | Pak Kades | Dilarang beli untuk dijual lagi | Membaca ucapan pembeli |
 | 17 | Petugas Agrinanas | Lansia boleh beras 2× batas | Pengecualian aturan |
 | 20 | Camat (WA) | Satu orang sekali belanja per hari | Mengingat siapa yang sudah datang |
 | 24+ | Campuran | Aturan dicabut dan ditukar | Tetap waspada |
