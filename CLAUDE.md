@@ -48,7 +48,7 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
 ## Arsitektur prototipe (index.html)
 
 - **State** `S` (objek global). `defaultState()`, `newGame()`, `startDay()`, `saveGame()` (localStorage `kopdesSave`, `{v:1, s:{SAVE_KEYS}}`, disimpan di awal tiap hari).
-- **Animasi:** Mulai Baru pakai `newGameFade()` (pudar hitam, "Hari 1", lalu siang hari 1). Pesan WA pagi muncul satu per satu dengan efek pop (`.wa.wapop`, sekali per hari lewat `S.waAnim`, ketuk grup WA = tampil semua).
+- **Animasi:** Mulai Baru pakai `newGameFade()` (pudar hitam lalu siang hari 1). Pesan WA pagi muncul satu per satu dengan efek pop (`.wa.wapop`, sekali per hari lewat `S.waAnim`, ketuk grup WA = tampil semua).
 - **Fase:** pagi (`renderPagi`/`pagePagi`, grup WA + papan aturan + kartu) → siang (`tick` tiap 50 ms, antrean `S.queue`, `arrive`, `serve`) → malam (`renderMalam`, `endDay`).
 - **Data cerita:**
   - `G` = tamu cerita (`lines`, `dyn()`, `dec` kartu keputusan, `onLine`, `end`). Kunci yang muncul belakangan menimpa yang awal.

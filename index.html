@@ -51,8 +51,8 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 .msg.dm{background:#dcf8c6;align-self:flex-end}
 .wa.wapop .msg{animation:msgpop .32s cubic-bezier(.3,1.7,.6,1) both;animation-delay:calc(var(--i)*.3s + .15s)}.wa.wapop.all .msg{animation:none}
 @keyframes msgpop{0%{opacity:0;transform:translateY(8px) scale(.85)}100%{opacity:1;transform:none}}
-#fade{position:absolute;inset:0;z-index:80;background:#000;opacity:0;transition:opacity .4s;display:flex;align-items:center;justify-content:center;color:#efe4cf;font:700 26px var(--px);letter-spacing:2px}
-#fade.on{opacity:1}#fade span{opacity:0;transition:opacity .4s}#fade span.on{opacity:1}
+#fade{position:absolute;inset:0;z-index:80;background:#000;opacity:0;transition:opacity .4s}
+#fade.on{opacity:1}
 
 /* scene */
 #rules{display:flex;gap:10px;overflow-x:auto;padding:4px 10px;background:var(--chalk);color:#f0efe2;font:18px/1.2 "Patrick Hand";white-space:nowrap;border-bottom:3px solid var(--ink)}
@@ -532,10 +532,9 @@ function esc(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;',
 function defaultState(){return{day:1,kas:100000,pribadi:0,pOn:false,integ:30,kep:30,staff:{rini:{unpaid:0,gone:false},imas:{unpaid:0,gone:false},ujang:{unpaid:0,gone:false},asep:{unpaid:0,gone:false}},
 listrikDebt:0,bersihDebt:0,silat:false,flags:{},notes:[],later:[],pLog:[],violPay:0,tiredNext:false,lockNight:'',kerjaOn:false,silatOn:false,sisOn:false,viol:0,skim:0,gratis:0,selisih:0,diaryUsed:[],carry:[],over:false,dayViol:0}}
 function newGame(){S=defaultState();DBG_HIST={};startDay()}
-/* Mulai Baru: pudar ke hitam, "Hari 1", lalu pudar masuk ke pagi hari 1 */
-function newGameFade(){const f=document.createElement('div');f.id='fade';f.innerHTML='<span>Hari 1</span>';$('#app').appendChild(f);requestAnimationFrame(()=>f.classList.add('on'));
- setTimeout(()=>{$('#hud').style.display='';newGame();f.querySelector('span').classList.add('on')},450);
- setTimeout(()=>f.querySelector('span').classList.remove('on'),1350);setTimeout(()=>f.classList.remove('on'),1650);setTimeout(()=>f.remove(),2100)}
+/* Mulai Baru: pudar ke hitam, lalu pudar masuk ke siang hari 1 */
+function newGameFade(){const f=document.createElement('div');f.id='fade';$('#app').appendChild(f);requestAnimationFrame(()=>f.classList.add('on'));
+ setTimeout(()=>{$('#hud').style.display='';newGame()},450);setTimeout(()=>f.classList.remove('on'),700);setTimeout(()=>f.remove(),1150)}
 function chg(di,dk){S.integ=Math.max(0,Math.min(100,S.integ+di));S.kep=Math.max(0,Math.min(100,S.kep+dk));
  if(S.phase==='siang'&&(di||dk))bump(di,dk,0);else hud();
  if(!S.over&&(S.integ<=0||S.kep<=0)){S.over=true;setTimeout(()=>gameOver(S.integ<=0?'viral':'demo'),900)}}
