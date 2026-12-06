@@ -222,7 +222,7 @@ Font pixel (Pixelify Sans) dipakai untuk judul dan label, tapi angkanya kurang t
 | Sisihkan dikit (per malam) | −5 | — |
 | Silaturahmi (malam) | +2 | +2 |
 | Setor penuh / setengah / semua sisa kas / tolak | +5 / −15 / −25 / −40 | — |
-| Listrik / kebersihan nunggak (per pagi) | — | −5 / −3 |
+| Listrik / kebersihan nunggak (per pagi) | — | −3 / −3 |
 | Pembeli pergi karena kelamaan | — | −2 |
 | Teror WA pinjol (per pagi) | — | −2 |
 | Urunan atap Rp 1jt / 500rb / 150rb | — | +50 / +20 / +5 |

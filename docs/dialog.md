@@ -813,7 +813,7 @@ Muncul kalau warga biasa minta dengan alasan utang lalu dikasih (hari mana pun).
 ## Kartu pagi (akibat semalam)
 
 - Silaturahmi (acak): "Semalam Pak Kades cerita panjang soal masa mudanya. \"Kopdes aman ya, Dik. Saya pantau.\"" · "Pak Kades membocorkan rahasia: \"Setoran itu yang penting lancar, Dik. Caranya terserah.\"" · "Pak Kades titip salam untuk Pak Camat. Kamu tidak kenal Pak Camat."
-- Listrik nunggak: "Listrik nunggak: toko gelap, kulkas mati. Kepuasan −5."
+- Listrik nunggak: "Listrik nunggak: toko gelap, kulkas mati. Kepuasan −3."
 - Kebersihan nunggak: "Uang kebersihan belum dibayar: sampah menumpuk di depan toko. Kepuasan −3."
 - Pak Ujang tidak digaji: "Pak Ujang mengirim pesan suara 4 menit ke Om Kades soal gajinya. Kepuasan −4."
 - Pegawai mundur (3× tidak digaji): "[Nama] mengundurkan diri. \"Maaf Pak, saya juga butuh makan.\"" · Asep: "Asep bikin video \"Kerja di Kopdes Gak Digaji\". 40 ribu views. Integritas −10."

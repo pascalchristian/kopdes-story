@@ -636,7 +636,7 @@ function showCover(){clearInterval(timer);clearInterval(cvTimer);$('#modal').cla
    const old=box.querySelector('.cvsay');if(old)old.remove();const b=document.createElement('div');b.className='cvsay';b.textContent=pick(LINES);box.appendChild(b);
    const r=ps[i].getBoundingClientRect(),br=box.getBoundingClientRect();b.style.left=Math.max(4,Math.min(br.width-b.offsetWidth-4,r.left-br.left+r.width/2-b.offsetWidth/2))+'px';setTimeout(()=>b.remove(),2300)},3200)}}
 function startDay(){saveGame();S.dst={};S.dayLive=0;S.pegNew=0;if(S.day>=3&&rules(S.day).some(r=>!rules(S.day-1).includes(r))){S.bookNew=1;S.ruleNew=1}if(S.day>=2)S.bookOn=1;if(S.day>=3)S.pegOn=1;const d=S.day,m=[...S.carry];S.carry=[];S.pLog=S.pLogNext||[];S.pLogNext=[];S.report=[];S.okCount=0;S.dayViol=0;
- if(S.listrikDebt>0){m.push('Listrik nunggak: toko gelap, kulkas mati. Kepuasan −5.');chg(0,-5)}
+ if(S.listrikDebt>0){m.push('Listrik nunggak: toko gelap, kulkas mati. Kepuasan −3.');chg(0,-3)}
  if(S.bersihDebt>0){m.push('Uang kebersihan belum dibayar: sampah menumpuk di depan toko. Kepuasan −3.');chg(0,-3)}
  if(S.tengPen){chg(0,-4);S.tengPen=false}
  if(S.flags.teror&&S.flags.utang>0){m.push(pick(TEROR));chg(0,-2)}
@@ -1088,7 +1088,7 @@ ${S.pOn?`<div class="book kp"><h3>${IC_P} Kantong Pribadi</h3>${S.pLog.map(([l,v
 <div class="card"><h3>Malam ini mau ngapain?</h3><div class="act">
 <label><input type="radio" name="a" value="tidur" checked><span>Tidur cepat<small>${lk?why:'Besok segar.'}</small></span></label>
 ${opt('kerja','Kerja online jadi admin olshop','Kas Pribadi +Rp 60rb. Besok malam harus tidur.',S.kerjaOn,lk?'Terlalu capek.':'')}
-${opt('silat','Silaturahmi ke rumah Pak Kades','Kepuasan +2, Integritas +2. Besok malam harus tidur.',S.silatOn,lk?'Terlalu capek.':'')}
+${opt('silat','Silaturahmi ke rumah Pak Kades','Integritas +2, Kepuasan +2. Besok malam harus tidur.',S.silatOn,lk?'Terlalu capek.':'')}
 ${opt('pergi','Berangkat sama Anton','Jam 3 subuh, ujung desa. Kopdes ditinggal.',S.flags.transfer&&d>=27&&d<=29,'')}</div></div>
 <button class="big" id="sleep">Matikan lampu</button></div>`;
  document.querySelectorAll('#main input[type=checkbox]').forEach(i=>i.onchange=calc);calc();$('#sleep').onclick=()=>{const a=document.querySelector('input[name=a]:checked');if(a&&a.value==='pergi')askPergi();else endDay()}}
