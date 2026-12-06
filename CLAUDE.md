@@ -76,7 +76,7 @@ Lalu `page.evaluate('x=>window.ev(x)', "...")` untuk menjalankan kode di dalam s
 - **Tengkulak** ikut aturan "dijual lagi" mulai hari 12: tunjuk aturan = DITOLAK biru, jual berapa pun = MELANGGAR.
 - **Evaluasi petugas** punya kriteria ke-4 setoran, hanya hari 10/15/25 (`flags.setorMiss`).
 - **Ormas** (`ormasCount`): kunjungan 1 (hari 6) tidak dihitung; kunjungan 2–4 (`visit`) dihitung. Tolak ke-1 diancam, ke-2 dipalak Rp 150rb (kalau Asep live saat penolakan ke-2, lusanya ormas minta maaf dan uang kembali, `LATERK.balik`), ke-3 game over pagi berikutnya kecuali Asep live di ketiga penolakan (`ormasLive`, `flags.ormasViral`). `ormasYes` = jumlah memberi (beking hari 28).
-- **Debug:** tombol lompat ke hari 16/21/26 (`dbgJump`), dan tiga tombol ormas (`dbgOrmas`, tanpa pindah hari): tolak 3/3 viral, tolak 3/3 game over, bayar 3/3 beking. Setelah dipakai (`flags.ormasDbg`), kunjungan ormas tersisa dilewati dan hasilnya muncul pagi hari 28. Tombol Pinjol ±250rb (`dbgPinjol`) mengubah utang; jatuh tempo ikut kunjungan Mas Rendy berikutnya (19/21/26/28).
+- **Debug:** buka dengan ketuk pojok kiri atas 5× berturut-turut (sekali lagi untuk tutup). Menu dikelompokkan: Hari (mundur/skip), Lompat ke (11/16/21/26), Uang (Kopdes/Pribadi ±100rb, Pinjol ±250rb), Bar (±10), Ormas 3/3. Chip Kas Pribadi/Utang di HUD muncul begitu nilainya >0. Tombol lompat ke hari 16/21/26 (`dbgJump`), dan tiga tombol ormas (`dbgOrmas`, tanpa pindah hari): tolak 3/3 viral, tolak 3/3 game over, bayar 3/3 beking. Setelah dipakai (`flags.ormasDbg`), kunjungan ormas tersisa dilewati dan hasilnya muncul pagi hari 28. Tombol Pinjol ±250rb (`dbgPinjol`) mengubah utang; jatuh tempo ikut kunjungan Mas Rendy berikutnya (19/21/26/28).
 
 ## Konvensi konten
 
