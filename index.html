@@ -1120,14 +1120,14 @@ function epiLines(pergi){const e=[],f=S.flags;
  else{if(S.gajiTahan)e.push(`Rapel gaji ${rp(S.gajiTahan)} cair di hari evaluasi.`);if(f.anton)e.push('Seminggu kemudian, berita TV: puluhan WNI disekap di Myanmar. Wajah Anton muncul sebagai perekrut.')}
  return e}
 /* hari 30: evaluasi untuk yang bertahan */
-function ending(){const i=S.integ,k=S.kep,cat=S.selisih>0?'papua':!S.flags.kurangSetor&&i>=75&&k>=75?'teladan':'ok';
+function ending(){const i=S.integ,k=S.kep,cat=S.selisih>0?'papua':i>75&&k>75?'teladan':'ok';
  if(S.gajiTahan)S.pribadi+=S.gajiTahan;
  const E0={teladan:{title:'Pahlawan Koperasi Desa',tag:'🏅 TELADAN',top:'#c9a313',tagbg:'#2a1a0e',ill:'piagam',illbg:'linear-gradient(#ffe9a8,#f2b933)',head:'Kopdes Sukamundur Jadi Percontohan',body:'Tiga puluh hari, pembukuan rapi sampai rupiah terakhir. Petugas Agrinanas memotret kopdes untuk laporan direksi.'},
   ok:{title:'Mengabdi kepada Bangsa',tag:'✅ AMAN',top:'#2f9a4f',tagbg:'#2a1a0e',ill:'piagam',illbg:'#e9e0d3',head:'Kontrak Manajer Diperpanjang',body:'"Lumayan lah, Pak," kata petugas Agrinanas sambil menutup map. Rapel gaji cair, kopdes tetap buka.'},
   papua:{title:'Dimutasi ke Papua',tag:'✈️ MUTASI',top:'#2f6db3',tagbg:'#2a1a0e',ill:'ship',illbg:'linear-gradient(#bfe3ff,#e6f3ff)',head:'Pembukuan Kopdes Sukamundur Tidak Cocok',body:`Pemeriksa menemukan selisih kas ${rp(S.selisih)}. Tidak dipidana, tapi minggu depan kamu bertugas di pedalaman Papua.`}}[cat];
  endScreen({...E0,epi:epiLines(false)})}
 /* berangkat sama Anton: ending langsung */
-function endingMyanmar(){const i=S.integ,k=S.kep,cat=k>=75?'warga':i>=75?'kbri':'sekap';
+function endingMyanmar(){const i=S.integ,k=S.kep,cat=k>80?'warga':i>80&&!(S.selisih>0)?'kbri':'sekap';
  const E0={warga:{title:'Diselamatkan Warga',tag:'🏠 PULANG',top:'#2f9a4f',tagbg:'#2a1a0e',ill:'pulang',illbg:'#e9e0d3',head:'Warga Sukamundur Jemput Manajer dari Myanmar',body:'Kantor di perbatasan ternyata pusat penipuan online. Video Bu Tejo minta tolong viral, Pak RT urunan ongkos pulang.'},
   kbri:{title:'Pulang Lewat KBRI',tag:'🇮🇩 DIPULANGKAN',top:'#2f6db3',tagbg:'#2a1a0e',ill:'plane',illbg:'linear-gradient(#8fc8f5,#e6f3ff)',head:'WNI Korban Penipuan Kerja Dipulangkan',body:'Kantor di perbatasan ternyata pusat penipuan online. KBRI memulangkanmu bersama puluhan korban lain.'},
   sekap:{title:'Terdampar di Myanmar',tag:'⛓️ DISEKAP',top:'#2a1a0e',tagbg:'#d6262f',ill:'scam',illbg:'#4a3a2e',head:'Mantan Manajer Kopdes Disekap di Perbatasan',body:'Kantor di perbatasan ternyata pusat penipuan online. Paspormu ditahan. Tiap hari kamu mengetik "Halo Kak, mau kerja online?"'}}[cat];

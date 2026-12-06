@@ -196,9 +196,9 @@ Tiap 5 hari (hari 5, 10, 15, 20, 25) Petugas Agrinanas me-review 5 hari terakhir
 
 | Ending | Syarat |
 | --- | --- |
-| Viral, dipecat | Integritas 0 |
+| Viral, dipecat Agrinanas | Integritas 0 |
 | Didemo warga, dipecat | Kepuasan 0 |
-| Dikeroyok ormas | Menolak ormas 3 kali (kunjungan 2–4), kecuali ketiganya direkam Asep live |
+| Dikeroyok ormas (pagi hari 28) | Menolak ormas 3 kali (kunjungan 2–4, terakhir hari 27), kecuali ketiganya direkam Asep live |
 | Dijemput debt collector | Menolak bayar pinjol hari 28 |
 
 ### Evaluasi hari 30 dan ending Myanmar

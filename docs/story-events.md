@@ -134,7 +134,7 @@ Malam 26 dan 27, kalau masih berutang, Kantong Pribadi menampilkan catatan "Pinj
 
 **Sumber Kas Pribadi:** gaji (hari 5, 10, 15, 20; hari 25 ditahan), kerja online (Rp 60rb, malam berikutnya harus tidur), sisihkan dikit (Rp 50rb dari kas kopdes), amplop Pak Bondan, titipan keluarga Mbah Inah, Kang Ujo, pinjol.
 
-**Selisih kas** = uang yang keluar dari Kas Kopdes tanpa catatan: sisihkan dikit, uang ormas hari 27, dan bagian Kas Kopdes saat bayar pinjol hari 28. Setoran kurang tidak masuk selisih kas; itu flag terpisah yang membatalkan Teladan. Hari 25 muncul catatan kalau selisih > 0. Sogokan tidak tercatat di pembukuan, jadi tidak masuk selisih kas.
+**Selisih kas** = uang yang keluar dari Kas Kopdes tanpa catatan: sisihkan dikit, uang ormas hari 27, dan bagian Kas Kopdes saat bayar pinjol hari 28. Setoran kurang tidak masuk selisih kas dan tidak memengaruhi ending (hanya dinilai di evaluasi gaji petugas). Hari 25 muncul catatan kalau selisih > 0. Sogokan tidak tercatat di pembukuan, jadi tidak masuk selisih kas.
 
 **Tombol layar malam:**
 
@@ -148,22 +148,22 @@ Tutup selisih memindahkan seluruh selisih dari Kas Pribadi ke Kas Kopdes sekalig
 
 ## Ending
 
-**Game over di tengah jalan:** Integritas 0 (viral), Kepuasan 0 (didemo warga), menolak ormas 3 kali (dikeroyok), menolak bayar pinjol hari 28 (debt collector).
+**Game over:** Integritas 0 (dipecat Agrinanas, viral), Kepuasan 0 (didemo warga), pinjol hari 28 (menolak bayar, dijemput debt collector), ormas hari 28 (pagi setelah penolakan ke-3 di hari 27, dikeroyok).
 
 **Bertahan sampai hari 30** (dicek dari atas):
 
 | Kondisi | Ending |
 | --- | --- |
 | Selisih kas masih ada | Mutasi ke Papua |
-| Integritas ≥ 75, Kepuasan ≥ 75, setoran tidak pernah kurang | Teladan |
+| Integritas > 75 dan Kepuasan > 75 | Teladan |
 | Lainnya | Aman |
 
 **Berangkat bersama Anton** (layar ending langsung setelah memilih berangkat, dicek dari atas):
 
 | Kondisi | Ending |
 | --- | --- |
-| Kepuasan ≥ 75 | Diselamatkan warga ("Ayo pulang, Pak!") |
-| Integritas ≥ 75 | Dipulangkan KBRI |
+| Kepuasan > 80 | Diselamatkan warga ("Ayo pulang, Pak!") |
+| Integritas > 80 dan tidak ada selisih kas | Dipulangkan KBRI |
 | Lainnya | Disekap jadi admin penipuan online |
 
 **Epilog bersama:** sumbangan atap Rp 1jt → anak-anak bisa sekolah tanpa kehujanan; Kang Ujo → Teh Imas dan Kang Ujo buka warung; Pak Ujang naik gaji → masih belum pernah masuk. Bertahan: rapel gaji cair, dan kalau pernah kenal Anton, berita TV menampilkan Anton sebagai perekrut WNI yang disekap di Myanmar. Berangkat: "evaluasi hari 30 cuma isi formulir", rapel gaji hangus.
