@@ -1101,7 +1101,7 @@ function _endScreen(o){clearInterval(timer);$('#modal').classList.remove('on');c
  const st=(a,b)=>`<div><span>${a}</span><b>${b}</b></div>`;
  $('#main').innerHTML=`<div class="ehead" style="background:${o.top}"><b class="px">${esc(o.title)}</b><span class="etag" style="background:${o.tagbg}">${esc(o.tag)}</span></div>
 <div class="screen es"><div class="ill" style="background:${o.illbg}">${ILL[o.ill]}</div>
-<div class="kor"><div class="m"><span>WARTA SUKAMUNDUR</span><span>Hari ${S.day}</span></div><h2>${esc(o.head)}</h2><p>${esc(o.body)}</p></div>
+<div class="kor"><div class="m"><span>WARTA SUKAMUNDUR</span></div><h2>${esc(o.head)}</h2><p>${esc(o.body)}</p></div>
 <div class="st2">${st('Bertahan',S.day+' hari')}${st('Setoran',S.flags.kurangSetor?'Macet':S.day>=7?'Lancar':'Belum ada')}${st('Integritas',Math.max(0,S.integ))}${st('Kepuasan',Math.max(0,S.kep))}${st('Kas Kopdes',kasS(S.kas))}${st('Kas Pribadi',S.pOn?kasS(S.pribadi):'—')}</div>
 ${o.epi?`<div class="tapi"><b>${esc(o.epiL||'Epilog')}</b>${o.epi.map(esc).join('<br>')}</div>`:''}</div>
 <div class="efoot"><button class="big" id="again">Main lagi</button></div>`;clearSave();$('#again').onclick=()=>showCover()}
@@ -1173,7 +1173,6 @@ showCover();
 .story .tap{position:absolute;left:0;right:0;bottom:34px;text-align:center;font:500 14px "Pixelify Sans",monospace;letter-spacing:2px;color:#8a7d68;opacity:0;transition:opacity .8s}
 .story .tap.on{opacity:1;animation:blink 1.6s infinite 1s}
 @keyframes blink{50%{opacity:.35}}
-.es .tapi{display:none}
 #mk{position:absolute;inset:0;z-index:60;background:#1d120a;color:#f2e6cf;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:28px}
 #mk h3{font:700 18px "Pixelify Sans";margin:0 0 4px}#mk p{margin:0 0 10px;font-size:14px;opacity:.8}
 #mk button{font:700 16px "Baloo 2";padding:10px;border:3px solid #2a1a0e;border-radius:8px;background:#f2dfb4;color:#2a1a0e}
@@ -1181,9 +1180,9 @@ showCover();
 <script>
 const Q=s=>document.querySelector(s);/* MOCKUP: ending 2 halaman. Halaman 1 = layar hitam epilog, halaman 2 = kliping koran yang sekarang */
 const MK={
- teladan:['Petugas Agrinanas datang ke kopdes untuk evaluasi.','Dia memberi formulir untuk diisi, dan mengambil buku kas kamu.','<span class="q">"Tunggu jawaban kami,"</span> katanya sambil pergi.','','Besoknya banyak petugas Agrinanas datang ke kopdes untuk foto-foto dan dokumentasi.','Koperasi percontohan, katanya.','Sebagai imbalan, kontrak kamu diperpanjang 1 tahun lagi.','','Atap sekolah diperbaiki.','Pak Ujang tetap kerja.'],
- ok:['Petugas Agrinanas datang ke kopdes untuk evaluasi.','(draft kata-kata menyusul)','','Atap sekolah diperbaiki.','Pak Ujang tetap kerja.'],
- papua:['Petugas Agrinanas datang ke kopdes untuk evaluasi.','(draft kata-kata menyusul)'],
+ teladan:['Hari 30. Petugas Agrinanas datang untuk evaluasi.','Buku kas dibawa, formulir ditinggal.','<span class="q">"Tunggu kabar dari kami."</span>','','Besoknya, dia kembali membawa kamera.','<span class="q">"Koperasi percontohan,"</span> katanya.','Kontrakmu diperpanjang setahun.','','Atap SD sudah diperbaiki.','Pak Ujang naik gaji. Tetap tidak masuk.'],
+ ok:['Hari 30. Petugas Agrinanas datang untuk evaluasi.','Buku kas dibawa, formulir ditinggal.','<span class="q">"Tunggu kabar dari kami."</span>','','Seminggu kemudian, surat datang.','Kontrakmu diperpanjang.','Tidak ada yang datang memotret.','','Atap SD sudah diperbaiki.','Pak Ujang naik gaji. Tetap tidak masuk.'],
+ papua:['Hari 30. Petugas Agrinanas datang untuk evaluasi.','Buku kas dibawa, formulir ditinggal.','<span class="q">"Tunggu kabar dari kami."</span>','','Besoknya, dia kembali membawa kalkulator.','Ada selisih Rp 300rb di buku kas.','Minggu depan kamu berangkat ke Papua.','','Atap SD sudah diperbaiki.','Pak Ujang naik gaji. Tetap tidak masuk.'],
  viral:['(draft kata-kata menyusul)']};
 let MKcur='teladan';
 function endScreen(o){const lines=MK[MKcur]||[];
@@ -1204,7 +1203,7 @@ function mkGo(k){MKcur=k;Q('#mk').remove();ev(`clearInterval(timer);localStorage
  Q('#again').onclick=()=>location.reload()}
 setTimeout(()=>{const m=document.createElement('div');m.id='mk';
  m.innerHTML='<h3>Mockup ending 2 halaman</h3><p>Halaman 1 layar hitam (ketuk untuk mempercepat / lanjut), halaman 2 kliping koran.</p>'+
- [['teladan','Teladan (contoh teks Pascal)'],['ok','Aman'],['papua','Mutasi Papua'],['viral','Game over: Dipecat']].map(([k,t])=>`<button onclick="mkGo('${k}')">${t}</button>`).join('');
+ [['teladan','Teladan'],['ok','Aman'],['papua','Mutasi Papua'],['viral','Game over: Dipecat']].map(([k,t])=>`<button onclick="mkGo('${k}')">${t}</button>`).join('');
  Q('#app').appendChild(m)},300);
 </script>
 </body>
