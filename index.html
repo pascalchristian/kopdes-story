@@ -626,7 +626,7 @@ function showCover(){clearInterval(timer);clearInterval(cvTimer);$('#modal').cla
  const btn=(id,t,sub,cls,dis)=>`<button id="${id}" class="cvbtn ${cls}" ${dis?'disabled':''}><span class="px">${t}</span>${sub?`<small>${esc(sub)}</small>`:''}</button>`;
  const info=sv?`Hari ${sv.day} · Kas Kopdes ${kasS(sv.kas)}`:'Belum ada simpanan';
  $('#main').innerHTML=`<div class="cover"><div class="cvsky">${COVER_SVG}<div class="cvtitle"><div class="px t1">KOPDES</div><div class="px t2">MANAGER</div><div class="px t3">STORY</div></div><div class="px cvtag">Satu kopdes. Banyak godaan.</div><div class="cvppl">${ppl}</div></div>
-<div class="cvfoot">${sv?btn('cvCont','Lanjutkan',info,'ok')+btn('cvNew','Mulai Baru','','red'):btn('cvNew','Mulai Baru','','red')+btn('cvCont','Lanjutkan',info,'off',true)}<div class="cvmeta"><span>v0.1 prototipe</span><span>Hari 1–30</span></div></div></div>`;
+<div class="cvfoot">${sv?btn('cvCont','Lanjutkan',info,'ok')+btn('cvNew','Mulai Baru','','red'):btn('cvNew','Mulai Baru','','red')+btn('cvCont','Lanjutkan',info,'off',true)}<div class="cvmeta"><span>v0.1 prototipe</span><span>Desember 2026</span></div></div></div>`;
  $('#cvNew').onclick=()=>{if(!loadSave()){newGameFade();return}
   const el=document.createElement('div');el.id='dec';el.innerHTML=`<div class="dcard" role="dialog" aria-label="Mulai baru"><b class="px" style="font-size:18px">Mulai dari hari 1?</b><div class="dtxt">Simpanan lama (${esc(info)}) akan ditimpa. Bu Tejo pasti tetap ingat kamu.</div><button class="dopt red" id="cvYes"><span>Ya, mulai baru</span></button><button class="dopt sec" id="cvNo"><span>Batal</span></button></div>`;$('#app').appendChild(el);
   $('#cvNo').onclick=()=>el.remove();$('#cvYes').onclick=()=>{el.remove();clearSave();newGameFade()}};
