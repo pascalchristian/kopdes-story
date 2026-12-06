@@ -289,6 +289,7 @@ Paket A (hasil diskusi):
 4. **Setoran:** opsi "Setor setengah" dihapus. Pilihan: Setor penuh (Integritas +3, sebelumnya +5), Setor sebisanya kalau kas kurang (semua kas, −15; menggantikan "Setor semua yang ada" −25), Tolak bayar (−30, sebelumnya −40).
 5. **Transfer terakhir Anton 800rb** (sebelumnya 1jt). Pelunasan tetap 1,5jt.
 6. **Antrean maksimal 8** sebagai aturan keras (pengambil titipan "bayar duluan" ikut dihitung; sekarang bisa 9).
+7. **Teladan: tidak pernah terima amplop Pak Bondan.** Syarat lengkap jadi I>75, K>75, tanpa selisih kas, setoran tidak pernah kurang, dan tidak pernah terima amplop (pakai `flags.sogok`, sudah di-set saat amplop diterima hari 8 maupun kunjungan acak). Kalau pernah terima, ending maksimal Aman. Teks ending Aman/Teladan dan `CLAUDE.md` ikut disesuaikan saat implementasi.
 - Tetap: modal 100rb, listrik 25rb, kebersihan 10rb, setoran 650/700/750/800rb, urunan atap (kuat by design), silaturahmi I+2 K+2, kartu Mas Rendy hari 28.
 
 Hasil simulasi paket A (salah hitung pemain 7,5%):
