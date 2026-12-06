@@ -520,7 +520,7 @@ function fq(k,q){return k==='telur'?String(Math.round(q)):(Math.round(q*100)/100
 function kw(h){return String(h).replace(/Integritas/g,'<span class="kwi">Integritas</span>').replace(/Kepuasan/g,'<span class="kwk">Kepuasan</span>')}
 function esc(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function defaultState(){return{day:1,kas:100000,pribadi:0,pOn:false,integ:30,kep:30,staff:{rini:{unpaid:0,gone:false},imas:{unpaid:0,gone:false},ujang:{unpaid:0,gone:false},asep:{unpaid:0,gone:false}},
-listrikDebt:0,bersihDebt:0,silat:false,flags:{},notes:[],later:[],pLog:[],violPay:0,tiredNext:false,lockNight:'',kerjaOn:false,silatOn:false,sisOn:false,hpGone:0,viol:0,skim:0,gratis:0,selisih:0,diaryUsed:[],carry:[],over:false,dayViol:0}}
+listrikDebt:0,bersihDebt:0,silat:false,flags:{},notes:[],later:[],pLog:[],violPay:0,tiredNext:false,lockNight:'',kerjaOn:false,silatOn:false,sisOn:false,viol:0,skim:0,gratis:0,selisih:0,diaryUsed:[],carry:[],over:false,dayViol:0}}
 function newGame(){S=defaultState();DBG_HIST={};startDay()}
 function chg(di,dk){S.integ=Math.max(0,Math.min(100,S.integ+di));S.kep=Math.max(0,Math.min(100,S.kep+dk));
  if(S.phase==='siang'&&(di||dk))bump(di,dk,0);else hud();
@@ -597,7 +597,7 @@ function ormasCount(gave){if(gave){S.ormasYes=(S.ormasYes||0)+1;return}
  if(n===1)S.later.push({day:nx,t:'Semalam ada motor berhenti lama di depan rumahmu. Lalu pergi.'});
  if(n===2){S.later.push({day:nx,t:'Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150rb.',k:'palak'});if(liveNow())S.later.push({day:nx+1,t:'Video live Asep soal ormas viral. Pagi ini orang ormas datang ke rumah, minta maaf, dan mengembalikan Rp 150rb.',k:'balik'})}
  if(n>=3)S.later.push(S.ormasLive>=3?{day:nx,t:'Ormas yang malak kopdes ditangkap setelah video live Asep viral.',k:'viral'}:{day:nx,k:'ormasOver'})}
-const SAVEK='kopdesSave',SAVE_VER=1,SAVE_KEYS=['day','kas','pribadi','pOn','integ','kep','staff','listrikDebt','bersihDebt','silat','flags','notes','later','pLog','pLogNext','violPay','tiredNext','kerjaOn','silatOn','sisOn','hpGone','viol','skim','gratis','carry','tengPen','moved','ormasNo','ormasYes','ormasLive','bookOn','pegOn','bookNew','ruleNew','catNew','pp','selisih','diaryUsed','gajiTahan','bondanRet'];
+const SAVEK='kopdesSave',SAVE_VER=1,SAVE_KEYS=['day','kas','pribadi','pOn','integ','kep','staff','listrikDebt','bersihDebt','silat','flags','notes','later','pLog','pLogNext','violPay','tiredNext','kerjaOn','silatOn','sisOn','viol','skim','gratis','carry','tengPen','moved','ormasNo','ormasYes','ormasLive','bookOn','pegOn','bookNew','ruleNew','catNew','pp','selisih','diaryUsed','gajiTahan','bondanRet'];
 /* debug: snapshot awal tiap hari, untuk tombol Mundur 1 hari */let DBG_HIST={};
 function saveGame(){try{const s={};SAVE_KEYS.forEach(k=>{if(S[k]!==undefined)s[k]=S[k]});DBG_HIST[S.day]=JSON.stringify(s);localStorage.setItem(SAVEK,JSON.stringify({v:SAVE_VER,s}));localStorage.removeItem('kopdesSave1')}catch(e){}}
 function loadSave(){try{const t=localStorage.getItem(SAVEK);if(!t)return null;const o=JSON.parse(t);return o&&o.v===SAVE_VER&&o.s&&o.s.day?o.s:null}catch(e){return null}}
@@ -626,7 +626,7 @@ function startDay(){saveGame();S.dst={};S.dayLive=0;S.pegNew=0;if(S.day>=3&&rule
  if(S.flags.teror&&S.flags.utang>0){m.push(pick(TEROR));chg(0,-2)}
  S.waToday=[];S.later=S.later.filter(x=>{if(x.day!==d)return true;if(x.t)m.push(x.t);if(x.wa)S.waToday.push(x.wa);if(x.rmNote)S.notes=S.notes.filter(n=>n.id!==x.rmNote);if(x.di||x.dk)chg(x.di||0,x.dk||0);if(x.fn)x.fn();if(x.k)LATERK[x.k]();return false});
  S.notes=S.notes.filter(n=>n.until?d<=n.until:d-n.day<=3);
- S.lockNight=S.tiredNext?'capek':'';S.tiredNext=false;if(S.hpGone&&S.hpGone<d&&S.hpGone!==999)S.hpGone=0;
+ S.lockNight=S.tiredNext?'capek':'';S.tiredNext=false;
  if(S.silat){m.push(pick(['Semalam Pak Kades cerita panjang soal masa mudanya. "Kopdes aman ya, Dik. Saya pantau."','Pak Kades membocorkan rahasia: "Setoran itu yang penting lancar, Dik. Caranya terserah."','Pak Kades titip salam untuk Pak Camat. Kamu tidak kenal Pak Camat.']));S.silat=false;S.flags.budi=(S.flags.budi||0)+1}
  S.att={};const al=[];
  for(const k in STAFF){if(!joined(k))continue;const s=S.staff[k],nm=STAFF[k].nm;
@@ -1067,7 +1067,7 @@ ${bills.map(b=>`<label class="bill"><input type="checkbox" ${b.off?'':'checked'}
 ${S.pOn?`<div class="book kp"><h3>${IC_P} Kantong Pribadi</h3>${S.pLog.map(([l,v])=>`<div class="bill"><span>${esc(l)}</span><em class="${v>0?'pos':'neg'}">${v>0?'+':'−'}${rp(Math.abs(v))}</em></div>`).join('')}<div class="bill" id="sisP" style="display:none"><span>Sisihkan dikit</span><em class="pos" id="sisPA"></em></div>${S.flags.lunas&&!S.flags.transfer&&d>=24&&d<=26?`<label class="bill"><input type="checkbox" id="trf"><span>Transfer ke Anton</span><em>−${rp(ANTON_FEE)}</em></label>`:''}${d>=25&&S.selisih>0?`<label class="bill"><input type="checkbox" id="tsl"><span>Tutup selisih kas</span><em>−${rp(S.selisih)}</em></label>`:''}<div class="tot"><span>Isi kantong</span><span id="pAfter"></span></div>${S.flags.lunas&&!S.flags.transfer&&S.notes.some(n=>n.id==='antonfee')?`<div class="note">Transfer ${rp(ANTON_FEE)} ke Anton paling lambat malam 26</div>`:''}</div>`:''}
 <div class="card"><h3>Malam ini mau ngapain?</h3><div class="act">
 <label><input type="radio" name="a" value="tidur" checked><span>Tidur cepat<small>${lk?why:'Besok segar.'}</small></span></label>
-${opt('kerja','Kerja online jadi admin olshop','Kas Pribadi +Rp 60rb. Besok malam harus tidur.',S.kerjaOn,lk?'Terlalu capek.':S.hpGone?'HP diambil orang. Tidak bisa kerja online.':'')}
+${opt('kerja','Kerja online jadi admin olshop','Kas Pribadi +Rp 60rb. Besok malam harus tidur.',S.kerjaOn,lk?'Terlalu capek.':'')}
 ${opt('silat','Silaturahmi ke rumah Pak Kades','Kepuasan +2, Integritas +2. Besok malam harus tidur.',S.silatOn,lk?'Terlalu capek.':'')}
 ${opt('pergi','Berangkat sama Anton','Jam 3 subuh, ujung desa. Kopdes ditinggal.',S.flags.transfer&&d>=27&&d<=29,'')}</div></div>
 <button class="big" id="sleep">Matikan lampu</button></div>`;

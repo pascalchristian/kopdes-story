@@ -19,7 +19,7 @@ Daftar karakter dan perannya di cerita dan mekanik, sesuai prototipe (hari 1–3
 - **Sifat:** korporat datar. Bicara KPI, SOP, "update", "kantor pusat", "SKU baru". Lelucon pembuka: "Bukan, Pak. Bukan ngurus nanas. Kopdes."
 - **Mekanik:**
   - Hari 1: tutorial kontrak (tamu pertama)
-  - Hari 3: wajib bayar kontan; membuka buku harian dan tab Aturan
+  - Hari 3: wajib bayar kontan; menyuruh menunjuk aturan di buku harian
   - Hari 8: telur mulai dijual, harga baru di tab Harga
   - Hari 18: SOP diubah karena banyak keluhan; lansia boleh minyak maks 3 L/orang/hari (daftar lansia di tab Catatan)
   - Hari 5, 10, 15, 20, 25: review KPI dan gaji manajer (bonus / pokok / potongan). Hari 10, 15, 25 ikut menilai setoran
@@ -145,9 +145,3 @@ Pegawai digaji tiap malam dari Kas Kopdes. Tidak digaji 1× dan 2× → bolos, 3
 - **Bu Tejo ↔ Bu Yati:** saling sindir di grup WA.
 - **Pak Darto ↔ Bu Darto:** suami istri, contoh pertama tab Catatan.
 - **Mbah Inah ↔ cucunya:** kebaikan di hari 6 dibalas di hari 9.
-
-## Belum ada di prototipe
-
-- **Pak Hendra:** mantan manajer kopdes yang pernah kabur ke Malaysia (foreshadow ending kabur).
-- Opsi malam **ronda** dari Pak RT.
-- HP manajer diambil ormas sehingga kerja online terkunci (state `hpGone` ada, tapi belum dipicu).
