@@ -723,7 +723,7 @@ Dua halaman. **Halaman 1** = layar hitam, teks font pixel rata tengah muncul bar
 
 Penutup halaman 1: atap SD (`sekolah`) "Atas jasa kamu, atap SD diperbaiki. Plakatnya pakai nama Pak Kades." · sudah lunas ke Anton "Tiket kamu ke Thailand hangus." / baru DP "DP tiket kamu hangus." · selalu: naik gaji "Pak Ujang tetap digaji, dan tetap tidak masuk." / tidak "Pak Ujang masih belum pernah masuk."
 
-Epilog: rapel gaji cair (`gajiTahan`), berita TV Anton (kalau kenal Anton), warung Teh Imas & Kang Ujo (`ujo`). Pak Bondan: Teladan/Aman "Pak Bondan masih datang ke kopdes membawa amplop. Dia belum menyerah." / Papua "Pak Bondan datang ke kopdes membawa amplop untuk manajer baru."
+Epilog: rapel gaji cair (`gajiTahan`), berita TV Anton (kalau kenal Anton), warung Teh Imas & Kang Ujo (`ujo`). Pak Bondan: Teladan/Aman "Pak Bondan masih datang ke kopdes membawa amplop." / Papua "Pak Bondan datang ke kopdes membawa amplop untuk manajer baru."
 
 **Berangkat bersama Anton**, pembuka:
 > Kamu dan Anton terbang ke Thailand, lalu ke perbatasan Myanmar.
