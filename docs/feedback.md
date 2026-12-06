@@ -277,3 +277,28 @@ Pesan pelunasan Anton hari 14 hilang dalam 1,5 detik, jadi pemain tidak tahu ada
   - Hari 9 tidak berubah (hanya batas per orang).
   - Kalimat datang hari 13+ bisa menyinggung aturan: "Aturan baru ya, Pak? Ah, siapa yang tahu. Saya bayar dobel."
 - Status: sudah diimplementasi (hari 13, 20, 27).
+
+## Tampungan 6 Des 2026: balancing Integritas, Kepuasan, setoran (paket A, belum diterapkan)
+
+Latar: playtest bot (console + UI, ±100 run penuh) menunjukkan Integritas pemain jujur mentok 100 di hari 12–13 dan Kepuasan di hari ~23. Sekitar 81% kenaikan Integritas datang dari transaksi biasa di meja (+194 dari total +240 dalam satu run), jadi amplop Bondan dan dosa kecil lain tertutup dalam 1–2 hari.
+
+Paket A (hasil diskusi):
+1. **Integritas: +1 hanya untuk DITOLAK biru** (menolak penipu/kasbon, tengkulak, pedagang, klaim palsu). PAS dan DIBATASI = 0. Pelanggaran tetap −2 (live −4).
+2. **Kepuasan: DITOLAK biru −1** (sebelumnya 0).
+3. **Amplop Bondan −5 (live −10)** (sebelumnya −2/−4). Hari 8 ikut −5.
+4. **Setoran:** opsi "Setor setengah" dihapus. Pilihan: Setor penuh (Integritas +3, sebelumnya +5), Setor sebisanya kalau kas kurang (semua kas, −15; menggantikan "Setor semua yang ada" −25), Tolak bayar (−30, sebelumnya −40).
+5. **Transfer terakhir Anton 800rb** (sebelumnya 1jt). Pelunasan tetap 1,5jt.
+6. **Antrean maksimal 8** sebagai aturan keras (pengambil titipan "bayar duluan" ikut dihitung; sekarang bisa 9).
+- Tetap: modal 100rb, listrik 25rb, kebersihan 10rb, setoran 650/700/750/800rb, urunan atap (kuat by design), silaturahmi I+2 K+2, kartu Mas Rendy hari 28.
+
+Hasil simulasi paket A (salah hitung pemain 7,5%):
+| Profil | I akhir | K akhir |
+| --- | --- | --- |
+| Jujur, tidur saja | 74–91 | 59–77 |
+| Jujur + silaturahmi + urunan | 98–100 (≈80 di hari 21) | 96–100 |
+| Amplop Bondan 3–4× | 63–68 | 99–100 |
+| Amplop Bondan 8× | dipecat hari 26 | – |
+
+Catatan uang (setelan lama + Anton 800rb): utang terberat (2,25jt) bisa ditutup pakai Kas Kopdes kalau pemain "nekat" (jual ke tengkulak, tidak bayar tagihan malam 25–27, kerja online): 6/6 run. Pemain sopan ±separuh. Sesuai desain.
+
+Opsi yang ditolak: Integritas +0,5, batas kenaikan per hari (membingungkan di UI), bonus harian tanpa pelanggaran (salah klik terlalu mahal), antrean 7 dan biaya naik (pemain jujur sering gagal setor).
