@@ -340,3 +340,11 @@ Paket A dengan salah hitung pemain 7,5%, Bondan masih −5/−10 (perlu simulasi
 
 - Masalah: selama Asep digaji, kartu pagi "Asep live hari ini. Setiap pelanggaran, Integritas berkurang 2× lipat." muncul setiap hari dari hari 11 sampai 29, jadi terasa seperti noise.
 - Usul: kartu hanya muncul saat status berubah: hari pertama live (hari 11), live lagi setelah sempat tidak live, berhenti live, atau Asep bolos/mundur. Badge live di layar siang tetap jadi pengingat harian.
+
+## Simulasi 6 Des 2026: jalur Anton setelah paket A
+
+Bot jujur di meja, salah hitung 7,5%, kerja online tiap 2 malam kalau uang kurang.
+
+- **Pinjol pertama tidak wajib (by design, cuma perkenalan).** Kas Pribadi pagi hari 14 Rp 1,04–1,22jt, DP Rp 1jt bisa dibayar sendiri (12/12). Pinjol kedua (hari 21) yang wajib: tanpa itu pelunasan Rp 1,5jt kurang Rp 100–560rb. Dengan pinjol kedua 11/12 lunas.
+- **Berangkat (pemain bersih):** 18 run, 17 berangkat hari 27. I saat berangkat 60–100, K 10–63. Dengan KBRI I>80: 11/17 KBRI, sisanya disekap. Jalur warga (K>75) tidak pernah tercapai karena malam habis untuk kerja online dan uang habis untuk Anton.
+- **Bayar Anton 2× lalu batal (hari 24):** 18/18 mutasi Papua. Hari 28 pinjol Rp 1,125jt dibayar pakai Kas Kopdes, Kas Pribadi habis duluan, selisih Rp 0,6–0,97jt tidak bisa ditutup dalam 2 malam. Tidak bayar tagihan malam tidak membantu (tagihan dari Kas Kopdes). Diterima sebagai desain: Kas Kopdes = jebakan.
