@@ -278,30 +278,60 @@ Pesan pelunasan Anton hari 14 hilang dalam 1,5 detik, jadi pemain tidak tahu ada
   - Kalimat datang hari 13+ bisa menyinggung aturan: "Aturan baru ya, Pak? Ah, siapa yang tahu. Saya bayar dobel."
 - Status: sudah diimplementasi (hari 13, 20, 27).
 
-## Tampungan 6 Des 2026: balancing Integritas, Kepuasan, setoran (paket A, belum diterapkan)
+## Tampungan 6 Des 2026: paket balancing A (belum diterapkan)
 
-Latar: playtest bot (console + UI, ±100 run penuh) menunjukkan Integritas pemain jujur mentok 100 di hari 12–13 dan Kepuasan di hari ~23. Sekitar 81% kenaikan Integritas datang dari transaksi biasa di meja (+194 dari total +240 dalam satu run), jadi amplop Bondan dan dosa kecil lain tertutup dalam 1–2 hari.
+**Masalah.** Playtest bot (±100 run penuh): Integritas pemain jujur mentok 100 di hari 12–13, Kepuasan di hari ~23. Sekitar 81% kenaikan Integritas datang dari transaksi biasa di meja, jadi amplop Bondan dan dosa lain tertutup dalam 1–2 hari. Uang tidak bermasalah.
 
-Paket A (hasil diskusi):
-1. **Integritas: +1 hanya untuk DITOLAK biru** (menolak penipu/kasbon, tengkulak, pedagang, klaim palsu). PAS dan DIBATASI = 0. Pelanggaran tetap −2 (live −4).
-2. **Kepuasan: DITOLAK biru −1** (sebelumnya 0).
-3. **Amplop Bondan −4 (live −8)** (sebelumnya −2/−4). Hari 8 ikut −4. (Simulasi awal pakai −5/−10; diturunkan setelah simulasi Myanmar.)
-4. **Setoran:** opsi "Setor setengah" dihapus. Pilihan: Setor penuh (Integritas +3, sebelumnya +5), Setor sebisanya kalau kas kurang (semua kas, −15; menggantikan "Setor semua yang ada" −25), Tolak bayar (−30, sebelumnya −40).
-5. **Transfer terakhir Anton 800rb** (sebelumnya 1jt). Pelunasan tetap 1,5jt.
-6. **Antrean maksimal 8** sebagai aturan keras (pengambil titipan "bayar duluan" ikut dihitung; sekarang bisa 9).
-7. **Teladan: tidak pernah terima amplop Pak Bondan.** Syarat lengkap jadi I>75, K>75, tanpa selisih kas, setoran tidak pernah kurang, dan tidak pernah terima amplop (pakai `flags.sogok`, sudah di-set saat amplop diterima hari 8 maupun kunjungan acak). Kalau pernah terima, ending maksimal Aman. `CLAUDE.md` ikut disesuaikan saat implementasi. Tidak ada varian ending baru. Penjelasan untuk pemain lewat epilog halaman 2 (ending Aman dan Papua): kalau `flags.sogok`, baris Bondan ("Pak Bondan masih datang ke kopdes membawa amplop." di Aman, "…membawa amplop untuk manajer baru." di Papua) diganti **"Pak Bondan diwawancarai petugas: \"Manajernya kooperatif.\""** (tanpa menyebut gelar teladan). Kalau tidak pernah terima amplop, baris lama tetap. `dialog.md` bagian epilog ikut diperbarui.
-8. **Ending Myanmar:** KBRI jadi **I>90, tanpa selisih kas, dan tidak pernah terima amplop** (sebelumnya I>80 & tanpa selisih). Diselamatkan warga jadi **K>75** (sebelumnya K>80, disamakan dengan Teladan). Urutan cek tetap: warga → KBRI → disekap.
-   - Simulasi (paket A, Bondan −5/−10): pemain bersih (pinjol + Anton saja) berangkat 3/4, KBRI 2/3 dengan I>80; K saat berangkat 20–39 (mengejar uang lewat kerja online, teror pinjol), jadi jalur warga jarang. Pemain yang Sisihkan selalu disekap (selisih). Pemain yang terima amplop berkali-kali umumnya dipecat sebelum berangkat.
-- Tetap: modal 100rb, listrik 25rb, kebersihan 10rb, setoran 650/700/750/800rb, urunan atap (kuat by design), silaturahmi I+2 K+2, kartu Mas Rendy hari 28.
+### Perubahan
 
-Hasil simulasi paket A (salah hitung pemain 7,5%):
+**Integritas dan Kepuasan di meja**
+1. Integritas **+1 hanya untuk DITOLAK biru** (menolak penipu/kasbon, tengkulak, pedagang, klaim palsu). PAS dan DIBATASI jadi 0. Pelanggaran tetap −2 (live −4).
+2. Kepuasan **DITOLAK biru −1** (sebelumnya 0).
+
+**Pak Bondan**
+3. Terima amplop **Integritas −4 (live −8)**, termasuk hari 8 (sebelumnya −2/−4).
+
+**Setoran**
+4. Opsi "Setor setengah" dihapus. Pilihannya:
+   - Setor penuh: Integritas **+3** (sebelumnya +5).
+   - Setor sebisanya (muncul kalau kas kurang, semua kas disetor): **−15** (menggantikan "Setor semua yang ada" −25).
+   - Tolak bayar: **−30** (sebelumnya −40).
+
+**Anton dan antrean**
+5. Transfer terakhir Anton **800rb** (sebelumnya 1jt). Pelunasan tetap 1,5jt.
+6. Antrean **maksimal 8** pengunjung, termasuk pengambil titipan "bayar duluan" (sekarang bisa 9).
+
+**Ending**
+7. **Teladan:** I>75, K>75, tanpa selisih kas, setoran tidak pernah kurang, dan **tidak pernah terima amplop** (`flags.sogok`).
+8. **Myanmar:**
+   - Diselamatkan warga: **K>75** (sebelumnya K>80).
+   - KBRI: **I>90, tanpa selisih kas, tidak pernah terima amplop** (sebelumnya I>80 dan tanpa selisih).
+   - Urutan cek tetap: warga → KBRI → disekap.
+9. **Epilog Bondan** (halaman 2, ending Aman dan Papua): kalau pernah terima amplop, baris Bondan diganti **"Pak Bondan diwawancarai petugas: \"Manajernya kooperatif.\""**. Kalau tidak, baris lama tetap. Tidak ada varian ending baru.
+
+**Tetap:** modal 100rb, listrik 25rb, kebersihan 10rb, setoran 650/700/750/800rb, urunan atap (kuat by design), silaturahmi Integritas +2 Kepuasan +2, kartu Mas Rendy hari 28.
+
+**Sudah diterapkan terpisah (6 Des):** listrik nunggak Kepuasan −3 (sebelumnya −5), label silaturahmi "Integritas +2, Kepuasan +2".
+
+Saat implementasi: perbarui `CLAUDE.md`, `design.md`, dan `dialog.md` (epilog, kartu setoran, kartu Bondan).
+
+### Hasil simulasi
+
+Paket A dengan salah hitung pemain 7,5%, Bondan masih −5/−10 (perlu simulasi ulang dengan −4/−8):
+
 | Profil | I akhir | K akhir |
 | --- | --- | --- |
 | Jujur, tidur saja | 74–91 | 59–77 |
+| Jujur + silaturahmi | sekitar 98–100 | 67–86 |
 | Jujur + silaturahmi + urunan | 98–100 (≈80 di hari 21) | 96–100 |
-| Amplop Bondan 3–4× | 63–68 | 99–100 |
-| Amplop Bondan 8× | dipecat hari 26 | – |
+| Terima amplop Bondan 3–4× | 63–68 | 99–100 |
+| Terima amplop Bondan 8× | dipecat hari 26 | – |
 
-Catatan uang (setelan lama + Anton 800rb): utang terberat (2,25jt) bisa ditutup pakai Kas Kopdes kalau pemain "nekat" (jual ke tengkulak, tidak bayar tagihan malam 25–27, kerja online): 6/6 run. Pemain sopan ±separuh. Sesuai desain.
+- **Myanmar:** pemain bersih (pinjol + Anton saja) berangkat 3/4, KBRI 2/3 dengan batas lama I>80. K saat berangkat 20–39, jadi jalur warga jarang. Pemain yang Sisihkan selalu disekap.
+- **Uang:** utang terberat (2,25jt) bisa ditutup pakai Kas Kopdes kalau pemain nekat (jual ke tengkulak, tidak bayar tagihan malam 25–27, kerja online): 6/6. Pemain sopan sekitar separuh. Sesuai desain.
 
-Opsi yang ditolak: Integritas +0,5, batas kenaikan per hari (membingungkan di UI), bonus harian tanpa pelanggaran (salah klik terlalu mahal), antrean 7 dan biaya naik (pemain jujur sering gagal setor).
+### Opsi yang ditolak
+- Integritas +0,5 per menegakkan aturan, batas kenaikan per hari (membingungkan di UI).
+- Bonus harian tanpa pelanggaran (salah klik terlalu mahal).
+- Antrean 7, biaya naik, setoran naik (pemain jujur sering gagal setor).
+- Varian ending "nyaris Teladan" (terlalu rumit).
