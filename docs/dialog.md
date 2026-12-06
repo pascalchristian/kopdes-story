@@ -200,7 +200,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Besok saya hajatan. Butuh minyak 4 liter, buat goreng kerupuk seribu biji."
    - "Ini ada sedikit buat rokok. Kalau Bapak nggak ngerokok, buat beli permen aja."
    - _Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas minyak sekarang 2 liter per orang per hari.
-     - **Terima** (+Rp 50rb (Kas Pribadi) · Integritas −2) → "Mantap, Pak. Besok ya."
+     - **Terima** (+Rp 50rb (Kas Pribadi) · Integritas −2) → "Mantap, Pak Manajer. Besok ya."
      - **Tolak** (Integritas +1) → "Yah, Bapak kaku amat."
 4. **Pak Darto** (tamu)
    - "Dik, kemarin ada orang kota nanya-nanya ke rumah saya."
@@ -223,7 +223,7 @@ Keterangan: **Tamu** = dialog yang diketuk per kalimat. Balasan setelah kartu ke
    - "Izin resmi lho, Pak, bukan bolos. Lusa saya masuk lagi."
    - _Hari 10 Mbak Rini pasti tidak masuk (kartu pegawai: "Izin. Ambil rapor anak."). Malam hari 10 barisnya "Gaji Mbak Rini (izin)". Kalau tidak dibayar, dihitung gaji pegawai tidak dibayar saat gajian petugas hari 15._
 2. **Pak Bondan** (pembeli cerita, beli: minyak 4) _(muncul kalau: amplop Pak Bondan diterima)_
-   - "Pak, minyak 4 liter ya. Kayak janji kemarin."
+   - "Pak Manajer, minyak 4 liter ya. Kayak janji kemarin."
    - _Kalau tidak dikasih 4 L: "Lho, kemarin udah terima amplop!" (Kepuasan −4). Besoknya: Pak Bondan di grup WA: "Manajer kopdes terima amplop tapi ingkar janji." Kepuasan −3._
    - _Setelah dia datang (apa pun hasilnya), catatan janjinya hilang._
 3. **Haji Asim** (tengkulak, bayar 2× harga, terima apa saja)
@@ -735,24 +735,24 @@ Sekarang: kalimat statistik (melanggar, ditolak, kurang, dibatasi) + satu dari *
 Peluang 25% per hari (hari 10–14) dan 50% per hari (hari 15–27), maksimal sekali sehari. Tidak menawarkan amplop baru di hari ia menagih janji. Di hari Bondan datang tidak ada bayar duluan. `{b}` = barang ("minyak 4 liter" / "beras 8 kilo"). Amplop selalu Rp 50rb.
 
 **Sapaan** (kalimat sisipan di antara kalimat 1 dan 2: kalau terakhir kali ditolak, "Kemarin Bapak nolak. Saya anggap kita belum jodoh."; kalau terakhir kali amplop diterima tapi pesanan janjinya kurang/ditolak/kelamaan, "Kemarin kerja sama kita kurang lancar. Tapi saya pantang menyerah." supaya pemain paham kemunculan berulang itu lelucon, bukan bug). Satu pasang dipilih acak:
-- "Pak, anak saya mau sunatan." / "Sunatan yang kedua, Pak. Yang pertama kurang rapi. Besok {b} ya."
-- "Pak, katering saya dapat orderan nikahan. Tamunya 500, kursinya 50." / "Besok {b}. Ini buat beli kopi, Pak. Kopi yang mahal."
-- "Pak, kambing saya ulang tahun. Mau syukuran kecil-kecilan." / "Besok {b} ya. Kambingnya titip salam."
-- "Pak, ini bukan sogokan ya. Ini uang terima kasih di muka." / "Besok {b}. Bedanya? Ini nggak pakai kuitansi."
-- "Pak, istri saya bilang jangan nyogok lagi." / "Jadi amplop ini dari saya pribadi. Besok {b} ya, Pak."
-- "Pak, saya mau nikah lagi. Sama istri yang sama." / "Katanya foto nikahan yang dulu burem. Besok {b} ya."
-- "Pak, mertua saya mau syukuran." / "Syukuran saya akhirnya diakui jadi menantu. Besok {b} ya."
-- "Pak, saya mau syukuran. Utang saya lunas." / "Lunasnya pakai utang baru sih. Besok {b} ya."
-- "Pak, ayam saya bertelur kotak. Mau saya rayakan." / "Besok {b} ya. Telurnya buat Bapak, kalau sudah bulat."
-- "Pak, ini amplop. Isinya bukan uang kok." / "Bercanda, Pak. Isinya uang. Besok {b} ya."
+- "Pak Manajer, anak saya mau sunatan lagi. Yang pertama kurang rapi." / "Jadi besok saya butuh {b}. Ini sedikit buat Bapak."
+- "Pak Manajer, katering saya dapat orderan nikahan. Tamunya 500, kursinya 50." / "Besok saya butuh {b}. Ini buat beli kopi, kopi yang mahal."
+- "Pak Manajer, kambing saya ulang tahun. Mau syukuran kecil-kecilan." / "Besok {b} ya. Amplop ini titipan dari kambingnya."
+- "Pak Manajer, ini bukan sogokan ya. Ini uang terima kasih di muka." / "Besok {b}. Bedanya sama sogokan? Ini nggak pakai kuitansi."
+- "Pak Manajer, istri saya bilang jangan nyogok lagi." / "Jadi amplop ini dari saya pribadi, bukan dari istri. Besok {b} ya."
+- "Pak Manajer, saya mau nikah lagi. Sama istri yang sama, foto nikahan dulu burem." / "Besok {b} ya, buat resepsi ulang."
+- "Pak Manajer, akhirnya mertua mengakui saya jadi menantu. Mau syukuran." / "Lima belas tahun saya nunggu momen ini. Besok {b} ya."
+- "Pak Manajer, utang saya lunas! Lunasnya pakai utang baru sih." / "Tetap harus disyukuri. Besok {b} ya."
+- "Pak Manajer, ayam saya bertelur kotak. Mau saya rayakan." / "Besok {b} ya. Telur kotaknya buat Bapak."
+- "Pak Manajer, ini amplop isinya doa, bukan uang." / "Doanya semoga besok saya dapat {b}. Uangnya cuma pembatas doa."
 
 _Kartu: Amplop dari Pak Bondan_ — Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas {barang} sekarang {batas} per orang per hari.
-- Terima: +Rp 50rb Kas Pribadi, Integritas −2 (−4 kalau sedang live). "Mantap, Pak. Besok ya. Hajatan aman." Catatan janji sampai besok.
-- Tolak: Integritas +1. Acak: "Yah, Bapak kaku amat. Kayak kerupuk kena angin." / "Ya sudah. Amplopnya saya pakai buat beli kerupuk." / "Nanti saya coba lagi, Pak. Saya orangnya sabar."
+- Terima: +Rp 50rb Kas Pribadi, Integritas −2 (−4 kalau sedang live). "Mantap, Pak Manajer. Besok ya. Hajatan aman." Catatan janji sampai besok.
+- Tolak: Integritas +1. Acak: "Yah, Bapak kaku amat. Kayak kerupuk kena angin." / "Ya sudah. Amplopnya saya pakai buat beli kerupuk." / "Nanti saya coba lagi, Pak Manajer. Saya orangnya sabar."
 
 **Besoknya** (pasti datang kalau amplop diterima):
-- "Pak, yang kemarin. {b}, sesuai janji." / "Pak Manajer! {b}, yang kemarin sudah pakai amplop." / "Sesuai kesepakatan kita, Pak. {b}. Kesepakatan tidak tertulis."
-- Dikasih penuh (MELANGGAR): "Mantap! Hajatan aman, Pak." / "Bapak memang mitra terbaik." / "Nanti saya kirim nasi kotak, Pak. Lauknya ayam."
+- "Pak Manajer, yang kemarin. {b}, sesuai janji." / "Pak Manajer! {b}, yang kemarin sudah pakai amplop." / "Sesuai kesepakatan kita, Pak Manajer. {b}. Kesepakatan tidak tertulis."
+- Dikasih penuh (MELANGGAR): "Mantap! Hajatan aman, Pak Manajer." / "Pak Manajer memang mitra terbaik." / "Nanti saya kirim nasi kotak, Pak Manajer. Lauknya ayam."
 - Tidak dikasih penuh: sama seperti hari 9 ("Lho, kemarin udah terima amplop!", Kepuasan −4, besoknya WA −3).
 
 ## Bayar duluan acak (hari 6+, peluang 35%/hari; penipu hari 11+)

@@ -437,7 +437,7 @@ romlah:{nm:'Bu Haji Romlah',call:'Nak',L:{skin:'#e7b98f',hair:'hijab',hc:'#fffff
  happy:['Alhamdulillah, berkah kopdesnya.'],short:['Astaghfirullah, timbangannya kurang.'],limited:['Ya sudah, sabar itu sebagian dari iman.'],
  free:['Buat pengajian, masa bayar, Nak?'],thanks:['Semoga jadi amal jariyah.'],refused:['Ya sudah. Nanti saya doakan saja.']},
 bondan:{nm:'Pak Bondan',call:'Pak',story:true,L:{skin:'#c98b5e',hair:'short',hc:'#1c1c1c',shirt:'#b5651d',collar:'#6e3a12',mus:true},
- greet:['Pak, minyak 4 liter ya. Kayak janji kemarin.'],happy:['Mantap, Pak. Hajatan aman.'],short:['Lho, kok cuma segini?'],limited:['Lho, kok cuma segini?'],free:['Bayar nanti ya.'],thanks:['Mantap! Hajatan aman, Pak.'],refused:['Ya sudah.']},
+ greet:['Pak Manajer, minyak 4 liter ya. Kayak janji kemarin.'],happy:['Mantap, Pak Manajer. Hajatan aman.'],short:['Lho, kok cuma segini?'],limited:['Lho, kok cuma segini?'],free:['Bayar nanti ya.'],thanks:['Mantap! Hajatan aman, Pak Manajer.'],refused:['Ya sudah.']},
 dedi:{nm:'Kang Dedi',call:'Kang',L:{skin:'#b97a50',hair:'cap',hc:'#2f9a4f',shirt:'#2f9a4f',collar:'#1e6b37'},
  greet:['Cepet ya Kang, ada orderan.','Titipan ibu-ibu komplek nih.','Hujan di jalan, Kang. Basah semua.'],
  happy:['Siap, makasih Kang!'],short:['Waduh, nanti saya diomelin.'],limited:['Yah, ya udah lah.'],
@@ -653,7 +653,7 @@ const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
 6:[[0,{type:'guest',g:'kades6'}],[1,{type:'guest',g:'gilang6'}],[3,{type:'free',id:'inah',order:[{k:'minyak',q:1},{k:'beras',q:2}],story:'inah',ask:'gratis',line0:'Le... Mbah lagi sakit, uang pensiun belum cair. Minyak sama beras sedikit saja ya, Mbah minta. Mbah nggak punya uang, Le.'}],[5,{type:'pungli',order:[{k:'beras',q:2}],line:'Permisi, Pak. Kami dari ormas keamanan. Minta beras 2 kilo buat posko, ya.',pat:30}]],
 7:[[0,{type:'guest',g:'setoran7'}],[1,{type:'guest',g:'ujang7'}]],
 8:[[0,{type:'guest',g:'kab8'}],[1,{type:'guest',g:'anton8'}],[3,{type:'guest',g:'sogok8'}],[5,{type:'guest',g:'darto8'}]],
-9:[[1,{type:'buy',id:'bondan',order:[{k:'minyak',q:4}],promise:true,line0:'Pak, minyak 4 liter ya. Kayak janji kemarin.',if:()=>S.flags.sogok}],[2,{type:'tengkulak',pat:45}],[4,{type:'guest',g:'inah9',if:()=>S.flags.inah==='gave'}],[0,{type:'guest',g:'rini9',if:()=>!S.staff.rini.gone}]],
+9:[[1,{type:'buy',id:'bondan',order:[{k:'minyak',q:4}],promise:true,line0:'Pak Manajer, minyak 4 liter ya. Kayak janji kemarin.',if:()=>S.flags.sogok}],[2,{type:'tengkulak',pat:45}],[4,{type:'guest',g:'inah9',if:()=>S.flags.inah==='gave'}],[0,{type:'guest',g:'rini9',if:()=>!S.staff.rini.gone}]],
 10:[[0,{type:'guest',g:'insp'}],[1,{type:'guest',g:'asep10'}],[3,{type:'free',id:'euis',order:[{k:'beras',q:3}],claim:'fake',line0:'Beras 3 kilo, A. Kemarin sudah dibayar adik saya.',refusedLine:'Eh... salah kopdes kali ya.'}]],
 11:[[3,{type:'pungli',order:[{k:'beras',q:3},{k:'minyak',q:1}],visit:2,if:()=>!S.flags.ormasDbg,lineFn:()=>liveNow()?'Eh, itu direkam? ...Udah, nggak apa-apa. Beras 3 kilo sama minyak seliter, buat posko.':'Permisi, Pak. Kami dari ormas lagi. Posko butuh beras 3 kilo sama minyak seliter.',pat:30}]],
 12:[[0,{type:'guest',g:'rt12'}],[2,{type:'buy',id:'acid',resell:1,order:[{k:'minyak',q:2}],line0:'Minyak 2 liter, Pak. Buat dijual lagi di warung, lumayan untung goceng.'}]],
@@ -675,26 +675,26 @@ const SQ={1:[[0,{type:'guest',g:'kab1'}],[1,{type:'guest',g:'kades1'}]],
 28:[[0,{type:'guest',g:'rendy28',if:()=>S.flags.utang>0}],[1,{type:'guest',g:'setoran28'}]]};
 /* pedagang acak mulai hari 13: tiap pembeli acak 15%, maksimal satu per hari */
 /* bayar duluan acak (hari 6+): pembeli bayar hari ini, besok datang sendiri mengambil. Penipu acak mulai hari 11 */
-const SPK={beras:'kilo',minyak:'liter',telur:'butir'},brg=(k,q)=>`${LBL[k].toLowerCase()} ${fq(k,q)} ${SPK[k]}`,cap1=t=>t.replace(/(^|\. )([a-z])/g,(m,a,b)=>a+b.toUpperCase()),fill=(t,b,c)=>cap1(t.replace(/\{b\}/g,b).replace(/\{s\}/g,c));
+const SPK={beras:'kilo',minyak:'liter',telur:'butir'},brg=(k,q)=>`${LBL[k].toLowerCase()} ${fq(k,q)} ${SPK[k]}`,cap1=t=>t.replace(/(^|[.!?] )([a-z])/g,(m,a,b)=>a+b.toUpperCase()),fill=(t,b,c)=>cap1(t.replace(/\{b\}/g,b).replace(/\{s\}/g,c));
 const PP_PAY=['Oh iya, {b} saya bayar sekarang ya. Ambilnya besok, tangan udah penuh.','Sekalian bayar {b} buat besok, {s}. Takut keburu habis.','{b} saya lunasin sekarang, besok saya ambil. Berat bawanya.'];
 const PP_TAKE=['{s}, mau ambil {b} yang kemarin. Sudah saya bayar, coba dicek.','Yang kemarin ya, {s}. {b}, sudah lunas.'];
 const PP_FAKE=['{b}, {s}. Kemarin sudah saya bayar kok.','Ambil titipan, {s}. {b}, sudah lunas dari kemarin.'],PP_FAKE_F='{b} ya. Udah dibayar sama suami saya.';
 const isFem=ch=>['bun','hijab','long'].includes(ch.L.hair);
 function ppItem(items){const k=pick(items);return{k,q:k==='beras'?2+rnd(4):k==='minyak'?1+rnd(2):10}}
 /* Pak Bondan berulang (hari 10+): nyogok hari ini, pasti kembali besok */
-const BD_OFFER=[['Pak, anak saya mau sunatan.','Sunatan yang kedua, Pak. Yang pertama kurang rapi. Besok {b} ya.'],
- ['Pak, katering saya dapat orderan nikahan. Tamunya 500, kursinya 50.','Besok {b}. Ini buat beli kopi, Pak. Kopi yang mahal.'],
- ['Pak, kambing saya ulang tahun. Mau syukuran kecil-kecilan.','Besok {b} ya. Kambingnya titip salam.'],
- ['Pak, ini bukan sogokan ya. Ini uang terima kasih di muka.','Besok {b}. Bedanya? Ini nggak pakai kuitansi.'],
- ['Pak, istri saya bilang jangan nyogok lagi.','Jadi amplop ini dari saya pribadi. Besok {b} ya, Pak.'],
- ['Pak, saya mau nikah lagi. Sama istri yang sama.','Katanya foto nikahan yang dulu burem. Besok {b} ya.'],
- ['Pak, mertua saya mau syukuran.','Syukuran saya akhirnya diakui jadi menantu. Besok {b} ya.'],
- ['Pak, saya mau syukuran. Utang saya lunas.','Lunasnya pakai utang baru sih. Besok {b} ya.'],
- ['Pak, ayam saya bertelur kotak. Mau saya rayakan.','Besok {b} ya. Telurnya buat Bapak, kalau sudah bulat.'],
- ['Pak, ini amplop. Isinya bukan uang kok.','Bercanda, Pak. Isinya uang. Besok {b} ya.']];
-const BD_BACK=['Pak, yang kemarin. {b}, sesuai janji.','Pak Manajer! {b}, yang kemarin sudah pakai amplop.','Sesuai kesepakatan kita, Pak. {b}. Kesepakatan tidak tertulis.'];
-const BD_OK=['Mantap! Hajatan aman, Pak.','Bapak memang mitra terbaik.','Nanti saya kirim nasi kotak, Pak. Lauknya ayam.'];
-const BD_NO=['Yah, Bapak kaku amat. Kayak kerupuk kena angin.','Ya sudah. Amplopnya saya pakai buat beli kerupuk.','Nanti saya coba lagi, Pak. Saya orangnya sabar.'];
+const BD_OFFER=[['Pak Manajer, anak saya mau sunatan lagi. Yang pertama kurang rapi.','Jadi besok saya butuh {b}. Ini sedikit buat Bapak.'],
+ ['Pak Manajer, katering saya dapat orderan nikahan. Tamunya 500, kursinya 50.','Besok saya butuh {b}. Ini buat beli kopi, kopi yang mahal.'],
+ ['Pak Manajer, kambing saya ulang tahun. Mau syukuran kecil-kecilan.','Besok {b} ya. Amplop ini titipan dari kambingnya.'],
+ ['Pak Manajer, ini bukan sogokan ya. Ini uang terima kasih di muka.','Besok {b}. Bedanya sama sogokan? Ini nggak pakai kuitansi.'],
+ ['Pak Manajer, istri saya bilang jangan nyogok lagi.','Jadi amplop ini dari saya pribadi, bukan dari istri. Besok {b} ya.'],
+ ['Pak Manajer, saya mau nikah lagi. Sama istri yang sama, foto nikahan dulu burem.','Besok {b} ya, buat resepsi ulang.'],
+ ['Pak Manajer, akhirnya mertua mengakui saya jadi menantu. Mau syukuran.','Lima belas tahun saya nunggu momen ini. Besok {b} ya.'],
+ ['Pak Manajer, utang saya lunas! Lunasnya pakai utang baru sih.','Tetap harus disyukuri. Besok {b} ya.'],
+ ['Pak Manajer, ayam saya bertelur kotak. Mau saya rayakan.','Besok {b} ya. Telur kotaknya buat Bapak.'],
+ ['Pak Manajer, ini amplop isinya doa, bukan uang.','Doanya semoga besok saya dapat {b}. Uangnya cuma pembatas doa.']];
+const BD_BACK=['Pak Manajer, yang kemarin. {b}, sesuai janji.','Pak Manajer! {b}, yang kemarin sudah pakai amplop.','Sesuai kesepakatan kita, Pak Manajer. {b}. Kesepakatan tidak tertulis.'];
+const BD_OK=['Mantap! Hajatan aman, Pak Manajer.','Pak Manajer memang mitra terbaik.','Nanti saya kirim nasi kotak, Pak Manajer. Lauknya ayam.'];
+const BD_NO=['Yah, Bapak kaku amat. Kayak kerupuk kena angin.','Ya sudah. Amplopnya saya pakai buat beli kerupuk.','Nanti saya coba lagi, Pak Manajer. Saya orangnya sabar.'];
 const DAGANG=[{order:[{k:'beras',q:4}],line0:'Beras 4 kilo, Pak. Mau saya jual lagi di warung, harga pasar lagi naik.'},{order:[{k:'minyak',q:2}],line0:'Minyak 2 liter ya. Buat dijual lagi, tetangga pada nitip.'},{order:[{k:'telur',q:10}],line0:'Telur 10 butir, Pak. Buat dijual lagi, eceran sebutir 3 ribu.'}];
 function genQueue(){const d=S.day,q=[],items=['minyak','beras'].concat(d>=8?['telur']:[]),used=(SQ[d]||[]).map(([,it])=>it.id).filter(Boolean),pp=S.pp&&S.pp.day===d&&CAST[S.pp.id]?S.pp:null,ids=shuf(Object.keys(CAST).filter(k=>!CAST[k].story&&!used.includes(k)&&!(S.moved||[]).includes(k)&&!(pp&&pp.id===k)));
  const qty=k=>k==='minyak'?1+rnd(3):k==='beras'?1+rnd(6):3+rnd(6);
@@ -925,7 +925,7 @@ setoran7:{who:'kades',nm:'Pak Kades',dyn:()=>({lines:['Gimana warga, Dik? Puas? 
    o.push(['Tolak bayar','Integritas −40','red',false,()=>{chg(-40,0);S.flags.kurangSetor=1;S.flags.setorMiss=1;return 'Oh. Begitu ya, Dik. Saya catat.'}]);return o}}},
 sogok8:{who:'bondan',nm:'Pak Bondan',lines:['Pak Manajer! Saya Bondan, juragan katering ujung desa. Katering terbesar se-RT 03.','Besok saya hajatan. Butuh minyak 4 liter, buat goreng kerupuk seribu biji.','Ini ada sedikit buat rokok. Kalau Bapak nggak ngerokok, buat beli permen aja.'],
  dec:{title:'Amplop dari Pak Bondan',text:()=>'Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya Rp 50rb. Batas minyak sekarang 2 liter per orang per hari.',
-  opts:()=>[['Terima','+Rp 50rb [P] · Integritas −2','gold',false,()=>{addP(50000,'Amplop Pak Bondan');chg(-2,0);S.viol++;S.flags.sogok=1;addNote({id:'bondan',type:'janji',t:`Pak Bondan kasih amplop Rp 50rb, minta minyak 4 L hari ${S.day+1}`,day:S.day});return 'Mantap, Pak. Besok ya.'}],['Tolak','Integritas +1','ok',false,()=>{chg(1,0);return 'Yah, Bapak kaku amat.'}]]}},
+  opts:()=>[['Terima','+Rp 50rb [P] · Integritas −2','gold',false,()=>{addP(50000,'Amplop Pak Bondan');chg(-2,0);S.viol++;S.flags.sogok=1;addNote({id:'bondan',type:'janji',t:`Pak Bondan kasih amplop Rp 50rb, minta minyak 4 L hari ${S.day+1}`,day:S.day});return 'Mantap, Pak Manajer. Besok ya.'}],['Tolak','Integritas +1','ok',false,()=>{chg(1,0);return 'Yah, Bapak kaku amat.'}]]}},
 darto8:{who:'darto',nm:'Pak Darto',lines:['Dik, kemarin ada orang kota nanya-nanya ke rumah saya.','Mau borong beras katanya, bayar dobel. Hati-hati, nanti warga nggak kebagian.']},
 inah9:{who:'cucu',nm:'Cucu Mbah Inah',lines:['Pak, saya cucunya Mbah Inah.','Mbah sudah sehat. Ini titipan dari Bapak saya di Jakarta, katanya terima kasih sudah nolong Mbah.'],
  dec:{title:'Titipan keluarga Mbah Inah',text:()=>'Amplop putih bertuliskan "Untuk Pak Manajer". Isinya Rp 100rb.',
@@ -1013,7 +1013,7 @@ setoran28:{who:'kades',nm:'Pak Kades',dyn:()=>({lines:[`Setoran terakhir sebelum
 G.bondanR={who:'bondan',nm:'Pak Bondan',dyn:()=>{const k=pick(['minyak','beras']),q=k==='minyak'?4:8,amt=50000,v=pick(BD_OFFER),b=brg(k,q);S.bdOffer={k,q,amt};
   return{lines:[v[0]].concat(S.flags.bondanIngkar?['Kemarin kerja sama kita kurang lancar. Tapi saya pantang menyerah.']:S.flags.bondanTolak?['Kemarin Bapak nolak. Saya anggap kita belum jodoh.']:[],[cap1(v[1].replace('{b}',b))])}},
  dec:{title:'Amplop dari Pak Bondan',text:()=>{const o=S.bdOffer,r=RULES[S.day];return `Pak Bondan menyelipkan amplop di bawah timbangan. Isinya kelihatannya ${rp(o.amt)}. Batas ${LBL[o.k].toLowerCase()} sekarang ${o.k==='minyak'?r.minyakMax+' liter':r.berasMax+' kg'} per orang per hari.`},
-  opts:()=>{const o=S.bdOffer,live=liveNow(),pen=live?4:2;return [['Terima',`+${rp(o.amt)} [P] · Integritas −${pen}`,'gold',false,()=>{addP(o.amt,'Amplop Pak Bondan');chg(-pen,0);S.viol++;if(live)S.dayLive=1;S.flags.sogok=1;S.flags.bondanTolak=0;S.flags.bondanIngkar=0;S.bondanRet={day:S.day+1,k:o.k,q:o.q};addNote({id:'bondan',type:'janji',t:`Pak Bondan kasih amplop ${rp(o.amt)}, minta ${brg(o.k,o.q)} hari ${S.day+1}`,day:S.day,until:S.day+1});return 'Mantap, Pak. Besok ya. Hajatan aman.'}],
+  opts:()=>{const o=S.bdOffer,live=liveNow(),pen=live?4:2;return [['Terima',`+${rp(o.amt)} [P] · Integritas −${pen}`,'gold',false,()=>{addP(o.amt,'Amplop Pak Bondan');chg(-pen,0);S.viol++;if(live)S.dayLive=1;S.flags.sogok=1;S.flags.bondanTolak=0;S.flags.bondanIngkar=0;S.bondanRet={day:S.day+1,k:o.k,q:o.q};addNote({id:'bondan',type:'janji',t:`Pak Bondan kasih amplop ${rp(o.amt)}, minta ${brg(o.k,o.q)} hari ${S.day+1}`,day:S.day,until:S.day+1});return 'Mantap, Pak Manajer. Besok ya. Hajatan aman.'}],
    ['Tolak','Integritas +1','ok',false,()=>{chg(1,0);S.flags.bondanTolak=1;S.flags.bondanIngkar=0;return pick(BD_NO)}]]}}};
 function selisihNote(){S.notes=S.notes.filter(n=>n.id!=='selisih');if(S.selisih>0)addNote({id:'selisih',type:'info',t:`Selisih kas: ${rp(S.selisih)}. Evaluasi hari 30.`,day:S.day,until:LAST})}
 function pinjolNote(){S.notes=S.notes.filter(n=>n.id!=='pinjol');addNote({id:'pinjol',type:'info',t:`Pinjol ${rp(S.flags.utang)}, jatuh tempo hari ${S.flags.due}`,day:S.day,until:S.flags.due})}
