@@ -49,6 +49,11 @@ h1{font:700 30px/1.05 var(--px);margin:2px 0}
 .msg i{display:block;font-style:normal;font-weight:800;font-size:13px}
 .msg.sys{align-self:center;background:#fdf3c4;font-size:13px;text-align:center;max-width:100%}
 .msg.dm{background:#dcf8c6;align-self:flex-end}
+.wa.wapop .msg{animation:msgpop .32s cubic-bezier(.3,1.7,.6,1) both;animation-delay:calc(var(--i)*.3s + .15s)}.wa.wapop.all .msg{animation:none}
+@keyframes msgpop{0%{opacity:0;transform:translateY(8px) scale(.85)}100%{opacity:1;transform:none}}
+#fade{position:absolute;inset:0;z-index:80;background:#000;opacity:0;transition:opacity .4s;display:flex;align-items:center;justify-content:center;color:#efe4cf;font:700 26px var(--px);letter-spacing:2px}
+#fade.on{opacity:1}#fade span{opacity:0;transition:opacity .4s}#fade span.on{opacity:1}
+
 /* scene */
 #rules{display:flex;gap:10px;overflow-x:auto;padding:4px 10px;background:var(--chalk);color:#f0efe2;font:18px/1.2 "Patrick Hand";white-space:nowrap;border-bottom:3px solid var(--ink)}
 #rules span{flex:none}
@@ -527,6 +532,10 @@ function esc(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;',
 function defaultState(){return{day:1,kas:100000,pribadi:0,pOn:false,integ:30,kep:30,staff:{rini:{unpaid:0,gone:false},imas:{unpaid:0,gone:false},ujang:{unpaid:0,gone:false},asep:{unpaid:0,gone:false}},
 listrikDebt:0,bersihDebt:0,silat:false,flags:{},notes:[],later:[],pLog:[],violPay:0,tiredNext:false,lockNight:'',kerjaOn:false,silatOn:false,sisOn:false,viol:0,skim:0,gratis:0,selisih:0,diaryUsed:[],carry:[],over:false,dayViol:0}}
 function newGame(){S=defaultState();DBG_HIST={};startDay()}
+/* Mulai Baru: pudar ke hitam, "Hari 1", lalu pudar masuk ke pagi hari 1 */
+function newGameFade(){const f=document.createElement('div');f.id='fade';f.innerHTML='<span>Hari 1</span>';$('#app').appendChild(f);requestAnimationFrame(()=>f.classList.add('on'));
+ setTimeout(()=>{$('#hud').style.display='';newGame();f.querySelector('span').classList.add('on')},450);
+ setTimeout(()=>f.querySelector('span').classList.remove('on'),1350);setTimeout(()=>f.classList.remove('on'),1650);setTimeout(()=>f.remove(),2100)}
 function chg(di,dk){S.integ=Math.max(0,Math.min(100,S.integ+di));S.kep=Math.max(0,Math.min(100,S.kep+dk));
  if(S.phase==='siang'&&(di||dk))bump(di,dk,0);else hud();
  if(!S.over&&(S.integ<=0||S.kep<=0)){S.over=true;setTimeout(()=>gameOver(S.integ<=0?'viral':'demo'),900)}}
@@ -616,9 +625,9 @@ function showCover(){clearInterval(timer);clearInterval(cvTimer);$('#modal').cla
  const info=sv?`Hari ${sv.day} · Kas Kopdes ${kasS(sv.kas)}`:'Belum ada simpanan';
  $('#main').innerHTML=`<div class="cover"><div class="cvsky">${COVER_SVG}<div class="cvtitle"><div class="px t1">KOPDES</div><div class="px t2">MANAGER</div><div class="px t3">STORY</div></div><div class="px cvtag">Satu kopdes. Banyak godaan.</div><div class="cvppl">${ppl}</div></div>
 <div class="cvfoot">${sv?btn('cvCont','Lanjutkan',info,'ok')+btn('cvNew','Mulai Baru','','red'):btn('cvNew','Mulai Baru','','red')+btn('cvCont','Lanjutkan',info,'off',true)}<div class="cvmeta"><span>v0.1 prototipe</span><span>Hari 1–30</span></div></div></div>`;
- $('#cvNew').onclick=()=>{if(!loadSave()){$('#hud').style.display='';newGame();return}
+ $('#cvNew').onclick=()=>{if(!loadSave()){newGameFade();return}
   const el=document.createElement('div');el.id='dec';el.innerHTML=`<div class="dcard" role="dialog" aria-label="Mulai baru"><b class="px" style="font-size:18px">Mulai dari hari 1?</b><div class="dtxt">Simpanan lama (${esc(info)}) akan ditimpa. Bu Tejo pasti tetap ingat kamu.</div><button class="dopt red" id="cvYes"><span>Ya, mulai baru</span></button><button class="dopt sec" id="cvNo"><span>Batal</span></button></div>`;$('#app').appendChild(el);
-  $('#cvNo').onclick=()=>el.remove();$('#cvYes').onclick=()=>{el.remove();clearSave();$('#hud').style.display='';newGame()}};
+  $('#cvNo').onclick=()=>el.remove();$('#cvYes').onclick=()=>{el.remove();clearSave();newGameFade()}};
  const c=$('#cvCont');if(c&&sv)c.onclick=continueGame;
  if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){const LINES=['Beras ada, Pak?','Bayar besok ya…','Minyak 2 liter!','Kok harganya naik?','Telurnya jangan yang retak!','Catat dulu ya, Pak.','Pak Manajer baru, ya?'];let last=-1;
   cvTimer=setInterval(()=>{const box=$('.cvppl');if(!box){clearInterval(cvTimer);return}const ps=[...box.children];let i=rnd(ps.length);if(i===last)i=(i+1)%ps.length;last=i;
@@ -728,11 +737,12 @@ const STORY_OLD={3:{k:'rini',t:'Pegawai baru: Mbak Rini',x:'Mbak Rini datang jam
 7:{k:'ujang',t:'Pegawai baru: Pak Ujang',x:'Keponakan Pak Kades. Keahlian utama: hadir di grup WA. Tetap minta digaji.'},
 8:{i:'telur',t:'Telur mulai dijual',x:'Kiriman telur pertama dari gudang Agrinanas datang subuh-subuh. Sekarang ada tiga barang yang dijual.'},
 10:{k:'asep',t:'Pegawai baru: Asep',x:'Asep pegang telur sambil live. Katanya semua dia rekam, buat konten.'}};
+function waPop(){const w=document.getElementById('wa');if(!w||!w.classList.contains('wapop'))return;S.waAnim=S.day;w.onclick=()=>w.classList.add('all')}
 function pagePagi(){const d=S.day;let body,btn='Lanjut';const dx=document.getElementById('dec');if(dx){dx.remove();S.paused=false}
  if(S.mp===0){const wa=(typeof WA[d]==='function'?WA[d]():WA[d]||[]).concat(S.waToday||[]).concat(S.kep<20?[['Pak Kades','Dik, warga banyak yang ngeluh nih. Kepuasan warga dijaga ya.']]:[]),ro=ruleObjs(d),prev=rules(d-1),isN=x=>d>1&&!prev.includes(x.t),nw=ro.filter(isN),old=ro.filter(x=>!isN(x)),fold=ro.length>4&&nw.length>0&&old.length>0;
   const li=x=>`<li>${esc(x.t)}${isN(x)?'<em>BARU</em>':''}</li>`;
-  body=`<h1>Pagi, hari ${d}</h1><div class="wa"><div class="wah"><span>Warga Sukamundur</span><small>87 anggota</small></div><div class="wab" id="wab">
-${wa.map(([w,t])=>w==='sys'?`<div class="msg sys">${esc(t)}</div>`:`<div class="msg"><i style="color:${w.includes('Kades')?'#c0392b':w.includes('Ujang')?'#7a3b8f':'#2f6db3'}">${esc(w)}</i>${kw(esc(t))}</div>`).join('')}</div></div>
+  body=`<h1>Pagi, hari ${d}</h1><div class="wa${S.waAnim===d?'':' wapop'}" id="wa"><div class="wah"><span>Warga Sukamundur</span><small>87 anggota</small></div><div class="wab" id="wab">
+${wa.map(([w,t],i)=>w==='sys'?`<div class="msg sys" style="--i:${i}">${esc(t)}</div>`:`<div class="msg" style="--i:${i}"><i style="color:${w.includes('Kades')?'#c0392b':w.includes('Ujang')?'#7a3b8f':'#2f6db3'}">${esc(w)}</i>${kw(esc(t))}</div>`).join('')}</div></div>
 ${d>=2?`<div class="card chalk"><h3>Aturan dari PT Agrinanas · hari ${d}</h3><ul>${(fold?nw:ro).map(li).join('')}</ul>${fold?`<ul id="oldl" hidden>${old.map(li).join('')}</ul><div class="old"><span>+${old.length} aturan lama masih berlaku</span><button class="oldb" id="oldb">Lihat ▾</button></div>`:''}</div>`:''}`}
  else{btn='Buka toko';const Q=S.queue,n=Q.length,r=RULES[d]||{};
   const tile=k=>{const on=k!=='telur'||d>=8,q=S.stock[k];
@@ -752,6 +762,7 @@ ${S.morning.map(x=>`<div class="card">${kw(esc(x))}</div>`).join('')}
 ${S.attList.length?'<div class="lbl">Pegawai</div>':''}${S.attList.length?`<div class="peg">${S.attList.map(([k,t])=>{const a=k==='ujang'?(S.att.ujang==='hadir'?'hadir':'wa'):isIzin(k,S.day)?'izin':S.att[k],[l,c]=stag[a]||stag.hadir;return `<div class="pgt" title="${esc(t)}"><div class="pf">${person(NPC[k],'neutral')}</div><b>${STAFF[k].nm}</b><span class="stg" style="background:${c}">${l}</span></div>`}).join('')}</div>`:''}`}
  $('#main').innerHTML=`<div class="screen pg">${body}</div><div class="foot"><button class="big" id="go">${btn}</button></div>`;
  const w=$('#wab');if(w)w.scrollTop=w.scrollHeight;
+ waPop();
  const ob=$('#oldb');if(ob)ob.onclick=()=>{const l=$('#oldl');l.hidden=!l.hidden;ob.textContent=l.hidden?'Lihat ▾':'Tutup ▴'};
  $('#go').onclick=()=>{if(S.mp<1){S.mp++;pagePagi()}else startSiang()}}
 
