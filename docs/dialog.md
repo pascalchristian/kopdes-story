@@ -486,7 +486,7 @@ _Kartu pagi "Bayar pinjol: Kas Pribadi / utang · N hari lagi" tampil tiap pagi 
 **Kartu pagi setelah penolakan ormas**
 - Ke-1: "Semalam ada motor berhenti lama di depan rumahmu. Lalu pergi."
 - Ke-2: "Semalam dihadang tiga orang di jembatan. Dompet berkurang Rp 150rb."
-- Ke-2 direkam Asep (live): dua hari setelah penolakan, kartu pagi (halaman 2): "Video live Asep soal ormas viral. Pagi ini orang ormas datang ke rumah, minta maaf, dan mengembalikan Rp 150rb." (+Rp 150rb Kas Pribadi)
+- Ke-2 direkam Asep (live): dua hari setelah penolakan, kartu pagi (halaman 2): "Live Asep viral. Orang ormas datang ke rumah, minta maaf, balikin Rp 150rb. "Asal jangan di-live lagi, Pak."" (+Rp 150rb Kas Pribadi)
 
 ### Hari 20
 
